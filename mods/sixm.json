@@ -55,6 +55,114 @@
       "changelog": {
         "en": "## Crashes now say where they happened\n\n- After a crash, SixM tells the next server you join where in the code it happened: the error number, the part of the game it was in and the calls that led there. Until now a crash report only said that there was one, so most of them could not be fixed.\n- It has no names, files, addresses or anything about you. It is on by default. To turn it off, open the console and enter `mod sixm reports off`. The README lists exactly what is sent.\n\nThis build does not fix crashes by itself. It shows which ones to fix first.\n\nSixM updates itself: leave a server or restart the game to get this build. Servers do not need an update for it."
       }
+    },
+    {
+      "version": "p11.187",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/traidy2222/sixm/releases/download/p11.187/sixm-mod-p11.zip",
+        "sha256": "b7b8d33333580498f6acc5a3729371f4a322cb450caa783e1311f17fb02b302c",
+        "size": 6682583
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Crash fixes\n\nThe first fixes from the crash reports, all found in the game's own code:\n\n- **The game froze for half a minute and then closed.** SixM could get stuck searching through all of the game's memory. It no longer does that search.\n- **The game closed as players and cars appeared or were moved.** Two parts of the game could give back the same memory. Now only one of them does.\n- **The game closed just after another player's car appeared**, because a car part was not there yet. It is now passed over.\n- **The game closed after a seat change that failed.** Fixed the same way.\n- **Handbrakes, steering and other players' movement could stop working until a restart.** One failed call sw"
+      }
+    },
+    {
+      "version": "p11.185",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/traidy2222/sixm/releases/download/p11.185/sixm-mod-p11.zip",
+        "sha256": "9454f08e9b524e7a4620e5622cadc979aa52d5e2f5549db92fb44defb220a719",
+        "size": 6678789
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Far-away players no longer lag seconds behind\n\n- If you play from far away, other players and cars should no longer run seconds behind. A few lost packets made the connection slow itself down to almost nothing. On a simulated 325 ms line, others went from 11 seconds late to 0.4.\n- Chat, hits, spawns and pings no longer get stuck behind old movement. In bad moments they could take 20 seconds.\n- `players` in the console now shows each player's own ping. It used to add your ping to theirs, so 350 looked like 700.\n\nSixM updates itself: leave a server or restart the game to get this build. If you host, update your server too: most of what players receive comes from there. Old and new versions "
+      }
+    },
+    {
+      "version": "p11.184",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/traidy2222/sixm/releases/download/p11.184/sixm-mod-p11.zip",
+        "sha256": "09a3b40d44a68197c11c2508a960e59a5b5c3351da0dc4c385fc156fba1820c3",
+        "size": 6660065
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Switching to free roam or story works on every larp port\n\n- On other larp ports, \"couldn't switch here. Restart the game to play free roam\" kept coming back, even after a restart. Both directions work there now, with nothing extra to install.\n- Your choice is remembered: the next time you start the game, it comes up in the mode you picked last.\n- If you loaded the free-roam mod by hand to get around this, you can take it out again.\n\nSixM updates itself: leave a server or restart the game to get this build. Servers don't need to update for this one.\n"
+      }
+    },
+    {
+      "version": "p11.183",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/traidy2222/sixm/releases/download/p11.183/sixm-mod-p11.zip",
+        "sha256": "5bdd7cabd8cf78d947c7e494d54981cfa59ee2f03e07e3998e92c5096db77bd9",
+        "size": 6646266
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## The map\n\n- The list of players on the map stays where you left it. Before, you lost your selection whenever somebody joined or left.\n- Names and chat no longer show on top of the map and the pause menu.\n\n## Fewer crashes\n\n- SixM now holds back new traffic from other players when the game is close to its limit for people. Running past that limit was behind one of the known crashes.\n\n## For people who run a server\n\n- Saving player data no longer holds up your scripts. On a slow disk this showed up as \"[save] took longer than 500 ms\" in the server's log.\n- `IsPauseMenuActive` now works in FiveM scripts.\n- To get the save fix, download the new server from this page and restart it.\n\nSixM updat"
+      }
     }
   ]
 }

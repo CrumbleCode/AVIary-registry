@@ -53,6 +53,98 @@
       "changelog": {
         "en": "### Added\n- `safezone_min_x` / `safezone_min_y` (#16, thanks to Defenex): lower the in-game Settings -> Display -> Safe Zone floor from `0.93` per axis, so the HUD can be pulled in toward the centre on ultrawide and super-ultrawide screens (`safezone_min_x = 0.5` centres it to 16:9 on 32:9). Covers the HUD aspect request in #17. Checked in game on CNF at 3840x1080.\n\n### Fixed\n- At resolutions exactly 2160 tall that are not 16:9 (5120x2160, 5160x2160), the pause map's cursor ring drifted to the right instead of the map scrolling under it (#19). The UI was left unscaled at that height; it is now laid out 1% smaller, which takes the same path as every other ultrawide size and keeps the ring …"
       }
+    },
+    {
+      "version": "0.1.10",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/outcome/VI-Ultrawide/releases/download/v0.1.10/dxgi.dll",
+        "sha256": "5b9a01193e7f8e811980f6af634925395194c14267390b33c1d94fda2ca4ec30",
+        "size": 428544
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dxgi.dll",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## VI-Ultrawide v0.1.10\n\nInstall: use [VI-DLL-Loader](https://github.com/outcome/VI-DLL-Loader) (recommended), or copy `dxgi.dll` next to the port executable for a manual install. See the [installation guide](https://github.com/outcome/VI-Ultrawide#install). Existing `uw-options.ini` values are kept.\n\n### Fixed\n- **LarpCity 1.2.4+ / larp-dilih: `Error: unexpected SDR mode` at start** (#9, #11, #13, #15). When larp's own `resolution` (`data\\7952987A\\settings.ini` or `LARP_RESOLUTION`) is set to anything but `default`, larp sets the output itself and refuses to start if another mod changed the display mode. VI-Ultrawide now leaves the resolution, HUD and menus to larp in that case and says so "
+      }
+    },
+    {
+      "version": "0.1.9",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/outcome/VI-Ultrawide/releases/download/v0.1.9/dxgi.dll",
+        "sha256": "6abb1196a15ff77d3d0641cd64e46a8c989cd46f316dddfef8b1535454bcccad",
+        "size": 420352
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dxgi.dll",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## VI-Ultrawide v0.1.9\n\nInstall: use [VI-DLL-Loader](https://github.com/outcome/VI-DLL-Loader) (recommended), or copy `dxgi.dll` next to the port executable for a manual install. See the [installation guide](https://github.com/outcome/VI-Ultrawide#install) for per-port DLL locations and Proton overrides. Existing `uw-options.ini` values are kept.\n\n### Fixed\n- On the Xbox Series S profile in VIctory-xmem and other forks that do not detour `frame_settings_mgr_apply`, v0.1.8 shifted the pause map icons left by `3840 / ui_width`. The Series S map hook now checks at runtime whether `frame_settings_mgr_apply` (`0x1D70C40`) was detoured (CNF's `ui_layout`), using `3840x2160` on CNF and the scaled U"
+      }
+    },
+    {
+      "version": "0.1.8",
+      "released": "2026-12-07",
+      "asset": {
+        "url": "https://github.com/outcome/VI-Ultrawide/releases/download/v0.1.8/dxgi.dll",
+        "sha256": "2c037e4f33123543af28ce66d623a821de7326f6540784f5ec5d454a60efb8a3",
+        "size": 419840
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dxgi.dll",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## VI-Ultrawide v0.1.8\n\nInstall: use [VI-DLL-Loader](https://github.com/outcome/VI-DLL-Loader) (recommended), or copy `dxgi.dll` next to the fork executable for a manual install. See the [installation guide](https://github.com/outcome/VI-Ultrawide#install) for the exact DLL locations and Proton overrides. Existing `uw-options.ini` values are kept.\n\n### Fixed\n- On the Xbox Series S profile, the pause map's 3D terrain was drawn far off-screen and its icons/cursor were shifted horizontally (fixes #8). Series S renders its UI and pause map into a separate UI plane using a `(2/3840, -2/2160)` ortho projection that already spans the plane; `ui_cave` now skips Series S, and `pause_map` maps the sca"
+      }
+    },
+    {
+      "version": "0.1.7",
+      "released": "2026-12-06",
+      "asset": {
+        "url": "https://github.com/outcome/VI-Ultrawide/releases/download/v0.1.7/dxgi.dll",
+        "sha256": "916aabb8389416a8e1359d715ccc889a37b5da0d808e7af67555e3f473492716",
+        "size": 417792
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dxgi.dll",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## VI-Ultrawide v0.1.7\n\n**Install:** use [VI-DLL-Loader](https://github.com/outcome/VI-DLL-Loader) (recommended), or copy `dxgi.dll` next to the fork executable for a manual install. See the [installation guide](https://github.com/outcome/VI-Ultrawide#install) for the exact DLL locations and Proton overrides. Existing `uw-options.ini` values are kept (`loading_art` is added automatically).\n\n### Fixed\n- The pause map's cursor ring and blips were shifted off their markers whenever `hud_scale` was set (v0.1.6 with `hud_scale = 1.2`, for example). The pause submenus were scaled with the 4K factor while the rest of the UI used the HUD's factor; they follow `hud_scale` now. Default settings are un"
+      }
     }
   ]
 }

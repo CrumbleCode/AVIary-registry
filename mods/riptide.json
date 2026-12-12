@@ -14,6 +14,7 @@
     "en": "All-in-one story-mode menu with a builder mode, based on Kerosene.",
     "nl": "Alles-in-één menu voor de verhaalmodus met een bouwmodus, gebaseerd op Kerosene."
   },
+  "description": {},
   "how_to_use": {
     "en": "In the game, press F4 (controller: RB + d-pad left).",
     "nl": "Druk in het spel op F4 (controller: RB + d-pad links)."
@@ -57,6 +58,114 @@
       "keep_on_update": [],
       "changelog": {
         "en": "- **Keep Professional Profile** replaces Keep Perfect Stats on the Player page: Jason's and Lucia's Criminal Profile\n  stays at Professional whatever you do, checked twice a second. A cracked or Irredeemable profile is cleared too.\n  Turning it off gives back the profile the game had. It uses the game's Criminal Profile natives found by\n  WorldSmith Trainer VI (credited in the README and THIRD-PARTY.txt; no WorldSmith code is included).\n- Heal & Restore Vitals and Unlimited Stamina are still there for what Keep Perfect Stats did.\n- Tested in game: a Psycho (cracked) Jason went back to Professional when the option went on."
+      }
+    },
+    {
+      "version": "1.5.5",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.5.5/Riptide-1.5.5-darner.zip",
+        "sha256": "e61e04c26f61e2fb5c02d6f970941ed5ba6b635d4af15e8f1e51f22d36a5b1f5",
+        "size": 2232544
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **Fix: Superhuman car punches work again.** The 1.5.3/1.5.4 rule that damage only counts with a melee move of\n  yours still refused real punches: the game's melee flags aren't set for every punch (the play log showed punches\n  with no melee move seen for several seconds). Damage on a car counts as a punch again, as before 1.5.3.\n- **The Molotov fix stays, done differently:** a burning car (on fire, or with a fire within 5 m) isn't thrown by\n  damage alone, because the fire keeps hurting it in your name. A punch of yours that just happened still throws it.\n  Burning wrecks follow the same rule.\n- The log has a line for every car damage (distance, burning, your last move), to track down any "
+      }
+    },
+    {
+      "version": "1.5.3",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.5.3/Riptide-1.5.3-darner.zip",
+        "sha256": "65ba6a12abeaf22c44db0faa5063a8ff4a68e769f6f0ad2fd627616043a91132",
+        "size": 2231402
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **Superhuman car hits fixed** (from the play log and the code):\n  - A car you set on fire (a Molotov, or anything that keeps burning) no longer flies away when you walk up to it.\n    The fire keeps damaging it in your name, and that counted as a punch. Now damage counts only together with a\n    punch or kick of yours that just started or an attack you just pressed. The same goes for burning wrecks.\n  - Punches on a car that sometimes did nothing: the game doesn't always record damage when your fist meets a car's\n    body. A punch you pressed, landing on the car within 1 m while you face it, now counts even with no damage\n    recorded (it already did for trucks and buses). Bikes still need "
+      }
+    },
+    {
+      "version": "1.5.1",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.5.1/Riptide-1.5.1-darner.zip",
+        "sha256": "ff9801f0487c237efafa35718c3efaa1152b1104341cc7effc8a1183cc9958b1",
+        "size": 2230550
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **Fisheye removed** from Player > Camera. The page keeps Third Person FOV and First Person FOV (40% to 250%),\n  Keep Aim Zoom and Reset Camera. Tested in game: 140% third person still widens the view."
+      }
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.5.0/Riptide-1.5.0-darner.zip",
+        "sha256": "ec5dbc4437d1214018133a9c9fa0791127f428837f7aaf4d080d075008d6c86f",
+        "size": 2232697
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Every item below was run in the game (LARP) before this build was handed over.\n\n- **Hulk Mode** (Player > Hulk Mode): **Turn Into Hulk** makes you Kyle's monster from the story (his own model, so\n  he walks, runs and swings with his own moves), with a ground shockwave as you change; **Back to Normal** puts you\n  back as yourself. While you're him:\n  - **Kick** (Y, controller R3): he swings with his own attack and everything in front of him flies: people, cars,\n    trucks. Tested: a pickup truck sent flying.\n  - **Grab / Throw** (H, controller d-pad right): lifts the nearest person into a bear hug, or a car onto his back;\n    press again to throw it where you're looking. A car with people ins"
       }
     }
   ]

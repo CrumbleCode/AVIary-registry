@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "kind": "mod",
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "="
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [
+    "protagonist-swap",
+    "vicky-love"
+  ],
+  "id": "mandy-love",
+  "name": "Mandy Love",
+  "author": "Cosatal",
+  "homepage": "https://github.com/Cosatal/Mandy-love",
+  "license": "GPL-3.0",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Play the whole story as Mandy in place of Lucia: gameplay, missions and cutscenes.",
+    "nl": "Speel het hele verhaal als Mandy in plaats van Lucia: gameplay, missies en tussenfilmpjes."
+  },
+  "description": {
+    "en": "Built on the Protagonist Swap Mod by Sweet-Victory. Mandy wears Lucia's outfits with her own face, hair and body; Jason stays Jason; voices stay as they are. Settings are in protagonist-swap.ini next to the plugin. Includes an optional key (=) that takes the character's clothes off. Do not combine with the Protagonist Swap Mod or the other single-character builds: they change the same things. Save, then load that save once after installing.",
+    "nl": "Gebouwd op de Protagonist Swap Mod van Sweet-Victory. Mandy draagt Lucia's outfits met haar eigen gezicht, haar en lichaam; Jason blijft Jason; stemmen blijven zoals ze zijn. Instellingen staan in protagonist-swap.ini naast de plugin. Bevat een optionele toets (=) die de kleren van het personage uittrekt. Niet combineren met de Protagonist Swap Mod of de andere builds met één personage: ze veranderen hetzelfde. Bewaar na het installeren en laad die save één keer."
+  },
+  "how_to_use": {
+    "en": "Load your save: Lucia is Mandy. Save, load that save once, and the game's wardrobe dresses Mandy too.",
+    "nl": "Laad je save: Lucia is Mandy. Bewaar, laad die save één keer, en de garderobe van het spel kleedt Mandy ook."
+  },
+  "versions": [
+    {
+      "keep_on_update": [
+        "{exe}/plugins/protagonist-swap.ini"
+      ],
+      "version": "alpha-2.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/Cosatal/Mandy-love/archive/93e38b7535e4651bc165842bec80ce4dc359017a.zip",
+        "sha256": "f73f2f08df294c5df791fe2ba56486b756e5a5a622ea8b829ae33064c4822d55",
+        "size": 878786
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Mandy-love-93e38b7535e4651bc165842bec80ce4dc359017a/mod/mandy-love.asi",
+          "to": "{exe}/plugins/"
+        }
+      ]
+    }
+  ]
+}

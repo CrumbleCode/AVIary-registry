@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "kind": "mod",
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "="
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [
+    "protagonist-swap",
+    "mandy-love"
+  ],
+  "id": "vicky-love",
+  "name": "Vicky Love",
+  "author": "Cosatal",
+  "homepage": "https://github.com/Cosatal/Vicky-Love",
+  "license": "GPL-3.0",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Play the whole story as Vicky in place of Lucia: gameplay, missions and cutscenes.",
+    "nl": "Speel het hele verhaal als Vicky in plaats van Lucia: gameplay, missies en tussenfilmpjes."
+  },
+  "description": {
+    "en": "Built on the Protagonist Swap Mod by Sweet-Victory. Vicky wears Lucia's outfits with her own face, hair and body; Jason stays Jason; voices stay as they are. Settings are in protagonist-swap.ini next to the plugin. Includes an optional key (=) that takes the character's clothes off. Do not combine with the Protagonist Swap Mod or the other single-character builds: they change the same things. Save, then load that save once after installing.",
+    "nl": "Gebouwd op de Protagonist Swap Mod van Sweet-Victory. Vicky draagt Lucia's outfits met haar eigen gezicht, haar en lichaam; Jason blijft Jason; stemmen blijven zoals ze zijn. Instellingen staan in protagonist-swap.ini naast de plugin. Bevat een optionele toets (=) die de kleren van het personage uittrekt. Niet combineren met de Protagonist Swap Mod of de andere builds met één personage: ze veranderen hetzelfde. Bewaar na het installeren en laad die save één keer."
+  },
+  "how_to_use": {
+    "en": "Load your save: Lucia is Vicky. Save, load that save once, and the game's wardrobe dresses Vicky too.",
+    "nl": "Laad je save: Lucia is Vicky. Bewaar, laad die save één keer, en de garderobe van het spel kleedt Vicky ook."
+  },
+  "versions": [
+    {
+      "keep_on_update": [
+        "{exe}/plugins/protagonist-swap.ini"
+      ],
+      "version": "alpha-2.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/Cosatal/Vicky-Love/archive/3d1e95f72eb22fc110461c545ce6f67838c949cd.zip",
+        "sha256": "a4807780ed6908a26263d5220030fb8f3896c0697398c67798d0edfda87c5f42",
+        "size": 3281436
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Vicky-Love-3d1e95f72eb22fc110461c545ce6f67838c949cd/mod/vicky-love.asi",
+          "to": "{exe}/plugins/"
+        }
+      ]
+    }
+  ]
+}

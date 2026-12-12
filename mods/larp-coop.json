@@ -74,6 +74,190 @@
       "changelog": {
         "en": "## What's New in v0.4.0\n\n> **Note:** Protocol bumped to **v5** and IPC to **v9**. Both players should update to `v0.4.0` (use **Check Updates -> Update Now** in `coop-launcher`).\n\n### Dynamic 120 m Focus Bubble (Up to 48 NPCs + 24 Vehicles)\n- Expanded the shared world bubble to **48 active NPCs** and **24 active vehicles** across a 120 m radius with edge hysteresis (`+12 m` / `+15 m`) so entities never flicker at the boundary.\n- **Linked Vehicle-Occupant Sync**: mirrored NPCs now carry `vehicle_net_id` and `seat_index` and seat directly inside their mirrored vehicle (`SET_PED_INTO_VEHICLE`) instead of spawning on foot on the road.\n- 3-tier host priority: combat / fleeing / hostile NPCs …"
       }
+    },
+    {
+      "version": "0.3.3",
+      "released": "2026-12-07",
+      "asset": {
+        "url": "https://github.com/d1ll3x3/larp-coop/releases/download/v0.3.3/larp-coop-windows-x86_64.zip",
+        "sha256": "d55a3d4d07e1090e238db0019e8d3d398064d572670976ac55f30f4672db9934",
+        "size": 4317031
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/larp_coop.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "coop-launcher.exe",
+          "to": "{mods}/larp-coop/",
+          "program": true
+        },
+        {
+          "from": "coop-bridge.exe",
+          "to": "{mods}/larp-coop/",
+          "program": true
+        },
+        {
+          "from": "larp-coop-tune.example.txt",
+          "to": "{mods}/larp-coop/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "coop-launcher.exe",
+          "label": {
+            "en": "Open co-op launcher",
+            "nl": "Open co-op-launcher"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## What's New in v0.3.3\n\n### Zero-Clipping Remote Vehicle Engine\n- Added `SET_ENTITY_LOAD_COLLISION_FLAG` (159/159 verified commands) and a per-vehicle `CollisionGate` for both remote player vehicles and mirrored street traffic.\n- Freezes remote vehicles on spawn while requesting terrain collision (`REQUEST_COLLISION_AT_COORD` -> `HAS_COLLISION_LOADED_AROUND_ENTITY`), then unfreezes and grounds wheeled vehicles with `SET_VEHICLE_ON_GROUND_PROPERLY`.\n- Runtime collision-loss guard freezes and smoothly interpolates remote vehicles at 80–120 m when terrain tiles unload instead of letting gravity drop them through the road.\n- Suspension-friendly steering on wheels: yaw-only heading updates (no l"
+      }
+    },
+    {
+      "version": "0.3.2",
+      "released": "2026-12-07",
+      "asset": {
+        "url": "https://github.com/d1ll3x3/larp-coop/releases/download/v0.3.2/larp-coop-windows-x86_64.zip",
+        "sha256": "0151ab1f94e8129ce07b77d7d30c8bfd2980bf9d20c35c818a3c70bc24360fce",
+        "size": 4309688
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/larp_coop.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "coop-launcher.exe",
+          "to": "{mods}/larp-coop/",
+          "program": true
+        },
+        {
+          "from": "coop-bridge.exe",
+          "to": "{mods}/larp-coop/",
+          "program": true
+        },
+        {
+          "from": "larp-coop-tune.example.txt",
+          "to": "{mods}/larp-coop/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "coop-launcher.exe",
+          "label": {
+            "en": "Open co-op launcher",
+            "nl": "Open co-op-launcher"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## What's New in v0.3.2\n\n### In-Launcher Auto-Updater (`Check Updates` / `Update Now`)\n- Check GitHub Releases directly from the top bar of `coop-launcher`.\n- Mandatory SHA-256 verification against `PACKAGES-SHA256SUMS.txt` before extracting or replacing any file.\n- Preserves `larp-coop-launcher.ini` and `larp-coop-tune.txt`, automatically updates `<larp_folder>/mods/larp_coop.dll` if installed, and cleanly self-replaces and relaunches the launcher on both Linux and Windows.\n- Refuses to update while `larp.exe` is running so game files are never overwritten in use.\n\n### One-Click Log Exporter (`Export Logs` / `Report Bug`)\n- Bundles a sanitized diagnostic ZIP (`summary.txt`, `ipc-status.txt`"
+      }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-07",
+      "asset": {
+        "url": "https://github.com/d1ll3x3/larp-coop/releases/download/v0.3.1/larp-coop-windows-x86_64.zip",
+        "sha256": "51ca639746da3fb86bacd5fc0cf735f6e4cbfe2ce39b1c28edb1a24343ec3a61",
+        "size": 4222456
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/larp_coop.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "coop-launcher.exe",
+          "to": "{mods}/larp-coop/",
+          "program": true
+        },
+        {
+          "from": "coop-bridge.exe",
+          "to": "{mods}/larp-coop/",
+          "program": true
+        },
+        {
+          "from": "larp-coop-tune.example.txt",
+          "to": "{mods}/larp-coop/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "coop-launcher.exe",
+          "label": {
+            "en": "Open co-op launcher",
+            "nl": "Open co-op-launcher"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "Hotfix release of **larp-coop** (`v0.3.1`) fixing guest empty-NPC worlds and hardening fence climbing / vaulting stability.\n\n> Contains no game files, copyrighted code, or assets. Requires your own copy of the target build (`1.0.2.1`) running under `larp`.\n\n### What's Fixed in v0.3.1\n- **No more empty NPC worlds on guests**: density suppression is now split between peds and vehicles and only engages once mirrored entities are actually spawned and visible (`0 live → untouched`, `1–2 → 0.25`, `>= 3 → 0.0`).\n- **Reliable NPC & traffic mirroring**: guest loads one NPC model at a time, automatically discards & blacklists invisible `NoOutfitHandle` models, host prefilters with `+8 m` anti-churn hy"
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-07",
+      "asset": {
+        "url": "https://github.com/d1ll3x3/larp-coop/releases/download/v0.3.0/larp-coop-windows-x86_64.zip",
+        "sha256": "269e92a79cb8973df757f9c59d8b59e0ca76fe0432ac817313d16de91a172e77",
+        "size": 4214075
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/larp_coop.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "coop-launcher.exe",
+          "to": "{mods}/larp-coop/",
+          "program": true
+        },
+        {
+          "from": "coop-bridge.exe",
+          "to": "{mods}/larp-coop/",
+          "program": true
+        },
+        {
+          "from": "larp-coop-tune.example.txt",
+          "to": "{mods}/larp-coop/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "coop-launcher.exe",
+          "label": {
+            "en": "Open co-op launcher",
+            "nl": "Open co-op-launcher"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "Major release of **larp-coop** (`v0.3.0`) completing the full multiplayer synchronization backlog plus fixes from live transatlantic playtesting.\n\n> Contains no game files, copyrighted code, or assets. Requires your own copy of the target build (`1.0.2.1`) running under `larp`.\n\n### What's New in v0.3.0\n- **Live Playtest Fixes**:\n  - **No disappearing vehicles when entering**: adopted world vehicles are never destroyed, and any vehicle with the local player inside, entering, or within 6 m is cleanly released back to the game (handbrake off, gravity restored).\n  - **Stay visible when paused**: opening the pause menu keeps your character standing at your last position (`Paused`) on the map and"
+      }
     }
   ]
 }

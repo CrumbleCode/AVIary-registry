@@ -55,6 +55,33 @@
       "changelog": {
         "en": "Fix: v0.3.0 crashed every game as the world loaded ([#1](https://github.com/c4k3ss/GTA-VI-Spotify-Radio/issues/1)).\n\n## What was wrong\n\nWhen it made the station's icon, v0.3.0 gave a game function a buffer 8 bytes smaller than what the function writes. In the release build those 8 bytes overwrote a pointer the mod used right after, and the game crashed (exit code -1073741819; larp's crash log: `vi_radio.asi+0x3ed4e`). The test builds used an older Rust compiler that arranged memory differently, so they didn't crash.\n\nEvery buffer the mod hands to the game now has spare room. Releases are built with the exact compiler they're tested with, and each one includes `vi_radio.pdb` so a crash …"
       }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/c4k3ss/GTA-VI-Spotify-Radio/releases/download/v0.3.0/vi_radio.zip",
+        "sha256": "3509e393b515bbe6cc419805af60e6be9bcf8dbfe99cd5f84db69393dd9567ec",
+        "size": 357371
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "icon_rgba.bin",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Album covers on the wheel, one `.asi` file for any loader, and local files as loud as everything else.\n\n## What's new\n\n- **Album cover (optional):** put `album_art = true` in `vi_radio.toml` and the station's icon on the wheel shows the cover of the song that's playing (the one Spotify gives Windows' media controls, cropped square). A song without a cover shows the Spotify icon. Off by default.\n- **One file, `vi_radio.asi`:** the mod now finds the game by its code instead of by larp's name for it. larp loads it from `Larp\\mods\\` as before; other runtimes for build 1.0.2.1 should load it through an .asi loader such as [VISE](https://github.com/letilav0/VISE) or [ViceASI](https://github.com/PE"
+      }
     }
   ]
 }

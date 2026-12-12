@@ -13,6 +13,7 @@
     "en": "Adds a radio station that plays your Spotify.",
     "nl": "Voegt een radiozender toe die je Spotify afspeelt."
   },
+  "description": {},
   "how_to_use": {
     "en": "Start Spotify, then pick the new station on the radio wheel.",
     "nl": "Start Spotify en kies daarna de nieuwe zender op het radiowiel."
@@ -45,6 +46,50 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## English\n\n**Spotify Radio 1.2.0**: a new station on the GTA VI radio wheel (VODKA emulator) that plays your PC's Spotify, with a Brazilian trunk-bass rattle.\n\nWhat's new:\n- **The rattle follows each song's tempo.** The mod finds the beat from the bass (85-180 BPM) a few times a second, and two rattles are never closer than about an eighth note. Songs with a messy, busy bass no longer stack rattles on top of each other.\n- New settings in `[rattle]`: `maxbpm=180` (the fastest tempo it follows) and `tempo=1` (0 turns the per-song tempo off).\n\nEverything from 1.1.0 stays: album cover on the wheel, play/pause with the radio, one rattle per bass note with a fade on long notes.\n\n**Install / …"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/vinioliveiras/gta6-spotify-radio/releases/download/v1.1.0/spotify-radio.zip",
+        "sha256": "cf19aad2ac6dfd3a9f34b1050ea964c0415c89480ec2d1306ec0b7a25ea204c0",
+        "size": 302390
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\n\n**Spotify Radio 1.1.0**: a new station on the GTA VI radio wheel (VODKA emulator) that plays your PC's Spotify, with a Brazilian trunk-bass rattle.\n\nWhat's new:\n- **Album cover on the wheel.** The station's icon shows the current song's album cover (or the Spotify logo), and the station is named **Spotify**.\n- **Play/pause with the radio.** Tuning in or turning the radio on plays Spotify; switching away or turning it off pauses it (`[station] playpause=0` to disable).\n- **Better rattle.** It shakes once per bass note (no more double hits), follows long bass notes and fades out with them, and stays quiet on vocals and highs.\n- Louder station by default (`volume=1.2`, peaks rounded"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/vinioliveiras/gta6-spotify-radio/releases/download/v1.0.0/spotify-radio.zip",
+        "sha256": "4bcc7baab7d329b5cb95de4d63d92711cc716db097b203df950b0291ae609d5b",
+        "size": 296508
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\n\n**Spotify Radio** adds a new station to the GTA VI radio wheel (on the VODKA emulator) that plays **your PC's Spotify**, with a Brazilian **trunk-bass rattle** that shakes in time with the music's bass.\n\n- New station: none of the game's stations are replaced.\n- The wheel shows the current Spotify song and artist.\n- Trunk rattle on kicks and bass notes; it ignores Spotify's bass boost and stays quiet on vocals.\n- Spotify goes quiet on your speakers while the station plays, and comes back when you switch.\n- Settings in `mods\\spotify-radio.ini` (volume, equalizer, rattle level), applied while playing.\n\n**Install:** extract the zip next to `vodka.exe`, so `spotify-radio.dll` and `ra"
       }
     }
   ]

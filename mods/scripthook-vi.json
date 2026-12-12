@@ -40,10 +40,10 @@
         "size": 12007784
       },
       "builds": {
+        "darner": "untested",
         "larpcity": "untested",
-        "vodka": "untested",
         "victory": "untested",
-        "darner": "untested"
+        "vodka": "untested"
       },
       "install": [
         {
@@ -66,6 +66,117 @@
       "keep_on_update": [],
       "changelog": {
         "en": "### Features\n\n* **nativedb:** name the two UI binding natives ([#47](https://github.com/modpapi/scripthook-vi/issues/47)) ([1c13ee4](https://github.com/modpapi/scripthook-vi/commit/1c13ee4336f408c7a0794d42a95bee4f93165fe3))\n* **sdk:** find, call and hook game code from plugins and scripts (ABI 1.14) ([#46](https://github.com/modpapi/scripthook-vi/issues/46)) ([cc8eaf0](https://github.com/modpapi/scripthook-vi/commit/cc8eaf09cc09c756d601f00df0116342f95780ca))\n* **sdk:** game_image in the plugin API (ABI 1.13) ([#44](https://github.com/modpapi/scripthook-vi/issues/44)) ([35f171f](https://github.com/modpapi/scripthook-vi/commit/35f171f6e3699853522bcdc7f9d2cd86c8f924b1))\n\n\n## Install\n\nDownload …"
+      }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/modpapi/scripthook-vi/releases/download/v0.4.0/scripthook-vi-0.4.0-mods-folder.zip",
+        "sha256": "b89cc07c5ea00e097b60f5ef088efb2a00055b107ebd4761dc5e30ceb6ed41e1",
+        "size": 12039099
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ScriptHookVI.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/shvi/dotnet/**",
+          "to": "{mods}/shvi/dotnet/"
+        },
+        {
+          "from": "mods/shvi/natives/**",
+          "to": "{mods}/shvi/natives/"
+        },
+        {
+          "from": "mods/shvi/plugins/*.asi",
+          "to": "{mods}/shvi/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n\n### Features\n\n* **release:** game build registry and a release manifest for tools ([#38](https://github.com/modpapi/scripthook-vi/issues/38)) ([6833933](https://github.com/modpapi/scripthook-vi/commit/6833933ff12d77ec8c6a8c1d38f8466c3b174eb6))\n\n\n## Install\n\nDownload the zip for your setup and follow `INSTALL.txt` inside it, or the\n[install guide](https://github.com/modpapi/scripthook-vi/blob/v0.4.0/README.md#install).\n\n| Zip | For |\n|---|---|\n| `scripthook-vi-0.4.0-runner.zip` | Xbox exe 1.0.2.1 under larp (LarpCity), beside `larp.exe` |\n| `scripthook-vi-0.4.0-mods-folder.zip` | Xbox exe 1.0.2.1 under an unpatched VIctory, a VIctory fork or darner |\n| `scripthook-vi-0.4.0-game-folder.zip` "
+      }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/modpapi/scripthook-vi/releases/download/v0.3.1/scripthook-vi-0.3.1-mods-folder.zip",
+        "sha256": "e2f90b143634d1c787ef02dafc0ea235c2d282cba6e68bfe1e8035e11f8fd904",
+        "size": 11938863
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ScriptHookVI.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/shvi/dotnet/**",
+          "to": "{mods}/shvi/dotnet/"
+        },
+        {
+          "from": "mods/shvi/natives/**",
+          "to": "{mods}/shvi/natives/"
+        },
+        {
+          "from": "mods/shvi/plugins/*.asi",
+          "to": "{mods}/shvi/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n\n### Fixes\n\n* **sdk:** restore shvi_add_ps5_loader and load the PS5 add-on ([#36](https://github.com/modpapi/scripthook-vi/issues/36)) ([38e93ce](https://github.com/modpapi/scripthook-vi/commit/38e93cea610078799276fec9cad53204b5def614))\n\n\n## Install\n\nDownload the zip for your setup and follow `INSTALL.txt` inside it, or the\n[install guide](https://github.com/modpapi/scripthook-vi/blob/v0.3.1/README.md#install).\n\n| Zip | For |\n|---|---|\n| `scripthook-vi-0.3.1-runner.zip` | Xbox exe 1.0.2.1 under larp (LarpCity), beside `larp.exe` |\n| `scripthook-vi-0.3.1-mods-folder.zip` | Xbox exe 1.0.2.1 under an unpatched VIctory, a VIctory fork or darner |\n| `scripthook-vi-0.3.1-game-folder.zip` | VIctor"
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/modpapi/scripthook-vi/releases/download/v0.3.0/scripthook-vi-0.3.0-mods-folder.zip",
+        "sha256": "61c197c69c00b5bdaecda076abef054e3ce0652ed456785ba1b83c32562d163c",
+        "size": 11931128
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ScriptHookVI.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/shvi/dotnet/**",
+          "to": "{mods}/shvi/dotnet/"
+        },
+        {
+          "from": "mods/shvi/natives/**",
+          "to": "{mods}/shvi/natives/"
+        },
+        {
+          "from": "mods/shvi/plugins/*.asi",
+          "to": "{mods}/shvi/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n\n### Features\n\n* run Lua, JavaScript and C# scripts as plugins ([#34](https://github.com/modpapi/scripthook-vi/issues/34)) ([2322ad6](https://github.com/modpapi/scripthook-vi/commit/2322ad63c986b1cd85075f2c15777b326d2474f5))\n\n\n## Install\n\nDownload the zip for your setup and follow `INSTALL.txt` inside it, or the\n[install guide](https://github.com/modpapi/scripthook-vi/blob/v0.3.0/README.md#install).\n\n| Zip | For |\n|---|---|\n| `scripthook-vi-0.3.0-runner.zip` | Xbox exe 1.0.2.1 under larp (LarpCity), beside `larp.exe` |\n| `scripthook-vi-0.3.0-mods-folder.zip` | Xbox exe 1.0.2.1 under an unpatched VIctory, a VIctory fork or darner |\n| `scripthook-vi-0.3.0-game-folder.zip` | VIctory with `load"
       }
     }
   ]

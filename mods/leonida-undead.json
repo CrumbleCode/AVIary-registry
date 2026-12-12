@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "leonida-undead",
+  "name": "Leonida Undead",
+  "author": "ssyst3mfr",
+  "homepage": "https://github.com/ssyst3mfr/leonida-undead",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Zombie wave mode for story mode: rounds, a shop, a mystery box and power-ups.",
+    "nl": "Zombiegolven in de verhaalmodus: rondes, een winkel, een mysteriebox en power-ups."
+  },
+  "description": {
+    "en": "Comes with its own build of ViceHook, so it replaces the ViceHook mod while it is on. English by default; F4 → Language for French. Zombie voices are not included; you can add your own WAV files (see its README).",
+    "nl": "Komt met een eigen versie van ViceHook en vervangt dus de ViceHook-mod zolang hij aan staat. Standaard Engels; F4 → Language voor Frans. Zombiestemmen zitten er niet bij; je kan eigen WAV-bestanden toevoegen (zie de README)."
+  },
+  "how_to_use": {
+    "en": "Load your save and press F4 to open the menu. Insert reloads the mode.",
+    "nl": "Laad je save en druk op F4 om het menu te openen. Insert herlaadt de modus."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{mods}/ViceHook.dll"
+    ],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "vicehook"
+  ],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.2.0/LeonidaUndead-v1.2.0.zip",
+        "sha256": "cc016b637052a21a41c7de7c5c582cab101a20ab4020db5f10629747d7ff8f9f",
+        "size": 46571694
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaUndead-v1.2.0/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ZombieMode.ini"
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.1.0/LeonidaUndead-v1.1.0.zip",
+        "sha256": "e4482320016ca358fed9275953b2a93864a8a3d8106d28b848404a54744105bb",
+        "size": 46570945
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaUndead-v1.1.0/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ZombieMode.ini"
+      ],
+      "changelog": {
+        "en": "## Leonida Undead 1.1.0\r\n\r\n**EN** — The mode is now in **English by default**, with French as an option: F4 → **Language**, or `language=fr` in `ZombieMode.ini`. Settings file now uses English keys (old ones still work).\r\n\r\n**FR** — Le mode est maintenant **en anglais par défaut**, avec le français au choix : F4 → **Language**, ou `language=fr` dans `ZombieMode.ini`. Le fichier de réglages utilise des clés en anglais (les anciennes marchent toujours).\r\n\r\n### Install / Installation\r\n1. Close the game / Ferme le jeu.\r\n2. Copy the contents of `mods` from the zip into the `mods` folder next to `vodka.exe` / Copie le contenu du dossier `mods` du zip dans le dossier `mods` à côté de `vodka.exe`.\r\n"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.0.0/LeonidaUndead-v1.0.0.zip",
+        "sha256": "dc39d10ce736acad840c1a9e6b2e265ec9921097ea9ecc7c0a98a693d364900a",
+        "size": 46567897
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaUndead-v1.0.0/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ZombieMode.ini"
+      ],
+      "changelog": {
+        "en": "<img src=\"https://raw.githubusercontent.com/ssyst3mfr/leonida-undead/main/docs/images/rarities.png\" width=\"100%\">\r\n\r\n## Leonida Undead 1.0.0\r\n\r\n**EN** — First release. Zombie waves, special animal rounds, zones, shop, the 3D mystery box (1 500 $, once every 5 rounds) and four power-ups.\r\n\r\n**FR** — Première version. Vagues de zombies, manches spéciales d'animaux, zones, boutique, la boîte mystère en 3D (1 500 $, une fois toutes les 5 manches) et quatre bonus.\r\n\r\n### Install / Installation\r\n1. Close the game / Ferme le jeu.\r\n2. Copy the contents of `mods` from the zip into the `mods` folder next to `vodka.exe` / Copie le contenu du dossier `mods` du zip dans le dossier `mods` à côté de `vodka"
+      }
+    }
+  ]
+}

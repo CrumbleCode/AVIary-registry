@@ -63,6 +63,90 @@
       "changelog": {
         "en": "# ViceNet changelog\n\n## 2.0.70\n\n- **Installs on any VIctory-based build (larp, Ignition or another), not only larp.** ViceNet itself never depended on larp, but install.bat did: it looked for larp.exe. Now:\n  - **Finding the folder:** install.bat finds your build folder by VISE, i.e. the folder whose bin holds vise_core.dll. It looks next to where you extracted the zip, at the game if it's running (any program whose folder has VISE in it), in Desktop, Downloads, Documents and Games (and OneDrive), then at the top of each drive. Otherwise, drag the folder onto the window or paste its path. The build folder or its bin folder both work.\n  - **\"Close the game first\"** now works whatever your …"
       }
+    },
+    {
+      "version": "2.0.55",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.0.55/ViceNet-2.0.55-vise.zip",
+        "sha256": "f19fa01a9efdf461c0db7f5a2ca2f55460c06d57bcaef434f29f1ab291d7c3f4",
+        "size": 12419048
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.0.55-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.0.55-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## 2.0.55\r\n\r\n- **No more companion teleports (the cause):** the game's own ped-group AI was still doing it. A companion in your group who fell behind on foot was popped next to you, and one following you in her own car was pulled out of it, or popped next to you with the car left far behind, the moment you got out of yours (Marisol, 16:08-16:11: out of her car \"on her own\" three times, then into yours). Companions are now out of your ped group whenever you aren't sharing a car with them or getting into theirs: they're moved into ViceNet's own group, which has no leader and does nothing. ViceNet's own follow and drive tasks keep them with you. They're still in your group while riding with you"
+      }
+    },
+    {
+      "version": "2.0.16",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.0.16/ViceNet-2.0.16-vise.zip",
+        "sha256": "27d6cfc8631dd8f41cfa155b5dfae26ca63f85fef270f15fd740c85dec9c2b03",
+        "size": 12058673
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.0.16-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.0.16-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ViceNet changelog for 2.0.16 (Last release was 2.0.1)\r\n\r\n- **Everyone following you is a bodyguard:** FollowPlayer (and anyone who joins you after a visit, an errand or a session restore) gets the bodyguard package: has your back in a fight, follows, rides along. The plain follow package isn't used for the player any more.\r\n- **No more re-asking:** every person keeps what you've told them about yourself (\"I'm a banker\", \"I do offshore banking for the government\", where you're from, single...) in your words, and the questions they've already asked you. Both are in their prompt while they talk or text with you (\"you KNOW this; never ask again\") and in the Agency prompt. Kept on their record "
+      }
+    },
+    {
+      "version": "2.0.1",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.0.1/ViceNet-2.0.1-vise.zip",
+        "sha256": "36e42e768fd6fea8fd6ee5ec4e8b1716fd9092a7ce69a30e07be973704e72123",
+        "size": 11777985
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.0.1-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.0.1-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## 2.0.1\r\n\r\n- **Pick who you're talking to, under the text box:** everyone near you is listed by name under the text box. Press Down to select the row, then Left/Right to pick someone (highlighted teal). Your message goes to them, even after they walk away (they answer from up to the snapshot range; out of range, you're told they're too far to hear you). \"Auto\" lets ViceNet decide again. The pick stays until you change it.\r\n- **The version shows in game:** on the phone's status bar and above the text box (and in the F3 menu header, as before).\r\n- From now on every change request gets its own version number.\r\n\r\n## 1.31.0\r\n\r\n- **Roleplay stays roleplay:** asterisks are checked and fixed before"
+      }
     }
   ]
 }
