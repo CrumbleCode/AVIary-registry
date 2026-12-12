@@ -1,27 +1,11 @@
 {
   "schema": 1,
-  "kind": "mod",
-  "images": [],
-  "claims": {
-    "files": [],
-    "hotkeys": [
-      "="
-    ]
-  },
-  "requires": [
-    {
-      "id": "vise"
-    }
-  ],
-  "conflicts": [
-    "protagonist-swap",
-    "mandy-love"
-  ],
   "id": "vicky-love",
   "name": "Vicky Love",
   "author": "Cosatal",
   "homepage": "https://github.com/Cosatal/Vicky-Love",
   "license": "GPL-3.0",
+  "kind": "mod",
   "category": [
     "characters"
   ],
@@ -37,11 +21,27 @@
     "en": "Load your save: Lucia is Vicky. Save, load that save once, and the game's wardrobe dresses Vicky too.",
     "nl": "Laad je save: Lucia is Vicky. Bewaar, laad die save één keer, en de garderobe van het spel kleedt Vicky ook."
   },
+  "images": [
+    "https://raw.githubusercontent.com/Cosatal/Vicky-Love/main/docs/vicky-prison.webp",
+    "https://raw.githubusercontent.com/Cosatal/Vicky-Love/main/docs/vicky-cutscene.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "="
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [
+    "protagonist-swap",
+    "mandy-love"
+  ],
   "versions": [
     {
-      "keep_on_update": [
-        "{exe}/plugins/protagonist-swap.ini"
-      ],
       "version": "alpha-2.0",
       "released": "2026-12-11",
       "asset": {
@@ -58,6 +58,9 @@
           "from": "Vicky-Love-3d1e95f72eb22fc110461c545ce6f67838c949cd/mod/vicky-love.asi",
           "to": "{exe}/plugins/"
         }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/protagonist-swap.ini"
       ]
     }
   ]

@@ -21,7 +21,9 @@
     "en": "Press \"Open VI:MP\" in aVIary, pick a server and press Connect. Hosting: \"Start VI:MP server\".",
     "nl": "Druk in aVIary op \"Open VI:MP\", kies een server en druk op Connect. Zelf hosten: \"Start VI:MP-server\"."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/bcortezf/VI-MP/main/design/screenshots/overlay.png"
+  ],
   "claims": {
     "files": [
       "{mods}/ViceHook.dll"

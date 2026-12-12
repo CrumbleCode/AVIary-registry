@@ -21,7 +21,9 @@
     "en": "In the installer choose ViceHook, press Install and set up the audio. In the game, pick Spotify Radio on the radio wheel.",
     "nl": "Kies in de installer ViceHook, druk op Install en stel de audio in. Kies in het spel Spotify Radio op het radiowiel."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/alexguale0508/LARP-SpotifyRadio/main/assets/SpotifyRadio.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

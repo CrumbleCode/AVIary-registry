@@ -19,7 +19,12 @@
     "en": "In the game, press F4 (controller: RB + d-pad left).",
     "nl": "Druk in het spel op F4 (controller: RB + d-pad links)."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Dev-gu/Riptide/main/docs/screenshots/move-edit-hover.png",
+    "https://raw.githubusercontent.com/Dev-gu/Riptide/main/docs/screenshots/move-edit-carry.png",
+    "https://raw.githubusercontent.com/Dev-gu/Riptide/main/docs/screenshots/builder-saved-object.png",
+    "https://raw.githubusercontent.com/Dev-gu/Riptide/main/docs/screenshots/builder-mode.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

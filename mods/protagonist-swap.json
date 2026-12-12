@@ -21,7 +21,11 @@
     "en": "Load your save and press F5 (controller: RB + D-pad right) to pick who Lucia and Jason play as. Save, then load that save once so the wardrobe works.",
     "nl": "Laad je save en druk op F5 (controller: RB + D-pad rechts) om te kiezen wie Lucia en Jason spelen. Bewaar en laad die save één keer zodat de garderobe werkt."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Sweet-Victory/protagonist-swap-mod/main/images/vicki-and-raul-story-scene.jpg",
+    "https://raw.githubusercontent.com/Sweet-Victory/protagonist-swap-mod/main/images/raul-gameplay.jpg",
+    "https://raw.githubusercontent.com/Sweet-Victory/protagonist-swap-mod/main/images/raul-and-vicki-open-world.jpg"
+  ],
   "claims": {
     "files": [
       "{mods}/protagonist-swap.dll"

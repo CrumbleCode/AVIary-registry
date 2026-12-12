@@ -21,7 +21,12 @@
     "en": "In the game, press F5 (controller: hold RB and press d-pad right).",
     "nl": "Druk in het spel op F5 (controller: hou RB ingedrukt en druk d-pad rechts)."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Modmee/modmee-character-editor/main/assets/editor.jpg",
+    "https://raw.githubusercontent.com/Modmee/modmee-character-editor/main/assets/skin-tone.jpg",
+    "https://raw.githubusercontent.com/Modmee/modmee-character-editor/main/assets/character-page.jpg",
+    "https://raw.githubusercontent.com/Modmee/modmee-character-editor/main/assets/colour-wheel.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

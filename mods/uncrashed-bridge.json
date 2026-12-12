@@ -21,7 +21,12 @@
     "en": "Start Steam, start the game and press F11 for the menu.",
     "nl": "Start Steam, start het spel en druk op F11 voor het menu."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Lavagnou/vicecity-uncrashed-bridge-mod/main/docs/images/menu-flight.png",
+    "https://raw.githubusercontent.com/Lavagnou/vicecity-uncrashed-bridge-mod/main/docs/images/menu-drone.png",
+    "https://raw.githubusercontent.com/Lavagnou/vicecity-uncrashed-bridge-mod/main/docs/images/menu-rates.png",
+    "https://raw.githubusercontent.com/Lavagnou/vicecity-uncrashed-bridge-mod/main/docs/images/menu-controls.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

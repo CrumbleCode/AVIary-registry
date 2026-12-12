@@ -18,7 +18,9 @@
     "en": "Start the game and press F4 (controller: RB + d-pad right).",
     "nl": "Start het spel en druk op F4 (controller: RB + d-pad rechts)."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/0x000NULL/vicehook/main/assets/social-preview.png"
+  ],
   "claims": {
     "files": [
       "{mods}/ViceHook.dll"

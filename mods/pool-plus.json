@@ -14,11 +14,17 @@
     "en": "Better pool minigame: an overhead camera and fixes for 9-ball.",
     "nl": "Beter poolspel: een camera van bovenaf en verbeteringen voor 9-ball."
   },
+  "description": {},
   "how_to_use": {
     "en": "At a pool table, press R3 while lining up a shot for the overhead view.",
     "nl": "Druk aan een pooltafel op R3 tijdens het richten voor het zicht van bovenaf."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/jayem1427/pool-plus/main/docs/cover.png",
+    "https://raw.githubusercontent.com/jayem1427/pool-plus/main/docs/screenshots/rack.jpg",
+    "https://raw.githubusercontent.com/jayem1427/pool-plus/main/docs/screenshots/overhead.jpg",
+    "https://raw.githubusercontent.com/jayem1427/pool-plus/main/docs/screenshots/overhead-9.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
