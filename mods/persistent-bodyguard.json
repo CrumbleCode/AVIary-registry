@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "persistent-bodyguard",
+  "name": "Persistent Bodyguard",
+  "author": "affifuddin-hazam",
+  "homepage": "https://github.com/affifuddin-hazam/persistent-bodyguard",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Hire bodyguards that stay with you and are remembered across loads.",
+    "nl": "Huur lijfwachten die bij je blijven en onthouden worden na het laden."
+  },
+  "how_to_use": {
+    "en": "In the game, press F3 to open the menu.",
+    "nl": "Druk in het spel op F3 om het menu te openen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.2",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/affifuddin-hazam/persistent-bodyguard/releases/download/v1.0.2/PersistentBodyguard-v1.0.2.zip",
+        "sha256": "48aa023dfa0616c81e50434a3be07076addce3c9ab5c260d0e6c7acd9d9df00f",
+        "size": 973980
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **Open source** under the GPL-3.0: the full source is in this repository (see the README, \"Build from source\").\n- The menu opens with **F3** by default (F6 clashed with Menyoo). An existing `PersistentBodyguards.ini` keeps its key: set `menu = F3` there to match.\n- Every bodyguard fights now: before, each attacker got one guard and the others stood still.\n- A posted guard you tell to stay somewhere else stays there; it no longer disappears and comes back on its post.\n\nInstall: copy the contents of the zip's mods folder into your layer's mods folder, next to ViceHook.dll (replace the old PersistentBodyguards.asi; your bodyguards and posts are kept)."
+      }
+    }
+  ]
+}

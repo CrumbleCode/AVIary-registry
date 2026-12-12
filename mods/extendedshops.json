@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "extendedshops",
+  "name": "ExtendedShops",
+  "author": "iMex6K",
+  "homepage": "https://github.com/iMex6K/ExtendedShops",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Wear what NPCs wear: 1,630 extra hairstyles, tattoos and more in the shops.",
+    "nl": "Draag wat NPC's dragen: 1.630 extra kapsels, tattoos en meer in de winkels."
+  },
+  "how_to_use": {
+    "en": "Visit a clothing, hair or tattoo shop. Settings are in the F4 menu.",
+    "nl": "Ga naar een kleding-, kapper- of tattoowinkel. Instellingen staan in het F4-menu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.10.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/iMex6K/ExtendedShops/releases/download/v0.10.0/ExtendedShops-0.10.0.zip",
+        "sha256": "ee3d248675e894f53f6d317dcca20d961e4dc5e5d84dd7f091af3c6cd6da48d0",
+        "size": 371447
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "⚠️ Work in progress: back up your saves before testing.\n\nEvery barber, hair salon, nail salon and tattoo studio offers every style for Jason and Lucia, including locked styles (magazines, chapters, editions, packs) and about 1,300 styles the game only gives to NPCs.\n\nWhat's new in 0.10.0\n- Renamed from AllStyles to ExtendedShops. Your settings are taken over from AllStyles.ini on the first start.\n- New option \"Put NPC styles back on after loading\" (redress_after_load): bought NPC styles are remembered per character and put back on after a saved game was loaded.\n- Cleaned up: research tracer and diagnostics removed, far fewer hooks.\n\nInstallation\n1. Copy the contents of the bin folder from …"
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "kickback",
+  "name": "Kickback",
+  "author": "zro-zro-zro-zro",
+  "homepage": "https://github.com/zro-zro-zro-zro/Kickback",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "DualSense adaptive triggers for every car: throttle and brake feel per car.",
+    "nl": "Adaptieve DualSense-triggers voor elke auto: gas en rem voelen per auto anders."
+  },
+  "how_to_use": {
+    "en": "Needs a DualSense. In the game, press 0 to turn it on or off.",
+    "nl": "Vraagt een DualSense. Druk in het spel op 0 om het aan of uit te zetten."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "0"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.8.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/zro-zro-zro-zro/Kickback/releases/download/v1.8.1/Kickback-1.8.1.zip",
+        "sha256": "a8cfb0751153845b14a70f1c0d785c411211a24371c3ac26d083b129628cf146",
+        "size": 176698
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Kickback gives the DualSense's adaptive triggers a real feel in every car in larp, instead of the one bump at 70% on R2.\n\nNew in 1.8.1:\n\n* The throttle eases off at the end. R2 keeps the car's force for the first 80% of the pull, then drops to a quarter, so holding it floored on a long drive is comfortable. A real accelerator also takes less force to hold than to push\n\nStill there from 1.8: the real brake (free travel, then harder and harder to the floor), ABS pulses when you lock up, every car its own force, knocks that get harder the harder you slide and change with the ground, and your own settings in plugins\\Kickback.user.ini, which updates never touch.\n\nInstall it from Ignition's Mods …"
+      }
+    }
+  ]
+}

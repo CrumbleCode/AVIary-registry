@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "open-all-interiors",
+  "name": "Open All Interiors",
+  "author": "AvixWinner",
+  "homepage": "https://github.com/AvixWinner/open-all-interiors",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Go anywhere: opens interiors that are normally locked.",
+    "nl": "Ga overal naartoe: opent interieurs die normaal op slot zijn."
+  },
+  "how_to_use": {
+    "en": "Start the game and walk in; the doors are open.",
+    "nl": "Start het spel en loop binnen; de deuren zijn open."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/AvixWinner/open-all-interiors/releases/download/v1/open-all-interiors-v1.zip",
+        "sha256": "bf6f4ebe4f73bd7a102a0ad9119f931e6eea29174aee8e2a65a65690a1293f0e",
+        "size": 68887
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "open-all-interiors-v1/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Open All Interiors V1, a mod for Larp builds.\n\n**Needs:** a working larp install, game files and [VISE 0.3.1](https://github.com/letilav0/VISE) (by letilav0, not included).\n\n**Install:** unpack the zip, close the game, drag the `scripts` folder into the build's `bin\\` folder (merge if asked), start the game, VISE menu > Extensions > Open Access. Use a separate save.\n\n**What it does:** unlocks doors as you walk up, clears the story's \"unavailable\" flag on 733 places, keeps weapons usable indoors, teleports to named interiors. The prison, the corrections department and two safehouses are left alone, after forcing them open let Lucia be played while the story has her in jail.\n\n**Checked:** ran …"
+      }
+    }
+  ]
+}
