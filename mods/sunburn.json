@@ -19,7 +19,10 @@
     "en": "Start the game; a message names the menu key (F5 on larp).",
     "nl": "Start het spel; een melding toont de menutoets (F5 op larp)."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/SunBurnOffical/SunBurn/main/art/sunburn-main.png",
+    "https://raw.githubusercontent.com/SunBurnOffical/SunBurn/main/art/sunburn-animals.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

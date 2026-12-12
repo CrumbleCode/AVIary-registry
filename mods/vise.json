@@ -18,7 +18,10 @@
     "en": "Start the game, wait until shaders are done, then press F4 or Insert.",
     "nl": "Start het spel, wacht tot de shaders klaar zijn en druk dan op F4 of Insert."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/letilav0/VISE/main/docs/assets/vise-menu-preview.png",
+    "https://raw.githubusercontent.com/letilav0/VISE/main/docs/assets/vise-menu-vicedusk.png"
+  ],
   "claims": {
     "files": [
       "{exe}/xinput1_4.dll",

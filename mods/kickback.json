@@ -18,7 +18,9 @@
     "en": "Needs a DualSense. In the game, press 0 to turn it on or off.",
     "nl": "Vraagt een DualSense. Druk in het spel op 0 om het aan of uit te zetten."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/zro-zro-zro-zro/Kickback/main/docs/cover.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

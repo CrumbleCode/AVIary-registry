@@ -21,7 +21,12 @@
     "en": "Start the game: it fills your whole screen.",
     "nl": "Start het spel: het vult je hele scherm."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/outcome/VI-Ultrawide/master/docs/21x9-hud.jpg",
+    "https://raw.githubusercontent.com/outcome/VI-Ultrawide/master/docs/32x9-hud.jpg",
+    "https://raw.githubusercontent.com/outcome/VI-Ultrawide/master/docs/21x9-boat.jpg",
+    "https://raw.githubusercontent.com/outcome/VI-Ultrawide/master/docs/21x9-dpad.jpg"
+  ],
   "claims": {
     "files": [
       "{exe}/dxgi.dll"

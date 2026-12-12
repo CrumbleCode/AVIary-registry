@@ -13,11 +13,17 @@
     "en": "Wear what NPCs wear: 1,630 extra hairstyles, tattoos and more in the shops.",
     "nl": "Draag wat NPC's dragen: 1.630 extra kapsels, tattoos en meer in de winkels."
   },
+  "description": {},
   "how_to_use": {
     "en": "Visit a clothing, hair or tattoo shop. Settings are in the F4 menu.",
     "nl": "Ga naar een kleding-, kapper- of tattoowinkel. Instellingen staan in het F4-menu."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/shop-3.jpg",
+    "https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/shop-4.jpg",
+    "https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/shop-2.jpg",
+    "https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/shop-1.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

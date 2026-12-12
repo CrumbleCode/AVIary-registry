@@ -21,7 +21,12 @@
     "en": "Load your save and press F4 to open the menu. Insert reloads the mode.",
     "nl": "Laad je save en druk op F4 om het menu te openen. Insert herlaadt de modus."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/ssyst3mfr/leonida-undead/main/docs/images/box-opening.gif",
+    "https://raw.githubusercontent.com/ssyst3mfr/leonida-undead/main/docs/images/box-sequence.png",
+    "https://raw.githubusercontent.com/ssyst3mfr/leonida-undead/main/docs/images/rarities.png",
+    "https://raw.githubusercontent.com/ssyst3mfr/leonida-undead/main/docs/images/box-reveal.png"
+  ],
   "claims": {
     "files": [
       "{mods}/ViceHook.dll"

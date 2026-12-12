@@ -18,7 +18,12 @@
     "en": "In the game, press F7 (or the Xbox / PS button) for the list.",
     "nl": "Druk in het spel op F7 (of de Xbox- / PS-knop) voor de lijst."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Kindeeer/local-achievements/main/assets/gallery-5-notices.png",
+    "https://raw.githubusercontent.com/Kindeeer/local-achievements/main/assets/gallery-6-looks.png",
+    "https://raw.githubusercontent.com/Kindeeer/local-achievements/main/assets/gallery-1-list.png",
+    "https://raw.githubusercontent.com/Kindeeer/local-achievements/main/assets/gallery-2-pad.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
