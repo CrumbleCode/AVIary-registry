@@ -1,6 +1,6 @@
-# Adding a mod to AVIary
+# Adding a mod to aVIary
 
-AVIary shows players only mods a curator has looked at. This file says what gets in and how.
+aVIary shows players only mods a curator has looked at. This file says what gets in and how.
 
 ## The easy way
 
@@ -15,10 +15,10 @@ A mod is listed only if all of these hold:
 1. **Open source.** The code is in a public GitHub repository and the release is built from it.
 2. **Licence.** An OSI licence (MIT, GPL, Apache, ...) or written permission to link the download.
 3. **A plain `.zip` on a GitHub release.** No external hosts, no passwords, no `.rar`/`.7z`, no
-   installers. AVIary downloads exactly that file and checks its SHA-256.
+   installers. aVIary downloads exactly that file and checks its SHA-256.
 4. **No game files**, nothing extracted from the game, no cracks or DRM work-arounds.
-5. **Nothing AVIary has to run.** No `install.bat`, `.ps1` or setup `.exe`; AVIary only copies files.
-   Programs a player starts themselves are not placed by AVIary.
+5. **Nothing aVIary has to run.** No `install.bat`, `.ps1` or setup `.exe`; aVIary only copies files.
+   Programs a player starts themselves are not placed by aVIary.
 6. **Offline / single-player only.** No cheats for online play, no tools to harm other players.
 7. **No malware signs.** New accounts with sudden stars, obfuscated loaders, telemetry without
    consent or code that downloads more code are refused.
@@ -50,5 +50,5 @@ changes, or a problem is found. Ids go on `denylist.json` when a mod must never 
 
 ## Publishing
 
-On merge, CI builds `index.json`, signs it with the AVIary key (a repository secret) and pushes it to
+On merge, CI builds `index.json`, signs it with the aVIary key (a repository secret) and pushes it to
 the `published` branch. The app trusts nothing that is not signed with that key.

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/CrumbleCode/AVIary-registry/main/schema/mod.schema.json",
-  "title": "AVIary mod entry",
+  "$id": "https://raw.githubusercontent.com/CrumbleCode/aVIary-registry/main/schema/mod.schema.json",
+  "title": "aVIary mod entry",
   "description": "Editor help only; registry-tools validate is the real check.",
   "type": "object",
   "required": ["schema", "id", "name", "author", "homepage", "license", "summary", "versions"],

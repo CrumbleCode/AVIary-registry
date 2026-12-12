@@ -1,5 +1,5 @@
 name: Submit a mod
-description: Ask for a mod to be added to AVIary. A curator reviews every submission.
+description: Ask for a mod to be added to aVIary. A curator reviews every submission.
 title: "Submit: "
 labels: ["submission"]
 body:

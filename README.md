@@ -1,9 +1,9 @@
-# AVIary registry
+# aVIary registry
 
-The curated list of mods that [AVIary](https://github.com/CrumbleCode/AVIary) shows.
+The curated list of mods that [aVIary](https://github.com/CrumbleCode/aVIary) shows.
 
 - `mods/<id>.json`: one file per mod, all its versions
-- `builds.json`: the game builds AVIary knows
+- `builds.json`: the game builds aVIary knows
 - `denylist.json`: ids that must never be listed
 - `scout/queries.txt`: searches the weekly scout runs
 
