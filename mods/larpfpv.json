@@ -14,6 +14,7 @@
     "en": "Fly an FPV drone through the city with a gamepad or your own radio.",
     "nl": "Vlieg met een FPV-drone door de stad met een controller of je eigen zender."
   },
+  "description": {},
   "how_to_use": {
     "en": "In the game, press F2 to fly and F4 for the settings.",
     "nl": "Druk in het spel op F2 om te vliegen en op F4 voor de instellingen."
@@ -40,8 +41,8 @@
         "size": 4736277
       },
       "builds": {
-        "vodka": "untested",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -52,6 +53,98 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Tested with Vodka 0.6.1 and Larp 1.3.0.\n\n**Vodka is now the recommended way to play.** It runs the game at a higher frame rate, and on Larp the drone camera can stutter when the frame rate drops. LarpFPV is now tested mainly on Vodka; Larp still works but gets less thorough testing.\n\n## What's new\n\n**War mode.** F4 > Fly > War mode (off by default) gives you a heavier 7\" war drone with a trigger on its nose. It explodes when anything touches the front, or when it hits a vehicle or a person. Animals don't set it off and are kept safe from the blast. A camera shows the blast for 3 seconds, then you're back with your character; F2 takes off a new drone. Turning it off gives you your own quad …"
+      }
+    },
+    {
+      "version": "0.8.5",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/Printathan/LarpFPV/releases/download/v0.8.5/LarpFPV-v0.8.5.zip",
+        "sha256": "fcc9fd9cce89c8a30f4069d707f4642b44643d37761409b7c317fdf61c520b4a",
+        "size": 4716556
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Tested with Larp 1.3.0 and Vodka 0.5.5.\r\n\r\n## What's new\r\n\r\n**FPV spots on the map.** Save good places to fly as named markers on the game's map, with the drone race icon. (Must have discovered at least one Top Fun Drones location in the save before they will show)\r\n- Hold F3 when no drone is flying to save a spot where you stand, or, on the pause map, at your waypoint. Hold F3 near a spot to remove it.\r\n- Spots are kept in `LarpFPV\\spots.txt` (one per line: `x y z name`), and edits show within a few seconds.\r\n- Spots aren't listed in the map legend. Tip: pick Drone Races in the legend to hide most other markers and see your spots easily.\r\n\r\n**Radio only while flying.** Play with the gamepad"
+      }
+    },
+    {
+      "version": "0.8",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/Printathan/LarpFPV/releases/download/v0.8/LarpFPV-v0.8.zip",
+        "sha256": "aa3119042dc4524a5d7a81985088d79609a16d4663e1d90c236f0ddb174e11db",
+        "size": 4703100
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Tested with Larp 1.3.0 and Vodka 0.5.4.\r\n\r\n## What's new\r\n\r\n**Works on Vodka.** LarpFPV now runs on Vodka, skuza's fork of larp, as well as on Larp. The same zip is for both. Before, flying worked on Vodka but your controller also moved your character; now it flies only the drone, as on Larp.\r\n\r\n**Better collisions.**\r\n- A drone that sinks into a floor or a car roof is pushed back up.\r\n- Cars and buses are solid when the drone is far from your character. Before, it could fly through vehicles 30 to 68 m out.\r\n\r\n**Steadier riding on cars and buses.** Larger quads grip a moving roof harder than whoops, and the drone gets knocked around less while it rides at higher speeds.\r\n\r\nTwo new settings u"
+      }
+    },
+    {
+      "version": "0.7",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/Printathan/LarpFPV/releases/download/v0.7/LarpFPV-v0.7.zip",
+        "sha256": "72e6c31a681935e0621f0dd56905157d164267422261a00f91b204d4d67c3b96",
+        "size": 4694703
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Tested with Larp 1.3.0.\r\n\r\n## What's new\r\n\r\n**Outside view (F1).** While flying, press F1 to watch your drone from the game's own camera; F1 again goes back to FPV. The game's own drone prop flies where your drone is (hidden in FPV, since the camera sits inside it) and stays where a parked drone comes to rest. If you made F1 the settings window's key, F1 keeps opening that window. `drone_model=0` under `[settings]` in `Larp\\mods\\LarpFPV\\larpfpv.ini` turns the prop off.\r\n\r\n**Moving vehicles and people.** On by default: cars, buses and people that move knock the drone away when they run into it, and a drone that lands on a car or bus rides along and turns with it. `moving_surfaces=0` in `larpf"
+      }
+    },
+    {
+      "version": "0.6",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/Printathan/LarpFPV/releases/download/v0.6/LarpFPV-v0.6.zip",
+        "sha256": "ce236cd723e2f7d4e391c5705e15950fdec80933b286b583172d84d9a5836d16",
+        "size": 4657808
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Tested with Larp 1.2.4 and 1.3.0.\r\n\r\n## What's new\r\n\r\n**Improved props in view.** The FPV camera now shows moving props, like on a real quad: the right size and blade count for each preset (ducts on a whoop), each spinning at its motor's speed. It's on by default. If you turned props off in an earlier version, that choice is kept: turn them back on in F4 > Fly > Props in view.\r\n\r\n**People react to the drone.** While you fly:\r\n- People nearby turn to look at the drone when they can see it.\r\n- Buzz past someone and they walk away from it (they run if you were fast), then go back to what they were doing.\r\n- Hits hurt, depending on how heavy the drone is and how fast it was going. A whoop like t"
       }
     }
   ]

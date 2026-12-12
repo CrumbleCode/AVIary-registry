@@ -93,6 +93,250 @@
       "changelog": {
         "en": "A security and trust update for 0.2.5. Stable and Beta both get it. Updating is recommended.\n\nSee `README-RELEASE.txt` in the zip to install and play.\n\n## Security\n\n- Hardened handling of server-provided script resources (names, storage paths, sandbox, native invocation) and\n  `scripts=0`. Updating is recommended.\n\n## Trust\n\n- **Verified updates**: the updater downloads only from this repository's releases and installs a zip only if its\n  SHA-256 matches the release's `SHA256SUMS.txt`.\n- **Each release** carries `SHA256SUMS.txt` and a GitHub build provenance attestation of the zip and the programs in\n  it (`gh attestation verify`).\n- **Every program** (`vimp.exe`, `vimp-server.exe`, …"
       }
+    },
+    {
+      "version": "0.2.5",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/bcortezf/VI-MP/releases/download/v0.2.5/VI-MP-v0.2.5-windows-x64.zip",
+        "sha256": "1f7c1b82bbb90c7d6f4836e325ed9eaf390cbe3bca08e852fe7ed2636d5f3661",
+        "size": 4573499
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-MP-v0.2.5-windows-x64/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.2.5-windows-x64/vimp.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.2.5-windows-x64/vimp.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.2.5-windows-x64/vimp-server.exe",
+          "to": "{mods}/VI-MP/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.2.5-windows-x64/server/**",
+          "to": "{mods}/VI-MP/server/"
+        },
+        {
+          "from": "VI-MP-v0.2.5-windows-x64/vimp.ini.example",
+          "to": "{mods}/VI-MP/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "VI-MP-v0.2.5-windows-x64/vimp.exe",
+          "label": {
+            "en": "Open VI:MP",
+            "nl": "Open VI:MP"
+          }
+        },
+        {
+          "from": "VI-MP-v0.2.5-windows-x64/vimp-server.exe",
+          "label": {
+            "en": "Start VI:MP server",
+            "nl": "Start VI:MP-server"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "Everything from the four 0.2.5 betas, tried by players and in games against a bot. Stable and Beta both get it.\r\nBack up your saves.\r\n\r\nSee `README-RELEASE.txt` in the zip to install and play.\r\n\r\n## What's new since 0.2.4\r\n\r\n### Games and the client\r\n\r\n- **More game builds**: larp forks, VODKA (`vodka.exe`), VIctory and Darner, each through its own runtime profile\r\n  (`docs/RUNTIMES.md`). The zip ships ViceHook's loader (`loader\\xinput1_4.dll`) for builds without a mods loader.\r\n- **The client is in the game's mods only while a VI:MP game runs.** `vimp play` copies it in, notes what it\r\n  copied, and a guard removes it when the last VI:MP game ends, so opening larp or another layer on your o"
+      }
+    },
+    {
+      "version": "0.2.4",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/bcortezf/VI-MP/releases/download/v0.2.4/VI-MP-v0.2.4-windows-x64.zip",
+        "sha256": "f6f3f513572b26f3b855e42a204840771cc83c31c10342dd3c6391656ab5b554",
+        "size": 3877661
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-MP-v0.2.4-windows-x64/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.2.4-windows-x64/vimp.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.2.4-windows-x64/vimp.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.2.4-windows-x64/vimp-server.exe",
+          "to": "{mods}/VI-MP/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.2.4-windows-x64/server/**",
+          "to": "{mods}/VI-MP/server/"
+        },
+        {
+          "from": "VI-MP-v0.2.4-windows-x64/vimp.ini.example",
+          "to": "{mods}/VI-MP/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "VI-MP-v0.2.4-windows-x64/vimp.exe",
+          "label": {
+            "en": "Open VI:MP",
+            "nl": "Open VI:MP"
+          }
+        },
+        {
+          "from": "VI-MP-v0.2.4-windows-x64/vimp-server.exe",
+          "label": {
+            "en": "Start VI:MP server",
+            "nl": "Start VI:MP-server"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "**Experimental.** VI:MP is an early multiplayer mod for GTA VI running under larp. Expect bugs and back up your saves.\r\n\r\n## What's new since v0.2.3\r\n\r\n- **Fix: VI:MP restarts by itself after an update.** When the window was opened with a double click, it installed the update but then stayed on \"Restarting...\" with *\"Open VI:MP again to use it (os error 50)\"*. It now opens the new version on its own. If Windows ever refuses that, the window shows a **Restart now** button instead of staying on \"Restarting...\".\r\n- **Coming from v0.2.2 or v0.2.3:** those versions still have the old restart, so this one update can stop at \"Restarting...\". The new files are already installed: close the window and"
+      }
+    },
+    {
+      "version": "0.2.3",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/bcortezf/VI-MP/releases/download/v0.2.3/VI-MP-v0.2.3-windows-x64.zip",
+        "sha256": "f206ca6387389a0cec9701057ce7c7633168406063d1c9f6f02f11238749cf2d",
+        "size": 3874833
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-MP-v0.2.3-windows-x64/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.2.3-windows-x64/vimp.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.2.3-windows-x64/vimp.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.2.3-windows-x64/vimp-server.exe",
+          "to": "{mods}/VI-MP/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.2.3-windows-x64/server/**",
+          "to": "{mods}/VI-MP/server/"
+        },
+        {
+          "from": "VI-MP-v0.2.3-windows-x64/vimp.ini.example",
+          "to": "{mods}/VI-MP/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "VI-MP-v0.2.3-windows-x64/vimp.exe",
+          "label": {
+            "en": "Open VI:MP",
+            "nl": "Open VI:MP"
+          }
+        },
+        {
+          "from": "VI-MP-v0.2.3-windows-x64/vimp-server.exe",
+          "label": {
+            "en": "Start VI:MP server",
+            "nl": "Start VI:MP-server"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "**Experimental.** VI:MP is an early multiplayer mod for GTA VI running under larp. Expect bugs and back up your saves.\r\n\r\n## What's new since v0.2.2\r\n\r\n- **Update channels: Stable and Beta.** Stable (the default) gets only normal releases, the ones everyone plays. Beta also gets **pre-releases**: test versions built from the `develop` branch (tagged like `v0.2.4-beta.1`) before they reach Stable. They can break, so pick Beta only if you want to help test.\r\n- **How to choose Beta:** in the window open **Settings**, go to **Updates > Channel**, pick **Beta (test versions)** and save; the window looks for a new version on that channel right away. From a terminal: `vimp config update_channel bet"
+      }
+    },
+    {
+      "version": "0.2.2",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/bcortezf/VI-MP/releases/download/v0.2.2/VI-MP-v0.2.2-windows-x64.zip",
+        "sha256": "28741990b8c5794e37ad4820f343f6c1d78c5b44e4942876fccea7abff09e7c8",
+        "size": 3883654
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-MP-v0.2.2-windows-x64/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.2.2-windows-x64/vimp.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.2.2-windows-x64/vimp.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.2.2-windows-x64/vimp-server.exe",
+          "to": "{mods}/VI-MP/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.2.2-windows-x64/server/**",
+          "to": "{mods}/VI-MP/server/"
+        },
+        {
+          "from": "VI-MP-v0.2.2-windows-x64/vimp.ini.example",
+          "to": "{mods}/VI-MP/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "VI-MP-v0.2.2-windows-x64/vimp.exe",
+          "label": {
+            "en": "Open VI:MP",
+            "nl": "Open VI:MP"
+          }
+        },
+        {
+          "from": "VI-MP-v0.2.2-windows-x64/vimp-server.exe",
+          "label": {
+            "en": "Start VI:MP server",
+            "nl": "Start VI:MP-server"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "**Experimental.** VI:MP is an early multiplayer mod for GTA VI running under larp. Expect bugs and back up your saves.\r\n\r\n## What's new since v0.2.1\r\n\r\n- **Updates itself from GitHub releases**: when the window opens it checks for a newer release, downloads the `*-windows-x64.zip`, checks its SHA-256 and installs it over the old files. Your `config.ini`, `vimp.ini`, `server.cfg` and resources are kept. `vimp update` / `vimp update --check` on the command line; `vimp config auto_update auto|notify|off` (default `auto`).\r\n- **Voice**: choose your **microphone and speakers** in `F2` or in the window's Settings, with a live mic level, hear-yourself and a test chime. Bottom right shows **TALKING*"
+      }
     }
   ]
 }

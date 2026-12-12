@@ -55,6 +55,106 @@
       "changelog": {
         "en": "### Chiev VI v0.7.2: super jump, grip, your own key bindings, quick menu\n\n**Works with larp (1.1.8 to 1.3.1-rc.4), LarpCity Neo and VODKA.** Update if you have v0.7.1 or older.\n\n### New\n- **Super jump** (Player > Super powers): jump as usual (Space or the controller's jump button) and you go up to **Super jump height** (2 to 50 m), keeping your run. No hurt and no ragdoll until a second after you land. **Super jump forward** leaves at 45 degrees. Works on a controller too, unlike the old Super strength.\n- **Grip** (Tuning > Performance): pushes the car you drive into the road, 1x (stock) to 5x. It builds with speed and leaves boats, aircraft and trains alone.\n- **Your own key bindings** …"
       }
+    },
+    {
+      "version": "0.7.1",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/Lechefdev/chiev-vi/releases/download/v0.7.1/Chiev-VI-Setup.exe",
+        "sha256": "9e66ae8be15ea1b8d6912ea147ef29019c61ca1d51307b27dd3ee7f1537d170f",
+        "size": 9005056
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "Chiev-VI-Setup.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "### Chiev VI v0.7.1: criminal profile for everyone, lights and siren, interiors\n\n**Works with larp (1.1.8 to 1.3.1-rc.4), LarpCity Neo and VODKA.** Update if you have v0.7.0 or older.\n\n### Criminal profile (out of experimental)\nTested in game, so it now shows for everyone: **Mission and story > Relationship and criminal profile**.\n- Pick **Jason** or **Lucia**, then pick **Professional, Hardened, Violent, Psycho or Irredeemable**: it changes at once, the way Kerosene does it.\n- The rows start on what the game has for that character now. **Read criminal profile from the game** refreshes them.\n- **Criminal score** (-100 to 10), **Lock criminal profile** and **Show criminal profiles** are there"
+      }
+    },
+    {
+      "version": "0.7.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/Lechefdev/chiev-vi/releases/download/v0.7.0/Chiev-VI-Setup.exe",
+        "sha256": "0ddc82c39fba65af7d899055d3525032b65e3135aacd7630d718edab97c06388",
+        "size": 8528384
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "Chiev-VI-Setup.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "**Works with larp (1.1.8 to 1.3.1-rc.4), LarpCity Neo and VODKA.** Update if you have v0.6.9 or older.\n\n### New menu layout\nThe main menu is now: **Favourites, Player, Appearance, Animations, Money, NPCs, Police, Mission and story, Vehicles, Weapons, Spawn, Teleport, World, Settings**.\n- **Money**: give cash, fill, keep full or lock the wallet, the bank.\n- **NPCs**: become someone, play as the nearest NPC, the nearest person, people around you, bodyguards and squad orders, spawn people.\n- **Mission and story**: skip, restart or quit mission stages, cutscenes, Jason and Lucia, spawn story characters, relationship and criminal profile.\n- **Animations** and **Police** have their own pages.\n- Po"
+      }
+    },
+    {
+      "version": "0.6.9",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/Lechefdev/chiev-vi/releases/download/v0.6.9/Chiev-VI-Setup.exe",
+        "sha256": "c90a9e406795cd5a67d9e05a632c1c5e545ae6c456c4a58bb843491e00291a6a",
+        "size": 8462336
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "Chiev-VI-Setup.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "### Chiev VI v0.6.9: works with LarpCity Neo and VODKA, controller and mouse fixes\n\n**Works with larp (1.1.8 to 1.3.1-rc.4), LarpCity Neo and VODKA.** Update if you have v0.6.8 or older.\n\n### New\n- **LarpCity Neo and VODKA** (asked for in #5): Chiev VI now loads with [LarpCity Neo](https://github.com/larpcity/larpcity-neo) and [VODKA](https://github.com/skuza-oss/vodka) as it does with larp. The installer finds `vodka.exe` and Neo's `LarpNeo` folder.\n- **Skip this mission stage** (**World > Mission**) is no longer experimental.\n\n### Fixed\n- **Controller: D-pad down opened the phone** while you moved through the menu. With the menu open, the game no longer gets the D-pad, A, B, LB and RB. Chi"
+      }
+    },
+    {
+      "version": "0.6.8",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/Lechefdev/chiev-vi/releases/download/v0.6.8/Chiev-VI-Setup.exe",
+        "sha256": "d2a9c35c60f07a1c4cae50cc6b4d0e23a9ef7dce11062760fe014971990edad5",
+        "size": 8460288
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "Chiev-VI-Setup.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "### Chiev VI v0.6.8: new mouse menu, bodyguards you pick and arm, Kerosene tools\n\n**Works with larp 1.3.0.** Update if you have v0.6.7 or older.\n\n### New\n- **Experimental UI** (**Settings > Experimental UI**): a window with the main pages in a sidebar and the options in cards, in the same glass look as the list menu. Works with the **mouse**: point to select, left click to run, right click to go back, the **wheel** scrolls. Car and weapon pages turn into a **gallery** of tiles, weapons grouped by type. The list menu stays the default.\n- **Bodyguards** (**Spawn > Squad**):\n  - **Spawn a bodyguard**: pick who (a copy of you, or anyone from the people list).\n  - **Bodyguard weapons**: give your"
+      }
     }
   ]
 }

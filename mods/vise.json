@@ -13,6 +13,7 @@
     "en": "Script extender: loads plugins and Luau scripts, with its own menu (F4).",
     "nl": "Script-uitbreiding: laadt plugins en Luau-scripts, met een eigen menu (F4)."
   },
+  "description": {},
   "how_to_use": {
     "en": "Start the game, wait until shaders are done, then press F4 or Insert.",
     "nl": "Start het spel, wacht tot de shaders klaar zijn en druk dan op F4 of Insert."
@@ -77,6 +78,104 @@
       ],
       "changelog": {
         "en": "# VISE v0.4.0 Release Notes\n\n| Download | File | Who It's For |\n| :--- | :--- | :--- |\n| **VISE v0.4.0 for Windows** | `VISE-Runner-Bundle-0.4.0-windows-x64.zip` | **Windows players** (and Wine/Proton) — includes `Install-VISE.cmd`, VISE Core, VISE Menu, M&K, VFS, and Luau |\n| **VISE v0.4.0 for Linux / SteamOS** | `VISE-Linux-Runner-Bundle-0.4.0-linux-x64.tar.gz` | **Native Linux / SteamOS players** — `libvise_core.so`, `libvise-luau.so`, and `vise-manage.sh` |\n| **VISE v0.4.0 Developer SDK** | `VISE-Developer-SDK-0.4.0-windows-x64.zip` | **Mod authors only** — C/C++ headers, CMake config, and offline test host |\n\n**VISE v0.4.0** is a landmark release for **GTA VI `1.0.2.1`** …"
+      }
+    },
+    {
+      "version": "0.3.2",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/letilav0/VISE/releases/download/v0.3.2/VISE-Runner-Bundle-0.3.2-windows-x64.zip",
+        "sha256": "0041315ed9634add93ee2ebeb27105f3e9d0e62cf5c114d355ac969be8e21c42",
+        "size": 3768827
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE-Runner-Bundle-0.3.2-windows-x64/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.3.2-windows-x64/vise_core.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.3.2-windows-x64/vise.ini",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.3.2-windows-x64/vise-bundle.json",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.3.2-windows-x64/plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.3.2-windows-x64/profiles/**",
+          "to": "{exe}/profiles/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.3.2-windows-x64/scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/vise.ini"
+      ],
+      "changelog": {
+        "en": "# VISE v0.3.2 Release Notes\n\n| Download | File | Who It's For |\n| :--- | :--- | :--- |\n| **VISE v0.3.2 for Windows** | `VISE-Runner-Bundle-0.3.2-windows-x64.zip` | **Windows players** — includes `Install-VISE.cmd`, VISE Core, VISE Menu, M&K, VFS, and Luau |\n| **VISE v0.3.2 for Linux / SteamOS** | `VISE-Linux-Runner-Bundle-0.3.2-linux-x64.tar.gz` | **Linux / SteamOS players** — `libvise_core.so`, `libvise-luau.so`, and `vise-manage.sh` |\n| **VISE v0.3.2 Developer SDK** | `VISE-Developer-SDK-0.3.2-windows-x64.zip` | **Mod authors only** — C/C++ headers, CMake config, and offline test host |\n\n**VISE v0.3.2** is a major content, native GameUI, Luau scripting, overlay, and reliability release for"
+      }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/letilav0/VISE/releases/download/v0.3.1/VISE-Runner-Bundle-0.3.1-windows-x64.zip",
+        "sha256": "22ff9ffba72709a61097597b82c5112a81e2294e123d322492bd9913b0493031",
+        "size": 3493386
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE-Runner-Bundle-0.3.1-windows-x64/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.3.1-windows-x64/vise_core.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.3.1-windows-x64/vise.ini",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.3.1-windows-x64/vise-bundle.json",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.3.1-windows-x64/plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.3.1-windows-x64/profiles/**",
+          "to": "{exe}/profiles/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.3.1-windows-x64/scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/vise.ini"
+      ],
+      "changelog": {
+        "en": "# VISE v0.3.1 Release Notes\n\n**VISE v0.3.1** is a stability, quality-of-life, and ecosystem release for **GTA VI `1.0.2.1`** (`game_scarlett_master.exe`) — delivering a major **`vise-menu.asi`** feature & reliability upgrade (**First-Person View**, **Carry / Telekinesis Throw**, working pool-backed **Clear Area**, **Weapon Loadout Presets**, **Minimap Blips**, **Nearby NPC Inspector**, **22 Quick-Pick Peds**, **Opt-In Quick Hotkeys**, **SDL3 DualSense/DS4/HID gamepad fallback** from PR #21 by **hajrs**, atomic favorites/profile I/O & idle-shutdown hardening, a full **Noclip** exit/lockup fix, and a deterministic **`shutdown_restore()`** audit), pro-grade **`vise-mnk.asi`** mouse & keyboard t"
       }
     }
   ]

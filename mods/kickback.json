@@ -13,6 +13,7 @@
     "en": "DualSense adaptive triggers for every car: throttle and brake feel per car.",
     "nl": "Adaptieve DualSense-triggers voor elke auto: gas en rem voelen per auto anders."
   },
+  "description": {},
   "how_to_use": {
     "en": "Needs a DualSense. In the game, press 0 to turn it on or off.",
     "nl": "Vraagt een DualSense. Druk in het spel op 0 om het aan of uit te zetten."
@@ -51,6 +52,72 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Kickback gives the DualSense's adaptive triggers a real feel in every car in larp, instead of the one bump at 70% on R2.\n\nNew in 1.8.1:\n\n* The throttle eases off at the end. R2 keeps the car's force for the first 80% of the pull, then drops to a quarter, so holding it floored on a long drive is comfortable. A real accelerator also takes less force to hold than to push\n\nStill there from 1.8: the real brake (free travel, then harder and harder to the floor), ABS pulses when you lock up, every car its own force, knocks that get harder the harder you slide and change with the ground, and your own settings in plugins\\Kickback.user.ini, which updates never touch.\n\nInstall it from Ignition's Mods …"
+      }
+    },
+    {
+      "version": "1.8.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/zro-zro-zro-zro/Kickback/releases/download/v1.8.0/Kickback-1.8.0.zip",
+        "sha256": "694b8c4952c65d4bdbac5a3b7a95eafa5ea4385b0833233559527f492005adc8",
+        "size": 176403
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Kickback gives the DualSense's adaptive triggers a real feel in every car in larp, instead of the one bump at 70% on R2.\n\nNew in 1.8.0:\n\n* A real brake. L2 now works like a real pedal: a little free travel first, then the force builds slowly and gets harder and harder, up to the car's full brake force at the floor. Heavier vehicles have more free travel, a bus's air brakes the most\n* ABS. Braking hard while the tyres slide, the pedal pulses about 15 times a second\n* Retuned forces. A pickup is about 68, a big sedan 80, a van 85, a bus or truck 91 on the throttle. Buses and trucks have a lighter brake (75). Every other car sits between them by its weight, length and top speed\n* Fixed: cars ju"
+      }
+    },
+    {
+      "version": "1.7.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/zro-zro-zro-zro/Kickback/releases/download/v1.7.0/Kickback-1.7.0.zip",
+        "sha256": "1446dc01eab3d5b6b03da9a7964346c13718cc19590e7ade91b9fe7361494a38",
+        "size": 175068
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Kickback gives the DualSense's adaptive triggers a real feel in every car in larp, instead of the one bump at 70% on R2.\n\n* Every car gets its own throttle and brake resistance from its weight, length and top speed. A small car barely resists, a van a lot, a bus or truck close to the controller's maximum\n* Both triggers knock like a gun on full auto when the tyres skid, on a burnout or when you rev high standing still. Heavy cars knock slower and harder, light cars faster and softer\n* The harder you slide, the harder the knocks\n* The ground changes the knocks like it does for real tyres: tarmac judders hard, gravel and dirt softer, sand, mud and snow dull, grass smooth, ice almost not at all"
+      }
+    },
+    {
+      "version": "1.5.3",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/zro-zro-zro-zro/Kickback/releases/download/v1.5.3/Kickback-1.5.3.zip",
+        "sha256": "bc9d09d22046ffb2c670622440a1c9a2df19bf54f225201142f12d3dd43f99e1",
+        "size": 169997
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Kickback gives the DualSense's adaptive triggers a real feel in every car in larp, instead of the one bump at 70% on R2.\n\n* R2 and L2 get their own resistance for every vehicle type, shaped a little differently for every car by its weight and top speed\n* Both triggers kick back like a gun on full auto when the tyres skid, on a burnout or when you rev high standing still\n* With the engine off both triggers are free\n* Press 0 in game to turn it on and off and compare\n\nInstall it from Ignition's Mods tab, or copy the zip's plugins folder into larp's bin folder next to VISE. Settings are in plugins\\Kickback.ini.\n\nNeeds a DualSense and larp with adaptive triggers on.\n"
       }
     }
   ]

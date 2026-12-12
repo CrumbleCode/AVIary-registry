@@ -13,6 +13,7 @@
     "en": "Play in first person; it switches back to third person where needed.",
     "nl": "Speel in eerste persoon; waar nodig schakelt het terug naar derde persoon."
   },
+  "description": {},
   "how_to_use": {
     "en": "In the game, press F7 to switch first person on or off.",
     "nl": "Druk in het spel op F7 om eerste persoon aan of uit te zetten."
@@ -51,6 +52,28 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## First Person Mod v0.1.1\n\nPatch release for the rest/lying detector.\n\n### Fixes\n\n- Short vaults, dodges, combat rolls, crouch/stealth transitions and combat poses no longer flicker to third person.\n- The lying-pose height band is narrower (`0.12-0.32`).\n- The pose must hold for 800 ms before entering third person and 1000 ms before leaving.\n\n### Install\n\n1. Install [ViceHook](https://github.com/0x000NULL/vicehook) by following its [README](https://github.com/0x000NULL/vicehook#readme).\n2. Download `first-person-mod-0.1.1.zip`.\n3. Replace `first_person.asi` beside `ViceHook.dll`.\n4. Start the game, or press **Insert** to reload ViceHook plugins.\n\nYour existing `first_person.ini` keeps …"
+      }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-06",
+      "asset": {
+        "url": "https://github.com/mexht/first-person-mod/releases/download/v0.1.0/first-person-mod-0.1.0.zip",
+        "sha256": "b3995e19c98c5f3c3116ac7f8f12c0cc68638c8e306bdfc23cc3ed665f082201",
+        "size": 43286
+      },
+      "builds": {
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "first_person.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## First Person Mod v0.1.0\n\nFirst public release for GTA VI Xbox Series `1.0.2.1` (build `1794606036`) with ViceHook.\n\n### Requirements\n\n- GTA VI Xbox Series build `1.0.2.1` (build `1794606036`).\n- [ViceHook](https://github.com/0x000NULL/vicehook), installed by following its [README](https://github.com/0x000NULL/vicehook#readme).\n\n### Features\n\n- Enables GTA VI's native first-person camera. F7 toggles it on/off and the state is saved.\n- First person on foot and in vehicles.\n- Third-person fallback for eating/drinking/smoking, the wardrobe and clothing-shop UI, bed/rest sequences, and drawn melee weapons or firearms.\n- Sniper scopes and binoculars keep their native first-person optic view.\n- "
       }
     }
   ]

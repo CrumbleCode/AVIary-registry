@@ -27,6 +27,20 @@ A mod is listed only if all of these hold:
 6. **No malware signs.** New accounts with sudden stars, obfuscated loaders, telemetry without
    consent or code that downloads more code from anywhere but its own GitHub releases are refused.
 
+## Submitting your own mod
+
+Mod authors are welcome to add their own mod with a pull request (or the **Submit a mod** form).
+Entries from outside the curators must fit aVIary's switch-on/switch-off model: only files that
+aVIary places, so the mod can be switched on, off and removed in one click. CI refuses `program`
+rules, `launch`, `installer` and `ini` in those pull requests; a curator adds those when needed.
+A curator still reviews and tries every pull request before it is merged.
+
+## Your own list
+
+Anyone can run a list of their own (for a build, a theme or mods aVIary has not checked): a
+repository in this format, published as a signed `index.json`. Players add it in aVIary under
+Settings → Sources, with its link and public key. aVIary shows its mods as "not checked by aVIary".
+
 ## The entry
 
 One file `mods/<id>.json` per mod. `registry-tools validate .` checks it; CI runs the same on every

@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "id": "protagonist-swap",
+  "name": "Protagonist Swap Mod",
+  "author": "Sweet-Victory",
+  "homepage": "https://github.com/Sweet-Victory/protagonist-swap-mod",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Play any of the 312 story characters in place of Lucia or Jason, with their own face, body and outfits.",
+    "nl": "Speel een van de 312 verhaalpersonages in plaats van Lucia of Jason, met hun eigen gezicht, lichaam en outfits."
+  },
+  "description": {
+    "en": "Lucia and Jason are set separately; the protagonist keeps their moves, phone, missions and cutscenes. Characters can play on their own skeleton and height. Most of the 312 are untested by its authors; the main cast (Vicki, Mandy, Cal, Raul and others) works best. Not together with Vicky Love, Mandy Love or other look-changing mods.",
+    "nl": "Lucia en Jason stel je apart in; de hoofdpersoon houdt zijn bewegingen, telefoon, missies en tussenfilmpjes. Personages kunnen op hun eigen skelet en lengte spelen. De meeste van de 312 zijn nog niet getest door de makers; de hoofdcast (Vicki, Mandy, Cal, Raul en anderen) werkt het best. Niet samen met Vicky Love, Mandy Love of andere mods die het uiterlijk veranderen."
+  },
+  "how_to_use": {
+    "en": "Load your save and press F5 (controller: RB + D-pad right) to pick who Lucia and Jason play as. Save, then load that save once so the wardrobe works.",
+    "nl": "Laad je save en druk op F5 (controller: RB + D-pad rechts) om te kiezen wie Lucia en Jason spelen. Bewaar en laad die save één keer zodat de garderobe werkt."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{mods}/protagonist-swap.dll"
+    ],
+    "hotkeys": [
+      "F5"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "vicky-love",
+    "mandy-love"
+  ],
+  "versions": [
+    {
+      "version": "alpha-2.2",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/Sweet-Victory/protagonist-swap-mod/releases/download/alpha-2.2/ProtagonistSwapMod-alpha2.2.zip",
+        "sha256": "be58d2a814b7dc5112ac2227d2be8610cb5326442069a584caa9fbaa108d5174",
+        "size": 696488
+      },
+      "builds": {
+        "darner": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "for-Darner/protagonist-swap.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    },
+    {
+      "version": "alpha-2.1",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/Sweet-Victory/protagonist-swap-mod/releases/download/alpha-2.1/ProtagonistSwapMod-alpha2.1.zip",
+        "sha256": "cc582ac94aa2c1ad7f4bfa4858c7f8a3db2293895cb5a1453632c19a5d38f430",
+        "size": 499239
+      },
+      "builds": {
+        "darner": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "for-Darner/protagonist-swap.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿**Their own body is here.** Set **Body** to the character's own in F5, save and load, and the character plays on their own skeleton — their own height and build — while the game still treats them as Lucia or Jason. The voice, fighting, phone, missions, and health, stamina and focus with the protagonist's own levels all carry over.\r\n\r\n**New in alpha 2.1**\r\n- **Their own body:** no more stretched hands for men on Lucia; Vicki stands at her own height.\r\n- **Moves:** Jason can fight like Lucia and Lucia like Jason, with any body — also as themselves, wardrobe and all.\r\n- **Fixed:** with their own body, outfits flickering, and Jason turning invisible in a Jason outfit.\r\n\r\n**Good to know**\r\n- A c"
+      }
+    },
+    {
+      "version": "alpha-2.0",
+      "released": "2026-12-07",
+      "asset": {
+        "url": "https://github.com/Sweet-Victory/protagonist-swap-mod/releases/download/alpha-2.0/ProtagonistSwapMod-alpha2.0.zip",
+        "sha256": "c61aa5f113a236485dd8971f1062355acb8e397989d64fd8a223a865fed7457c",
+        "size": 413413
+      },
+      "builds": {
+        "darner": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "for-Darner/protagonist-swap.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Protagonist Swap Mod, alpha 2.0.** Play as any story character in place of Lucia or Jason. One file you drop in, for the **official Darner** and for **CNF** (larp), with its own menu on **F5**.\n\n**Works with:** the Xbox version of the game, 1.0.2.1 only. No game files are included; you need your own copy.\n\n## New in alpha 2.0\n\n- **Every story character.** The list goes from 9 characters to all 312 of the game's story characters, for Lucia and for Jason alike. (Asked for by several people: Mia, Kat, Mattia and the rest are all in.)\n- **A new F5 menu.** Lucia and Jason each have their own card, and a help line says what the row you are on does. It works with the keyboard, the mouse wheel and"
+      }
+    },
+    {
+      "version": "alpha-1.4",
+      "released": "2026-12-07",
+      "asset": {
+        "url": "https://github.com/Sweet-Victory/protagonist-swap-mod/releases/download/alpha-1.4/ProtagonistSwapMod-alpha1.4.zip",
+        "sha256": "b6f09056528cef509db62297980b2255f78a7dca138467843936c627cb35e26b",
+        "size": 315076
+      },
+      "builds": {
+        "darner": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "for-Darner/protagonist-swap.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Protagonist Swap Mod, alpha 1.4.** Play as a side character in place of Lucia or Jason. One file you drop in, for the **official Darner** and for **CNF** (larp), with its own menu on **F5**.\n\n**Works with:** the Xbox version of the game, 1.0.2.1 only. No game files are included; you need your own copy.\n\n## New in alpha 1.4\n\n- **Fixed: Jason came back without a body** (only his clothes and hair showed) when you had played as another character, set him back to himself, and loaded a save. He now comes back whole, in his default look. Dress him at the in-game wardrobe; after that the game builds his outfits normally again.\n- **Fixed: a crash on the loading screen on some CNF builds right after"
+      }
+    }
+  ]
+}

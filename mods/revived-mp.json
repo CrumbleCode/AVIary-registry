@@ -84,6 +84,114 @@
       "changelog": {
         "en": "ReVIved 0.1.23 · Launcher 3.1.13\n\nDownload **ReVIved-0.1.23-Multiplayer-Windows.zip**, extract it, and run **ReVIved-Launcher.exe**. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you. It plays with 0.1.18 servers and players.\n\nNew since 0.1.18:\n- **Relays in three regions.** Host > Public (relay) now has a map: Europe (Germany), US East and US West. **Auto** picks the one that answers your PC fastest; click a dot or a pill to choose another. Pick the region closest to most of your players. The US relays are new: tell us how hosting through them goes.\n- **Discord status.** With Discord open, your profile shows ReVIvedMP: in the launcher, hosting, or …"
       }
+    },
+    {
+      "version": "0.1.18",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/ReVIvedMP/ReVIved-MP/releases/download/v0.1.18/ReVIved-0.1.18-Multiplayer-Windows.zip",
+        "sha256": "2dd9827de26f969fffe749db247822756af2d835d8aede4074551a42da5a699d",
+        "size": 9434911
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ReVIved-0.1.18/mods/*.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ReVIved-0.1.18/ReVIved-Launcher.exe",
+          "to": "{mods}/ReVIved/",
+          "program": true
+        },
+        {
+          "from": "ReVIved-0.1.18/server/revived-server.exe",
+          "to": "{mods}/ReVIved/server/",
+          "program": true
+        },
+        {
+          "from": "ReVIved-0.1.18/server/plugins/**",
+          "to": "{mods}/ReVIved/server/plugins/"
+        },
+        {
+          "from": "ReVIved-0.1.18/presets/**",
+          "to": "{mods}/ReVIved/presets/"
+        },
+        {
+          "from": "ReVIved-0.1.18/START-HERE.md",
+          "to": "{mods}/ReVIved/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "ReVIved-0.1.18/ReVIved-Launcher.exe",
+          "label": {
+            "en": "Open ReVIved launcher",
+            "nl": "Open ReVIved-launcher"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "ReVIved 0.1.18 · Launcher 3.1.10\r\n\r\nDownload **ReVIved-0.1.18-Multiplayer-Windows.zip**, extract it, and run **ReVIved-Launcher.exe**. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\r\n\r\nThe first 0.1 release: accounts, a public server list and hosting with no setup.\r\n\r\n**Hosting with no setup**\r\n- Host > **Public (relay)** > START: your server goes up and is listed. No port forwarding, no VPN or LAN, no playit.gg tunnel. Players connect through the ReVIvedMP relay, and your home address is never shown.\r\n\r\n**Accounts and friends**\r\n- Make a ReVIvedMP account at accounts.revivedmp.online with only an @username: no email needed.\r\n- Sign in from the launcher"
+      }
+    },
+    {
+      "version": "0.1.17",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/ReVIvedMP/ReVIved-MP/releases/download/v0.1.17/ReVIved-0.1.17-Multiplayer-Windows.zip",
+        "sha256": "ace8e4391683dd5534d0c7cb631ad1a88676de72da46c1b98a8cf86caa529940",
+        "size": 9433863
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ReVIved-0.1.17/mods/*.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ReVIved-0.1.17/ReVIved-Launcher.exe",
+          "to": "{mods}/ReVIved/",
+          "program": true
+        },
+        {
+          "from": "ReVIved-0.1.17/server/revived-server.exe",
+          "to": "{mods}/ReVIved/server/",
+          "program": true
+        },
+        {
+          "from": "ReVIved-0.1.17/server/plugins/**",
+          "to": "{mods}/ReVIved/server/plugins/"
+        },
+        {
+          "from": "ReVIved-0.1.17/presets/**",
+          "to": "{mods}/ReVIved/presets/"
+        },
+        {
+          "from": "ReVIved-0.1.17/START-HERE.md",
+          "to": "{mods}/ReVIved/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "ReVIved-0.1.17/ReVIved-Launcher.exe",
+          "label": {
+            "en": "Open ReVIved launcher",
+            "nl": "Open ReVIved-launcher"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "ReVIved 0.1.17 · Launcher 3.1.9\r\n\r\nDownload **ReVIved-0.1.17-Multiplayer-Windows.zip**, extract it, and run **ReVIved-Launcher.exe**. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\r\n\r\nThe first 0.1 release: accounts, a public server list and hosting with no setup.\r\n\r\n**Hosting with no setup**\r\n- Host > **Public (relay)** > START: your server goes up and is listed. No port forwarding, no VPN or LAN, no playit.gg tunnel. Players connect through the ReVIvedMP relay, and your home address is never shown.\r\n\r\n**Accounts and friends**\r\n- Make a ReVIvedMP account at accounts.revivedmp.online with only an @username: no email needed.\r\n- Sign in from the launcher "
+      }
     }
   ]
 }

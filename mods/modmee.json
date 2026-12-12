@@ -57,6 +57,98 @@
       "changelog": {
         "en": "## New in 0.31.5\n\n- **Name your character** in F5 → Saved characters. Choose **Save current character**, type a name and press Enter. Use **Rename** or F2 on an existing character. Names stay on the card, in search and inside the shared file.\n- **Share** or Ctrl+C copies a file ready to paste into chat. **Show last export** selects the file in Explorer. Enter always wears a saved character.\n- **Import copied file** or Ctrl+V adds a downloaded character to a free slot. Duplicate names keep separate files.\n- Clothing fit adjustments and freckle and mole settings now survive sharing.\n- Older imports can recover their names. When a game cannot identify pieces from a previous outfit, those …"
       }
+    },
+    {
+      "version": "0.31.4",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.31.4/ModmeeCharacterEditor-0.31.4.zip",
+        "sha256": "61584ff99da2d335ccac5d14e795c19519dbb065cb3f3f0544e6b3492714bc8c",
+        "size": 4217233
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## New in 0.31.4\n\n- **Back to the original** and **Own look** use the current clothing on Lucia or Jason. This keeps mission outfits and changes made by the game. The Default button in a clothing category still resets that category.\n- Height and standing adjustments now use each character's own settings when you switch between Lucia and Jason. **Known issue** — the character you aren't controlling can still appear to stand with a bent knee.\n- Completed wardrobe edits hand control back to the game so it can remove individual hats and glasses.\n- Scripted clothing now takes priority when entering a cutscene or loading the editor. A selected appearance can follow either protagonist through a fad"
+      }
+    },
+    {
+      "version": "0.31.3",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.31.3/ModmeeCharacterEditor-0.31.3.zip",
+        "sha256": "f133859dc9647aa6456971ca655858870fec64107a9ecc8d34348148670d2824",
+        "size": 4110133
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## New in 0.31.3\n\n- Modmee now checks for missing body parts before an outfit appears on Lucia or Jason, including shop previews and cutscene copies. When the new outfit needs time to load, it can keep the previous complete outfit visible.\n- This targets the brief disappearance after the 0.31.2 repair. The existing repair still runs when a safe replacement is unavailable. No reset or save conversion is required.\n\n"
+      }
+    },
+    {
+      "version": "0.31.2",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.31.2/ModmeeCharacterEditor-0.31.2.zip",
+        "sha256": "32f3d485b8bdddca108d2e5ce586c73d17a4d7ba485bc4009a202e8929b84a76",
+        "size": 4158211
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Modmee Character Editor 0.31.2\n\n- **Character switching** now checks the whole outfit for body parts left over from the other character. Modmee skips mixed outfits and checks again after the game finishes loading.\n- **Taller characters** move more naturally in loose shorts. Knees are less likely to poke through the fabric when walking or running.\n- **F5** reduces flicker when you open the editor, adjust a face slider or try on clothes.\n- **Closing F5** with the keyboard releases controls on the same game thread that locked them. Body sliders can still take a few seconds to settle after a switch.\n- **Invisible Lucia or Jason** gets an automatic check when you load a save or the game dresse"
+      }
+    },
+    {
+      "version": "0.31.1",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.31.1/ModmeeCharacterEditor-0.31.1.zip",
+        "sha256": "2d2c602bd7a1653df9f70f3cbf02b9352fece46ab9a8fa1a9f5bbce45cb10448",
+        "size": 4123410
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixed**\n\n- The character no longer flickers while card pictures are taken. One frame from the picture camera could show for a moment after each picture; the view now holds until the camera is really back.\n\n**Known limits**\n\n- While you are idle and a long batch of pictures runs, the view can stand still for a few seconds. Any key, mouse move or controller button brings it back at once.\n- Everything in the 0.31.0 known limits still applies.\n\nInstall as before: copy the zip's `plugins` folder over your old one (copy, don't symlink). Your saved characters, outfits and settings stay. If something breaks, open an issue and add your `modmee.log`.\n"
+      }
     }
   ]
 }

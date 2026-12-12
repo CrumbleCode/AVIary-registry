@@ -13,6 +13,7 @@
     "en": "Trainer menu: player, vehicles, weapons, world and waypoints (F8).",
     "nl": "Trainermenu: speler, voertuigen, wapens, wereld en waypoints (F8)."
   },
+  "description": {},
   "how_to_use": {
     "en": "In the game, press F8.",
     "nl": "Druk in het spel op F8."
@@ -40,10 +41,10 @@
         "size": 595029
       },
       "builds": {
+        "darner": "untested",
         "larpcity": "untested",
-        "vodka": "untested",
         "victory": "untested",
-        "darner": "untested"
+        "vodka": "untested"
       },
       "install": [
         {
@@ -54,6 +55,31 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**Full Changelog**: https://github.com/PEVsufferer/VImenu/compare/v1.0.2...v1.1.0"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/VImenu/releases/download/v1.0.0/VImenu-v1.0.0-win64.zip",
+        "sha256": "58c8e00e9d63d1373e20439a79ec7909096d217adcd16b83b6ad9c358082d73e",
+        "size": 757184
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VImenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Initial v1.0.0 release. SHA-256: 58c8e00e9d63d1373e20439a79ec7909096d217adcd16b83b6ad9c358082d73e (VImenu-v1.0.0-win64.zip)"
       }
     }
   ]

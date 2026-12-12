@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "vi-stance",
+  "name": "VI-Stance",
+  "author": "embrayage",
+  "homepage": "https://github.com/embrayage/VI-Stance",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Set front and rear ride height and track width per car, with profiles by model.",
+    "nl": "Stel per auto de rijhoogte en spoorbreedte voor en achter in, met profielen per model."
+  },
+  "description": {
+    "en": "Experimental (alpha). A VISE plugin with its own in-game panel.",
+    "nl": "Experimenteel (alfa). Een VISE-plugin met een eigen paneel in het spel."
+  },
+  "how_to_use": {
+    "en": "Open the VISE overlay in a car and use the VI-Stance panel.",
+    "nl": "Open de VISE-overlay in een auto en gebruik het VI-Stance-paneel."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.7.1-alpha.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/embrayage/VI-Stance/releases/download/v0.7.1-alpha.1/VI-Stance-v0.7.1-alpha.1-windows-x64.zip",
+        "sha256": "b4c19b8c27014c2ccc9f50d5275397d02fb3a1fca67c01934097790f717c104e",
+        "size": 249287
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi-stance.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/vi-stance/**",
+          "to": "{exe}/plugins/vi-stance/"
+        }
+      ],
+      "keep_on_update": []
+    },
+    {
+      "version": "0.7.0-alpha.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/embrayage/VI-Stance/releases/download/v0.7.0-alpha.1/VI-Stance-v0.7.0-alpha.1-windows-x64.zip",
+        "sha256": "1e56a46afcb52fcebe9f26e4119ec97b99cda2b03957076994627dcfd1cff655",
+        "size": 236031
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi-stance.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/vi-stance/**",
+          "to": "{exe}/plugins/vi-stance/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Nouvelles dimensions de roues\n\n- **Diamètre de l'ensemble jante + pneu**, séparément à l'avant et à l'arrière.\n- **Largeur/épaisseur des roues**, séparément à l'avant et à l'arrière.\n- Réglages par pas de **1 %**, de **75 à 150 %** de la taille d'origine ; chaque RESET revient à **100 %**.\n- Dix lignes `RESET | - | +`. Les anciens réglages de largeur de voie sont nommés **Track**, distincts de **Wheel width**.\n- Les profils sauvegardent les dix valeurs (schéma 4). Les anciens profils 1/2/3 restent lisibles avec les nouvelles dimensions à 100 %, sans réécriture automatique. Un Save explicite passe au schéma 4, non lisible par les anciennes versions du plugin.\n- Les dimensions sont calculée"
+      }
+    },
+    {
+      "version": "0.6.1-alpha.1",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/embrayage/VI-Stance/releases/download/v0.6.1-alpha.1/VI-Stance-v0.6.1-alpha.1-windows-x64.zip",
+        "sha256": "543dbe1aa1d96c7b87f9cd36850ad7a42cc814afa3e8dd058b2dd5f4b907a2c4",
+        "size": 232076
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi-stance.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/vi-stance/**",
+          "to": "{exe}/plugins/vi-stance/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Lock gameplay input while VI-Stance is open\n\n- Block runner gameplay keyboard, relative raw mouse movement/buttons/wheel and\n  XInput buttons/sticks/triggers while the dedicated tuning panel is open.\n- Keep official VISE/Luau UI inputs unfiltered so navigation and F6/Escape/B still work.\n- Release on close/unload. Enter/Escape and pad A/B held during close are drained\n  until released instead of triggering an immediate gameplay action.\n- Fail open if UI heartbeats stop; missing render callbacks also close/release\n  the panel. No permanent gameplay lock after a stalled UI.\n- Reserve F6 at host message dispatch so Larp's native mouse-capture shortcut\n  does not toggle alongside VI-Stance.\n-"
+      }
+    }
+  ]
+}

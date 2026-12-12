@@ -13,6 +13,7 @@
     "en": "Achievements kept on your own PC, with a list, progress and backups.",
     "nl": "Prestaties die op je eigen pc bewaard worden, met een lijst, voortgang en back-ups."
   },
+  "description": {},
   "how_to_use": {
     "en": "In the game, press F7 (or the Xbox / PS button) for the list.",
     "nl": "Druk in het spel op F7 (of de Xbox- / PS-knop) voor de lijst."
@@ -36,8 +37,8 @@
         "size": 2785367
       },
       "builds": {
-        "vodka": "untested",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -48,6 +49,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**Local Achievements 2.0.0**: settings in the game, notice styles, 13 languages and smooth notices.\n\n![Notice styles](https://raw.githubusercontent.com/Kindeeer/local-achievements/main/assets/gallery-5-notices.png)\n\n### New\n- **Settings in the game.** Open the list and choose the gear (X / Square on a pad): keys, pad buttons, notices, sound, language and copies of your progress.\n- **Notice styles.** Original, Xbox style, PlayStation style, Minimal and Glass. The list takes the style's colours too.\n- **A style of your own.** Pick Custom and press Y / Triangle: layout, 10 accent colours, 6 backgrounds, see-through or a glow. Full colour themes can be made in `themes\\<name>.ini`.\n- **13 …"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/Kindeeer/local-achievements/releases/download/v1.0.0/local-achievements-1.0.0.zip",
+        "sha256": "cb8025c6cc86d0162347ddd0cda51d48881430a00630efcd22c4f234f6550237",
+        "size": 2627197
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Initial release of **Local Achievements** — an offline achievements mod for GTA VI on PC (VODKA, LarpCity, and other builds), delivered as a single `local_achievements.dll` file.\r\n\r\n### Features\r\n- **Unlock Popups & Audio:** On-screen notifications with custom sound effects, including a dedicated platinum sound and a counter when multiple achievements unlock at once.\r\n- **In-Game Overlay (`F7` or Xbox / PS button):** Browse locked and unlocked achievements with progress bars, points, completion percentages, unlock dates, tabs, and search.\r\n- **Controller & KBM Support:** Full support for Xbox, DualSense, and DualShock 4 controllers (USB & Bluetooth) with dynamic button prompts, plus keyboard"
       }
     }
   ]

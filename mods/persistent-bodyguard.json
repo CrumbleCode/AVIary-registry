@@ -13,6 +13,7 @@
     "en": "Hire bodyguards that stay with you and are remembered across loads.",
     "nl": "Huur lijfwachten die bij je blijven en onthouden worden na het laden."
   },
+  "description": {},
   "how_to_use": {
     "en": "In the game, press F3 to open the menu.",
     "nl": "Druk in het spel op F3 om het menu te openen."
@@ -52,6 +53,52 @@
       "keep_on_update": [],
       "changelog": {
         "en": "- **Open source** under the GPL-3.0: the full source is in this repository (see the README, \"Build from source\").\n- The menu opens with **F3** by default (F6 clashed with Menyoo). An existing `PersistentBodyguards.ini` keeps its key: set `menu = F3` there to match.\n- Every bodyguard fights now: before, each attacker got one guard and the others stood still.\n- A posted guard you tell to stay somewhere else stays there; it no longer disappears and comes back on its post.\n\nInstall: copy the contents of the zip's mods folder into your layer's mods folder, next to ViceHook.dll (replace the old PersistentBodyguards.asi; your bodyguards and posts are kept)."
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/affifuddin-hazam/persistent-bodyguard/releases/download/v1.0.1/PersistentBodyguard-v1.0.1.zip",
+        "sha256": "dbc7b403784cd7bdd0084153cd398465eb872bc25ca7171f5fbb44823a75cc50",
+        "size": 1038709
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- The order prompts (Stay/Follow, Holster/Arm, Back to post) now line up with the game's own GREET and TAUNT at any window size or screen shape. They were off by about 26 px in fullscreen 16:9.\n\nInstall: copy the contents of the zip's mods folder into your layer's mods folder, next to ViceHook.dll (replace the old PersistentBodyguards.asi; your bodyguards and posts are kept).\n\nUsing Menyoo? It also uses F6, so set `menu = F3` in PersistentBodyguards.ini.\n"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/affifuddin-hazam/persistent-bodyguard/releases/download/v1.0.0/PersistentBodyguard-v1.0.0.zip",
+        "sha256": "6fe308cc7ce2d8b1c78ca050166119562dcd261fdf6bf50ca5012238a716b056",
+        "size": 1037218
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- Hire up to 7 bodyguards (8 types), post guards at fixed spots, all kept across loads.\n- Orders by locking on to a guard: Stay (T), Follow (G), Holster/Arm (Y), Back to post (H).\n- Menu on F6; every key can be changed in PersistentBodyguards.ini.\n\nInstall: copy the contents of the zip's mods folder into your layer's mods folder, next to ViceHook.dll.\n\nKnown issue: loading a save from the pause menu crashed once in testing; restarting the game is safe."
       }
     }
   ]

@@ -52,6 +52,28 @@
       "changelog": {
         "en": "Your character now stays where you took off, GTA loads the city around the drone so you can fly across the whole map, GTA's HUD and autosaves are off while you fly, and the menu has a new **Updates** tab.\n\n> **Vibe-coded project, written entirely by Claude Opus 5.5.** Full of bugs, lightly tested: back up your GTA save files first. Updates of Uncrashed or larp will probably break it. You need your own copy of Uncrashed on Steam.\n\n### Install\n\n1. Download `vicecity-uncrashed-bridge-mod-0.2.0.zip` below.\n2. Open your larp folder: `%LOCALAPPDATA%\\CNF-Larp-Community` for **LarpCity**, `%LOCALAPPDATA%\\CNF-Larp` for the **CNF build**.\n3. Copy the zip's files into it, merging with the folders …"
       }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod/releases/download/v0.1.0/vicecity-uncrashed-bridge-mod-0.1.0.zip",
+        "sha256": "9dc228ade8808d53caf72635aadb81d0012c5ea4007b45c36f2bd1d992edd5b0",
+        "size": 4196340
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public version of the Vice City Uncrashed Bridge Mod: fly the Uncrashed FPV drone in GTA VI (larp).\n\n> **Vibe-coded project, written entirely by Claude Opus 5.5.** Full of bugs, lightly tested: back up your GTA save files first. Updates of Uncrashed or larp will probably break it. You need your own copy of Uncrashed on Steam.\n\n### Install\n\n1. Download `vicecity-uncrashed-bridge-mod-0.1.0.zip` below.\n2. Open `%LOCALAPPDATA%\\CNF-Larp` (if `bin\\winmm.dll` already exists there, keep a copy of it).\n3. Copy the zip's `bin` and `mods` folders into it, merging with the folders already there.\n4. Close Uncrashed, start GTA VI with larp, press **F11**.\n\nFull guide: [README](https://github.com/Lav"
+      }
     }
   ]
 }
