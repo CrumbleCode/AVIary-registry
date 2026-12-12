@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "larp-coop",
+  "name": "larp-coop",
+  "author": "d1ll3x3",
+  "homepage": "https://github.com/d1ll3x3/larp-coop",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "coop"
+  ],
+  "summary": {
+    "en": "Two-player co-op in story mode, over Tailscale or your LAN.",
+    "nl": "Co-op met twee spelers in de verhaalmodus, via Tailscale of je eigen netwerk."
+  },
+  "description": {
+    "en": "Online play with other people: only join servers of people you trust, and keep your game's story saves backed up.",
+    "nl": "Online spelen met anderen: speel alleen op servers van mensen die je vertrouwt, en maak een back-up van je verhaal-saves."
+  },
+  "how_to_use": {
+    "en": "Press \"Open co-op launcher\" in aVIary to host or join.",
+    "nl": "Druk in aVIary op \"Open co-op-launcher\" om te hosten of te joinen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.0",
+      "released": "2026-12-07",
+      "asset": {
+        "url": "https://github.com/d1ll3x3/larp-coop/releases/download/v0.4.0/larp-coop-windows-x86_64.zip",
+        "sha256": "9ab987943df35c9322c8bd1d190e028decc38489aaa0c208f25b4b32db0c8ea2",
+        "size": 4348078
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/larp_coop.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "coop-launcher.exe",
+          "to": "{mods}/larp-coop/",
+          "program": true
+        },
+        {
+          "from": "coop-bridge.exe",
+          "to": "{mods}/larp-coop/",
+          "program": true
+        },
+        {
+          "from": "larp-coop-tune.example.txt",
+          "to": "{mods}/larp-coop/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "coop-launcher.exe",
+          "label": {
+            "en": "Open co-op launcher",
+            "nl": "Open co-op-launcher"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## What's New in v0.4.0\n\n> **Note:** Protocol bumped to **v5** and IPC to **v9**. Both players should update to `v0.4.0` (use **Check Updates -> Update Now** in `coop-launcher`).\n\n### Dynamic 120 m Focus Bubble (Up to 48 NPCs + 24 Vehicles)\n- Expanded the shared world bubble to **48 active NPCs** and **24 active vehicles** across a 120 m radius with edge hysteresis (`+12 m` / `+15 m`) so entities never flicker at the boundary.\n- **Linked Vehicle-Occupant Sync**: mirrored NPCs now carry `vehicle_net_id` and `seat_index` and seat directly inside their mirrored vehicle (`SET_PED_INTO_VEHICLE`) instead of spawning on foot on the road.\n- 3-tier host priority: combat / fleeing / hostile NPCs …"
+      }
+    }
+  ]
+}

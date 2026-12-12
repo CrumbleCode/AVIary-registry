@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "larp-online",
+  "name": "LarpOnline (playtest)",
+  "author": "smacket-dev",
+  "homepage": "https://github.com/smacket-dev/LarpOnline",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "coop"
+  ],
+  "summary": {
+    "en": "Free-roam multiplayer with a server directory. Early playtest.",
+    "nl": "Vrij rondrijden met meerdere spelers, met een serverlijst. Vroege speeltest."
+  },
+  "description": {
+    "en": "An early playtest version: expect rough edges. Online play with other people: only join servers of people you trust, and keep your game's story saves backed up.",
+    "nl": "Een vroege speeltest: reken op ruwe kantjes. Online spelen met anderen: speel alleen op servers van mensen die je vertrouwt, en maak een back-up van je verhaal-saves."
+  },
+  "how_to_use": {
+    "en": "Start the game and use the LarpOnline menu to join a server. \"Start LarpOnline server\" hosts one.",
+    "nl": "Start het spel en join een server via het LarpOnline-menu. \"Start LarpOnline-server\" host er zelf een."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0-playtest.4",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/smacket-dev/LarpOnline/releases/download/v0.1.0-playtest.4/larp-online-playtest-windows-x64.zip",
+        "sha256": "d11779c22b5e1af13ac526392bed546caf1857ea7c1191750f7a1709b4bf0d23",
+        "size": 5876913
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "larp_online.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "larp_online.example.ini",
+          "to": "{mods}/larp-online/"
+        },
+        {
+          "from": "larp-online-server.exe",
+          "to": "{mods}/larp-online/",
+          "program": true
+        },
+        {
+          "from": "server-directory/**",
+          "to": "{mods}/larp-online/server-directory/"
+        },
+        {
+          "from": "docs/**",
+          "to": "{mods}/larp-online/docs/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "larp-online-server.exe",
+          "label": {
+            "en": "Start LarpOnline server",
+            "nl": "Start LarpOnline-server"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "This free-roam playtest uses **protocol 16**. Update the mod and server together. The Windows ZIP contains the mod, host tools, and setup guides. The Linux archive contains the dedicated server and relay.\n\n- The race countdown now cancels when a driver leaves the grid, changes cars, disconnects, or stops sending movement.\n- Checkpoints score a continuous crossing from outside the gate. If a connection interruption puts you inside a gate, drive outside its radius and cross it again.\n- The experimental host-authored rally missions have been removed. Co-op for the game's built-in missions is in development.\n\n[Player …"
+      }
+    }
+  ]
+}
