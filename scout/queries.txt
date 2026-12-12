@@ -1,0 +1,8 @@
+# One GitHub search per line. The weekly scout lists new repos; curators decide.
+larp mod in:name,description,readme
+vodka mod in:name,description,readme
+vise asi in:name,description,readme
+vicehook in:name,description,readme
+darner mod in:name,description,readme
+victory gta vi mod in:name,description,readme
+leonida mod in:name,description,readme

@@ -1,0 +1,50 @@
+name: Submission draft
+# When someone files "Submit a mod", draft mods/<id>.json and open a pull request in THIS repo.
+# A curator must review it; nothing is merged automatically.
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+env:
+  TOOLS_REV: d88a0380a241f345d130579ed1e92b1a98548589
+
+jobs:
+  draft:
+    if: contains(github.event.issue.labels.*.name, 'submission')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-tools
+      - name: Read the repository from the issue
+        id: repo
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          repo=$(printf '%s' "$BODY" | grep -oE 'https://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+' | head -1)
+          if [ -z "$repo" ]; then echo "::error::No GitHub link in the issue"; exit 1; fi
+          echo "url=$repo" >> "$GITHUB_OUTPUT"
+      - name: Draft the entry
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO_URL: ${{ steps.repo.outputs.url }}
+        run: registry-tools draft --repo "$REPO_URL" --out mods/ > draft.log 2>&1 || (cat draft.log; exit 1)
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO_URL: ${{ steps.repo.outputs.url }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          branch="submission-$ISSUE"
+          git config user.name "aviary-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add mods/
+          git commit -m "Draft entry for $REPO_URL (#$ISSUE)"
+          git push -f origin "$branch"
+          { echo "Draft for #$ISSUE. **Curator: check every field and the checklist before merging.**"; echo; echo '```'; cat draft.log; echo '```'; } > body.md
+          gh pr create --base main --head "$branch" --title "Add $(basename "$REPO_URL")" --body-file body.md

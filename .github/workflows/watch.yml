@@ -1,0 +1,33 @@
+name: Watch
+# Daily: find newer releases of listed mods and report them as an issue in THIS repo.
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  TOOLS_REV: d88a0380a241f345d130579ed1e92b1a98548589
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-tools
+      - name: Check for new releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: registry-tools watch . > report.md
+      - name: Report
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if grep -qE ": (new release|repo or release gone)" report.md; then
+            gh issue create --repo "${{ github.repository }}" --title "New releases $(date +%F)" --label update --body-file report.md
+          else
+            echo "Nothing new."
+          fi

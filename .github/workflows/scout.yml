@@ -1,0 +1,29 @@
+name: Scout
+# Weekly: list new mod repos on GitHub with warning signs, as an issue in THIS repo for curators.
+# Reads metadata and READMEs only; never downloads release files, never contacts authors.
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  TOOLS_REV: d88a0380a241f345d130579ed1e92b1a98548589
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-tools
+      - name: Scout
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: registry-tools scout . --since "$(date -d '-8 days' +%F)" > report.md
+      - name: Open an issue in this repo
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh issue create --repo "${{ github.repository }}" --title "Scout $(date +%F)" --label scout --body-file report.md

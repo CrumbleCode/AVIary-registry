@@ -1,0 +1,35 @@
+name: Submit a mod
+description: Ask for a mod to be added to AVIary. A curator reviews every submission.
+title: "Submit: "
+labels: ["submission"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repository
+      description: The mod's own repository, e.g. https://github.com/author/mod
+      placeholder: https://github.com/author/mod
+    validations:
+      required: true
+  - type: dropdown
+    id: author
+    attributes:
+      label: Are you the author?
+      options: ["Yes", "No"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: builds
+    attributes:
+      label: Builds you tried it with
+      options:
+        - label: LarpCity
+        - label: VODKA
+        - label: Clancy
+        - label: Darner
+        - label: VIctory
+  - type: textarea
+    id: notes
+    attributes:
+      label: How to use it
+      description: Keys, menus, anything a player needs to know.

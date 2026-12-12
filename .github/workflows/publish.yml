@@ -1,0 +1,47 @@
+name: Publish
+# After a reviewed merge: build index.json, sign it, push it to the `published` branch the app reads.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 4 * * *" # daily refresh of download counts
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+env:
+  TOOLS_REV: d88a0380a241f345d130579ed1e92b1a98548589
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: publish
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-tools
+      - run: registry-tools validate .
+      - name: Build index
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: registry-tools build-index . --out dist --stats
+      - name: Sign
+        env:
+          AVIARY_SIGNING_KEY: ${{ secrets.AVIARY_SIGNING_KEY }}
+        run: |
+          if [ -z "$AVIARY_SIGNING_KEY" ]; then echo "::error::AVIARY_SIGNING_KEY secret is not set"; exit 1; fi
+          registry-tools sign dist/index.json
+          registry-tools verify dist/index.json --public-key "KKw72u6HhVBbzhwQ3R2Joe+0QqtFpDpha4jct1qmIPM="
+      - name: Push to the published branch
+        run: |
+          cd dist
+          git init -q -b published
+          git config user.name "aviary-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json index.json.sig
+          git commit -q -m "Publish index from ${GITHUB_SHA::7}"
+          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" published

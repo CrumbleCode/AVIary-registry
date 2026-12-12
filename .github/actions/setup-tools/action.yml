@@ -1,0 +1,13 @@
+name: Install registry-tools
+description: Builds registry-tools from the AVIary repo at a pinned commit (cached).
+runs:
+  using: composite
+  steps:
+    - uses: actions/cache@v4
+      id: cache
+      with:
+        path: ~/.cargo/bin/registry-tools
+        key: registry-tools-${{ env.TOOLS_REV }}-${{ runner.os }}
+    - if: steps.cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: cargo install --locked --git https://github.com/CrumbleCode/AVIary --rev "$TOOLS_REV" registry-tools
