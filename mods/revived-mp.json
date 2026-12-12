@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "revived-mp",
+  "name": "ReVIved MP",
+  "author": "ReVIvedMP",
+  "homepage": "https://github.com/ReVIvedMP/ReVIved-MP",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "coop"
+  ],
+  "summary": {
+    "en": "Multiplayer with a launcher: server list, Quick Join, hosting and an F8 menu.",
+    "nl": "Multiplayer met een launcher: serverlijst, Quick Join, hosten en een F8-menu."
+  },
+  "description": {
+    "en": "Online play with other people: only join servers of people you trust, and keep your game's story saves backed up.",
+    "nl": "Online spelen met anderen: speel alleen op servers van mensen die je vertrouwt, en maak een back-up van je verhaal-saves."
+  },
+  "how_to_use": {
+    "en": "Press \"Open ReVIved launcher\" in aVIary and pick a server. In the game, F8 opens the menu.",
+    "nl": "Druk in aVIary op \"Open ReVIved-launcher\" en kies een server. In het spel opent F8 het menu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.23",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/ReVIvedMP/ReVIved-MP/releases/download/v0.1.23/ReVIved-0.1.23-Multiplayer-Windows.zip",
+        "sha256": "fc9606e11dfb6c0cc62b2c0f893f08d7d7c1cde2abbd82b86432f6809a371e3c",
+        "size": 8287100
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ReVIved-0.1.23/mods/*.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ReVIved-0.1.23/ReVIved-Launcher.exe",
+          "to": "{mods}/ReVIved/",
+          "program": true
+        },
+        {
+          "from": "ReVIved-0.1.23/server/revived-server.exe",
+          "to": "{mods}/ReVIved/server/",
+          "program": true
+        },
+        {
+          "from": "ReVIved-0.1.23/server/plugins/**",
+          "to": "{mods}/ReVIved/server/plugins/"
+        },
+        {
+          "from": "ReVIved-0.1.23/presets/**",
+          "to": "{mods}/ReVIved/presets/"
+        },
+        {
+          "from": "ReVIved-0.1.23/START-HERE.md",
+          "to": "{mods}/ReVIved/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "ReVIved-0.1.23/ReVIved-Launcher.exe",
+          "label": {
+            "en": "Open ReVIved launcher",
+            "nl": "Open ReVIved-launcher"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "ReVIved 0.1.23 · Launcher 3.1.13\n\nDownload **ReVIved-0.1.23-Multiplayer-Windows.zip**, extract it, and run **ReVIved-Launcher.exe**. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you. It plays with 0.1.18 servers and players.\n\nNew since 0.1.18:\n- **Relays in three regions.** Host > Public (relay) now has a map: Europe (Germany), US East and US West. **Auto** picks the one that answers your PC fastest; click a dot or a pill to choose another. Pick the region closest to most of your players. The US relays are new: tell us how hosting through them goes.\n- **Discord status.** With Discord open, your profile shows ReVIvedMP: in the launcher, hosting, or …"
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "vimenu",
+  "name": "VImenu",
+  "author": "PEVsufferer",
+  "homepage": "https://github.com/PEVsufferer/VImenu",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "Trainer menu: player, vehicles, weapons, world and waypoints (F8).",
+    "nl": "Trainermenu: speler, voertuigen, wapens, wereld en waypoints (F8)."
+  },
+  "how_to_use": {
+    "en": "In the game, press F8.",
+    "nl": "Druk in het spel op F8."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/VImenu/releases/download/v1.1.0/VImenu-v1.1.0-win64.zip",
+        "sha256": "56b82edab4f63a9b2bc170055aa02bf35105364151a8d93f576173d801f2abbe",
+        "size": 595029
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested",
+        "victory": "untested",
+        "darner": "untested"
+      },
+      "install": [
+        {
+          "from": "VImenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/PEVsufferer/VImenu/compare/v1.0.2...v1.1.0"
+      }
+    }
+  ]
+}

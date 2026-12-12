@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "larp-spotify-radio",
+  "name": "Spotify Radio (LARP)",
+  "author": "alexguale0508",
+  "homepage": "https://github.com/alexguale0508/LARP-SpotifyRadio",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "A radio station with your Spotify, YouTube Music or own music folder.",
+    "nl": "Een radiozender met je Spotify, YouTube Music of eigen muziekmap."
+  },
+  "description": {
+    "en": "It has its own installer, which also sets up the audio routing; aVIary checks it and starts it for you. Removing it opens the installer again.",
+    "nl": "Hij heeft een eigen installer, die ook de audio-routering instelt; aVIary controleert hem en start hem voor je. Verwijderen opent de installer opnieuw."
+  },
+  "how_to_use": {
+    "en": "In the installer choose ViceHook, press Install and set up the audio. In the game, pick Spotify Radio on the radio wheel.",
+    "nl": "Kies in de installer ViceHook, druk op Install en stel de audio in. Kies in het spel Spotify Radio op het radiowiel."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.0.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/alexguale0508/LARP-SpotifyRadio/releases/download/v2.0.0/SpotifyRadioSetup.exe",
+        "sha256": "d556fbc54a0b1f794af510c76077cd1daea04f8ea7e27f9a9add7eeb369082e9",
+        "size": 41529856
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "SpotifyRadioSetup.exe",
+        "uninstall_help": {
+          "en": "Close the game, then press Uninstall in the installer.",
+          "nl": "Sluit het spel en druk dan in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "# Spotify Radio v2.0.0\n\nThe biggest update of Spotify Radio is here.\n\nWhat started as a simple Spotify integration now brings multiple music sources, native real-time metadata, personal listening devices, spatial audio, and a new visual identity to the game’s radio.\n\nBuilt with the community, for the community.\n\n## What’s new\n\n### Multiple music sources\n\n- Spotify desktop, YouTube Music through **YTMDesktop**, and local music.\n- Change sources and select a music folder in the installer. Local playback supports shuffle, optional subfolders, and MP3, FLAC, WAV, M4A, AAC and WMA when the Windows codecs can decode them.\n- YTMDesktop has a separate volume control and optional autoplay. Spotify …"
+      }
+    }
+  ]
+}

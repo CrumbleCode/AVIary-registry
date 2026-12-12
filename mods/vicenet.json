@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "vicenet",
+  "name": "ViceNET",
+  "author": "trevaun23",
+  "homepage": "https://github.com/trevaun23/ViceNET",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Talk to people in the game: AI dialogue, voices and memories.",
+    "nl": "Praat met mensen in het spel: AI-gesprekken, stemmen en herinneringen."
+  },
+  "description": {
+    "en": "Needs an AI service of your own (for example an OpenRouter key); its setup runs in your browser. The companion program starts with the game.",
+    "nl": "Vraagt een eigen AI-dienst (bijvoorbeeld een OpenRouter-sleutel); het instellen gebeurt in je browser. Het hulpprogramma start mee met het spel."
+  },
+  "how_to_use": {
+    "en": "Start the game, open http://localhost:8080 for the setup, then press F3 in the game and type (or hold N to talk).",
+    "nl": "Start het spel, open http://localhost:8080 om in te stellen en druk dan in het spel op F3 en typ (of hou N ingedrukt om te praten)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3",
+      "N"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.0.70",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.0.70/ViceNet-2.0.70-vise.zip",
+        "sha256": "3571eeed4148e7b41b68b88e30fb6ffd324e07e16127443b981be6efad9fb2e8",
+        "size": 12507396
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.0.70-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.0.70-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ViceNet changelog\n\n## 2.0.70\n\n- **Installs on any VIctory-based build (larp, Ignition or another), not only larp.** ViceNet itself never depended on larp, but install.bat did: it looked for larp.exe. Now:\n  - **Finding the folder:** install.bat finds your build folder by VISE, i.e. the folder whose bin holds vise_core.dll. It looks next to where you extracted the zip, at the game if it's running (any program whose folder has VISE in it), in Desktop, Downloads, Documents and Games (and OneDrive), then at the top of each drive. Otherwise, drag the folder onto the window or paste its path. The build folder or its bin folder both work.\n  - **\"Close the game first\"** now works whatever your …"
+      }
+    }
+  ]
+}

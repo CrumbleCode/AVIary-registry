@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "id": "vi-mp",
+  "name": "VI:MP",
+  "author": "bcortezf",
+  "homepage": "https://github.com/bcortezf/VI-MP",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "coop"
+  ],
+  "summary": {
+    "en": "Multiplayer: host or join servers, with chat, voice and a server browser.",
+    "nl": "Multiplayer: host of join servers, met chat, spraak en een serverlijst."
+  },
+  "description": {
+    "en": "Brings its own adjusted ViceHook, so it cannot be on together with the normal ViceHook. Online play with other people: only join servers of people you trust, and keep your game's story saves backed up.",
+    "nl": "Brengt een eigen aangepaste ViceHook mee, dus hij kan niet samen aan staan met de gewone ViceHook. Online spelen met anderen: speel alleen op servers van mensen die je vertrouwt, en maak een back-up van je verhaal-saves."
+  },
+  "how_to_use": {
+    "en": "Press \"Open VI:MP\" in aVIary, pick a server and press Connect. Hosting: \"Start VI:MP server\".",
+    "nl": "Druk in aVIary op \"Open VI:MP\", kies een server en druk op Connect. Zelf hosten: \"Start VI:MP-server\"."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{mods}/ViceHook.dll"
+    ],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [
+    "vicehook"
+  ],
+  "versions": [
+    {
+      "version": "0.2.6",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/bcortezf/VI-MP/releases/download/v0.2.6/VI-MP-v0.2.6-windows-x64.zip",
+        "sha256": "29027965702875693ec0c6ba85e3748f325bef24028ff2c6e71e4cf0c90f8ca0",
+        "size": 4602699
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-MP-v0.2.6-windows-x64/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.2.6-windows-x64/vimp.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.2.6-windows-x64/vimp.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.2.6-windows-x64/vimp-server.exe",
+          "to": "{mods}/VI-MP/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.2.6-windows-x64/server/**",
+          "to": "{mods}/VI-MP/server/"
+        },
+        {
+          "from": "VI-MP-v0.2.6-windows-x64/vimp.ini.example",
+          "to": "{mods}/VI-MP/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "VI-MP-v0.2.6-windows-x64/vimp.exe",
+          "label": {
+            "en": "Open VI:MP",
+            "nl": "Open VI:MP"
+          }
+        },
+        {
+          "from": "VI-MP-v0.2.6-windows-x64/vimp-server.exe",
+          "label": {
+            "en": "Start VI:MP server",
+            "nl": "Start VI:MP-server"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "A security and trust update for 0.2.5. Stable and Beta both get it. Updating is recommended.\n\nSee `README-RELEASE.txt` in the zip to install and play.\n\n## Security\n\n- Hardened handling of server-provided script resources (names, storage paths, sandbox, native invocation) and\n  `scripts=0`. Updating is recommended.\n\n## Trust\n\n- **Verified updates**: the updater downloads only from this repository's releases and installs a zip only if its\n  SHA-256 matches the release's `SHA256SUMS.txt`.\n- **Each release** carries `SHA256SUMS.txt` and a GitHub build provenance attestation of the zip and the programs in\n  it (`gh attestation verify`).\n- **Every program** (`vimp.exe`, `vimp-server.exe`, …"
+      }
+    }
+  ]
+}
