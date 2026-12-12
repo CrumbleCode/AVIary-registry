@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "larpfpv",
+  "name": "LarpFPV",
+  "author": "Printathan",
+  "homepage": "https://github.com/Printathan/LarpFPV",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera",
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Fly an FPV drone through the city with a gamepad or your own radio.",
+    "nl": "Vlieg met een FPV-drone door de stad met een controller of je eigen zender."
+  },
+  "how_to_use": {
+    "en": "In the game, press F2 to fly and F4 for the settings.",
+    "nl": "Druk in het spel op F2 om te vliegen en op F4 voor de instellingen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.9.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Printathan/LarpFPV/releases/download/v0.9.0/LarpFPV-v0.9.0.zip",
+        "sha256": "c2908add450c8f608fa5a85dbfdbe343aa076cb176751fb4697567be6b8b965f",
+        "size": 4736277
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Tested with Vodka 0.6.1 and Larp 1.3.0.\n\n**Vodka is now the recommended way to play.** It runs the game at a higher frame rate, and on Larp the drone camera can stutter when the frame rate drops. LarpFPV is now tested mainly on Vodka; Larp still works but gets less thorough testing.\n\n## What's new\n\n**War mode.** F4 > Fly > War mode (off by default) gives you a heavier 7\" war drone with a trigger on its nose. It explodes when anything touches the front, or when it hits a vehicle or a person. Animals don't set it off and are kept safe from the blast. A camera shows the blast for 3 seconds, then you're back with your character; F2 takes off a new drone. Turning it off gives you your own quad …"
+      }
+    }
+  ]
+}

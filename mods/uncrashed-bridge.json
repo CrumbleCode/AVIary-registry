@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "uncrashed-bridge",
+  "name": "Uncrashed Bridge (FPV drone)",
+  "author": "Lavagnou",
+  "homepage": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Fly the Uncrashed FPV drone in the game. Needs your own Uncrashed on Steam.",
+    "nl": "Vlieg de Uncrashed-FPV-drone in het spel. Vraagt je eigen Uncrashed op Steam."
+  },
+  "description": {
+    "en": "Experimental and lightly tested: back up your saves first. Runs Uncrashed in the background, so it needs a powerful PC.",
+    "nl": "Experimenteel en weinig getest: maak eerst een back-up van je saves. Uncrashed draait op de achtergrond, dus je hebt een krachtige pc nodig."
+  },
+  "how_to_use": {
+    "en": "Start Steam, start the game and press F11 for the menu.",
+    "nl": "Start Steam, start het spel en druk op F11 voor het menu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod/releases/download/v0.2.0/vicecity-uncrashed-bridge-mod-0.2.0.zip",
+        "sha256": "34b4e77271a2ef7c24902cc928a0b7f58b88fbfc0b7b1358e773a18b1e1df88d",
+        "size": 4090135
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Your character now stays where you took off, GTA loads the city around the drone so you can fly across the whole map, GTA's HUD and autosaves are off while you fly, and the menu has a new **Updates** tab.\n\n> **Vibe-coded project, written entirely by Claude Opus 5.5.** Full of bugs, lightly tested: back up your GTA save files first. Updates of Uncrashed or larp will probably break it. You need your own copy of Uncrashed on Steam.\n\n### Install\n\n1. Download `vicecity-uncrashed-bridge-mod-0.2.0.zip` below.\n2. Open your larp folder: `%LOCALAPPDATA%\\CNF-Larp-Community` for **LarpCity**, `%LOCALAPPDATA%\\CNF-Larp` for the **CNF build**.\n3. Copy the zip's files into it, merging with the folders …"
+      }
+    }
+  ]
+}

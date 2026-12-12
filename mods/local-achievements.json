@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "local-achievements",
+  "name": "Local Achievements",
+  "author": "Kindeeer",
+  "homepage": "https://github.com/Kindeeer/local-achievements",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Achievements kept on your own PC, with a list, progress and backups.",
+    "nl": "Prestaties die op je eigen pc bewaard worden, met een lijst, voortgang en back-ups."
+  },
+  "how_to_use": {
+    "en": "In the game, press F7 (or the Xbox / PS button) for the list.",
+    "nl": "Druk in het spel op F7 (of de Xbox- / PS-knop) voor de lijst."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F7"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.0.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Kindeeer/local-achievements/releases/download/v2.0.0/local-achievements-2.0.0.zip",
+        "sha256": "56db514bfd7a12169dae2b186b8ffdbc205262be3af5aa3da76d97d49d40720a",
+        "size": 2785367
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Local Achievements 2.0.0**: settings in the game, notice styles, 13 languages and smooth notices.\n\n![Notice styles](https://raw.githubusercontent.com/Kindeeer/local-achievements/main/assets/gallery-5-notices.png)\n\n### New\n- **Settings in the game.** Open the list and choose the gear (X / Square on a pad): keys, pad buttons, notices, sound, language and copies of your progress.\n- **Notice styles.** Original, Xbox style, PlayStation style, Minimal and Glass. The list takes the style's colours too.\n- **A style of your own.** Pick Custom and press Y / Triangle: layout, 10 accent colours, 6 backgrounds, see-through or a glow. Full colour themes can be made in `themes\\<name>.ini`.\n- **13 …"
+      }
+    }
+  ]
+}

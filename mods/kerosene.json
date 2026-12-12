@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "id": "kerosene",
+  "name": "Kerosene",
+  "author": "ACDevkit",
+  "homepage": "https://github.com/ACDevkit/Kerosene",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus",
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Big story-mode menu: player, vehicles, spawner, outfits, teleports and more.",
+    "nl": "Groot menu voor de verhaalmodus: speler, voertuigen, spawner, outfits, teleports en meer."
+  },
+  "how_to_use": {
+    "en": "In the game, press F4.",
+    "nl": "Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.11.0-alpha",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.11.0-alpha/Kerosene-0.11.0-alpha-larp.zip",
+        "sha256": "62445e2197a55662655d963144290cd380a122e01d7e3689a072107523ceb257",
+        "size": 5883760
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Kerosene.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Kerosene/*.txt",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/banner.png",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/locales/**",
+          "to": "{mods}/Kerosene/locales/"
+        },
+        {
+          "from": "mods/Kerosene/pricedown/**",
+          "to": "{mods}/Kerosene/pricedown/"
+        },
+        {
+          "from": "mods/Kerosene/themes/**",
+          "to": "{mods}/Kerosene/themes/"
+        },
+        {
+          "from": "mods/Kerosene/xmas/**",
+          "to": "{mods}/Kerosene/xmas/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Become anyone and keep the story, outfits that come back 1:1, any menu row on a key, Auto Drive, Super Jump, Heat, and the menu in eight languages.** Wear Their Look keeps you Jason or Lucia in anyone's look, so missions, the phone and shops keep working, and Restore Original Character always brings you back exactly as you were. Saved outfits come back piece for piece in about a second, and every one of the Wardrobe's 6,311 pieces is named and in the right list. Key Bindings put any row of the menu on a key, a combination or two pad buttons, and your options are remembered between sessions.\n\n**Downloads:** `Kerosene-0.11.0-alpha-larp.zip` for larp (CNF), GIMZZY's build, LarpCity, …"
+      }
+    }
+  ]
+}

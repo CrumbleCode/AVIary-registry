@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "first-person",
+  "name": "First Person Mod",
+  "author": "mexht",
+  "homepage": "https://github.com/mexht/first-person-mod",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Play in first person; it switches back to third person where needed.",
+    "nl": "Speel in eerste persoon; waar nodig schakelt het terug naar derde persoon."
+  },
+  "how_to_use": {
+    "en": "In the game, press F7 to switch first person on or off.",
+    "nl": "Druk in het spel op F7 om eerste persoon aan of uit te zetten."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F7"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.1",
+      "released": "2026-12-06",
+      "asset": {
+        "url": "https://github.com/mexht/first-person-mod/releases/download/v0.1.1/first-person-mod-0.1.1.zip",
+        "sha256": "2cedc0b78a2b5ad1b67402eec127fc71b7798e17b56f2f33aea4817cece521bb",
+        "size": 43659
+      },
+      "builds": {
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "first_person.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## First Person Mod v0.1.1\n\nPatch release for the rest/lying detector.\n\n### Fixes\n\n- Short vaults, dodges, combat rolls, crouch/stealth transitions and combat poses no longer flicker to third person.\n- The lying-pose height band is narrower (`0.12-0.32`).\n- The pose must hold for 800 ms before entering third person and 1000 ms before leaving.\n\n### Install\n\n1. Install [ViceHook](https://github.com/0x000NULL/vicehook) by following its [README](https://github.com/0x000NULL/vicehook#readme).\n2. Download `first-person-mod-0.1.1.zip`.\n3. Replace `first_person.asi` beside `ViceHook.dll`.\n4. Start the game, or press **Insert** to reload ViceHook plugins.\n\nYour existing `first_person.ini` keeps …"
+      }
+    }
+  ]
+}

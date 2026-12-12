@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "sunburn",
+  "name": "SunBurn",
+  "author": "SunBurnOffical",
+  "homepage": "https://github.com/SunBurnOffical/SunBurn",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus",
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Story-mode menu: money and stashes, model changer, vehicles and more.",
+    "nl": "Menu voor de verhaalmodus: geld en stashes, model wisselen, voertuigen en meer."
+  },
+  "how_to_use": {
+    "en": "Start the game; a message names the menu key (F5 on larp).",
+    "nl": "Start het spel; een melding toont de menutoets (F5 op larp)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F5"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.4.5",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/SunBurnOffical/SunBurn/releases/download/v1.4.5/SunBurn-1.4.5-larp.zip",
+        "sha256": "1ae4b13a434fc200094dccf40c5477d69756dd9f3806ac0ff0844f745fa22790",
+        "size": 1665649
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/SunBurn.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/SunBurn/**",
+          "to": "{mods}/SunBurn/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## SunBurn 1.4.5\n\n### New & fixed\n- **Weather rebuilt on the engine's live CWeather slot array** — reads the engine's real weather slots at runtime instead of guessing hashes. Fixes entries that previously did nothing (Fog, Heavy Rain, Thunderstorm, etc.).\n- **Gravity fixed** — now calls CPhysics::SetGravityScale and is held every frame; affects the physics pool (vehicles, ragdolled peds, props, dropped items).\n- **Cash cleaned up** — inline Wallet/BuckMe rows removed; money lives in the single Cash & Bank submenu (Pocket / Bank / Safe).\n- **Modes & Cheats** (Player menu): Super Jump, Explosive Melee, Drunk Camera + strength.\n- **Time quick presets**: Dawn 06:30 and Golden Hour 17:30.\n\nPick …"
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "vicehook",
+  "name": "ViceHook",
+  "author": "0x000NULL",
+  "homepage": "https://github.com/0x000NULL/vicehook",
+  "license": "MIT",
+  "kind": "framework",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Loads .asi mods and adds a cheat menu (F4). Many mods need it.",
+    "nl": "Laadt .asi-mods en voegt een cheatmenu toe (F4). Veel mods hebben het nodig."
+  },
+  "how_to_use": {
+    "en": "Start the game and press F4 (controller: RB + d-pad right).",
+    "nl": "Start het spel en druk op F4 (controller: RB + d-pad rechts)."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{mods}/ViceHook.dll"
+    ],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.6.1",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.6.1/ViceHook-0.6.1-windows-x64.zip",
+        "sha256": "cb56e6d23a53651a406c8c777b998da8b4ca7d3501dace068b5763c99a2cbc5c",
+        "size": 1078342
+      },
+      "builds": {
+        "victory": "untested",
+        "darner": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\n\nInstall: copy bin/ViceHook.dll and bin/ViceMenu.asi into your layer's mods folder, replacing the old ones. The README's \"Other layers\" table lists the folder for each layer. ViceMenu.ini from 0.6.0 is kept.\n\n**New in ViceMenu**\n- Vehicle > Looks > Rims: 475 rim styles, named as the game's shop names them (Davis Straight Wire Rims, 10s Sport Rims, ...), on pages by first letter. The garage keeps them with the other looks.\n- Weapons > Give weapons: give a whole category (\"Give all of these\" at the top of each), or every weapon at once (Weapons > Give every weapon).\n\n**Fixed**\n- The console can call a native that has no name by the …"
+      }
+    }
+  ]
+}

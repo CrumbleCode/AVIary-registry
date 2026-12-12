@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "riptide",
+  "name": "Riptide",
+  "author": "Dev-gu",
+  "homepage": "https://github.com/Dev-gu/Riptide",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus",
+    "gameplay"
+  ],
+  "summary": {
+    "en": "All-in-one story-mode menu with a builder mode, based on Kerosene.",
+    "nl": "Alles-in-één menu voor de verhaalmodus met een bouwmodus, gebaseerd op Kerosene."
+  },
+  "how_to_use": {
+    "en": "In the game, press F4 (controller: RB + d-pad left).",
+    "nl": "Druk in het spel op F4 (controller: RB + d-pad links)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.5.6",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.5.6/Riptide-1.5.6-darner.zip",
+        "sha256": "ece80f47acc0ecdc2ccafec9df2b5871b22a31ffb62c139b49bfb00e0b8ebe1d",
+        "size": 2234558
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **Keep Professional Profile** replaces Keep Perfect Stats on the Player page: Jason's and Lucia's Criminal Profile\n  stays at Professional whatever you do, checked twice a second. A cracked or Irredeemable profile is cleared too.\n  Turning it off gives back the profile the game had. It uses the game's Criminal Profile natives found by\n  WorldSmith Trainer VI (credited in the README and THIRD-PARTY.txt; no WorldSmith code is included).\n- Heal & Restore Vitals and Unlimited Stamina are still there for what Keep Perfect Stats did.\n- Tested in game: a Psycho (cracked) Jason went back to Professional when the option went on."
+      }
+    }
+  ]
+}

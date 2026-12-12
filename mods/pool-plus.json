@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "pool-plus",
+  "name": "Pool+",
+  "author": "jayem1427",
+  "homepage": "https://github.com/jayem1427/pool-plus",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "camera"
+  ],
+  "summary": {
+    "en": "Better pool minigame: an overhead camera and fixes for 9-ball.",
+    "nl": "Beter poolspel: een camera van bovenaf en verbeteringen voor 9-ball."
+  },
+  "how_to_use": {
+    "en": "At a pool table, press R3 while lining up a shot for the overhead view.",
+    "nl": "Druk aan een pooltafel op R3 tijdens het richten voor het zicht van bovenaf."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "3.0.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/jayem1427/pool-plus/releases/download/v3.0.0/PoolPlus-3.0.0.zip",
+        "sha256": "c9c0f8397811b0554faeadf7c276172e6ea898f98796626e0ee66f81f76c1f27",
+        "size": 287130
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Pool+ replaces PoolOverhead and NineBall.** One plugin for the pool minigame, with two features you can switch on or off separately:\n\n- **Overhead camera** (was PoolOverhead 2.1): press R3 at a pool table while aiming to see the whole table from above.\n- **9-ball against the computer** (was NineBall): pick 9-ball before the break. The balls 1–9 are racked in a diamond, every shot is called by 9-ball rules, the game's own pool script plays by them, and you win on the 9.\n  - **Difficulty** from 0 to 100 (`[ai] difficulty`, default 35): the computer misses pots, sometimes plays safe, and fouls now and then. 100 is near perfect.\n  - **The ball to hit:** on your turn, a light briefly pulses …"
+      }
+    }
+  ]
+}
