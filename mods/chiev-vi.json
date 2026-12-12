@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "chiev-vi",
+  "name": "Chiev VI",
+  "author": "Lechefdev",
+  "homepage": "https://github.com/Lechefdev/chiev-vi",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "Trainer menu with many options, in six languages (F4).",
+    "nl": "Trainermenu met veel opties, in zes talen (F4)."
+  },
+  "description": {
+    "en": "Chiev VI has its own installer, because part of it goes into the game folder, where aVIary never writes. aVIary checks the installer and starts it for you; removing it opens the installer again.",
+    "nl": "Chiev VI heeft een eigen installer, omdat een deel in de spelmap moet, waar aVIary nooit schrijft. aVIary controleert de installer en start hem voor je; verwijderen opent de installer opnieuw."
+  },
+  "how_to_use": {
+    "en": "In the installer pick your game folder and larp folder and press Install. In the game, load a story save and press F4 (use the numpad on larp).",
+    "nl": "Kies in de installer je spelmap en je larp-map en druk op Install. Laad in het spel een verhaal-save en druk op F4 (gebruik het numeriek klavier op larp)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.7.2",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Lechefdev/chiev-vi/releases/download/v0.7.2/Chiev-VI-Setup.exe",
+        "sha256": "9a2cf5dca9bb989f4480788bb565f848c157098d186c294e1889b53784ba0f67",
+        "size": 9043968
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "Chiev-VI-Setup.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "### Chiev VI v0.7.2: super jump, grip, your own key bindings, quick menu\n\n**Works with larp (1.1.8 to 1.3.1-rc.4), LarpCity Neo and VODKA.** Update if you have v0.7.1 or older.\n\n### New\n- **Super jump** (Player > Super powers): jump as usual (Space or the controller's jump button) and you go up to **Super jump height** (2 to 50 m), keeping your run. No hurt and no ragdoll until a second after you land. **Super jump forward** leaves at 45 degrees. Works on a controller too, unlike the old Super strength.\n- **Grip** (Tuning > Performance): pushes the car you drive into the road, 1x (stock) to 5x. It builds with speed and leaves boats, aircraft and trains alone.\n- **Your own key bindings** …"
+      }
+    }
+  ]
+}

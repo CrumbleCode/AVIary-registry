@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "viceasi",
+  "name": "ViceASI",
+  "author": "PEVsufferer",
+  "homepage": "https://github.com/PEVsufferer/ViceASI",
+  "license": "GPL-3.0",
+  "kind": "framework",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "ASI loader: loads .asi plugins from beside the game, plugins\\ or scripts\\.",
+    "nl": "ASI-loader: laadt .asi-plugins van naast het spel, plugins\\ of scripts\\."
+  },
+  "description": {
+    "en": "Do not use it together with VISE: both would load the same plugins.",
+    "nl": "Niet samen met VISE gebruiken: dan worden dezelfde plugins twee keer geladen."
+  },
+  "how_to_use": {
+    "en": "Nothing to do: mods that need an ASI loader work once it is on.",
+    "nl": "Niets te doen: mods die een ASI-loader nodig hebben, werken zodra hij aan staat."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{exe}/winmm.dll"
+    ],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [
+    "vise"
+  ],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceASI/releases/download/v1.1.0/ViceASI-v1.1.0-win64.zip",
+        "sha256": "030c0592b0dd082d8c8623da5830e2713baf68e47dd833096cdb379dbe6d3447",
+        "size": 477278
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dlls/winmm.dll",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "ViceASI 1.1.0 adds a native dark-mode **Setup & Plugin Manager**, so you no longer need to copy files by hand.\n\n## Highlights\n\n- **`ViceASI-Setup.exe`**: install, update or uninstall the loader, and add, enable, disable or remove `.asi` plugins (drag and drop supported). Pure Win32, with no .NET, WebView2 or other runtime to install, no admin rights and no network access.\n- **Auto-detection**: finds the game on your Desktop, in Downloads or in `C:\\Games`. You can also pick the folder with **Browse...**.\n- **Chain-loading**: if another mod already uses the DLL name, Setup keeps it as `<name>_orig.dll` and loads it. Uninstall puts it back.\n- **`winmm.dll` is now the recommended DLL**, with …"
+      }
+    }
+  ]
+}

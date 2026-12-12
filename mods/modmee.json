@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "modmee",
+  "name": "Modmee Character Editor",
+  "author": "Modmee",
+  "homepage": "https://github.com/Modmee/modmee-character-editor",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Change how characters look: outfits, hair, body and saved looks.",
+    "nl": "Pas het uiterlijk van personages aan: outfits, haar, lichaam en bewaarde looks."
+  },
+  "description": {
+    "en": "Keep a backup of your saves: the game can remember a changed outfit in a save.",
+    "nl": "Maak een back-up van je saves: het spel kan een aangepaste outfit in een save onthouden."
+  },
+  "how_to_use": {
+    "en": "In the game, press F5 (controller: hold RB and press d-pad right).",
+    "nl": "Druk in het spel op F5 (controller: hou RB ingedrukt en druk d-pad rechts)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F5"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.31.5",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.31.5/ModmeeCharacterEditor-0.31.5.zip",
+        "sha256": "17b9c4d36cbfc060d8c1980fcfa94e89b78cc0f02053907d6ba1d64abd1b6c61",
+        "size": 4235350
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## New in 0.31.5\n\n- **Name your character** in F5 → Saved characters. Choose **Save current character**, type a name and press Enter. Use **Rename** or F2 on an existing character. Names stay on the card, in search and inside the shared file.\n- **Share** or Ctrl+C copies a file ready to paste into chat. **Show last export** selects the file in Explorer. Enter always wears a saved character.\n- **Import copied file** or Ctrl+V adds a downloaded character to a free slot. Duplicate names keep separate files.\n- Clothing fit adjustments and freckle and mole settings now survive sharing.\n- Older imports can recover their names. When a game cannot identify pieces from a previous outfit, those …"
+      }
+    }
+  ]
+}

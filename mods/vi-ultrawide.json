@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "vi-ultrawide",
+  "name": "VI-Ultrawide",
+  "author": "outcome",
+  "homepage": "https://github.com/outcome/VI-Ultrawide",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Proper ultrawide and super-ultrawide screens (21:9, 32:9).",
+    "nl": "Goed beeld op ultrawide en super-ultrawide schermen (21:9, 32:9)."
+  },
+  "description": {
+    "en": "On LarpCity 1.2.4 and newer, leave larp's own resolution setting on \"default\".",
+    "nl": "Op LarpCity 1.2.4 en nieuwer laat je larp's eigen resolutie-instelling op \"default\"."
+  },
+  "how_to_use": {
+    "en": "Start the game: it fills your whole screen.",
+    "nl": "Start het spel: het vult je hele scherm."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{exe}/dxgi.dll"
+    ],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.11",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/outcome/VI-Ultrawide/releases/download/v0.1.11/dxgi.dll",
+        "sha256": "51cd1d4b0b2140ff4dd130c1549ba71dad56b3d608a26dc05ec3deebcd61d289",
+        "size": 433152
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dxgi.dll",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Added\n- `safezone_min_x` / `safezone_min_y` (#16, thanks to Defenex): lower the in-game Settings -> Display -> Safe Zone floor from `0.93` per axis, so the HUD can be pulled in toward the centre on ultrawide and super-ultrawide screens (`safezone_min_x = 0.5` centres it to 16:9 on 32:9). Covers the HUD aspect request in #17. Checked in game on CNF at 3840x1080.\n\n### Fixed\n- At resolutions exactly 2160 tall that are not 16:9 (5120x2160, 5160x2160), the pause map's cursor ring drifted to the right instead of the map scrolling under it (#19). The UI was left unscaled at that height; it is now laid out 1% smaller, which takes the same path as every other ultrawide size and keeps the ring …"
+      }
+    }
+  ]
+}
