@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "sumonoir-achievements",
+  "name": "SumoNoir Achievements",
+  "author": "Sumo1433",
+  "homepage": "https://github.com/Sumo1433/SumoNoir-Achievements",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Achievement pop-ups with sound, a progress list and a 100% checklist.",
+    "nl": "Meldingen met geluid als je een prestatie haalt, een voortgangslijst en een 100%-checklist."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Play as usual; pop-ups appear by themselves. F11 opens the list.",
+    "nl": "Speel zoals altijd; de meldingen komen vanzelf. F11 opent de lijst."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Sumo1433/SumoNoir-Achievements/main/docs/own-showcase.en.png",
+    "https://raw.githubusercontent.com/Sumo1433/SumoNoir-Achievements/main/docs/own-motion.en.png",
+    "https://raw.githubusercontent.com/Sumo1433/SumoNoir-Achievements/main/docs/xbox-showcase.en.png",
+    "https://raw.githubusercontent.com/Sumo1433/SumoNoir-Achievements/main/docs/xbox-motion.en.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "3.1.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Sumo1433/SumoNoir-Achievements/releases/download/v3.1.1/SumoNoir-Achievements-3.1.1.zip",
+        "sha256": "622b130cfc98878e92da5ca1b959a96023d92d9a486d66f31f25f141f40cc864",
+        "size": 2152936
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

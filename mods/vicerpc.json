@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "vicerpc",
+  "name": "ViceRPC",
+  "author": "ohkaelynn",
+  "homepage": "https://github.com/ohkaelynn/ViceRPC",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Shows what you are doing in the game on your Discord profile.",
+    "nl": "Toont op je Discord-profiel wat je in het spel doet."
+  },
+  "how_to_use": {
+    "en": "Keep the Discord app open while you play.",
+    "nl": "Houd de Discord-app open terwijl je speelt."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/ohkaelynn/ViceRPC/releases/download/v1.1.0/ViceRPC-win64.zip",
+        "sha256": "26606373226f978dcc5503d3cb92701dbeec79c36d39683ee20b75adbd4eaeb9",
+        "size": 1447551
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceRPC.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ViceRPC.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ViceRPC.ini"
+      ]
+    }
+  ]
+}

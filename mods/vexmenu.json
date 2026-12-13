@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "vexmenu",
+  "name": "VexMenu",
+  "author": "Vex-br",
+  "homepage": "https://github.com/Vex-br/VexMenu",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A Brazilian-Portuguese mod menu based on Kerosene, with eight languages.",
+    "nl": "Een Braziliaans-Portugees modmenu op basis van Kerosene, met acht talen."
+  },
+  "description": {
+    "en": "A fork of Kerosene: use one or the other.",
+    "nl": "Een afsplitsing van Kerosene: gebruik de ene of de andere."
+  },
+  "how_to_use": {
+    "en": "In the game, press F4 (F5 on Nerr, F6 on Darner, F7 on VIctory).",
+    "nl": "Druk in het spel op F4 (F5 op Nerr, F6 op Darner, F7 op VIctory)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Vex-br/VexMenu/main/docs/images/vexmenu-0.11.0-vodka.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [
+    "kerosene"
+  ],
+  "versions": [
+    {
+      "version": "0.11.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Vex-br/VexMenu/releases/download/v0.11.0/VexMenu-0.11.0-vodka.zip",
+        "sha256": "560e5ca269415090b69b59754ce72cbc8869d80141684623ae97fd6674a7acde",
+        "size": 6993051
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/VexMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/VexMenu/**",
+          "to": "{mods}/VexMenu/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

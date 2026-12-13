@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "openvault",
+  "name": "OpenVault",
+  "author": "S3RAPH-1M",
+  "homepage": "https://github.com/S3RAPH-1M/OpenVault",
+  "license": "CC-BY-NC-ND-4.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Keeps the bank vault door open.",
+    "nl": "Houdt de deur van de bankkluis open."
+  },
+  "how_to_use": {
+    "en": "Nothing to do: the vault door stays open.",
+    "nl": "Niets te doen: de kluisdeur blijft open."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.4.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "build-5",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/S3RAPH-1M/OpenVault/releases/download/build-5/OpenVault-0.1.0-build5.zip",
+        "sha256": "f70bd5b2141ecf1b25727d3ae7581dad29b07f3649c6122f40d66df5f2ab7217",
+        "size": 179527
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vault-open.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "vault-open.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vault-open.ini"
+      ]
+    }
+  ]
+}

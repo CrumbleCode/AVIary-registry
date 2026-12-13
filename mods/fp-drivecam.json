@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "fp-drivecam",
+  "name": "First-Person Drive Cam",
+  "author": "reqlay",
+  "homepage": "https://github.com/reqlay/fp-drivecam",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "camera",
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Makes the first-person driving camera move with the car: head sway, look into corners, G-forces.",
+    "nl": "Laat de rijcamera in eerste persoon meebewegen met de auto: hoofdbeweging, in bochten kijken, g-krachten."
+  },
+  "how_to_use": {
+    "en": "Drive in first person. Settings are in fp-drivecam.ini in the mods folder and apply while you play.",
+    "nl": "Rij in eerste persoon. Instellingen staan in fp-drivecam.ini in de mods-map en werken meteen tijdens het spelen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.5.2",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/reqlay/fp-drivecam/releases/download/v0.5.2/fp_drivecam.dll",
+        "sha256": "50e47cd47e99230c40dcb776ec35d16d6284a5a2ceeb2f84ed2e5e128d74046d",
+        "size": 300544
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "fp_drivecam.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/fp-drivecam.ini"
+      ]
+    }
+  ]
+}

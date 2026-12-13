@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "palmline",
+  "name": "Palmline",
+  "author": "Raxu14",
+  "homepage": "https://github.com/Raxu14/palmline",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "An in-game mod menu with tabs, presets, search and five languages.",
+    "nl": "Een modmenu in het spel met tabbladen, presets, zoeken en vijf talen."
+  },
+  "description": {
+    "en": "The author's Install.cmd and injection scripts are not used; aVIary places the two DLLs in the mods folder.",
+    "nl": "De Install.cmd en injectiescripts van de maker worden niet gebruikt; aVIary zet de twee DLL's in de mods-map."
+  },
+  "how_to_use": {
+    "en": "F8 opens the menu (controller: RB + D-pad left). Hold F6 and press 1, 2 or 3 for a preset.",
+    "nl": "F8 opent het menu (controller: RB + D-pad links). Houd F6 in en druk 1, 2 of 3 voor een preset."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Raxu14/palmline/main/images/hero.png",
+    "https://raw.githubusercontent.com/Raxu14/palmline/main/images/menu-clothes.png",
+    "https://raw.githubusercontent.com/Raxu14/palmline/main/images/menu-people.png",
+    "https://raw.githubusercontent.com/Raxu14/palmline/main/images/menu-world-slider.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8",
+      "F6"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.1",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/Raxu14/palmline/releases/download/v0.2.1/palmline-0.2.1-c5cd4f6.zip",
+        "sha256": "701d5a9599c62606f0d2aa4eed1fd901e79714ccc8085ce09b1d7232ac16a2aa",
+        "size": 1139904
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "palmline/palmline.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "palmline/palmline/palmline_core.dll",
+          "to": "{mods}/palmline/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

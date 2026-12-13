@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "mktrainer-vi",
+  "name": "MKTrainer VI",
+  "author": "mikakod",
+  "homepage": "https://github.com/mikakod/MKTrainerVI",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A trainer and mod menu with themes, search, many languages and custom hotkeys.",
+    "nl": "Een trainer en modmenu met thema's, zoeken, veel talen en eigen sneltoetsen."
+  },
+  "description": {
+    "en": "The author's Setup and Remove scripts are not used; aVIary places the DLL in the mods folder.",
+    "nl": "De Setup- en Remove-scripts van de maker worden niet gebruikt; aVIary zet de DLL in de mods-map."
+  },
+  "how_to_use": {
+    "en": "In the game, press F11 (controller: RB + D-pad left).",
+    "nl": "Druk in het spel op F11 (controller: RB + D-pad links)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.0.24",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/mikakod/MKTrainerVI/releases/download/v0.0.24/MKTrainerV0.0.24.zip",
+        "sha256": "662a1fe5a510015b3da770a0720f5e6a4033ac8130d87b2b5bafc972093e36a7",
+        "size": 2277935
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mktrainervi.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

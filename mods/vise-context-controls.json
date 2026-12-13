@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "vise-context-controls",
+  "name": "VISE Context Controls",
+  "author": "Claud711",
+  "homepage": "https://github.com/Claud711/vise-context-controls",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "GTA V-style mouse and keyboard controls that change with what you do: aiming, driving, flying, on foot.",
+    "nl": "Muis- en toetsenbordbesturing zoals in GTA V die meeverandert met wat je doet: richten, rijden, vliegen, te voet."
+  },
+  "description": {
+    "en": "Experimental.",
+    "nl": "Experimenteel."
+  },
+  "how_to_use": {
+    "en": "Play with mouse and keyboard; the layout changes by itself.",
+    "nl": "Speel met muis en toetsenbord; de indeling verandert vanzelf."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.3",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/Claud711/vise-context-controls/releases/download/v0.4.3/vise-ctx.asi",
+        "sha256": "a1cc5ad73d767fc3943efacbe81fe9c57aede3023c3beff4a51c4f7a1a053a6a",
+        "size": 397312
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vise-ctx.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

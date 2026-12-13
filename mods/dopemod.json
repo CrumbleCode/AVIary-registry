@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "dopemod",
+  "name": "Dope Mod",
+  "author": "saif8697",
+  "homepage": "https://github.com/saif8697/DopeMOD",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A mod menu for story mode.",
+    "nl": "Een modmenu voor de verhaalmodus."
+  },
+  "how_to_use": {
+    "en": "Open the menu in the game; the keys are in INSTALL.txt on the author's page.",
+    "nl": "Open het menu in het spel; de toetsen staan in INSTALL.txt op de pagina van de maker."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/saif8697/DopeMOD/releases/download/v1.1.1/DopeMod_v1.1.1.zip",
+        "sha256": "5b827fa59d662e35d88e63bed79b8728f438fba593611f393e1d1ab1192266b7",
+        "size": 908310
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/DopeMod.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

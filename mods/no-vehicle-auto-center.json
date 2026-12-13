@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "no-vehicle-auto-center",
+  "name": "No Vehicle Auto-Center",
+  "author": "sebastttt",
+  "homepage": "https://github.com/sebastttt/NoVehicleAutoCenter",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera",
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Stops the car camera from swinging back behind the car, so you can look around freely with the mouse.",
+    "nl": "Houdt de autocamera tegen om terug achter de auto te draaien, zodat je vrij rondkijkt met de muis."
+  },
+  "how_to_use": {
+    "en": "Nothing to do: it works as soon as the game loads.",
+    "nl": "Niets te doen: het werkt zodra het spel geladen is."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/sebastttt/NoVehicleAutoCenter/releases/download/v1.0.0/NoVehicleAutoCenter.asi",
+        "sha256": "5c1452e04c12e0f1f80bb1d922d1e232c4b587189b6ecf336f690b2946c9d6e9",
+        "size": 31498
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "NoVehicleAutoCenter.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "ober-driver",
+  "name": "Ober Driver",
+  "author": "armaku-mods",
+  "homepage": "https://github.com/armaku-mods/OberDriver",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A ride-hailing job on the phone: pick up passengers and drive them for a fare.",
+    "nl": "Een taxi-app op de telefoon: pik passagiers op en rij ze rond voor een ritprijs."
+  },
+  "description": {
+    "en": "Needs VISE 0.5.0 or newer.",
+    "nl": "Heeft VISE 0.5.0 of nieuwer nodig."
+  },
+  "how_to_use": {
+    "en": "Open the Ober app on the phone and go online to get rides.",
+    "nl": "Open de Ober-app op de telefoon en ga online om ritten te krijgen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/armaku-mods/OberDriver/releases/download/v0.2.0/OberDriver-0.2.0.zip",
+        "sha256": "d263c6dc3dff04ce8bc004feb2886b8c0f402f722414329a28dca4fe5aa96e8b",
+        "size": 106663
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "OberDriver-0.2.0/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

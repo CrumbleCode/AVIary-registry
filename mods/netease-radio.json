@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "netease-radio",
+  "name": "NetEase Radio",
+  "author": "VideoStarVox",
+  "homepage": "https://github.com/VideoStarVox/gtavi-netease-radio",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "A car radio station that plays your NetEase Cloud Music playlists.",
+    "nl": "Een autoradiozender die je NetEase Cloud Music-afspeellijsten speelt."
+  },
+  "description": {
+    "en": "Needs a NetEase Cloud Music account; you log in by QR code in the browser. The menu is in Chinese.",
+    "nl": "Heeft een NetEase Cloud Music-account nodig; je logt in met een QR-code in de browser. Het menu is in het Chinees."
+  },
+  "how_to_use": {
+    "en": "In the game, press F5 and choose the first item to log in, then pick a playlist.",
+    "nl": "Druk in het spel op F5 en kies het eerste item om in te loggen, en kies dan een afspeellijst."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F5"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/VideoStarVox/gtavi-netease-radio/releases/download/v0.1.0/NetEaseRadio-v0.1.0-Windows-x64.zip",
+        "sha256": "6bcc60929f5af338a585fba3a3819d9dbcd7c74513fc2f2f2bd4bf3d6377ad65",
+        "size": 1309528
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/NetEaseRadio.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/NetEaseRadio/NetEaseRadioWeb.exe",
+          "to": "{mods}/NetEaseRadio/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "mods/NetEaseRadio/NetEaseRadioWeb.exe",
+          "label": {
+            "en": "Open NetEase Radio console",
+            "nl": "Open NetEase Radio-console"
+          }
+        }
+      ]
+    }
+  ]
+}

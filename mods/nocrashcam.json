@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "nocrashcam",
+  "name": "No Crash Cam",
+  "author": "AzaelMew",
+  "homepage": "https://github.com/AzaelMew/nocrashcam",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera",
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Removes the crash camera and slow motion when you crash in a vehicle.",
+    "nl": "Haalt de crashcamera en slow motion weg als je crasht met een voertuig."
+  },
+  "how_to_use": {
+    "en": "Nothing to do: it works as soon as the game loads.",
+    "nl": "Niets te doen: het werkt zodra het spel geladen is."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/AzaelMew/nocrashcam/releases/download/v0.1.0/nocrashcam.asi",
+        "sha256": "a2a317ce2b324e0eef337c86b38de3be9627ab45104b1b652b7dc148aa8e90bd",
+        "size": 227328
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "nocrashcam.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

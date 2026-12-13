@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "simple-camera",
+  "name": "Simple Camera",
+  "author": "crxhvrd",
+  "homepage": "https://github.com/crxhvrd/simplecameraVI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "A free camera for photos and video: move, rotate, zoom, record and replay camera paths.",
+    "nl": "Een vrije camera voor foto's en video: bewegen, draaien, zoomen, camerapaden opnemen en afspelen."
+  },
+  "description": {
+    "en": "This is the ViceHook build. The ReShade depth-of-field and render-to-images parts in the author's zip are not installed.",
+    "nl": "Dit is de ViceHook-versie. De ReShade-onderdelen (scherptediepte, renderen naar beelden) uit de zip van de maker worden niet geïnstalleerd."
+  },
+  "how_to_use": {
+    "en": "In the game, press F1 (controller: LB + RB) to open the menu.",
+    "nl": "Druk in het spel op F1 (controller: LB + RB) om het menu te openen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F1"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.5.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/crxhvrd/simplecameraVI/releases/download/v0.5.0/SimpleCamera_0.5.0.zip",
+        "sha256": "18eaadcbe21b9b7bba0008102ed54c0ed9eb5c6da4ffe8d2b4a00649e5862eeb",
+        "size": 864727
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceHook/SimpleCamera.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

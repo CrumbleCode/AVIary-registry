@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "vi-spectator-cam",
+  "name": "Spectator Cam",
+  "author": "CaullenOmdahl",
+  "homepage": "https://github.com/CaullenOmdahl/vi-spectator-cam",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "A free-roaming spectator camera that flies in every direction.",
+    "nl": "Een vrije toeschouwerscamera die in alle richtingen vliegt."
+  },
+  "how_to_use": {
+    "en": "Press F7 (controller: LB + RB + R3) to switch the camera on and off.",
+    "nl": "Druk op F7 (controller: LB + RB + R3) om de camera aan en uit te zetten."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F7"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/CaullenOmdahl/vi-spectator-cam/releases/download/v0.1.0/vi-spectator-cam.asi",
+        "sha256": "aa6e4866dd4e9049811efba66ad0fd11776a2d75e42e81bb452f73fb7483f828",
+        "size": 1086976
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi-spectator-cam.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

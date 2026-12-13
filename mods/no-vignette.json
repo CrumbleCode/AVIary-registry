@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "no-vignette",
+  "name": "No Vignette",
+  "author": "sebastttt",
+  "homepage": "https://github.com/sebastttt/NoVignette",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Removes the dark vignette, edge tint and dark borders from the screen.",
+    "nl": "Haalt de donkere vignettering, randkleur en donkere randen van het scherm."
+  },
+  "how_to_use": {
+    "en": "Nothing to do: it works as soon as the game loads.",
+    "nl": "Niets te doen: het werkt zodra het spel geladen is."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/sebastttt/NoVignette/releases/download/v1.0.0/NoVignette.asi",
+        "sha256": "13f55140fe426727de0f5538800237447429ad7303041321ce31539a4c5809d6",
+        "size": 33427
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "NoVignette.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

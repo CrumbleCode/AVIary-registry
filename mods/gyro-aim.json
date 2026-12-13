@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "gyro-aim",
+  "name": "Gyro Aim",
+  "author": "mlmarcus",
+  "homepage": "https://github.com/mlmarcus/vodka-gyro-aim",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Aim by moving a DualSense or DualShock 4 controller.",
+    "nl": "Richten door een DualSense- of DualShock 4-controller te bewegen."
+  },
+  "description": {
+    "en": "Needs NativeAim = 1 in VODKA's bindings.ini (the default).",
+    "nl": "Heeft NativeAim = 1 nodig in bindings.ini van VODKA (de standaard)."
+  },
+  "how_to_use": {
+    "en": "Press the microphone button on the controller or F11 to switch it on; a high beep means on.",
+    "nl": "Druk op de microfoonknop van de controller of op F11 om het aan te zetten; een hoge piep betekent aan."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/mlmarcus/vodka-gyro-aim/releases/download/v0.2.0/GyroAim-0.2.0.zip",
+        "sha256": "44fc29e076a52a706eca9984c310c31100b358fc1c82764684e100201136792b",
+        "size": 149151
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GyroAim.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "GyroAim.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/GyroAim.ini"
+      ]
+    }
+  ]
+}

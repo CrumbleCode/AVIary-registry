@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "rhaihook",
+  "name": "RhaiHook",
+  "author": "itimoreo",
+  "homepage": "https://github.com/itimoreo/rhaihook",
+  "license": "GPL-3.0",
+  "kind": "framework",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Runs Rhai scripts in the game, reloaded while you play; comes with a full trainer script.",
+    "nl": "Voert Rhai-scripts uit in het spel, herladen terwijl je speelt; met een volledig trainerscript."
+  },
+  "description": {
+    "en": "Scripts go in mods\\RhaiHook\\scripts. The log is mods\\RhaiHook\\RhaiHook.log.",
+    "nl": "Scripts komen in mods\\RhaiHook\\scripts. Het log is mods\\RhaiHook\\RhaiHook.log."
+  },
+  "how_to_use": {
+    "en": "F3 (controller: RB + D-pad left) opens the included trainer.",
+    "nl": "F3 (controller: RB + D-pad links) opent de meegeleverde trainer."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/itimoreo/rhaihook/main/docs/trainer.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/itimoreo/rhaihook/releases/download/v0.1.0/RhaiHook-0.1.0.zip",
+        "sha256": "58ed15b1a1362551fd0bee69d5f214e922bbca1c79f83de94f1114cfd937b00c",
+        "size": 1693982
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "RhaiHook.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "RhaiHook/**",
+          "to": "{mods}/RhaiHook/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/RhaiHook/disabled-scripts.txt"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "tekila-trainer",
+  "name": "Tekila Trainer",
+  "author": "ianjos1993",
+  "homepage": "https://github.com/ianjos1993/TekilaTrainerGTAVI",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A mod menu with a speedometer, fuel, vehicles and weapons.",
+    "nl": "Een modmenu met snelheidsmeter, brandstof, voertuigen en wapens."
+  },
+  "description": {
+    "en": "The menu is in Portuguese.",
+    "nl": "Het menu is in het Portugees."
+  },
+  "how_to_use": {
+    "en": "In the game, press F8 (controller: RB + D-pad left).",
+    "nl": "Druk in het spel op F8 (controller: RB + D-pad links)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.12",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/ianjos1993/TekilaTrainerGTAVI/releases/download/v1.2.12/tekila-trainer.dll",
+        "sha256": "c96251cbaa0b200937290c6905abb9afa474606c7ec3d5297fd5756a76b21428",
+        "size": 6049792
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tekila-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

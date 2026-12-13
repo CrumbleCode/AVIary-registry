@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "window-title",
+  "name": "Window Title",
+  "author": "zro-zro-zro-zro",
+  "homepage": "https://github.com/zro-zro-zro-zro/Window-Title",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Gives the game window the game's real title and icon.",
+    "nl": "Geeft het spelvenster de echte titel en het icoon van het spel."
+  },
+  "how_to_use": {
+    "en": "Nothing to do: the window title changes when the game starts.",
+    "nl": "Niets te doen: de venstertitel verandert als het spel start."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/zro-zro-zro-zro/Window-Title/releases/download/v1.2.0/window-title.asi",
+        "sha256": "03623884fd3ee46651e79168bdb78d6c05ae46c431a4e1be62c3d6e482079cf3",
+        "size": 178688
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "window-title.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}
