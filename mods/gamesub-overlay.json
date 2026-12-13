@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "gamesub-overlay",
+  "name": "GameSub Overlay",
+  "author": "jimokulou2-ops",
+  "homepage": "https://github.com/jimokulou2-ops/gamesub-overlay",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Live subtitles for radio, podcasts, songs, pedestrians and police radio, shown over the game.",
+    "nl": "Live ondertitels voor radio, podcasts, liedjes, voetgangers en politieradio, over het spel heen."
+  },
+  "description": {
+    "en": "A separate program: it listens to the sound your PC plays and recognises the recording; it does not change, inject into or read the game. Subtitles in English, with Chinese translations. On first start it downloads its subtitle database. Settings are in %APPDATA%\\GameSubOverlay. About 600 MB once unpacked.",
+    "nl": "Een apart programma: het luistert naar het geluid van je pc en herkent de opname; het verandert, injecteert of leest niets in het spel. Ondertitels in het Engels, met Chinese vertalingen. Bij de eerste start downloadt het zijn ondertiteldatabase. Instellingen staan in %APPDATA%\\GameSubOverlay. Ongeveer 600 MB na het uitpakken."
+  },
+  "how_to_use": {
+    "en": "Press \"Open GameSub Overlay\" in aVIary, follow the first-run wizard, then start the game. The tray icon has the settings.",
+    "nl": "Druk in aVIary op \"Open GameSub Overlay\", volg de wizard bij de eerste start en start dan het spel. Het icoon in het systeemvak heeft de instellingen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/jimokulou2-ops/gamesub-overlay/main/docs/images/podcast.webp",
+    "https://raw.githubusercontent.com/jimokulou2-ops/gamesub-overlay/main/docs/images/lyrics.webp",
+    "https://raw.githubusercontent.com/jimokulou2-ops/gamesub-overlay/main/docs/images/police-dispatch.webp",
+    "https://raw.githubusercontent.com/jimokulou2-ops/gamesub-overlay/main/docs/images/police-card.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.2",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/jimokulou2-ops/gamesub-overlay/releases/download/v0.2.2/GameSubOverlay-0.2.2-win64.zip",
+        "sha256": "d6ae9733b1e48112ba6cefed12b33748e722ad22ddacc1d02d1b42de516b5b4b",
+        "size": 187402677
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GameSubOverlay/**",
+          "to": "{mods}/GameSubOverlay/"
+        },
+        {
+          "from": "GameSubOverlay/GameSubOverlay.exe",
+          "to": "{mods}/GameSubOverlay/",
+          "program": true
+        },
+        {
+          "from": "GameSubOverlay/runtime/python.exe",
+          "to": "{mods}/GameSubOverlay/runtime/",
+          "program": true
+        },
+        {
+          "from": "GameSubOverlay/runtime/pythonw.exe",
+          "to": "{mods}/GameSubOverlay/runtime/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "GameSubOverlay/GameSubOverlay.exe",
+          "label": {
+            "en": "Open GameSub Overlay",
+            "nl": "Open GameSub Overlay"
+          }
+        }
+      ]
+    }
+  ]
+}
