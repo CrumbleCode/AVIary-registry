@@ -91,6 +91,28 @@
       "changelog": {
         "en": "## English\n\n**Spotify Radio** adds a new station to the GTA VI radio wheel (on the VODKA emulator) that plays **your PC's Spotify**, with a Brazilian **trunk-bass rattle** that shakes in time with the music's bass.\n\n- New station: none of the game's stations are replaced.\n- The wheel shows the current Spotify song and artist.\n- Trunk rattle on kicks and bass notes; it ignores Spotify's bass boost and stays quiet on vocals.\n- Spotify goes quiet on your speakers while the station plays, and comes back when you switch.\n- Settings in `mods\\spotify-radio.ini` (volume, equalizer, rattle level), applied while playing.\n\n**Install:** extract the zip next to `vodka.exe`, so `spotify-radio.dll` and `ra"
       }
+    },
+    {
+      "version": "1.3.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/vinioliveiras/gta6-spotify-radio/releases/download/v1.3.1/spotify-radio.zip",
+        "sha256": "dcfddcbf8307b20f24eb61a68ba2aa9d4d07aea99ede46da5aa40e3f2ceba812",
+        "size": 315146
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\n\n**Spotify Radio 1.3.1**: a new station on the GTA VI radio wheel (VODKA emulator) that plays your PC's Spotify, with a Brazilian trunk-bass rattle.\n\nWhat's new:\n- **No Spotify blip when you leave the car.** Spotify stays quiet until the pause has gone through, so it no longer plays on your speakers for a moment.\n- **New defaults:** station `volume=1.15` (was 1.2) and rattle `level=2.7` (was 2.4). If your `spotify-radio.ini` sets them, your values are kept.\n\nEverything from 1.3.0 stays: the rattle only in vehicles (`vehicleonly`), kick detection with the harmonic/percussive split and the rhythm grid, album cover on the wheel, play/pause with the radio.\n\n**Install / update:** extra"
+      }
     }
   ]
 }

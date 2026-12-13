@@ -339,6 +339,67 @@
       "changelog": {
         "en": "**Experimental.** VI:MP is an early multiplayer mod for GTA VI running under larp. Expect bugs and back up your saves.\r\n\r\n## What's new since v0.2.1\r\n\r\n- **Updates itself from GitHub releases**: when the window opens it checks for a newer release, downloads the `*-windows-x64.zip`, checks its SHA-256 and installs it over the old files. Your `config.ini`, `vimp.ini`, `server.cfg` and resources are kept. `vimp update` / `vimp update --check` on the command line; `vimp config auto_update auto|notify|off` (default `auto`).\r\n- **Voice**: choose your **microphone and speakers** in `F2` or in the window's Settings, with a live mic level, hear-yourself and a test chime. Bottom right shows **TALKING*"
       }
+    },
+    {
+      "version": "0.2.8",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/bcortezf/VI-MP/releases/download/v0.2.8/VI-MP-v0.2.8-windows-x64.zip",
+        "sha256": "6cda25cd9446c5cd06d0c3a520908361d3e956a0392af890fe2176358e822f74",
+        "size": 5221938
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-MP-v0.2.8-windows-x64/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.2.8-windows-x64/vimp.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.2.8-windows-x64/vimp.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.2.8-windows-x64/vimp-server.exe",
+          "to": "{mods}/VI-MP/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.2.8-windows-x64/server/**",
+          "to": "{mods}/VI-MP/server/"
+        },
+        {
+          "from": "VI-MP-v0.2.8-windows-x64/vimp.ini.example",
+          "to": "{mods}/VI-MP/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "VI-MP-v0.2.8-windows-x64/vimp.exe",
+          "label": {
+            "en": "Open VI:MP",
+            "nl": "Open VI:MP"
+          }
+        },
+        {
+          "from": "VI-MP-v0.2.8-windows-x64/vimp-server.exe",
+          "label": {
+            "en": "Start VI:MP server",
+            "nl": "Start VI:MP-server"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "Shared people in the world, smoother player copies, a pause menu that no longer freezes everyone else, join screens in the\r\nlauncher and in-game, picking the version to play, and a full-server player list. Stable and Beta both get it.\r\n\r\nSee `README-RELEASE.txt` in the zip to install and play.\r\n\r\n## The world\r\n\r\n- **The pause menu no longer freezes the other players.** Escape paused the game script our code runs in, so the\r\n  others stood still and then jumped. `pause_keep_running=1` keeps that script running; `pause_world_runs=1` keeps the\r\n  world going under the menu while you are in a game with others (as in GTA Online). In game 1.0.2.1 the game's own\r\n  pause is not let in while you are"
+      }
     }
   ]
 }

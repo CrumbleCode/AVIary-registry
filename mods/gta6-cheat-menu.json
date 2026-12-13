@@ -110,6 +110,33 @@
       "changelog": {
         "en": "Prebuilt DLLs, so you don't have to build anything. **Download `gta6-cheat-menu-v0.12.0.zip`** below; `INSTALL.txt` inside has the details.\n\n### New since v0.9.2\n- **Unlimited ammo** for your own weapons, clip and reserve. Other peds are not affected.\n- **Wanted** row with three settings: Normal, Hide Clothes and Face, Never wanted. It works with known gaps, listed in the [README](https://github.com/KillianG/gta6-cheat-menu#the-wanted-row).\n- **Give weapon:** every weapon the game defines (115 on this build), listed by its in-game name and given with 500 rounds.\n- **Frame generation:** the menu can now be drawn in a window of its own over the game, so frame generation can stay on. See step 2"
       }
+    },
+    {
+      "version": "0.9.2",
+      "released": "2026-11-29",
+      "asset": {
+        "url": "https://github.com/KillianG/gta6-cheat-menu/releases/download/v0.9.2/gta6-cheat-menu-v0.9.2.zip",
+        "sha256": "58b56d1fa634b15f58a56da4a59dac2ab4c15734db1a408dd7a453f986bd812c",
+        "size": 416915
+      },
+      "builds": {
+        "darner": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "gta6-mod-sdk.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "gta6-mod-sdk/**",
+          "to": "{mods}/gta6-mod-sdk/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Prebuilt DLLs, so you don't have to build anything. **Download `gta6-cheat-menu-v0.9.2.zip`** below; `INSTALL.txt` inside has the details.\n\n### Requirements\n- VIctory **v2026.11.29.01 or later**, the first version with a mods folder.\n- Title build `6AF783D4` (v1.0.2.1). Other builds are not recognized.\n- Nothing else: the C++ runtime is linked in, so you don't need a Visual C++ redistributable.\n\n### Install\n1. Copy the contents of the zip into `%LOCALAPPDATA%\\victory\\mods`:\n   ```\n   %LOCALAPPDATA%\\victory\\mods\\gta6-mod-sdk.dll                 SDK host\n   %LOCALAPPDATA%\\victory\\mods\\gta6-mod-sdk\\CheatMenuMod.dll    the menu\n   ```\n2. Turn frame generation off in VIctory, otherwise the menu m"
+      }
     }
   ]
 }

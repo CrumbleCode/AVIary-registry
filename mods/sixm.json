@@ -163,6 +163,33 @@
       "changelog": {
         "en": "## The map\n\n- The list of players on the map stays where you left it. Before, you lost your selection whenever somebody joined or left.\n- Names and chat no longer show on top of the map and the pause menu.\n\n## Fewer crashes\n\n- SixM now holds back new traffic from other players when the game is close to its limit for people. Running past that limit was behind one of the known crashes.\n\n## For people who run a server\n\n- Saving player data no longer holds up your scripts. On a slow disk this showed up as \"[save] took longer than 500 ms\" in the server's log.\n- `IsPauseMenuActive` now works in FiveM scripts.\n- To get the save fix, download the new server from this page and restart it.\n\nSixM updat"
       }
+    },
+    {
+      "version": "p11.190",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/traidy2222/sixm/releases/download/p11.190/sixm-mod-p11.zip",
+        "sha256": "32420a86825fa9151e0ccbc7000ce3e06a297b479ec9d6f971f8855b5740daff",
+        "size": 9157016
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "This one is about seeing the same world as the people you play with: the cars they spawn and the clothes they wear. It also goes after several crashes.\n\n## Cars\n\n- **Cars that other players spawn show up again.** The game allows 100 cars of this kind at once. Every time a player left, a few of their cars stayed behind for good, until there was no room for new ones. Those cars are now given back to the game, and 20 places are always kept free for cars that players drive or spawn.\n- **A car that was refused is asked for again.** Before, SixM tried once and never again, and held up every other car for up to 18 seconds. Now it tries again after 3 seconds. A car that arrives late or broken is rem"
+      }
     }
   ]
 }
