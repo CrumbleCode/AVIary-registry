@@ -88,7 +88,8 @@
       ],
       "changelog": {
         "en": "ReVIved 0.1.23 · Launcher 3.1.13\n\nDownload **ReVIved-0.1.23-Multiplayer-Windows.zip**, extract it, and run **ReVIved-Launcher.exe**. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you. It plays with 0.1.18 servers and players.\n\nNew since 0.1.18:\n- **Relays in three regions.** Host > Public (relay) now has a map: Europe (Germany), US East and US West. **Auto** picks the one that answers your PC fastest; click a dot or a pill to choose another. Pick the region closest to most of your players. The US relays are new: tell us how hosting through them goes.\n- **Discord status.** With Discord open, your profile shows ReVIvedMP: in the launcher, hosting, or …"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.18",

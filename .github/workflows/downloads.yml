@@ -1,0 +1,43 @@
+name: Downloads
+# Weekly: download every listed version again and compare it with its pinned SHA-256. A file an
+# author replaced or removed is reported in an issue; a curator marks that version unavailable.
+on:
+  schedule:
+    - cron: "0 7 * * 3"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  TOOLS_REV: f509fd3b4c8487a7ffd3a5f82222b6586e905acf
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-tools
+      - name: Download and check every version
+        id: check
+        run: |
+          if registry-tools validate . --download > report.txt 2>&1; then
+            echo "ok=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=no" >> "$GITHUB_OUTPUT"
+          fi
+          cat report.txt
+      - name: Report
+        if: steps.check.outputs.ok == 'no'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          {
+            echo "Some downloads no longer match what was checked. aVIary refuses them already (the SHA-256 differs); mark those versions \`\"available\": false\` or check the new file and add it as a new version."
+            echo
+            echo '```'
+            cat report.txt
+            echo '```'
+          } > issue.md
+          gh issue create --repo "${{ github.repository }}" --title "Changed downloads $(date +%F)" --label update --body-file issue.md
