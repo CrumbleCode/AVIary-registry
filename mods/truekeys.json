@@ -13,11 +13,17 @@
     "en": "Native keyboard and mouse controls: keys send the game's own actions, with keycap prompts on screen.",
     "nl": "Echte toetsenbord- en muisbesturing: toetsen sturen de eigen acties van het spel, met toetsen in de prompts op het scherm."
   },
+  "description": {},
   "how_to_use": {
     "en": "aVIary opens the TrueKeys installer: press Browse, pick the game folder (the one with the game's .exe) and press Install. Then start the game as usual.",
     "nl": "aVIary opent de installer van TrueKeys: druk op Browse, kies de spelmap (die met de .exe van het spel) en druk op Install. Start daarna het spel zoals altijd."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/FiveNine/truekeys/main/docs/img/foot-light.png",
+    "https://raw.githubusercontent.com/FiveNine/truekeys/main/docs/img/aim-light.png",
+    "https://raw.githubusercontent.com/FiveNine/truekeys/main/docs/img/wheel-light.png",
+    "https://raw.githubusercontent.com/FiveNine/truekeys/main/docs/img/car-light.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -34,10 +40,10 @@
         "size": 2232857
       },
       "builds": {
-        "larpcity": "untested",
-        "vodka": "untested",
         "darner": "untested",
-        "victory": "untested"
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
       },
       "install": [],
       "keep_on_update": [],
@@ -47,6 +53,114 @@
           "en": "In the installer, press Uninstall.",
           "nl": "Druk in de installer op Uninstall."
         }
+      }
+    },
+    {
+      "version": "0.4.3",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/FiveNine/truekeys/releases/download/v0.4.3/truekeys-0.4.3-windows.zip",
+        "sha256": "1dc36f7f71d0ec1feeb695c421a18bd9740c4dab558219ee00107696d8f01eb7",
+        "size": 2217406
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "truekeys-0.4.3/truekeys-installer.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "## What's Changed\n\n**The cursor in play (VODKA).** With VODKA's own keyboard mode off (the VODKA option in 0.4.2), nothing hid the Windows cursor during play any more. truekeys now hides it over the game while you play, and shows the arrow as soon as a menu that takes the mouse opens, such as the pause menu. It goes away again when the menu closes. The cursor still stays inside the game window. The map is unchanged. Other hosts already hid the cursor in play, so nothing changes there.\n\nTo update, run the new installer and press **Update**. Your own `truekeys.ini` changes are kept.\n\nWindows: get `truekeys-0.4.3-windows.zip`, **extract all of it**, then run `truekeys-installer.exe` from that f"
+      }
+    },
+    {
+      "version": "0.4.2",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/FiveNine/truekeys/releases/download/v0.4.2/truekeys-0.4.2-windows.zip",
+        "sha256": "4af6a34e10c53291a959b99d73afa8cffed2065c5522c40d3a433f84cc0bafe2",
+        "size": 2217215
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "truekeys-0.4.2/truekeys-installer.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "## What's Changed\n\n**Clicks that didn't always register (fix for 0.4.1).** When the game skips the update truekeys runs from (on PengVIn, for example), truekeys could run more than once in a game frame, and the game then took some clicks and taps as already held: weapon wheel pages, picking or equipping items, single shots. It now runs once per game frame, and every click counts.\n\n**VODKA.** VODKA's own keyboard and mouse mode changes the same places in the game as truekeys, so the two fought (no mouse camera, keys doing VODKA's thing instead of yours). In the installer, tick the new **I use VODKA** option (or run it with `--vodka`). It switches VODKA's mode off with `Enabled = 0` in VODKA's"
+      }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/FiveNine/truekeys/releases/download/v0.4.1/truekeys-0.4.1-windows.zip",
+        "sha256": "35cd3a0456836b48788ad5bf694110161495c8b5a0f8ca1799ce5328d5f4cfdd",
+        "size": 2187038
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "truekeys-0.4.1/truekeys-installer.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "## What's Changed\n\n**Mouse and keys right after loading in (PengVIn).** The game could skip the update truekeys runs from for a whole session, so the mouse didn't turn the camera and the keys did nothing until a menu was opened. truekeys now also runs from the camera and the game's own input reads, so everything works as soon as you are in the world. This also stops the pause menu from closing straight after Esc opened it.\n\n**Claw / excavator arm.** Num8 / Num5 move the arm up and down with the game's own actions, so W / S keep driving at the same time. The \"Move arm\" prompt shows Num8 / Num5.\n\n**Clothes shops (#78).** The \"ways to wear\" prompt shows the Up / Down arrow keys, which switch th"
+      }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/FiveNine/truekeys/releases/download/v0.4.0/truekeys-0.4.0-windows.zip",
+        "sha256": "22faf0c886fd1ef7939a2787bcf7da924b9a5463c05e785fa7ffb491058fa9f0",
+        "size": 2172014
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "truekeys-0.4.0/truekeys-installer.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "## What's Changed\n\n**PengVIn.** truekeys now works on PengVIn, the native Linux host. In the Linux installer, tick the PengVIn option (or run it with `--pengvin`). This adds a second file to the game folder and turns PengVIn's own keyboard and mouse mode off in its `config.toml`. Uninstall, or installing without the option, puts both back. Other hosts don't need the option.\n\n**Meditation (#62).** During the balancing part, WASD still moves the left target, and the mouse now moves the right one.\n\n**Alt+Tab with more than one monitor.** Coming back to the game puts the mouse back in its window right away. The click that brings the window to the front no longer reaches the game.\n\n**Weapon keys "
       }
     }
   ]

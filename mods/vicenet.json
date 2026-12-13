@@ -175,6 +175,34 @@
       "changelog": {
         "en": "# ViceNet changelog\r\n\r\n## 2.1.5\r\n\r\n- **Companions' looks are kept again.** With ViceHook.dll loaded, every spawn went through ViceHook's spawner. That spawner takes no outfit key, so each respawned companion came back as the same model in a random outfit: other clothes, hair and face. A person with a saved look is now spawned through ViceNet's own create path, which passes their outfit key, the same as 2.0.67 did. ViceHook is used only when that path can't run. Their saved key was never overwritten, so they come back the way they were first seen.\r\n- **Cars:** a car that turned up late was noted as theirs, but kept the random look the game spawned it in. With ViceHook this is the usual case: "
       }
+    },
+    {
+      "version": "2.1.11",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.1.11/ViceNet-2.1.11-vise.zip",
+        "sha256": "121dcdd929c28821086e59b3944f118b65fb263c48039c9fd5771084f5c95b6a",
+        "size": 12676766
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.1.11-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.1.11-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ViceNet changelog\r\n\r\n## 2.1.11\r\n\r\nBringFriend did nothing (session 05:30, ViceNet 2.1.10). From the log:\r\n\r\n- **\"BringFriend: unknown\":** every new friend was spawned through ViceHook's spawner, which often makes the person but hands back nothing (\"unknown\"). So the friend was given up on. Now ViceNet spawns everyone, people and cars, through its own create path, which gets the new person or car back from the game's create task. Since 2.1.5 that path was already spawning your companions with their saved looks, and it worked: this session's three companion respawns came back right away. ViceHook's spawner is only a fallback now. If it's used and answers \"unknown\", a new person of the right "
+      }
     }
   ]
 }

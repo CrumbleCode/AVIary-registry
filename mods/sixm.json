@@ -190,6 +190,33 @@
       "changelog": {
         "en": "This one is about seeing the same world as the people you play with: the cars they spawn and the clothes they wear. It also goes after several crashes.\n\n## Cars\n\n- **Cars that other players spawn show up again.** The game allows 100 cars of this kind at once. Every time a player left, a few of their cars stayed behind for good, until there was no room for new ones. Those cars are now given back to the game, and 20 places are always kept free for cars that players drive or spawn.\n- **A car that was refused is asked for again.** Before, SixM tried once and never again, and held up every other car for up to 18 seconds. Now it tries again after 3 seconds. A car that arrives late or broken is rem"
       }
+    },
+    {
+      "version": "p11.193",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/traidy2222/sixm/releases/download/p11.193/sixm-mod-p11.zip",
+        "sha256": "53bc66a876da3296984ea4cf94587fec239869d7fa3fc11d1c91d1acb09109a0",
+        "size": 9393629
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**SixM build 188**\n\nA small update for one big problem: people couldn't get into busy servers.\n\n**Stuck right now?** Leave the game open. After about a minute it loads the update by itself and tries again.\n\n## Joining\n- **You get into busy servers again.** Joining failed with \"connection lost (protocol: a message of 1416241 bytes)\", over and over. When you join, the server sends your game a list of every car and person in the world. Server programs from before build 185 send it as one big message, and games refused anything over 1 MB. With few players it fitted, with many nobody new got in. That's why it only happened sometimes. Your game now takes up to 12 MB for this one message, so it wor"
+      }
     }
   ]
 }

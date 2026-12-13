@@ -13,6 +13,7 @@
     "en": "Gives the game window the game's real title and icon.",
     "nl": "Geeft het spelvenster de echte titel en het icoon van het spel."
   },
+  "description": {},
   "how_to_use": {
     "en": "Nothing to do: the window title changes when the game starts.",
     "nl": "Niets te doen: de venstertitel verandert als het spel start."
@@ -48,6 +49,52 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/zro-zro-zro-zro/Window-Title/releases/download/v1.1.0/window-title.asi",
+        "sha256": "83acd8d5c12a50d1f09582ba23d072c6099fb9e29de2476ef94c7543ca03b968",
+        "size": 176640
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "window-title.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Window Title 1.1.0\n\nThe window's icon now stays the game's logo. Before, the game put its own flame icon back in the top left corner of the window.\n\n### Install\n\nIgnition offers this update in its Mods tab. Or put `window-title.asi` in VISE's `plugins` folder (`bin\\plugins\\` beside larp.exe, or `darner\\plugins\\`), in place of the old one.\n"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/zro-zro-zro-zro/Window-Title/releases/download/v1.0.0/window-title.asi",
+        "sha256": "d8c65923be2c95a647386e0e2b8a2eb0e1e3f6016025a855943c2af75165e638",
+        "size": 106496
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "window-title.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Window Title 1.0.0\n\nThe first release. The game's window stays titled **Grand Theft Auto VI** and no longer flips back to \"Americas\" every second.\n\n### Install\n\nOpen Ignition's Mods tab, find **Window Title** and press Install. Or put `window-title.asi` in VISE's `plugins` folder (`bin\\plugins\\` beside larp.exe, or `darner\\plugins\\`).\n\n### The frame rate in the title\n\nWith Ignition, the plugin follows Settings > \"Show the frame rate in the game window's title\". Without Ignition, larp's frame rate stays in the title.\n"
+      }
     }
   ]
 }

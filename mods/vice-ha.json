@@ -65,6 +65,37 @@
       "keep_on_update": [
         "{mods}/ViceHA.ini"
       ]
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/dekiller82/ViceHA/releases/download/v0.3.0/ViceHA-0.3.0.zip",
+        "sha256": "1156c9f17920334d80323d5883ed3ba497e7d6f60b3be95110a7f4b6fec61a5d",
+        "size": 587535
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ViceHA.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceHA.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ViceHA.ini"
+      ],
+      "changelog": {
+        "en": "**Download [ViceHA-Setup.exe](https://github.com/dekiller82/ViceHA/releases/latest/download/ViceHA-Setup.exe)** and run it.\nRather not run an exe? Take `ViceHA-0.3.0.zip` and follow `INSTALL.txt` in it.\n\n### New\n- Setup can add the GTA VI device to Home Assistant without the game running, so you can set up effects first.\n- Setup updates itself from GitHub releases, then updates ViceHA in your game.\n- Five more effects: time of day, weather mood (lightning), speed, underwater, and your own actions on game events.\n- Manual install zip: a `mods` folder ready to copy (ViceHA, ViceHook, a ViceHA.ini to fill in), plus INSTALL.txt.\n\n### Fixed\n- Police lights, low health and wasted with a light grou"
+      }
     }
   ]
 }

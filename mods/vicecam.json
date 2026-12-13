@@ -58,6 +58,98 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceCam/releases/download/v1.2.1/ViceCam-v1.2.1-win64.zip",
+        "sha256": "a7b3726e34bfcb130dff18ed65dcc7162e26264275013d44f0ac9e655484edf6",
+        "size": 655104
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceCam.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceCam v1.2.1\n\n**Fixed:** installing and restoring the shared script-tick hook now holds the `Local\\ViceSuite_ScriptHook_Lock` mutex (bounded wait), so VImenu, ViceCam and ViceDrive never patch the hook at the same time, whatever order they load in. Ships alongside VImenu, ViceCam and ViceDrive v1.2.1; use all three at the same version.\n\nBuilt from `main` with Release x64 (`/W4 /WX`, 0 warnings), and all unit tests passed. Not yet verified in a running game.\n\nInstall: copy `ViceCam.asi` into your ASI loader's plugin folder. Verify the download against `SHA256SUMS.txt`.\n\nPart of [ViceSuite](https://github.com/PEVsufferer/ViceSuite).\n\n**Full Changelog**: https://github.com/PEVsufferer/Vice"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceCam/releases/download/v1.1.0/ViceCam-v1.1.0-win64.zip",
+        "sha256": "0e02ff9475f79a728328038aba61d53d49a5e004f0c9b384136485433b63d652",
+        "size": 556765
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceCam.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/PEVsufferer/ViceCam/compare/v1.0.1...v1.1.0"
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceCam/releases/download/v1.0.1/ViceCam-v1.0.1-win64.zip",
+        "sha256": "80416b57436fb03cbdf6e0e5e3a2ec687a754724657fb015a5bcce0c9cbb2ea2",
+        "size": 730084
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceCam.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's Fixed in v1.0.1\n\n- **External VISE Compatibility:** Chain-safe `scrThread_interp` detouring allows `ViceCam.asi` to run alongside an external VISE `.asi` without load-order or prologue collisions. *(If you also have a separate camera script such as `freecam.luau` loaded in VISE, disable it so it does not compete with ViceCam for camera control.)*\n- **DX12 Device-Removed Recovery (`0x887A0005`):** Clean D3D12/DXGI resource teardown and automatic re-attachment if the host GPU device suspends or resets (`DXGI_ERROR_DEVICE_REMOVED` / `DXGI_ERROR_DEVICE_RESET`). If the host application hits `0x887A0005` due to NVIDIA shader heap exhaustion, raise the driver shader heap size via `nv-prof"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceCam/releases/download/v1.0.0/ViceCam-v1.0.0-win64.zip",
+        "sha256": "eaff53110672f07e6a68950eb670261c391efb8a92efc754d4c16466a6e82a5b",
+        "size": 728339
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceCam.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**FreeCam, Teleport & Benchmarker** — a lightweight, standalone DirectX 12 camera utility with a Vice-Neon trainer overlay, simultaneous Controller + Keyboard/Mouse navigation, and persisted waypoint tours.\n\n## Highlights\n\n- **Fully Customizable Controls:** Rebind every keyboard key and controller button/trigger — including `F1`–`F4` hotkeys, flight axes, speed modifiers, and XInput chords — directly inside `ViceCamLauncher.exe`'s **CONTROLS** tab or via `ViceCam.ini` (`[controls]` / `[hotkeys]`), with live hot-reload in-game.\n- **Standalone Native Bridge:** No external runtime or profile setup required.\n- **Smooth 6-DoF FreeCam:** Damped exponential flight, mouse / stick look, roll, FOV (`1"
+      }
     }
   ]
 }

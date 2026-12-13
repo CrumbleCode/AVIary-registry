@@ -52,6 +52,75 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "0.4.2",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/Claud711/vise-context-controls/releases/download/v0.4.2/vise-ctx.asi",
+        "sha256": "509a68c2e73ba731f01e312039a791956f799e67584814dd7703c2a26aa5f678",
+        "size": 396800
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vise-ctx.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**GTA V-style context-sensitive mouse and keyboard controls for GTA VI 1.0.2.1.**\n\n**vise-ctx 0.4.2 by Claud711.** GPL-3.0-or-later, credit required (see NOTICE.md).\n\n> [!NOTE]\n> **Fixed in 0.4.2** (thanks for the report and log):\n> - **\"Controller disconnected\" on runners without SDL3:** on the XInput route, the plugin unplugged its virtual controller every time it stepped aside (VISE menu, game menu, map, Alt+Tab), and the game paused. The virtual controller now stays connected at rest, with a real controller on slot 0 passed through.\n> - **larpcity, dilih and older Gimzzy builds:** their own mouse and keyboard controls are on by default (keys in `controls.ini`), but the plugin didn't see "
+      }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/Claud711/vise-context-controls/releases/download/v0.4.1/vise-ctx.asi",
+        "sha256": "360a120b228cd286612c3b18cd9cbd45056ec98958cc654b1c2817b4678bf65d",
+        "size": 393728
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vise-ctx.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**GTA V-style context-sensitive mouse and keyboard controls for GTA VI 1.0.2.1.**\n\n**vise-ctx 0.4.1 by Claud711.** GPL-3.0-or-later, credit required (see NOTICE.md).\n\n> [!NOTE]\n> 0.4.1 changes only the documentation: the README no longer says left mouse punches in the `[Unarmed]` mode. Punches stay on R. The plugin files are the same as 0.4.0, so the plugin still shows 0.4.0 in its log and file properties.\n\n## Overview\n\nA VISE plugin for GTA VI 1.0.2.1 on larp-based PC runners (cnf larp and its forks). It adds GTA V-style control modes on top of the runner's built-in mouse and keyboard controls: keys change what they do depending on your current action (on foot, aiming, driving a car / boat "
+      }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/Claud711/vise-context-controls/releases/download/v0.4.0/vise-ctx.asi",
+        "sha256": "360a120b228cd286612c3b18cd9cbd45056ec98958cc654b1c2817b4678bf65d",
+        "size": 393728
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vise-ctx.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**GTA V-style context-sensitive mouse and keyboard controls for GTA VI 1.0.2.1.**\n\n**vise-ctx 0.4.0 by Claud711.** GPL-3.0-or-later, credit required (see NOTICE.md).\n\n> [!NOTE]\n> This is the first release following the earlier test builds (0.1.0 to 0.3.1), which have been removed.\n\n## Overview\n\nA VISE plugin for GTA VI 1.0.2.1 on larp-based PC runners (cnf larp and its forks). It adds GTA V-style control modes on top of the runner's built-in mouse and keyboard controls: keys change what they do depending on your current action (on foot, aiming, driving a car / boat / bike, or flying a plane or helicopter).\n\n**Driving controls**\n![Driving key map](https://raw.githubusercontent.com/Claud711/vi"
+      }
     }
   ]
 }

@@ -400,6 +400,67 @@
       "changelog": {
         "en": "Shared people in the world, smoother player copies, a pause menu that no longer freezes everyone else, join screens in the\r\nlauncher and in-game, picking the version to play, and a full-server player list. Stable and Beta both get it.\r\n\r\nSee `README-RELEASE.txt` in the zip to install and play.\r\n\r\n## The world\r\n\r\n- **The pause menu no longer freezes the other players.** Escape paused the game script our code runs in, so the\r\n  others stood still and then jumped. `pause_keep_running=1` keeps that script running; `pause_world_runs=1` keeps the\r\n  world going under the menu while you are in a game with others (as in GTA Online). In game 1.0.2.1 the game's own\r\n  pause is not let in while you are"
       }
+    },
+    {
+      "version": "0.2.9",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/bcortezf/VI-MP/releases/download/v0.2.9/VI-MP-v0.2.9-windows-x64.zip",
+        "sha256": "dff1a4da17310cc9506bf45de0a84128995c6faf804e161fac6c2324cba4f1cd",
+        "size": 6492419
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-MP-v0.2.9-windows-x64/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.2.9-windows-x64/vimp.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.2.9-windows-x64/vimp.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.2.9-windows-x64/vimp-server.exe",
+          "to": "{mods}/VI-MP/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.2.9-windows-x64/server/**",
+          "to": "{mods}/VI-MP/server/"
+        },
+        {
+          "from": "VI-MP-v0.2.9-windows-x64/vimp.ini.example",
+          "to": "{mods}/VI-MP/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "VI-MP-v0.2.9-windows-x64/vimp.exe",
+          "label": {
+            "en": "Open VI:MP",
+            "nl": "Open VI:MP"
+          }
+        },
+        {
+          "from": "VI-MP-v0.2.9-windows-x64/vimp-server.exe",
+          "label": {
+            "en": "Start VI:MP server",
+            "nl": "Start VI:MP-server"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "A real chat with commands and history, smoother running copies and cars, saved data for resources (SQLite, oxmysql),\r\na voice loudspeaker, a speedometer, a Resources tab in the launcher, and an updater ready for the repo's move to the\r\nVI-MP organization. Stable and Beta both get it.\r\n\r\n**A server of this version lets in only 0.2.9 or newer by default** (`vimp_min_client_version`): players on 0.2.8\r\nhave to update. `set vimp_min_client_version off` in `server.cfg` lets any version in, as before.\r\n\r\nSee `README-RELEASE.txt` in the zip to install and play.\r\n\r\n## Updates\r\n\r\n- **Ready for the repo's move to the VI-MP organization.** Once GitHub moves it, its releases' files are under\r\n  `github."
+      }
     }
   ]
 }

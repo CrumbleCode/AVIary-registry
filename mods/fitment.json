@@ -21,7 +21,12 @@
     "en": "In a car, press F1.",
     "nl": "Druk in een auto op F1."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/M4cs/vi-mods/master/docs/previews/director.png",
+    "https://raw.githubusercontent.com/M4cs/vi-mods/master/docs/previews/fitment.png",
+    "https://raw.githubusercontent.com/M4cs/vi-mods/master/docs/previews/analog.png",
+    "https://raw.githubusercontent.com/M4cs/vi-mods/master/docs/previews/coastline.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -53,6 +58,28 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "build-2.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/M4cs/vi-mods/releases/download/build-2.1/Fitment.zip",
+        "sha256": "20579257ee3e371b4b41e89bb6b3945d5736196cc7bd8f38a2b175b0a0e697c4",
+        "size": 787323
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Fitment.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Windows x64 · Vodka · Offline story mode\n\nExtract your ZIP into the mods folder beside vodka.exe. Overlay mods include ViCore.dll. Pinpoint runs alone. Use one copy from this release. Keep the ScooterPreview folder beside its DLL.\n\n[Installation and controls](https://github.com/M4cs/vi-mods/blob/d9e2cb03c4d76b2aa9571ed8ee069882b0e6be29/README.md)\n\n**Full Changelog**: https://github.com/M4cs/vi-mods/compare/build-1.1...build-2.1"
+      }
     }
   ]
 }

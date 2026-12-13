@@ -113,6 +113,28 @@
       "changelog": {
         "en": "## English\n\n**Spotify Radio 1.3.1**: a new station on the GTA VI radio wheel (VODKA emulator) that plays your PC's Spotify, with a Brazilian trunk-bass rattle.\n\nWhat's new:\n- **No Spotify blip when you leave the car.** Spotify stays quiet until the pause has gone through, so it no longer plays on your speakers for a moment.\n- **New defaults:** station `volume=1.15` (was 1.2) and rattle `level=2.7` (was 2.4). If your `spotify-radio.ini` sets them, your values are kept.\n\nEverything from 1.3.0 stays: the rattle only in vehicles (`vehicleonly`), kick detection with the harmonic/percussive split and the rhythm grid, album cover on the wheel, play/pause with the radio.\n\n**Install / update:** extra"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/vinioliveiras/gta6-spotify-radio/releases/download/v1.3.0/spotify-radio.zip",
+        "sha256": "ac3760983cc356917da37163c8e29954fd3cd6d99925c37ed64ddbecf41b383a",
+        "size": 314960
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\r\n\r\n**Spotify Radio 1.3.0**: a new station on the GTA VI radio wheel (VODKA emulator) that plays your PC's Spotify, with a Brazilian trunk-bass rattle.\r\n\r\nWhat's new:\r\n- **The rattle only plays in vehicles.** On foot it stays off. `[rattle] vehicleonly=0` plays it everywhere.\r\n- **Better kick detection.** A kick is now told from a bass-line note by a harmonic/percussive split of the spectrum (a kick's thump comes with its beater's click) and by each song's rhythm grid (the beat's phase and the sixteenth-note places where that song's kicks fall). Songs whose instrumental also has a bass line no longer smear the rattle over every note.\r\n- **No more spacing rule between kicks**, and *"
+      }
     }
   ]
 }

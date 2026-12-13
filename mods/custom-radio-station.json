@@ -21,7 +21,9 @@
     "en": "Get in a car and pick the Custom station on the radio wheel. Settings are in the station's own menu.",
     "nl": "Stap in een auto en kies de zender Custom op het radiowiel. Instellingen staan in het eigen menu van de zender."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/kunaiss/GTA-6-Custom-Radio-Station/main/docs/screenshot.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -52,6 +54,98 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.7.2",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/download/v1.7.2/GTA6-Custom-Radio.zip",
+        "sha256": "6532082fe9ee9a36d08a1e597cb169fcec3650e04aa26c492ee461697205ab8f",
+        "size": 17696002
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6-Custom-Radio/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "GTA6 Custom Radio adds your own **Custom** station to GTA VI's radio wheel (PC, game version 1.0.2.1, VISE).\nPlay your own music (MP3, FLAC, WAV, OGG, MP4 / M4A / AAC, WMA), YouTube / YouTube Music playlists, your Plex server, or Spotify on it.\n\n### 1.7.2 — VISE compatibility, radio HUD and installer fixes\n\n**Choose whether to update VISE.** On standalone runners, close the game and select **[1] Install / Update**. After you pick the runner folder, setup asks what to install:\n\n- **[1] VISE and Custom Radio** checks for the latest VISE release. Choose this for a fresh setup.\n- **[2] Custom Radio only** leaves your VISE version, settings and input plugins alone. For command-line installs, add "
+      }
+    },
+    {
+      "version": "1.7.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/download/v1.7.1/GTA6-Custom-Radio.zip",
+        "sha256": "c242d5dfb5e6612c3cbe958c941f245e6485a011034a3fd75ffb2fe8cd8e26d8",
+        "size": 17688975
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6-Custom-Radio/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "GTA6 Custom Radio adds your own **Custom** station to GTA VI's radio wheel (PC, game version 1.0.2.1, VISE).\nPlay your own music (MP3, FLAC, WAV, OGG, MP4 / M4A / AAC, WMA), YouTube / YouTube Music playlists, your Plex server, or Spotify on it.\n\n### 1.7.1 hotfix — Custom Radio not loading\n\nThe 1.7.0 download was built with a development version of the VISE SDK. On stable VISE 0.4.0\nthe station and settings could be missing, with no `radio.log` and an `abi_mismatch` in `vise.log`.\n\n**Close the game and run this release's installer → [1] Install / Update.** You can keep\nVISE 0.4.0, your settings and your music. If you use the ZIP, download the new one:\nthe installer inside the old ZIP will rei"
+      }
+    },
+    {
+      "version": "1.7.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/download/v1.7.0/GTA6-Custom-Radio.zip",
+        "sha256": "7593c69c311b1cfb13b675d467684ce59bf7a9dc4f448325bc78850dada1bb39",
+        "size": 17688894
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6-Custom-Radio/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "GTA6 Custom Radio adds your own **Custom** station to GTA VI's radio wheel (PC, game version 1.0.2.1, VISE).\nPlay your own music (MP3, FLAC, WAV, OGG, MP4 / M4A / AAC, WMA), YouTube / YouTube Music playlists, your Plex server, or Spotify on it.\n\n### New in 1.7.0\n\n**Pause → Custom Radio Settings** is right below Settings. Change the volume, rename your station,\nrebind a control or manage your music without leaving the game. Back takes you to the same pause\nmenu entry. If your runner already uses the settings screen, look for the button at the lower left\nwhile paused.\n\n- **Your library:** open Sources → Local Files to browse songs or open the music folder. Removing\n  a track moves it to `remov"
+      }
+    },
+    {
+      "version": "1.6.2",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/download/v1.6.2/GTA6-Custom-Radio.zip",
+        "sha256": "b3a940747574957da709c81cf06d8ae126411d948ee6b22c78243e1a14e21de6",
+        "size": 16852074
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6-Custom-Radio/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "GTA6 Custom Radio adds your own **Custom** station to GTA VI's radio wheel (PC, game version 1.0.2.1, VISE).\r\nPlay your own music (MP3, FLAC, WAV, OGG, MP4 / M4A / AAC, WMA), YouTube / YouTube Music playlists, your Plex server, or Spotify on it.\r\n\r\n### 1.6.2 (hotfix)\r\n\r\n- **No more crackling on Spotify.** Spotify's sound reaches the game live, as fast as it plays, while the\r\n  game reads its radio sound ahead of what you hear. When it read past what had arrived, the missing bits\r\n  became tiny gaps, again and again: crackling, worse on slower PCs. Spotify's sound now has more room\r\n  (it plays about half a second behind the Spotify app), and if Custom's sound ever runs short it waits a\r\n  mo"
+      }
     }
   ]
 }

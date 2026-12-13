@@ -52,6 +52,31 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "0.0.25",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/mikakod/MKTrainerVI/releases/download/v0.0.25/MKTrainerV0.0.25.zip",
+        "sha256": "67b018f949bc4b270b9c7b7546a9df4556c06d622b546b877ac4d80106e64189",
+        "size": 2272287
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mktrainervi.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\r\n\r\n- **Lighter, Smoother Menu:** The menu overlay now skips redrawing when nothing on screen has changed and reuses its fonts and logo between frames, so it sits lighter on your system and stays smoother while open.\r\n- **Faster Vehicle Lists:** The vehicle catalogs now load faster when opening them.\r\n- **More Reliable Controller Support:** The gamepad hook now validates everything it touches before installing, so the button block that keeps menu presses out of gameplay comes up on more setups, and pad connection handling tolerates odd devices better.\r\n- **Mission Score Playing Marker:** The playing marker on the current mission score now refreshes while music plays.\r\n\r\n## Fixes"
+      }
     }
   ]
 }

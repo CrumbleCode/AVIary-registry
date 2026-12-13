@@ -180,6 +180,31 @@
       "changelog": {
         "en": "### Chiev VI v0.7.3: prone, stash, paint and nitrous, search, menu styles\n\n**Works with larp (1.1.8 to 1.3.1-rc.4), LarpCity Neo and VODKA.** Update if you have v0.7.2 or older.\n\n### New\n- **Search every option** (top of the menu): type to find any option in the whole menu. Best matches first, and it understands a few other words (e.g. \"money\" finds cash).\n- **Menu style** (Settings): five looks: Vice Glass, GTA VI, Banner, Classic and Sidebar. Kept for the next sessions.\n\n### New, experimental (Settings > Show experimental options)\n- **Prone** (Player > Prone): turn on the prone key, then **F3** lies down and gets up, using the game's own lie-down, crawl and get-up. Holding a weapon while l"
       }
+    },
+    {
+      "version": "0.7.4",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Lechefdev/chiev-vi/releases/download/v0.7.4/Chiev-VI-Setup.exe",
+        "sha256": "d152202c9785a4a41411a0c9570ba9d924442c7ccdae3be1e9a25c4b920252f8",
+        "size": 9296896
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "Chiev-VI-Setup.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "### Chiev VI v0.7.4: Car editor, slow motion while the menu is open, better search\n\n**Works with larp (1.1.8 to 1.3.1-rc.4), LarpCity Neo and VODKA.** Update if you have v0.7.3 or older.\n\nMost of this version is by **[4Sitam4](https://github.com/4Sitam4)**: thank you!\n\n### New\n- **Car editor** (Vehicles > Car editor, by 4Sitam4): sit in a car, and every part it can take is listed by category. **Left / Right** fits a part right away, with no garage and nothing locked. Also: Random look, Undo every change, saved looks per car model, pro builds, and a filter for the parts each mod shop sells.\n- **Custom colour and nitrous**, now at the top of the Car editor: any colour with red / green / blue s"
+      }
     }
   ]
 }

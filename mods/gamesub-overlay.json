@@ -79,6 +79,104 @@
           }
         }
       ]
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/jimokulou2-ops/gamesub-overlay/releases/download/v0.2.1/GameSubOverlay-0.2.1-win64.zip",
+        "sha256": "f563ba0f2e992ba8e8b160231d6ac265fba546be03f82537731d340e81bc7bc2",
+        "size": 187387323
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GameSubOverlay/**",
+          "to": "{mods}/GameSubOverlay/"
+        },
+        {
+          "from": "GameSubOverlay/GameSubOverlay.exe",
+          "to": "{mods}/GameSubOverlay/",
+          "program": true
+        },
+        {
+          "from": "GameSubOverlay/runtime/python.exe",
+          "to": "{mods}/GameSubOverlay/runtime/",
+          "program": true
+        },
+        {
+          "from": "GameSubOverlay/runtime/pythonw.exe",
+          "to": "{mods}/GameSubOverlay/runtime/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "GameSubOverlay/GameSubOverlay.exe",
+          "label": {
+            "en": "Open GameSub Overlay",
+            "nl": "Open GameSub Overlay"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## 下载 / Download\r\n\r\n下载 `GameSubOverlay-<版本>-win64.zip`，解压后双击 `GameSubOverlay.exe`。首次运行会引导你下载并准备\r\nLocalizationPlus 数据库（需要单独下载，约 2.2 GB）。详细说明见压缩包里的 `README.txt`。\r\n\r\nDownload `GameSubOverlay-<version>-win64.zip`, extract it and double-click `GameSubOverlay.exe`.\r\nThe first start guides you through downloading and preparing the LocalizationPlus database\r\n(a separate download of about 2.2 GB). See `README.txt` inside the ZIP.\r\n\r\n- Windows 10/11 x64. Run the game in windowed or borderless mode.\r\n- The program is not code-signed yet: if SmartScreen appears, choose \"More info\" → \"Run anyway\".\r\n- `.sha256` file: SHA-256 of the ZIP.\r\n\r\n## 更新内容 / Changes\r\n\r\n- Bilingual radio/pedestrian subtitles now st"
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/jimokulou2-ops/gamesub-overlay/releases/download/v0.2.0/GameSubOverlay-0.2.0-win64.zip",
+        "sha256": "1c0fd8ef8a3ba3821dc4c703a4841ff00c53dcad3ac74a7aa92cd9d96354846a",
+        "size": 187387323
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GameSubOverlay/**",
+          "to": "{mods}/GameSubOverlay/"
+        },
+        {
+          "from": "GameSubOverlay/GameSubOverlay.exe",
+          "to": "{mods}/GameSubOverlay/",
+          "program": true
+        },
+        {
+          "from": "GameSubOverlay/runtime/python.exe",
+          "to": "{mods}/GameSubOverlay/runtime/",
+          "program": true
+        },
+        {
+          "from": "GameSubOverlay/runtime/pythonw.exe",
+          "to": "{mods}/GameSubOverlay/runtime/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "GameSubOverlay/GameSubOverlay.exe",
+          "label": {
+            "en": "Open GameSub Overlay",
+            "nl": "Open GameSub Overlay"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## 下载 / Download\r\n\r\n下载 `GameSubOverlay-<版本>-win64.zip`，解压后双击 `GameSubOverlay.exe`。首次运行会引导你下载并准备\r\nLocalizationPlus 数据库（需要单独下载，约 2.2 GB）。详细说明见压缩包里的 `README.txt`。\r\n\r\nDownload `GameSubOverlay-<version>-win64.zip`, extract it and double-click `GameSubOverlay.exe`.\r\nThe first start guides you through downloading and preparing the LocalizationPlus database\r\n(a separate download of about 2.2 GB). See `README.txt` inside the ZIP.\r\n\r\n- Windows 10/11 x64. Run the game in windowed or borderless mode.\r\n- The program is not code-signed yet: if SmartScreen appears, choose \"More info\" → \"Run anyway\".\r\n- `.sha256` file: SHA-256 of the ZIP.\r\n\r\n## 更新内容 / Changes\r\n\r\nFirst public release / 首个公开版本.\r\n\r\n- Real-time"
+      }
     }
   ]
 }

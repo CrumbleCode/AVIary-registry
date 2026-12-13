@@ -13,11 +13,17 @@
     "en": "Swaps the on-screen button prompts to Xbox, PlayStation, Switch or keyboard and mouse icons, with a bindings editor.",
     "nl": "Zet de knopprompts op het scherm om naar iconen van Xbox, PlayStation, Switch of toetsenbord en muis, met een editor voor toetsen."
   },
+  "description": {},
   "how_to_use": {
     "en": "aVIary opens the installer: press Browse Folder, pick your Larp or Darner folder, choose a style and press Install. If another mod replaces dxgi.dll later, run Install again.",
     "nl": "aVIary opent de installer: druk op Browse Folder, kies je Larp- of Darner-map, kies een stijl en druk op Install. Vervangt een andere mod later dxgi.dll, druk dan opnieuw op Install."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/installer-main.png",
+    "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/installer-ui-2.png",
+    "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/installer-ui-3.png",
+    "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/installer-ui-4.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -34,8 +40,8 @@
         "size": 2227712
       },
       "builds": {
-        "larpcity": "untested",
-        "darner": "untested"
+        "darner": "untested",
+        "larpcity": "untested"
       },
       "install": [],
       "keep_on_update": [],
@@ -45,6 +51,106 @@
           "en": "In the installer, press Restore Icons.",
           "nl": "Druk in de installer op Restore Icons."
         }
+      }
+    },
+    {
+      "version": "0.8.10",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/thyaguster/gta-vi-controller-icons-mod/releases/download/v0.8.10/GTA_VI_Button_Icons_Installer.exe",
+        "sha256": "cb81338f95f3e2c00aab9d58a7c43a35676d623ed0221c6d39f451520a9b832c",
+        "size": 2222080
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "GTA_VI_Button_Icons_Installer.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Restore Icons.",
+          "nl": "Druk in de installer op Restore Icons."
+        }
+      },
+      "changelog": {
+        "en": "### Changes\n- Restore Icons now preserves a recognized Menyoo dxgi.dll after Menyoo replaces the icon proxy.\n- Added explicit Force restore fallback when dxgi.dll cannot be verified.\n- Force restore preserves existing dxgi/proxy files in the installer backup folder before removing the icon layer.\n- Updated installer UI and v0.8.10 build metadata.\n- Build works with offline NuGet audit handling.\n\n### Downloads\n- Portable EXE for normal users\n- Portable Windows x64 ZIP\n- Source ZIP\n- SHA256SUMS.txt\n\nClose the game before installing, restoring, or force-restoring icons."
+      }
+    },
+    {
+      "version": "0.8.9",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/thyaguster/gta-vi-controller-icons-mod/releases/download/v0.8.9/GTA_VI_Button_Icons_Installer.exe",
+        "sha256": "9798a56996721697a4b3fcca57e5db0ce8cb16a69adb0124c67c446802e97089",
+        "size": 2216960
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "GTA_VI_Button_Icons_Installer.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Restore Icons.",
+          "nl": "Druk in de installer op Restore Icons."
+        }
+      },
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/thyaguster/gta-vi-controller-icons-mod/compare/v0.8.8...v0.8.9"
+      }
+    },
+    {
+      "version": "0.8.8",
+      "released": "2026-12-07",
+      "asset": {
+        "url": "https://github.com/thyaguster/gta-vi-controller-icons-mod/releases/download/v0.8.8/GTA_VI_Button_Icons_Installer.exe",
+        "sha256": "9d833348a210a4b043d67412a67f0bceecc7b11b8ff74acaca08980f0bc1e1b8",
+        "size": 2214400
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "GTA_VI_Button_Icons_Installer.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Restore Icons.",
+          "nl": "Druk in de installer op Restore Icons."
+        }
+      },
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/thyaguster/gta-vi-controller-icons-mod/compare/v0.8.7...v0.8.8"
+      }
+    },
+    {
+      "version": "0.8.7",
+      "released": "2026-12-07",
+      "asset": {
+        "url": "https://github.com/thyaguster/gta-vi-controller-icons-mod/releases/download/v0.8.7/GTA_VI_Button_Icons_Installer.exe",
+        "sha256": "c6cab470e516276ce97756a9cc384a1577521c85c11370b22052ebd6b03e0574",
+        "size": 2177024
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "GTA_VI_Button_Icons_Installer.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Restore Icons.",
+          "nl": "Druk in de installer op Restore Icons."
+        }
+      },
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/thyaguster/gta-vi-controller-icons-mod/compare/v0.8.6...v0.8.7"
       }
     }
   ]

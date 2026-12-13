@@ -45,8 +45,8 @@
         "size": 447244
       },
       "builds": {
-        "vodka": "untested",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -67,6 +67,146 @@
           "value": "true"
         }
       ]
+    },
+    {
+      "version": "1.0.11",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Sylvester404/VICEHUSTLING/releases/download/1.0.11/VICEHUSTLING-1.0.11-VODKA-easy.zip",
+        "sha256": "efe4deb1f8c338f80f77a1b2fe43fc5d2c9ea42954f52ab28d161d17a364e33a",
+        "size": 447046
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VICEHUSTLING-1.0.11-VODKA/files/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VICEHUSTLING-1.0.11-VODKA/files/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ],
+      "changelog": {
+        "en": "VICEHUSTLING 1.0.11\r\n\r\nFixed\r\n- The Plug still refused to sell to some players who had cash on them. Players with a great many cash stacks (64 or more of one kind, often from money tools) had their wallet crowded out, so the mod saw $0. The wallet is now always looked at, however many stacks there are. Still cash only: never a bank or other balance.\r\n\r\nAlso in the last updates\r\n- 1.0.10: the mod keeps working when VISE's overlay fails to start (\"DX12 ImGui overlay installation failed\" in vise.log). The TRAP app on the phone, the Plug's and kitchen's lists, prompts, texts and the help box all work without it.\r\n- 1.0.8 to 1.0.9: the Plug pays from the cash the game itself counts as on you.\r\n\r\n"
+      }
+    },
+    {
+      "version": "1.0.10",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Sylvester404/VICEHUSTLING/releases/download/1.0.10/VICEHUSTLING-1.0.10-VODKA-easy.zip",
+        "sha256": "1a41832c70290a6df64258a4216413fda96113a534eacf8f845a2719624f5961",
+        "size": 446505
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VICEHUSTLING-1.0.10-VODKA/files/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VICEHUSTLING-1.0.10-VODKA/files/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ],
+      "changelog": {
+        "en": "VICEHUSTLING 1.0.10\r\n\r\nFixed\r\n- The mod showed nothing when VISE's overlay failed to start (\"DX12 ImGui overlay installation failed\" in vise.log): no phone app, no Plug menu, no messages. It now keeps going without the overlay. The TRAP app on the phone, the Plug's and kitchen's lists, prompts, texts and the help box all work; only the mod's own drawn extras are missing.\r\n- The Plug refused to sell to some players who had cash on them. The mod now pays from the cash the game itself counts as on you (1.0.8), and no longer misses the wallet when a player has many cash stacks (1.0.9). Still cash only: never a bank or other balance.\r\n\r\nInstall / update: unpack the zip, close the game, double-cli"
+      }
+    },
+    {
+      "version": "1.0.8",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Sylvester404/VICEHUSTLING/releases/download/1.0.8/VICEHUSTLING-1.0.8-VODKA-easy.zip",
+        "sha256": "f1194874d3514065795eff55f6c7d0b8b73e5ca85072d645b06816ed233f6c69",
+        "size": 445824
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VICEHUSTLING-1.0.8-VODKA/files/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VICEHUSTLING-1.0.8-VODKA/files/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ],
+      "changelog": {
+        "en": "VICEHUSTLING 1.0.8: Plug payment fix\r\n\r\nFixed: buying from the Plug (and paying the lawyer, corners, upgrades and bodyguards) was refused with \"you need $...\" for players whose cash the game keeps outside the usual wallet place, however much they carried. The mod now pays from the cash the game itself counts as on you, wallet first. Still cash only: never a bank or other balance.\r\n\r\nHelper plugin 0.28.2, script set 102.\r\n\r\nUpdate: unpack the zip, close the game, run Install.bat. Your progress stays.\r\nNeeds: GTA VI build 1.0.2.1 on VODKA or CNF, and VISE 0.3.2 installed in it."
+      }
+    },
+    {
+      "version": "1.0.7",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Sylvester404/VICEHUSTLING/releases/download/1.0.7/VICEHUSTLING-1.0.7-VODKA-easy.zip",
+        "sha256": "414b6fbcfc9c25082c212b3c2b7bfcb35ab16a6b657646d3c8e732d099f213ac",
+        "size": 444926
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VICEHUSTLING-1.0.7-VODKA/files/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VICEHUSTLING-1.0.7-VODKA/files/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ],
+      "changelog": {
+        "en": "VICEHUSTLING 1.0.7: easy install for VODKA\r\n\r\nUnpack the zip, close the game, double-click Install.bat. It finds VODKA (AmericasLauncher's build too), copies the mod in, switches VISE's overlay on, keeps to VISE's 8 scripts, and switches off VISE's mouse-and-keyboard plugin, which puts a fake controller in place of yours on VODKA.\r\n\r\nNew in 1.0.7\r\n- Turf wars rebuilt: up to 24 gang zones across the map, 8 to 12 men each, backup, shot callers and a 2-minute hold to take one.\r\n- Gangs fight back: they come for corners you took, border gangs attack yours, drive-bys after you kill their men, and a boss once a gang has no zones left.\r\n- Every corner pays protection money each game day; upgrades f"
+      }
     }
   ]
 }

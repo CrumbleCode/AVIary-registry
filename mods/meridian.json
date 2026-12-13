@@ -21,7 +21,12 @@
     "en": "Set a waypoint and press F4.",
     "nl": "Zet een waypoint en druk op F4."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/M4cs/vi-mods/master/docs/previews/director.png",
+    "https://raw.githubusercontent.com/M4cs/vi-mods/master/docs/previews/fitment.png",
+    "https://raw.githubusercontent.com/M4cs/vi-mods/master/docs/previews/analog.png",
+    "https://raw.githubusercontent.com/M4cs/vi-mods/master/docs/previews/coastline.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -53,6 +58,50 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "build-2.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/M4cs/vi-mods/releases/download/build-2.1/Meridian.zip",
+        "sha256": "58882b4bf80b6dd60dd60cf5984f070fd5c4bc3301cdec54744431827f17dccc",
+        "size": 696367
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Meridian.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Windows x64 · Vodka · Offline story mode\n\nExtract your ZIP into the mods folder beside vodka.exe. Overlay mods include ViCore.dll. Pinpoint runs alone. Use one copy from this release. Keep the ScooterPreview folder beside its DLL.\n\n[Installation and controls](https://github.com/M4cs/vi-mods/blob/d9e2cb03c4d76b2aa9571ed8ee069882b0e6be29/README.md)\n\n**Full Changelog**: https://github.com/M4cs/vi-mods/compare/build-1.1...build-2.1"
+      }
+    },
+    {
+      "version": "build-1.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/M4cs/vi-mods/releases/download/build-1.1/Meridian.zip",
+        "sha256": "7146e166b33d4208d176ca57aa5a7ccaedef9345173fb63d17e26a5d28d5b1ec",
+        "size": 709727
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Meridian.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Windows x64 · Vodka · Offline story mode\n\nExtract your ZIP into the mods folder beside vodka.exe. Meridian includes Coastline. Keep the ScooterPreview folder beside its DLL.\n\n[Installation and controls](https://github.com/M4cs/vi-mods/blob/910db8ba823a1adc9f6acb0e8069a0a37be04596/README.md)\n\n**Full Changelog**: https://github.com/M4cs/vi-mods/commits/build-1.1"
+      }
     }
   ]
 }

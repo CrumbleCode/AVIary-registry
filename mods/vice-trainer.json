@@ -66,6 +66,146 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "0.17.7",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Efeumut0/gta6-vice-trainer/releases/download/v0.17.7/GTA6ViceTrainer-v0.17.7-win-x64.zip",
+        "sha256": "006bd89cf654761dfbf50893ecf608b59e3503abac0007a2eb7df63d29709f0a",
+        "size": 1195153
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/PlayerVitals.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk/GTA6ViceTrainer.dll",
+          "to": "{mods}/gta6-mod-sdk/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk/menu_focus.exe",
+          "to": "{mods}/gta6-mod-sdk/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Efeumut0/gta6-vice-trainer/compare/v0.17.6...v0.17.7"
+      }
+    },
+    {
+      "version": "0.17.5",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Efeumut0/gta6-vice-trainer/releases/download/v0.17.5/GTA6ViceTrainer-v0.17.5-win-x64.zip",
+        "sha256": "8a1f279febedb5d8108d1a8317299968988761413a09070dfa265874fb38ec65",
+        "size": 1194254
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/PlayerVitals.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk/GTA6ViceTrainer.dll",
+          "to": "{mods}/gta6-mod-sdk/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk/menu_focus.exe",
+          "to": "{mods}/gta6-mod-sdk/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Efeumut0/gta6-vice-trainer/compare/v0.17.4...v0.17.5"
+      }
+    },
+    {
+      "version": "0.17.4",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Efeumut0/gta6-vice-trainer/releases/download/v0.17.4/GTA6ViceTrainer-v0.17.4-win-x64.zip",
+        "sha256": "bbcf37467db84bdcca9972f2da0fd7020e81a1d51ad0976cfd5417fcc9f36632",
+        "size": 1194923
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/PlayerVitals.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk/GTA6ViceTrainer.dll",
+          "to": "{mods}/gta6-mod-sdk/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk/menu_focus.exe",
+          "to": "{mods}/gta6-mod-sdk/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Efeumut0/gta6-vice-trainer/compare/v0.17.3...v0.17.4"
+      }
+    },
+    {
+      "version": "0.17.3",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Efeumut0/gta6-vice-trainer/releases/download/v0.17.3/GTA6ViceTrainer-v0.17.3-win-x64.zip",
+        "sha256": "316f1f8a70f459932837b986be7918709f25273b13239890babcce39e4899e9a",
+        "size": 1194253
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/PlayerVitals.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk/GTA6ViceTrainer.dll",
+          "to": "{mods}/gta6-mod-sdk/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk/menu_focus.exe",
+          "to": "{mods}/gta6-mod-sdk/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Efeumut0/gta6-vice-trainer/compare/v0.17.2...v0.17.3"
+      }
     }
   ]
 }
