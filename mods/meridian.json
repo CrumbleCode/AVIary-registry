@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "meridian",
+  "name": "Meridian",
+  "author": "M4cs",
+  "homepage": "https://github.com/M4cs/vi-mods",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Holographic GPS directions on the road.",
+    "nl": "Holografische GPS-aanwijzingen op de weg."
+  },
+  "description": {
+    "en": "Part of M4cs' VI Mods for VODKA. This mod has no license: its author keeps all rights. aVIary only links to the author's own GitHub release, and removes the mod if the author asks.",
+    "nl": "Onderdeel van VI Mods van M4cs voor VODKA. Deze mod heeft geen licentie: de maker houdt alle rechten. aVIary linkt alleen naar de eigen GitHub-release van de maker, en haalt de mod weg als de maker dat vraagt."
+  },
+  "how_to_use": {
+    "en": "Set a waypoint and press F4.",
+    "nl": "Zet een waypoint en druk op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicore"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "build-3.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/M4cs/vi-mods/releases/download/build-3.1/Meridian.zip",
+        "sha256": "9069752a7dcb1bbc9d3882be73bf0c657b7a5ebfe1d093e22b1c36a91418aa76",
+        "size": 696368
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Meridian.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

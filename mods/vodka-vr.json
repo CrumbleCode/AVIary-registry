@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "vodka-vr",
+  "name": "VodkaVR",
+  "author": "OGShotz",
+  "homepage": "https://github.com/OGShotz/VodkaVR",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "An experimental first-person VR camera: turn your head to look around, keep keyboard and mouse.",
+    "nl": "Een experimentele VR-camera in eerste persoon: kijk rond door je hoofd te draaien, met toetsenbord en muis."
+  },
+  "description": {
+    "en": "Needs a headset through SteamVR (OpenXR), Windows 11 and borderless window mode. This mod has no license: its author keeps all rights. aVIary only links to the author's own GitHub release, and removes the mod if the author asks.",
+    "nl": "Heeft een headset via SteamVR (OpenXR) nodig, Windows 11 en randloos venster. Deze mod heeft geen licentie: de maker houdt alle rechten. aVIary linkt alleen naar de eigen GitHub-release van de maker, en haalt de mod weg als de maker dat vraagt."
+  },
+  "how_to_use": {
+    "en": "Start SteamVR, then the game. In story mode, go to first person and press Ctrl + F11.",
+    "nl": "Start SteamVR en daarna het spel. Ga in de verhaalmodus naar eerste persoon en druk op Ctrl + F11."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+F11"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/OGShotz/VodkaVR/releases/download/v0.4.0/VodkaVR-0.4.0-win64.zip",
+        "sha256": "59f6c8a238e95882d4069ace4ce5b9b3912b02b4ad9a4ba41608c2e8799033e8",
+        "size": 258562
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/VodkaVR.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/VodkaVR/VodkaVR-OpenXR.exe",
+          "to": "{mods}/VodkaVR/",
+          "program": true
+        },
+        {
+          "from": "mods/VodkaVR/settings.ini",
+          "to": "{mods}/VodkaVR/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/VodkaVR/settings.ini"
+      ]
+    }
+  ]
+}

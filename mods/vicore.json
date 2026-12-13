@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "vicore",
+  "name": "ViCore",
+  "author": "M4cs",
+  "homepage": "https://github.com/M4cs/vi-mods",
+  "license": "None given",
+  "kind": "framework",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Shared core for M4cs' VI Mods (Coastline, Director, Fitment, Meridian, Scooter Preview).",
+    "nl": "Gedeelde kern voor VI Mods van M4cs (Coastline, Director, Fitment, Meridian, Scooter Preview)."
+  },
+  "description": {
+    "en": "This mod has no license: its author keeps all rights. aVIary only links to the author's own GitHub release, and removes the mod if the author asks.",
+    "nl": "Deze mod heeft geen licentie: de maker houdt alle rechten. aVIary linkt alleen naar de eigen GitHub-release van de maker, en haalt de mod weg als de maker dat vraagt."
+  },
+  "how_to_use": {
+    "en": "Nothing to do: the mods that need it bring it along.",
+    "nl": "Niets te doen: de mods die het nodig hebben, brengen het mee."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "build-3.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/M4cs/vi-mods/releases/download/build-3.1/ViCore.zip",
+        "sha256": "9d384ca48e48e11e553da5247f6fbbe2aaea6b072121daef398baf052dac9fc8",
+        "size": 594299
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViCore.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

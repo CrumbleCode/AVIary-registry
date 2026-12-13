@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "zombie-proto",
+  "name": "Zombie Invasion (prototype)",
+  "author": "junikka",
+  "homepage": "https://github.com/junikka/zombiegtvi",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A zombie invasion prototype: turn it on, raise the number of zombies and the police response.",
+    "nl": "Een prototype van een zombie-invasie: zet hem aan, verhoog het aantal zombies en de reactie van de politie."
+  },
+  "description": {
+    "en": "This mod has no license: its author keeps all rights. aVIary only links to the author's own GitHub release, and removes the mod if the author asks.",
+    "nl": "Deze mod heeft geen licentie: de maker houdt alle rechten. aVIary linkt alleen naar de eigen GitHub-release van de maker, en haalt de mod weg als de maker dat vraagt."
+  },
+  "how_to_use": {
+    "en": "Press - to start the invasion, 0 for more zombies, 9 for more police.",
+    "nl": "Druk op - om de invasie te starten, 0 voor meer zombies, 9 voor meer politie."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "-",
+      "0",
+      "9"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "release",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/junikka/zombiegtvi/releases/download/release/zombie_proto.asi",
+        "sha256": "487dcad80b38819585439880d23f54d7db9eb74f334b9955569b4bcef31297f6",
+        "size": 299008
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "zombie_proto.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}
