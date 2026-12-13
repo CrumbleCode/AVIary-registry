@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "radio-subtitles",
+  "name": "Radio Subtitles",
+  "author": "Rxdey",
+  "homepage": "https://github.com/Rxdey/radio-subtitles-mod",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Subtitles for radio, podcasts and police radio, plus a station that plays your own music with lyrics.",
+    "nl": "Ondertitels voor radio, podcasts en politieradio, plus een zender die je eigen muziek met songteksten speelt."
+  },
+  "description": {
+    "en": "The subtitles and menus are in Chinese. Ctrl+Shift+F2 previews the subtitles.",
+    "nl": "De ondertitels en menu's zijn in het Chinees. Ctrl+Shift+F2 toont een voorbeeld van de ondertitels."
+  },
+  "how_to_use": {
+    "en": "Turn on the radio in a car; subtitles appear at the bottom.",
+    "nl": "Zet de radio aan in een auto; ondertitels verschijnen onderaan."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Rxdey/radio-subtitles-mod/releases/download/v0.1.1/radio-subtitles-v0.1.1-larp.zip",
+        "sha256": "e813b929cffc76d2b2b227cd6b944532d732f87b2eb373a3ee9f75b9cedf1ad1",
+        "size": 11069216
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/radio-subtitles.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/radio-subtitles.tsv",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/self-radio/**",
+          "to": "{mods}/self-radio/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/self-radio/config.ini"
+      ]
+    }
+  ]
+}

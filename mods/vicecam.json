@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "vicecam",
+  "name": "ViceCam",
+  "author": "PEVsufferer",
+  "homepage": "https://github.com/PEVsufferer/ViceCam",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Free camera, teleport, waypoint tours and a benchmark overlay.",
+    "nl": "Vrije camera, teleport, rondes langs waypoints en een benchmark-overlay."
+  },
+  "description": {
+    "en": "Settings and waypoints are kept in %LOCALAPPDATA%\\ViceSuite\\ViceCam.",
+    "nl": "Instellingen en waypoints staan in %LOCALAPPDATA%\\ViceSuite\\ViceCam."
+  },
+  "how_to_use": {
+    "en": "F11 opens the menu (controller: LB + RB + Y). F12 turns the free camera on and off.",
+    "nl": "F11 opent het menu (controller: LB + RB + Y). F12 zet de vrije camera aan en uit."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/PEVsufferer/ViceCam/main/github%20screenshots/Screenshot%20%28121%29.png",
+    "https://raw.githubusercontent.com/PEVsufferer/ViceCam/main/docs/screenshots/freecam.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11",
+      "F12"
+    ]
+  },
+  "requires": [
+    {
+      "id": "viceasi"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceCam/releases/download/v1.2.0/ViceCam-v1.2.0-win64.zip",
+        "sha256": "d953d6e756ebcfee3f29035c90bd098e6b1c3ae218541e70031b24b46f25ba09",
+        "size": 654835
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceCam.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

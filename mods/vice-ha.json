@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "vice-ha",
+  "name": "ViceHA",
+  "author": "dekiller82",
+  "homepage": "https://github.com/dekiller82/ViceHA",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Sends the game's state (wanted level, health, vehicle, weather) to Home Assistant, for example to flash police lights at home.",
+    "nl": "Stuurt de toestand van het spel (wanted-niveau, gezondheid, voertuig, weer) naar Home Assistant, bijvoorbeeld om thuis zwaailichten te laten knipperen."
+  },
+  "description": {
+    "en": "Set your Home Assistant address and token in ViceHA.ini. The blueprints are on the author's page.",
+    "nl": "Stel je Home Assistant-adres en token in via ViceHA.ini. De blueprints staan op de pagina van de maker."
+  },
+  "how_to_use": {
+    "en": "Fill in ViceHA.ini in the mods folder, then play; Home Assistant gets the updates.",
+    "nl": "Vul ViceHA.ini in de mods-map in en speel; Home Assistant krijgt de updates."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/dekiller82/ViceHA/main/docs/setup-1.png",
+    "https://raw.githubusercontent.com/dekiller82/ViceHA/main/docs/setup-2.png",
+    "https://raw.githubusercontent.com/dekiller82/ViceHA/main/docs/setup-3.png",
+    "https://raw.githubusercontent.com/dekiller82/ViceHA/main/docs/setup-4.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/dekiller82/ViceHA/releases/download/v0.3.1/ViceHA-0.3.1.zip",
+        "sha256": "b7512c48a29b661c709635908ab5ba40559bb0ac5d08f183115a601e5ccd7234",
+        "size": 608733
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ViceHA.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceHA.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ViceHA.ini"
+      ]
+    }
+  ]
+}

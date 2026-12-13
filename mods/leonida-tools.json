@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "leonida-tools",
+  "name": "Leonida Tools",
+  "author": "rdj415",
+  "homepage": "https://github.com/rdj415/LeonidaTools",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A story-mode trainer: vehicles with previews, people, teleports and more.",
+    "nl": "Een trainer voor de verhaalmodus: voertuigen met voorbeelden, personen, teleports en meer."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the menu with F5 on larp, F6 on Darner or F7 on VIctory.",
+    "nl": "Open het menu met F5 op larp, F6 op Darner of F7 op VIctory."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/rdj415/LeonidaTools/main/docs/screenshots/solar-chrome-aircraft.jpg",
+    "https://raw.githubusercontent.com/rdj415/LeonidaTools/main/docs/screenshots/solar-chrome-supercars.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.9.1-leonida.7",
+      "released": "2026-12-07",
+      "asset": {
+        "url": "https://github.com/rdj415/LeonidaTools/releases/download/v0.9.1-leonida.7/LeonidaTools-0.9.1-leonida.7-larp.zip",
+        "sha256": "0c5db0c2a339d6bc95f8e2e4589af6c9bb940e24fe1bca35a68e330d11e17ee2",
+        "size": 7708039
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/LeonidaTools.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/LeonidaTools/**",
+          "to": "{mods}/LeonidaTools/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

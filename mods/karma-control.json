@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "karma-control",
+  "name": "Karma Control",
+  "author": "fartcannon420",
+  "homepage": "https://github.com/fartcannon420/karma-control",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "See and change your karma (sanity) level from the VISE menu.",
+    "nl": "Bekijk en wijzig je karma (sanity) vanuit het VISE-menu."
+  },
+  "how_to_use": {
+    "en": "Open the VISE menu (F4 or Insert) > Extensions > Karma.",
+    "nl": "Open het VISE-menu (F4 of Insert) > Extensions > Karma."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.4.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/fartcannon420/karma-control/releases/download/v1.0.0/KarmaControl-1.0.0.zip",
+        "sha256": "1a64d1c35468dab3816446a8d3221a0aab5356aecd1fd527f61b8efab284e8e0",
+        "size": 115687
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "KarmaControl-1.0.0/bin/plugins/karma_control.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "KarmaControl-1.0.0/bin/scripts/karma_adjust.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

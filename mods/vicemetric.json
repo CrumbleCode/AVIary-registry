@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "vicemetric",
+  "name": "ViceMetric",
+  "author": "ZdradaKali",
+  "homepage": "https://github.com/ZdradaKali/ViceMetric",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Digital car dashboards show km/h instead of mph.",
+    "nl": "Digitale dashboards in auto's tonen km/u in plaats van mph."
+  },
+  "how_to_use": {
+    "en": "Nothing to do: dashboards show km/h.",
+    "nl": "Niets te doen: dashboards tonen km/u."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/ZdradaKali/ViceMetric/releases/download/v0.2.0/ViceMetric.asi",
+        "sha256": "d5cc28f59068e725d1e27c269506178ce5fce7e8ec6a0c044851cc5d6380d2e0",
+        "size": 159744
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceMetric.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "cron-menu",
+  "name": "Cron",
+  "author": "eyyun",
+  "homepage": "https://github.com/eyyun/Cron",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A Turkish trainer and mod menu with its own look and themes.",
+    "nl": "Een Turkse trainer en modmenu met een eigen uiterlijk en thema's."
+  },
+  "description": {
+    "en": "The menu is in Turkish. The author's injector and .cmd files are not used.",
+    "nl": "Het menu is in het Turks. De injector en .cmd-bestanden van de maker worden niet gebruikt."
+  },
+  "how_to_use": {
+    "en": "In the game, press F5 to open the menu.",
+    "nl": "Druk in het spel op F5 om het menu te openen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F5"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.2",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/eyyun/Cron/releases/download/v1.2.2/Cron-v1.2.2-larp.zip",
+        "sha256": "19fc8fe7756b9be775a3d112b1fc653c39f8fd5e20b0ded439d3f65bb4422c71",
+        "size": 5194200
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Cron.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Cron/**",
+          "to": "{mods}/Cron/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

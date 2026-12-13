@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "flight-controls",
+  "name": "Flight Controls",
+  "author": "sebastttt",
+  "homepage": "https://github.com/sebastttt/FlightControls",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "GTA V-style keyboard and mouse controls for planes, helicopters and blimps.",
+    "nl": "Besturing met toetsenbord en muis zoals in GTA V voor vliegtuigen, helikopters en zeppelins."
+  },
+  "how_to_use": {
+    "en": "Get in an aircraft and fly with the GTA V PC controls.",
+    "nl": "Stap in een vliegtuig en vlieg met de pc-besturing van GTA V."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/sebastttt/FlightControls/releases/download/v1.0.0/FlightControls.asi",
+        "sha256": "6d9975ba28eed8541f47e997fd5a04627f315bf33d4994f1260584568ad2bf5e",
+        "size": 34914
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "FlightControls.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

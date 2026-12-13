@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "own-radio",
+  "name": "Own Radio",
+  "author": "Cosatal",
+  "homepage": "https://github.com/Cosatal/Own-Radio",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Adds a radio station that plays music files from your PC.",
+    "nl": "Voegt een radiozender toe die muziekbestanden van je pc speelt."
+  },
+  "description": {
+    "en": "Works on its own as xinput1_4.dll next to the game launcher, so it cannot be on together with VISE or other mods that use that file. Set the music folder in own_radio.ini.",
+    "nl": "Werkt op zichzelf als xinput1_4.dll naast de launcher, en kan dus niet samen aan met VISE of andere mods die dat bestand gebruiken. Stel de muziekmap in via own_radio.ini."
+  },
+  "how_to_use": {
+    "en": "Put music in the folder named in own_radio.ini, get in a car and tune to the new station.",
+    "nl": "Zet muziek in de map uit own_radio.ini, stap in een auto en kies de nieuwe zender."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{exe}/xinput1_4.dll"
+    ],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [
+    "vise"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/Cosatal/Own-Radio/releases/download/v1.0.0/own-radio-1.0.0-windows-x64.zip",
+        "sha256": "7934b648dc359dd36b12c53e691cdbe6d95c98d9b6b4d0b24302299498bb921a",
+        "size": 303710
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "own_radio.ini",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/own_radio.ini"
+      ]
+    }
+  ]
+}

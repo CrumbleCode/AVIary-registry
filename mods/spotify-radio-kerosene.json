@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "spotify-radio-kerosene",
+  "name": "Spotify Radio for Kerosene",
+  "author": "Yannam-Builds",
+  "homepage": "https://github.com/Yannam-Builds/spotify-radio-kerosene",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Plays the music from your PC's player (Spotify, YouTube and others) on the car radio, as a Kerosene addon.",
+    "nl": "Speelt de muziek van de speler op je pc (Spotify, YouTube en andere) op de autoradio, als Kerosene-addon."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open Kerosene (F5 on larp, F4 on VODKA) and go to Addons > Spotify Radio > Enabled.",
+    "nl": "Open Kerosene (F5 op larp, F4 op VODKA) en ga naar Addons > Spotify Radio > Enabled."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Yannam-Builds/spotify-radio-kerosene/main/docs/screenshot.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.7",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/Yannam-Builds/spotify-radio-kerosene/releases/download/v0.7/SpotifyRadio-0.7-larp-vodka-Kerosene-addon.zip",
+        "sha256": "8930d0777da2d42e488232421b817d395ef1fa05b1893d2e9fdd3cac96170bd5",
+        "size": 154030
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "SpotifyRadio-0.7/SpotifyRadio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

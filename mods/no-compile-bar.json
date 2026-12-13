@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "no-compile-bar",
+  "name": "No Compile Bar",
+  "author": "zro-zro-zro-zro",
+  "homepage": "https://github.com/zro-zro-zro-zro/NoCompileBar",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Hides the 'Compiling pipelines' bar at the top of the screen.",
+    "nl": "Verbergt de balk 'Compiling pipelines' bovenaan het scherm."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Nothing to do: the bar no longer shows.",
+    "nl": "Niets te doen: de balk verschijnt niet meer."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/zro-zro-zro-zro/NoCompileBar/main/docs/cover.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/zro-zro-zro-zro/NoCompileBar/releases/download/v1.0.0/NoCompileBar-1.0.0.zip",
+        "sha256": "acc5353ea0e70e4ec442a1c82a63a061601f90f3d95869e6b6d2eb49ef2e6176",
+        "size": 96227
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/NoCompileBar.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

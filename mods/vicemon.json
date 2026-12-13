@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "vicemon",
+  "name": "ViceMon",
+  "author": "PEVsufferer",
+  "homepage": "https://github.com/PEVsufferer/ViceMon",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "A small performance overlay (FPS, frame times, video memory) that can log benchmarks to CSV.",
+    "nl": "Een kleine prestatie-overlay (FPS, frametijden, videogeheugen) die benchmarks naar CSV kan schrijven."
+  },
+  "description": {
+    "en": "Logs and settings go to %LOCALAPPDATA%\\ViceSuite\\ViceMon, never to the game folder.",
+    "nl": "Logs en instellingen komen in %LOCALAPPDATA%\\ViceSuite\\ViceMon, nooit in de gamemap."
+  },
+  "how_to_use": {
+    "en": "The overlay shows when the game starts; see the author's page for its keys.",
+    "nl": "De overlay verschijnt als het spel start; de toetsen staan op de pagina van de maker."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/PEVsufferer/ViceMon/main/docs/screenshots/hud-outrun.png",
+    "https://raw.githubusercontent.com/PEVsufferer/ViceMon/main/docs/screenshots/hud-minimal.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "viceasi"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceMon/releases/download/v1.2.0/ViceMon-v1.2.0-win64.zip",
+        "sha256": "fd612be2dadc7f7fbe5216814d8e3e6ff9cb19a935bef525a4d8b87a4cdfc055",
+        "size": 602266
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceMon.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

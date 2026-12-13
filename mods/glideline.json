@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "glideline",
+  "name": "Glideline",
+  "author": "RealDCLN",
+  "homepage": "https://github.com/RealDCLN/glideline",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Glide on bicycles and motorcycles in the air, like in GTA V.",
+    "nl": "Zweef met fietsen en motoren door de lucht, zoals in GTA V."
+  },
+  "how_to_use": {
+    "en": "Jump with a bike and steer while in the air.",
+    "nl": "Spring met een fiets of motor en stuur in de lucht."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.4.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/RealDCLN/glideline/releases/download/v1.0.1/glideline-v1.0.1.zip",
+        "sha256": "b91081bcc4741adcb51033c837433de7dff8bce0f34d320b0047668d690965ab",
+        "size": 167055
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

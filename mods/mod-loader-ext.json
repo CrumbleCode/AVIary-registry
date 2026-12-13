@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "mod-loader-ext",
+  "name": "Mod Loader Extension",
+  "author": "mexht",
+  "homepage": "https://github.com/mexht/mod-loader-ext",
+  "license": "MIT",
+  "kind": "framework",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Lets VIctory and Darner load data mods (archives and loose files) from folders in mods, without touching the game.",
+    "nl": "Laat VIctory en Darner datamods (archieven en losse bestanden) laden uit mappen in mods, zonder het spel aan te raken."
+  },
+  "how_to_use": {
+    "en": "Put each data mod in its own folder in mods; see the author's page.",
+    "nl": "Zet elke datamod in een eigen map in mods; zie de pagina van de maker."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-06",
+      "asset": {
+        "url": "https://github.com/mexht/mod-loader-ext/releases/download/v0.1.0/mod_loader_ext-0.1.0.zip",
+        "sha256": "28ecd774f1228332b026194d337bc5ea10d9e3fd29a8e81f928bef770d3cddbb",
+        "size": 910642
+      },
+      "builds": {
+        "darner": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "mod_loader_ext-0.1.0/mod_loader_ext.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

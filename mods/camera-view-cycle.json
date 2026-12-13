@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "camera-view-cycle",
+  "name": "Camera View Cycle",
+  "author": "sebastttt",
+  "homepage": "https://github.com/sebastttt/CameraViewCycle",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "One key (V) cycles the camera distance and first person, like on PC in GTA V.",
+    "nl": "Eén toets (V) wisselt camera-afstand en eerste persoon, zoals op pc in GTA V."
+  },
+  "how_to_use": {
+    "en": "Press V to switch between camera distances and first person.",
+    "nl": "Druk op V om te wisselen tussen camera-afstanden en eerste persoon."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "V"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/sebastttt/CameraViewCycle/releases/download/v1.0.0/CameraViewCycle.asi",
+        "sha256": "70a2c4bb5d0981a310fd4e8b260c7b9f3f5e07176311e4750509033e444ab3cb",
+        "size": 34361
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "CameraViewCycle.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

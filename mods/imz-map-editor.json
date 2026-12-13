@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "imz-map-editor",
+  "name": "IMZ Map Editor",
+  "author": "TheImZguy",
+  "homepage": "https://github.com/TheImZguy/IMZMapEditor",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Place props, vehicles and people with a free camera, and save them as maps.",
+    "nl": "Plaats objecten, voertuigen en personen met een vrije camera en bewaar ze als kaart."
+  },
+  "description": {
+    "en": "Maps are saved in mods\\IMZMapEditor\\Maps; maps in Maps\\Autoload load every time the game starts.",
+    "nl": "Kaarten worden bewaard in mods\\IMZMapEditor\\Maps; kaarten in Maps\\Autoload laden telkens het spel start."
+  },
+  "how_to_use": {
+    "en": "In the game, press F1 to open the editor.",
+    "nl": "Druk in het spel op F1 om de editor te openen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F1"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.2",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/TheImZguy/IMZMapEditor/releases/download/v1.0.2/IMZMapEditor-v1.0.2.zip",
+        "sha256": "af7c5bb0e35dcda178db5151721158d3e5fc57b175d43af65a232249b40fffca",
+        "size": 530461
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "IMZMapEditor.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "IMZMapEditor/**",
+          "to": "{mods}/IMZMapEditor/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}
