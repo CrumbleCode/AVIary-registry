@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "flying-cars",
+  "name": "Flying Cars",
+  "author": "iMex6K",
+  "homepage": "https://github.com/iMex6K/FlyingCarsGTAVI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles",
+    "gameplay"
+  ],
+  "summary": {
+    "en": "The San Andreas flying cars cheat: call CJ and take off.",
+    "nl": "De vliegende-auto's-cheat uit San Andreas: bel CJ en stijg op."
+  },
+  "how_to_use": {
+    "en": "Type RIPAZHA or press Ctrl+Shift+U (or call Carl Johnson on the phone). Drive about 60 km/h and press Num5 or Arrow Down to take off.",
+    "nl": "Typ RIPAZHA of druk op Ctrl+Shift+U (of bel Carl Johnson met je telefoon). Rij ongeveer 60 km/u en druk op Num5 of pijl omlaag om op te stijgen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+Shift+U"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.3.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/iMex6K/FlyingCarsGTAVI/releases/download/v1.1.0/FlyingCars-1.1.0.zip",
+        "sha256": "ba80684e4321fce36447d1eedc117f7ec23ce5ca7b0d1e10660232e2ed00b40d",
+        "size": 171075
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/FlyingCars/FlyingCars.ini"
+      ]
+    }
+  ]
+}

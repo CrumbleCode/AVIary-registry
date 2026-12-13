@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "nofilter",
+  "name": "No Filter",
+  "author": "keiranross",
+  "homepage": "https://github.com/keiranross/nofilter",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Takes the game's screen filters off: the dark vignette and the yellow-green tint.",
+    "nl": "Haalt de schermfilters van het spel weg: het donkere vignet en de geelgroene tint."
+  },
+  "how_to_use": {
+    "en": "Nothing to do: VISE loads the script at once. Switch the mod off to get the filters back.",
+    "nl": "Niets te doen: VISE laadt het script meteen. Zet de mod uit om de filters terug te krijgen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.4.0"
+    }
+  ],
+  "conflicts": [
+    "no-vignette"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/keiranross/nofilter/releases/download/v1.0.0/nofilter.luau",
+        "sha256": "47f89606b9300943b028f3b5bf1adf1f21942a0dc77ea65db5d40464314df885",
+        "size": 9120
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "nofilter.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "truekeys",
+  "name": "TrueKeys",
+  "author": "FiveNine",
+  "homepage": "https://github.com/FiveNine/truekeys",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Native keyboard and mouse controls: keys send the game's own actions, with keycap prompts on screen.",
+    "nl": "Echte toetsenbord- en muisbesturing: toetsen sturen de eigen acties van het spel, met toetsen in de prompts op het scherm."
+  },
+  "how_to_use": {
+    "en": "aVIary opens the TrueKeys installer: press Browse, pick the game folder (the one with the game's .exe) and press Install. Then start the game as usual.",
+    "nl": "aVIary opent de installer van TrueKeys: druk op Browse, kies de spelmap (die met de .exe van het spel) en druk op Install. Start daarna het spel zoals altijd."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.4",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/FiveNine/truekeys/releases/download/v0.4.4/truekeys-0.4.4-windows.zip",
+        "sha256": "07aca668f166bd896512e932180bb188855a1e194add10555a74284da28ce8d5",
+        "size": 2232857
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested",
+        "darner": "untested",
+        "victory": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "truekeys-0.4.4/truekeys-installer.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      }
+    }
+  ]
+}
