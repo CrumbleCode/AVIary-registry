@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vicehustling",
+  "name": "VICEHUSTLING",
+  "author": "sylvester",
+  "homepage": "https://github.com/Sylvester404/VICEHUSTLING",
+  "license": "CC-BY-NC-4.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A drug dealing mod for story mode: buy from the Plug, break it down, sell to customers who text you, and take turf from the gangs.",
+    "nl": "Een drugsdealmod voor de verhaalmodus: koop bij de Plug, verdeel het spul, verkoop aan klanten die je sms'en en neem gebied over van de bendes."
+  },
+  "description": {
+    "en": "Beta. This mod's licence is CC BY-NC 4.0 (non-commercial, not an open-source licence). The helper plugin drug-inv.asi has no source in the repo; the Luau scripts are readable. The author's Install.bat is not used; aVIary places the files and switches VISE's overlay on.",
+    "nl": "Bèta. De licentie van deze mod is CC BY-NC 4.0 (niet-commercieel, geen open-sourcelicentie). Van de hulpplugin drug-inv.asi staat geen broncode in de repo; de Luau-scripts zijn leesbaar. De Install.bat van de maker wordt niet gebruikt; aVIary zet de bestanden neer en zet de overlay van VISE aan."
+  },
+  "how_to_use": {
+    "en": "Take out your phone and press Y / Triangle (O on the keyboard) to open the TRAP app. VISE loads at most 8 scripts: switch off other VISE script mods if it does not show. On VODKA, VISE's own mouse-and-keyboard plugin can get in the way.",
+    "nl": "Pak je telefoon en druk op Y / Driehoek (O op het toetsenbord) om de TRAP-app te openen. VISE laadt hoogstens 8 scripts: zet andere VISE-scriptmods uit als hij niet verschijnt. Op VODKA kan de muis-en-toetsenbordplugin van VISE zelf in de weg zitten."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "O"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.3.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.12",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Sylvester404/VICEHUSTLING/releases/download/1.0.12/VICEHUSTLING-1.0.12-VODKA-easy.zip",
+        "sha256": "0f5e675abe2e2bac5012d628c01272622e91397bcbfce4416c85aeabdfdb3bf7",
+        "size": 447244
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "VICEHUSTLING-1.0.12-VODKA/files/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VICEHUSTLING-1.0.12-VODKA/files/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ]
+    }
+  ]
+}
