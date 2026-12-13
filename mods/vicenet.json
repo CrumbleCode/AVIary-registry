@@ -147,6 +147,34 @@
       "changelog": {
         "en": "## 2.0.1\r\n\r\n- **Pick who you're talking to, under the text box:** everyone near you is listed by name under the text box. Press Down to select the row, then Left/Right to pick someone (highlighted teal). Your message goes to them, even after they walk away (they answer from up to the snapshot range; out of range, you're told they're too far to hear you). \"Auto\" lets ViceNet decide again. The pick stays until you change it.\r\n- **The version shows in game:** on the phone's status bar and above the text box (and in the F3 menu header, as before).\r\n- From now on every change request gets its own version number.\r\n\r\n## 1.31.0\r\n\r\n- **Roleplay stays roleplay:** asterisks are checked and fixed before"
       }
+    },
+    {
+      "version": "2.1.5",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.1.5/ViceNet-2.1.5-vise.zip",
+        "sha256": "a7004cee484522a5f861c73c392d9b972f51f1a613a7ea548c29878c4e48c2b3",
+        "size": 12657399
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.1.5-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.1.5-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ViceNet changelog\r\n\r\n## 2.1.5\r\n\r\n- **Companions' looks are kept again.** With ViceHook.dll loaded, every spawn went through ViceHook's spawner. That spawner takes no outfit key, so each respawned companion came back as the same model in a random outfit: other clothes, hair and face. A person with a saved look is now spawned through ViceNet's own create path, which passes their outfit key, the same as 2.0.67 did. ViceHook is used only when that path can't run. Their saved key was never overwritten, so they come back the way they were first seen.\r\n- **Cars:** a car that turned up late was noted as theirs, but kept the random look the game spawned it in. With ViceHook this is the usual case: "
+      }
     }
   ]
 }

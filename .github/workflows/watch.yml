@@ -1,16 +1,19 @@
 name: Watch
-# Daily: find newer releases of listed mods and report them as an issue in THIS repo.
+# Daily: add new releases of listed mods whose files fit the existing rules, and screenshots for
+# mods without any, on the branch bot/new-versions. Reports in an issue in THIS repo with a link
+# to open the pull request; a curator reviews it as any other. Releases that do not fit the rules
+# are listed in the issue for a curator to look at.
 on:
   schedule:
     - cron: "30 5 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   issues: write
 
 env:
-  TOOLS_REV: c9babf281c713df375dc3db00e15b6a6fb1d8129
+  TOOLS_REV: f509fd3b4c8487a7ffd3a5f82222b6586e905acf
 
 jobs:
   watch:
@@ -21,13 +24,47 @@ jobs:
       - name: Check for new releases
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: registry-tools watch . > report.md
+        run: |
+          registry-tools watch . > report.md
+          registry-tools versions . --max 5 > versions.txt
+          registry-tools images . > images.txt
+          cat versions.txt images.txt
+      - name: Put the changes on a branch
+        id: branch
+        run: |
+          if git diff --quiet -- mods; then echo "changed=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          registry-tools validate .
+          git config user.name "aviary-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B bot/new-versions
+          git add mods
+          git commit -q -m "New versions and screenshots $(date +%F)"
+          git push -f origin bot/new-versions
+          echo "changed=yes" >> "$GITHUB_OUTPUT"
       - name: Report
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if grep -qE ": (new release|repo or release gone)" report.md; then
-            gh issue create --repo "${{ github.repository }}" --title "New releases $(date +%F)" --label update --body-file report.md
+          {
+            if [ "${{ steps.branch.outputs.changed }}" = yes ]; then
+              echo "## Ready to review"
+              echo
+              echo "New versions and screenshots are on the branch \`bot/new-versions\`:"
+              echo
+              grep -h ": added\|image(s)" versions.txt images.txt | sed 's/^/- /' || true
+              echo
+              echo "**[Open the pull request](https://github.com/${{ github.repository }}/compare/main...bot/new-versions?expand=1)** (CI checks every download)."
+              echo
+            fi
+            if grep -qE ": new release needs a curator|: repo or release gone" report.md versions.txt; then
+              echo "## Needs a curator"
+              echo
+              grep -h ": new release needs a curator" versions.txt | sed 's/^/- /' || true
+              grep -hE ": (repo or release gone)" report.md | sed 's/^/- /' || true
+            fi
+          } > issue.md
+          if [ -s issue.md ]; then
+            gh issue create --repo "${{ github.repository }}" --title "Mod updates $(date +%F)" --label update --body-file issue.md
           else
             echo "Nothing new."
           fi

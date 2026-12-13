@@ -88,7 +88,8 @@
       ],
       "changelog": {
         "en": "ReVIved 0.1.23 · Launcher 3.1.13\n\nDownload **ReVIved-0.1.23-Multiplayer-Windows.zip**, extract it, and run **ReVIved-Launcher.exe**. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you. It plays with 0.1.18 servers and players.\n\nNew since 0.1.18:\n- **Relays in three regions.** Host > Public (relay) now has a map: Europe (Germany), US East and US West. **Auto** picks the one that answers your PC fastest; click a dot or a pill to choose another. Pick the region closest to most of your players. The US relays are new: tell us how hosting through them goes.\n- **Discord status.** With Discord open, your profile shows ReVIvedMP: in the launcher, hosting, or …"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.18",
@@ -196,6 +197,60 @@
       ],
       "changelog": {
         "en": "ReVIved 0.1.17 · Launcher 3.1.9\r\n\r\nDownload **ReVIved-0.1.17-Multiplayer-Windows.zip**, extract it, and run **ReVIved-Launcher.exe**. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\r\n\r\nThe first 0.1 release: accounts, a public server list and hosting with no setup.\r\n\r\n**Hosting with no setup**\r\n- Host > **Public (relay)** > START: your server goes up and is listed. No port forwarding, no VPN or LAN, no playit.gg tunnel. Players connect through the ReVIvedMP relay, and your home address is never shown.\r\n\r\n**Accounts and friends**\r\n- Make a ReVIvedMP account at accounts.revivedmp.online with only an @username: no email needed.\r\n- Sign in from the launcher "
+      }
+    },
+    {
+      "version": "0.1.73",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/ReVIvedMP/ReVIved-MP/releases/download/v0.1.73/ReVIved-0.1.73-Multiplayer-Windows.zip",
+        "sha256": "956e66a6dad89475e21237be39ab50f953d590f66a06d3095beea1024b52c167",
+        "size": 10345232
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ReVIved-0.1.73/mods/*.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ReVIved-0.1.73/ReVIved-Launcher.exe",
+          "to": "{mods}/ReVIved/",
+          "program": true
+        },
+        {
+          "from": "ReVIved-0.1.73/server/revived-server.exe",
+          "to": "{mods}/ReVIved/server/",
+          "program": true
+        },
+        {
+          "from": "ReVIved-0.1.73/server/plugins/**",
+          "to": "{mods}/ReVIved/server/plugins/"
+        },
+        {
+          "from": "ReVIved-0.1.73/presets/**",
+          "to": "{mods}/ReVIved/presets/"
+        },
+        {
+          "from": "ReVIved-0.1.73/START-HERE.md",
+          "to": "{mods}/ReVIved/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "ReVIved-0.1.73/ReVIved-Launcher.exe",
+          "label": {
+            "en": "Open ReVIved launcher",
+            "nl": "Open ReVIved-launcher"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "ReVIved 0.1.73 · Launcher 4.0.1\r\n\r\nDownload **ReVIved-0.1.73-Multiplayer-Windows.zip**, extract it, open `START-HERE.md`. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\r\n\r\nEveryone in a session needs this build for the police and traffic changes. The zip has `WHATS-NEW.md` (what changed), checks to try at the top of `TESTS.md` and `Hosting-a-ReVIvedMP-server.pdf` (24/7 servers step by step, including the optional Docker setup). After playing, everyone runs `tools\\Send-Logs.cmd` and sends the ZIP it makes.\r\n\r\nNew in 0.1.73 (since 0.1.23):\r\n\r\n### Police\r\n- **Lights work for everyone.** Police cars (and other special vehicles) are made on your screen as th"
       }
     }
   ]

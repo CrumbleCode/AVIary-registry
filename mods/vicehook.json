@@ -89,6 +89,35 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\nInstall: copy bin/ViceHook.dll and bin/ViceMenu.asi into your layer's mods folder, replacing the old ones. The README's \"Other layers\" table lists the folder for each layer.\r\n\r\n**Fixed**\r\n- Teleport to waypoint no longer crashes the game under larp (#9). It waits 150 m above the waypoint, where the game streams the ground in (at the old 800 m it never did), and asks for the ground only once its collision is loaded: under larp the ground check faulted on every call while it wasn't. Under VIctory it now lands where it used to stop in mid-air.\r\n\r\n**New in ViceMenu**\r\n- Settings kept in ViceMenu.ini beside ViceMenu.asi: every toggl"
       }
+    },
+    {
+      "version": "0.9.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.9.0/ViceHook-0.9.0-windows-x64.zip",
+        "sha256": "3816da41e86a65f8e4149c56a2b759e54ff674dae5b39995fd063743f2fd771f",
+        "size": 1583408
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\nThis is the first release since 0.6.1. It also carries everything from 0.7.0 and 0.8.0, which were never released on their own.\r\n\r\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). It finds the mods folder of each layer on the PC (VIctory, darner, larp, VODKA), puts ViceHook.dll and ViceMenu.asi there over the old ones, keeps ViceMenu.ini and your other mods, and lists the folders it changed. `-DryRun` only says what it would do. By hand: copy bin/ViceHook.dll and bin/ViceMenu.asi into your layer's mods folder. ViceMenu.ini from 0.6 to 0.8 works unchanged. The three saved positions from 0.6 b"
+      }
     }
   ]
 }

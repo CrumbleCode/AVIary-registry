@@ -79,6 +79,28 @@
       "changelog": {
         "en": "First public version of the Vice City Uncrashed Bridge Mod: fly the Uncrashed FPV drone in GTA VI (larp).\n\n> **Vibe-coded project, written entirely by Claude Opus 5.5.** Full of bugs, lightly tested: back up your GTA save files first. Updates of Uncrashed or larp will probably break it. You need your own copy of Uncrashed on Steam.\n\n### Install\n\n1. Download `vicecity-uncrashed-bridge-mod-0.1.0.zip` below.\n2. Open `%LOCALAPPDATA%\\CNF-Larp` (if `bin\\winmm.dll` already exists there, keep a copy of it).\n3. Copy the zip's `bin` and `mods` folders into it, merging with the folders already there.\n4. Close Uncrashed, start GTA VI with larp, press **F11**.\n\nFull guide: [README](https://github.com/Lav"
       }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Lavagnou/vicecity-uncrashed-bridge-mod/releases/download/v0.2.1/vicecity-uncrashed-bridge-mod-0.2.1.zip",
+        "sha256": "382ea83f3c8c283edcf54e487f4a19f371c4b99ca62b99c365697ccc281e98d4",
+        "size": 4206137
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A fix for GTA's HUD, which could stay missing after a flight.\n\n> **Vibe-coded project, written entirely by Claude Opus 5.5.** Full of bugs, lightly tested: back up your GTA save files first. Updates of Uncrashed or larp will probably break it. You need your own copy of Uncrashed on Steam.\n\n### Install\n\n1. Download `vicecity-uncrashed-bridge-mod-0.2.1.zip` below.\n2. Open your larp folder: `%LOCALAPPDATA%\\CNF-Larp-Community` for **LarpCity**, `%LOCALAPPDATA%\\CNF-Larp` for the **CNF build**.\n3. Copy the zip's files into it, merging with the folders already there:\n   - **LarpCity**: the `mods` folder only (LarpCity loads mods itself).\n   - **CNF build**: the `bin` and `mods` folders (if `bin\\win"
+      }
     }
   ]
 }

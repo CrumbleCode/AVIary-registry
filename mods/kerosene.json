@@ -79,6 +79,53 @@
       "changelog": {
         "en": "**Become anyone and keep the story, outfits that come back 1:1, any menu row on a key, Auto Drive, Super Jump, Heat, and the menu in eight languages.** Wear Their Look keeps you Jason or Lucia in anyone's look, so missions, the phone and shops keep working, and Restore Original Character always brings you back exactly as you were. Saved outfits come back piece for piece in about a second, and every one of the Wardrobe's 6,311 pieces is named and in the right list. Key Bindings put any row of the menu on a key, a combination or two pad buttons, and your options are remembered between sessions.\n\n**Downloads:** `Kerosene-0.11.0-alpha-larp.zip` for larp (CNF), GIMZZY's build, LarpCity, …"
       }
+    },
+    {
+      "version": "0.11.1-alpha",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.11.1-alpha/Kerosene-0.11.1-alpha-larp.zip",
+        "sha256": "8e30717aecf466633bc9ca058170e75a6cb30553d0585643ba00c863b0623d9c",
+        "size": 6840350
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Kerosene.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Kerosene/*.txt",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/banner.png",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/locales/**",
+          "to": "{mods}/Kerosene/locales/"
+        },
+        {
+          "from": "mods/Kerosene/pricedown/**",
+          "to": "{mods}/Kerosene/pricedown/"
+        },
+        {
+          "from": "mods/Kerosene/themes/**",
+          "to": "{mods}/Kerosene/themes/"
+        },
+        {
+          "from": "mods/Kerosene/xmas/**",
+          "to": "{mods}/Kerosene/xmas/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Smooth again with Kerosene loaded: no more stutter after Wear Their Look, no more hitches on a steady beat, and one menu where Lossless Scaling showed two or the screen went black.** Once Wear Their Look had been used, Kerosene kept watching Jason and Lucia every session, even with the look off, and on some games it rebuilt them over and over: a stutter on a fixed rhythm, and for some players 2 FPS until Kerosene was unloaded. That's fixed, so deleting `wear_look.ini` is no longer needed, and a few small hitches every second or two are gone for everyone.\n\n**And the Vehicle section is overhauled:** a **Mod Shop** with every slot of the car you're in and every part the game lists for it, by "
+      }
     }
   ]
 }

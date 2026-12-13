@@ -155,6 +155,31 @@
       "changelog": {
         "en": "### Chiev VI v0.6.8: new mouse menu, bodyguards you pick and arm, Kerosene tools\n\n**Works with larp 1.3.0.** Update if you have v0.6.7 or older.\n\n### New\n- **Experimental UI** (**Settings > Experimental UI**): a window with the main pages in a sidebar and the options in cards, in the same glass look as the list menu. Works with the **mouse**: point to select, left click to run, right click to go back, the **wheel** scrolls. Car and weapon pages turn into a **gallery** of tiles, weapons grouped by type. The list menu stays the default.\n- **Bodyguards** (**Spawn > Squad**):\n  - **Spawn a bodyguard**: pick who (a copy of you, or anyone from the people list).\n  - **Bodyguard weapons**: give your"
       }
+    },
+    {
+      "version": "0.7.3",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Lechefdev/chiev-vi/releases/download/v0.7.3/Chiev-VI-Setup.exe",
+        "sha256": "de34cfe0a93a6de9adbc93169ab45ec9537595713cff4a5282bee9c2f97a1461",
+        "size": 9143296
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "Chiev-VI-Setup.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "### Chiev VI v0.7.3: prone, stash, paint and nitrous, search, menu styles\n\n**Works with larp (1.1.8 to 1.3.1-rc.4), LarpCity Neo and VODKA.** Update if you have v0.7.2 or older.\n\n### New\n- **Search every option** (top of the menu): type to find any option in the whole menu. Best matches first, and it understands a few other words (e.g. \"money\" finds cash).\n- **Menu style** (Settings): five looks: Vice Glass, GTA VI, Banner, Classic and Sidebar. Kept for the next sessions.\n\n### New, experimental (Settings > Show experimental options)\n- **Prone** (Player > Prone): turn on the prone key, then **F3** lies down and gets up, using the game's own lie-down, crawl and get-up. Holding a weapon while l"
+      }
     }
   ]
 }

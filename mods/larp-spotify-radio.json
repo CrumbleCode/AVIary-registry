@@ -59,6 +59,31 @@
       "changelog": {
         "en": "# Spotify Radio v2.0.0\n\nThe biggest update of Spotify Radio is here.\n\nWhat started as a simple Spotify integration now brings multiple music sources, native real-time metadata, personal listening devices, spatial audio, and a new visual identity to the game’s radio.\n\nBuilt with the community, for the community.\n\n## What’s new\n\n### Multiple music sources\n\n- Spotify desktop, YouTube Music through **YTMDesktop**, and local music.\n- Change sources and select a music folder in the installer. Local playback supports shuffle, optional subfolders, and MP3, FLAC, WAV, M4A, AAC and WMA when the Windows codecs can decode them.\n- YTMDesktop has a separate volume control and optional autoplay. Spotify …"
       }
+    },
+    {
+      "version": "2.0.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/alexguale0508/LARP-SpotifyRadio/releases/download/v2.0.1/SpotifyRadioSetup.exe",
+        "sha256": "7be2d41eb5a03fd77779fdb0e3b287ce3f14d21a988234ef5e756f4eb92111fd",
+        "size": 43057152
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "SpotifyRadioSetup.exe",
+        "uninstall_help": {
+          "en": "Close the game, then press Uninstall in the installer.",
+          "nl": "Sluit het spel en druk dan in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "## What’s new\n\nSpotify Radio v2.0.1 is a maintenance release for Spotify desktop, YouTube Music through YTMDesktop, and local music. Each source now has its own station artwork and name. Select a source in the installer while the runner is closed.\n\n| Source | In-game station name |\n| --- | --- |\n| Spotify desktop | Spotify Radio |\n| YouTube Music through YTMDesktop | YT Music Radio |\n| Local music folder | Local Music Radio |\n\n## Fixes and improvements\n\n- **Headphones and receiver transitions.** Tuning away from the custom station silences its audio without pausing the music source. A confirmed receiver power-off can pause playback. The mod only resumes playback it paused and respects manual"
+      }
     }
   ]
 }

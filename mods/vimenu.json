@@ -83,6 +83,31 @@
       "changelog": {
         "en": "Initial v1.0.0 release. SHA-256: 58c8e00e9d63d1373e20439a79ec7909096d217adcd16b83b6ad9c358082d73e (VImenu-v1.0.0-win64.zip)"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/VImenu/releases/download/v1.2.0/VImenu-v1.2.0-win64.zip",
+        "sha256": "e114ca4f0c280673dd39389615da5f85240f5d0be31e49c554b5f60cd1287ffb",
+        "size": 745969
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VImenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Part of [ViceSuite](https://github.com/PEVsufferer/ViceSuite): ViceSuite branding, a conflict-free keymap, settings and logs under `%LOCALAPPDATA%\\ViceSuite\\`, and safer D3D12/WndProc hook sharing between the suite mods.\n\nBuilt from `main` with Release x64 (0 warnings), and all unit tests passed. The UIs were checked visually in a headless D3D12/D3D11 test harness on a hidden desktop (all overlays open at once, 1920x1080). The README screenshots were then retaken in the game.\n\n**Full Changelog**: https://github.com/PEVsufferer/VImenu/compare/v1.1.0...v1.2.0\n\n### Asset update (2026-12-13)\nThe zip attached here was rebuilt from `main` and differs from the `v1.2.0` tag:\n- The footer bar is now "
+      }
     }
   ]
 }

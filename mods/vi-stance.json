@@ -110,6 +110,60 @@
       "changelog": {
         "en": "## Lock gameplay input while VI-Stance is open\n\n- Block runner gameplay keyboard, relative raw mouse movement/buttons/wheel and\n  XInput buttons/sticks/triggers while the dedicated tuning panel is open.\n- Keep official VISE/Luau UI inputs unfiltered so navigation and F6/Escape/B still work.\n- Release on close/unload. Enter/Escape and pad A/B held during close are drained\n  until released instead of triggering an immediate gameplay action.\n- Fail open if UI heartbeats stop; missing render callbacks also close/release\n  the panel. No permanent gameplay lock after a stalled UI.\n- Reserve F6 at host message dispatch so Larp's native mouse-capture shortcut\n  does not toggle alongside VI-Stance.\n-"
       }
+    },
+    {
+      "version": "0.6.0-alpha.2",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/embrayage/VI-Stance/releases/download/v0.6.0-alpha.2/VI-Stance-v0.6.0-alpha.2-windows-x64.zip",
+        "sha256": "ec53e815513bc14cb0478972c48bbd5664ad05c738eb8eaa186f46b95ab4c831",
+        "size": 225616
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi-stance.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/vi-stance/**",
+          "to": "{exe}/plugins/vi-stance/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Dedicated VI-Stance interface â€” official VISE stays unchanged\r\n\r\nVI-Stance no longer ships or requires our modified VISE Menu companion.\r\nThis archive contains **only VI-Stance, its UI template and documentation**;\r\nno VISE core, VISE Menu, Luau runtime, runner or game binaries.\r\n\r\n### Interface\r\n\r\n- **F6** opens/closes the dedicated VI-Stance window, independently of the trainer menu.\r\n- Six front/rear height/camber/width rows, with current values and **RESET | - | +**.\r\n- Up/Down / D-pad selects; Left/Right adjusts; Enter/A resets the selected field\r\n  or runs a selected profile action; Escape/B closes; Ctrl+S saves.\r\n- Height/width retain 5 mm steps; camber retains **0.1-degree steps"
+      }
+    },
+    {
+      "version": "0.5.0-alpha.1",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/embrayage/VI-Stance/releases/download/v0.5.0-alpha.1/VI-Stance-v0.5.0-alpha.1-windows-x64.zip",
+        "sha256": "12ccbb872772cd93fda843fad75b7fa13d55cd8563e6ed148f7db0d566ac81c1",
+        "size": 1613261
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi-stance.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/vi-stance/**",
+          "to": "{exe}/plugins/vi-stance/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Transition recovery + compact tuning controls\n\n- Recover verified wheel/suspension references after internal reconstruction,\n  preserving recognizable baselines instead of applying offsets twice.\n- Follow the active protagonist and defer writes during player-switch transitions.\n- Retry failed profile reads and initially unavailable geometry, including after exit.\n- Discover saved last-player vehicles on foot when exposed by the game. No world scan.\n- Six compact rows: front height/camber/width, then rear height/camber/width.\n  Each displays its value and **RESET | - | +**. Left/Right adjust; Enter/gamepad A\n  resets only that setting. Camber remains **0.1-degree steps**; height/width **5 "
+      }
     }
   ]
 }
