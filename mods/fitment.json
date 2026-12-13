@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "fitment",
+  "name": "Fitment",
+  "author": "M4cs",
+  "homepage": "https://github.com/M4cs/vi-mods",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Per-car suspension, camber, wheel offset and wheel size.",
+    "nl": "Per auto ophanging, camber, wielverzet en wielmaat."
+  },
+  "description": {
+    "en": "Part of M4cs' VI Mods for VODKA. This mod has no license: its author keeps all rights. aVIary only links to the author's own GitHub release, and removes the mod if the author asks.",
+    "nl": "Onderdeel van VI Mods van M4cs voor VODKA. Deze mod heeft geen licentie: de maker houdt alle rechten. aVIary linkt alleen naar de eigen GitHub-release van de maker, en haalt de mod weg als de maker dat vraagt."
+  },
+  "how_to_use": {
+    "en": "In a car, press F1.",
+    "nl": "Druk in een auto op F1."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F1"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicore"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "build-3.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/M4cs/vi-mods/releases/download/build-3.1/Fitment.zip",
+        "sha256": "18ac2186ad92d2dcb1837fcd011d28eeac33ed7b06923bc75fc08582799a7c90",
+        "size": 787323
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Fitment.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "custom-radio-station",
+  "name": "GTA6 Custom Radio",
+  "author": "kunaiss",
+  "homepage": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Adds your own station to the radio wheel: local music, YouTube playlists, Plex or Spotify, heard from the car in 3D.",
+    "nl": "Voegt je eigen zender toe aan het radiowiel: lokale muziek, YouTube-afspeellijsten, Plex of Spotify, in 3D te horen vanuit de auto."
+  },
+  "description": {
+    "en": "The author's installer (.cmd) is not used; aVIary installs VISE and the plugin. This mod has no license: its author keeps all rights. aVIary only links to the author's own GitHub release, and removes the mod if the author asks.",
+    "nl": "De installer (.cmd) van de maker wordt niet gebruikt; aVIary installeert VISE en de plugin. Deze mod heeft geen licentie: de maker houdt alle rechten. aVIary linkt alleen naar de eigen GitHub-release van de maker, en haalt de mod weg als de maker dat vraagt."
+  },
+  "how_to_use": {
+    "en": "Get in a car and pick the Custom station on the radio wheel. Settings are in the station's own menu.",
+    "nl": "Stap in een auto en kies de zender Custom op het radiowiel. Instellingen staan in het eigen menu van de zender."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.7.3",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/download/v1.7.3/GTA6-Custom-Radio.zip",
+        "sha256": "52f8d8308cc4c2b4a554692f2063738c4c738d166a15767fbc38cc62f25d4f53",
+        "size": 17700029
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6-Custom-Radio/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

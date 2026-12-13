@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "vodka-radio-mod",
+  "name": "VODKA Radio Mod",
+  "author": "pwndr",
+  "homepage": "https://github.com/pwndr/VODKA-Radio-Mod",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "A radio station called VODKA that plays your own music files, with title and artist on the radio wheel.",
+    "nl": "Een radiozender VODKA die je eigen muziekbestanden speelt, met titel en artiest op het radiowiel."
+  },
+  "description": {
+    "en": "This mod has no license: its author keeps all rights. aVIary only links to the author's own GitHub release, and removes the mod if the author asks.",
+    "nl": "Deze mod heeft geen licentie: de maker houdt alle rechten. aVIary linkt alleen naar de eigen GitHub-release van de maker, en haalt de mod weg als de maker dat vraagt."
+  },
+  "how_to_use": {
+    "en": "Set your music folder in vodka_radio_mod.ini, then pick the VODKA station in a car.",
+    "nl": "Stel je muziekmap in via vodka_radio_mod.ini en kies dan de zender VODKA in een auto."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/pwndr/VODKA-Radio-Mod/releases/download/v1.0.0/vodka-radio-mod-v1.0.0.zip",
+        "sha256": "8ecfe87c5e326c6aa689eb57b93d0879a2ea1f449860e821770eff893f32c3ae",
+        "size": 623426
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/vodka_radio_mod.ini"
+      ]
+    }
+  ]
+}

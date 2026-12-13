@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "pinpoint",
+  "name": "Pinpoint",
+  "author": "M4cs",
+  "homepage": "https://github.com/M4cs/vi-mods",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Experimental fix for the map asking for confirmation again and again.",
+    "nl": "Experimentele fix voor de kaart die steeds opnieuw om bevestiging vraagt."
+  },
+  "description": {
+    "en": "Part of M4cs' VI Mods for VODKA. This mod has no license: its author keeps all rights. aVIary only links to the author's own GitHub release, and removes the mod if the author asks.",
+    "nl": "Onderdeel van VI Mods van M4cs voor VODKA. Deze mod heeft geen licentie: de maker houdt alle rechten. aVIary linkt alleen naar de eigen GitHub-release van de maker, en haalt de mod weg als de maker dat vraagt."
+  },
+  "how_to_use": {
+    "en": "Nothing to do: it works as soon as the game loads.",
+    "nl": "Niets te doen: het werkt zodra het spel geladen is."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "build-3.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/M4cs/vi-mods/releases/download/build-3.1/Pinpoint.zip",
+        "sha256": "1eb93c5c98d40b8ace2fee58773c48e89f549fffedb150f2bc6d79675dd7b10b",
+        "size": 106720
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Pinpoint.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

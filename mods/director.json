@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "director",
+  "name": "Director",
+  "author": "M4cs",
+  "homepage": "https://github.com/M4cs/vi-mods",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "A live cinematic camera with keyframes and rolling 30-second clips.",
+    "nl": "Een filmische camera met keyframes en doorlopende clips van 30 seconden."
+  },
+  "description": {
+    "en": "Part of M4cs' VI Mods for VODKA. This mod has no license: its author keeps all rights. aVIary only links to the author's own GitHub release, and removes the mod if the author asks.",
+    "nl": "Onderdeel van VI Mods van M4cs voor VODKA. Deze mod heeft geen licentie: de maker houdt alle rechten. aVIary linkt alleen naar de eigen GitHub-release van de maker, en haalt de mod weg als de maker dat vraagt."
+  },
+  "how_to_use": {
+    "en": "See the author's page for the keys.",
+    "nl": "De toetsen staan op de pagina van de maker."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicore"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "build-3.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/M4cs/vi-mods/releases/download/build-3.1/Director.zip",
+        "sha256": "72b185998fd19b719084a5b7a9548e764fc39e856654d96b5535295daa928cf3",
+        "size": 822049
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Director.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "id": "vice-trainer",
+  "name": "GTA 6 Vice Trainer",
+  "author": "Efeumut0",
+  "homepage": "https://github.com/Efeumut0/gta6-vice-trainer",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A trainer with Turkish and English menus, custom shortcuts and mouse control.",
+    "nl": "Een trainer met Turkse en Engelse menu's, eigen sneltoetsen en muisbediening."
+  },
+  "description": {
+    "en": "Uses the same mod SDK file as GTA 6 Cheat Menu, so only one of the two can be on. Its own updater script is not installed; updates come through aVIary. This mod has no license: its author keeps all rights. aVIary only links to the author's own GitHub release, and removes the mod if the author asks.",
+    "nl": "Gebruikt hetzelfde mod-SDK-bestand als GTA 6 Cheat Menu, dus maar één van de twee kan aan. Het eigen updatescript wordt niet geïnstalleerd; updates komen via aVIary. Deze mod heeft geen licentie: de maker houdt alle rechten. aVIary linkt alleen naar de eigen GitHub-release van de maker, en haalt de mod weg als de maker dat vraagt."
+  },
+  "how_to_use": {
+    "en": "In the game, press F5 to open or close the trainer.",
+    "nl": "Druk in het spel op F5 om de trainer te openen of te sluiten."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{mods}/gta6-mod-sdk.dll"
+    ],
+    "hotkeys": [
+      "F5"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "gta6-cheat-menu"
+  ],
+  "versions": [
+    {
+      "version": "0.17.6",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Efeumut0/gta6-vice-trainer/releases/download/v0.17.6/GTA6ViceTrainer-v0.17.6-win-x64.zip",
+        "sha256": "ccdb5c39c0b6cbd510094618dbea9afe6e846da4e4e2c5377c06ec4c130bbfd6",
+        "size": 1195043
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/PlayerVitals.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk/GTA6ViceTrainer.dll",
+          "to": "{mods}/gta6-mod-sdk/"
+        },
+        {
+          "from": "mods/gta6-mod-sdk/menu_focus.exe",
+          "to": "{mods}/gta6-mod-sdk/",
+          "program": true
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

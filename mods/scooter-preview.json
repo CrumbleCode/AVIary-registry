@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "scooter-preview",
+  "name": "Scooter Preview",
+  "author": "M4cs",
+  "homepage": "https://github.com/M4cs/vi-mods",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Shows pictures of 317 vehicles in the Scooter Bros shop.",
+    "nl": "Toont afbeeldingen van 317 voertuigen in de Scooter Bros-winkel."
+  },
+  "description": {
+    "en": "Part of M4cs' VI Mods for VODKA. This mod has no license: its author keeps all rights. aVIary only links to the author's own GitHub release, and removes the mod if the author asks.",
+    "nl": "Onderdeel van VI Mods van M4cs voor VODKA. Deze mod heeft geen licentie: de maker houdt alle rechten. aVIary linkt alleen naar de eigen GitHub-release van de maker, en haalt de mod weg als de maker dat vraagt."
+  },
+  "how_to_use": {
+    "en": "Nothing to do: open the shop and the pictures are there.",
+    "nl": "Niets te doen: open de winkel en de afbeeldingen staan er."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicore"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "build-3.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/M4cs/vi-mods/releases/download/build-3.1/ScooterPreview.zip",
+        "sha256": "9d873b7173f2e3ee04382159e3c58b866d3482ce1f7e8f615f06f25d84b9f5c5",
+        "size": 15896493
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ScooterPreview.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ScooterPreview/**",
+          "to": "{mods}/ScooterPreview/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ScooterPreview/Paint.ini"
+      ]
+    }
+  ]
+}
