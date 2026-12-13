@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "trailer-hoes",
+  "name": "Trailer Hoes",
+  "author": "bagelshootingvertigo",
+  "homepage": "https://github.com/bagelshootingvertigo/vise-trailer",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles",
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A phone app to buy, keep and use trailers, with storage space in each trailer.",
+    "nl": "Een telefoon-app om trailers te kopen, te houden en te gebruiken, met opbergruimte in elke trailer."
+  },
+  "how_to_use": {
+    "en": "Open the Trailer app on the in-game phone. Needs VISE 0.5.0 for money and saves.",
+    "nl": "Open de Trailer-app op de telefoon in het spel. Vereist VISE 0.5.0 voor geld en opslaan."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.4",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/bagelshootingvertigo/vise-trailer/releases/download/v0.4.4/vise-trailer-0.4.4.zip",
+        "sha256": "b2c6bcca9a6105f1e9f5abd23d574115e06132babba654500c8490e22e43dd79",
+        "size": 1253678
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "viduty",
+  "name": "viDuty",
+  "author": "keiranross",
+  "homepage": "https://github.com/keiranross/viDuty",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A police mod: go on duty, take calls, stop people and cars, arrest and book suspects.",
+    "nl": "Een politiemod: ga in dienst, neem meldingen aan, houd mensen en auto's staande, arresteer en boek verdachten."
+  },
+  "how_to_use": {
+    "en": "Press F8 to go on or off duty (controller: double-tap D-pad down). Beta.",
+    "nl": "Druk op F8 om in of uit dienst te gaan (controller: twee keer D-pad omlaag). Bèta."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0-beta.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/keiranross/viDuty/releases/download/v0.1.0-beta.1/viDuty-0.1.0-beta.1-scripts.zip",
+        "sha256": "19146bfc6b0867de90d5b6358f1badf0586452f6f0151bfaf051f8ca34f16dee",
+        "size": 8108247
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "viDuty/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

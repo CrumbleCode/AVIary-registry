@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "controller-icons",
+  "name": "Controller Icons",
+  "author": "thyaguster",
+  "homepage": "https://github.com/thyaguster/gta-vi-controller-icons-mod",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Swaps the on-screen button prompts to Xbox, PlayStation, Switch or keyboard and mouse icons, with a bindings editor.",
+    "nl": "Zet de knopprompts op het scherm om naar iconen van Xbox, PlayStation, Switch of toetsenbord en muis, met een editor voor toetsen."
+  },
+  "how_to_use": {
+    "en": "aVIary opens the installer: press Browse Folder, pick your Larp or Darner folder, choose a style and press Install. If another mod replaces dxgi.dll later, run Install again.",
+    "nl": "aVIary opent de installer: druk op Browse Folder, kies je Larp- of Darner-map, kies een stijl en druk op Install. Vervangt een andere mod later dxgi.dll, druk dan opnieuw op Install."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.8.11",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/thyaguster/gta-vi-controller-icons-mod/releases/download/v0.8.11/GTA_VI_Button_Icons_Installer.exe",
+        "sha256": "fc0395b2dcbf3e2558b2c96e5a58d037aadb70bd142c04b7a353a069e884e390",
+        "size": 2227712
+      },
+      "builds": {
+        "larpcity": "untested",
+        "darner": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "GTA_VI_Button_Icons_Installer.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Restore Icons.",
+          "nl": "Druk in de installer op Restore Icons."
+        }
+      }
+    }
+  ]
+}

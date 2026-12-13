@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "quicksilver-vi",
+  "name": "QuicksilverVI",
+  "author": "ApolloVulpez",
+  "homepage": "https://github.com/ApolloVulpez/QuicksilverVI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Quicksilver powers: slow down the world while Jason keeps moving, and walk on water.",
+    "nl": "Quicksilver-krachten: vertraag de wereld terwijl Jason blijft bewegen, en loop over water."
+  },
+  "how_to_use": {
+    "en": "Press E to toggle slow motion; T and G raise and lower Jason's speed, Y resets it. Keys are in quicksilver.ini.",
+    "nl": "Druk op E voor slow motion; T en G maken Jason sneller en trager, Y zet het terug. De toetsen staan in quicksilver.ini."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "E",
+      "T",
+      "G",
+      "Y"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/ApolloVulpez/QuicksilverVI/releases/download/v0.2.0/QuicksilverVI-0.2.0.zip",
+        "sha256": "f9fe0da4c17f065648dd1ba1567060a0621fdc77b4091148830bceeb39e32c76",
+        "size": 224116
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/quicksilver.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "quicksilver.ini",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/quicksilver.ini"
+      ]
+    }
+  ]
+}

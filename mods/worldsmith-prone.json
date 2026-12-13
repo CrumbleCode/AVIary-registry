@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "worldsmith-prone",
+  "name": "WorldSmith (prone firing)",
+  "author": "Zyder99",
+  "homepage": "https://github.com/Zyder99/worldsmith-prone-firing",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "menus"
+  ],
+  "summary": {
+    "en": "WorldSmith public edition: lie down prone and fire your weapon while prone.",
+    "nl": "WorldSmith, publieke editie: ga plat op de grond liggen en schiet terwijl je ligt."
+  },
+  "how_to_use": {
+    "en": "Press F8 (controller: RB + D-pad left), open Player > Prone and switch on Weapons while prone. Press F3 to lie down.",
+    "nl": "Druk op F8 (controller: RB + D-pad links), open Player > Prone en zet Weapons while prone aan. Druk op F3 om te gaan liggen."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{mods}/worldsmith.dll"
+    ],
+    "hotkeys": [
+      "F8",
+      "F3"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2026.12.09",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/Zyder99/worldsmith-prone-firing/releases/download/v2026.12.09/worldsmith-prone-firing.zip",
+        "sha256": "b4fbe56f61cd537b194056c7458bf99bece5c305a5ef47d2fed3f887a98f2b5f",
+        "size": 1479881
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "worldsmith.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "worldsmith/**",
+          "to": "{mods}/worldsmith/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

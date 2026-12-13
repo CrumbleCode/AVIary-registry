@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "keepmyhud",
+  "name": "KeepMyHUD",
+  "author": "neocromicon",
+  "homepage": "https://github.com/neocromicon/KeepMyHUD",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Keeps the original HUD visible, with settings per HUD element and an in-game menu.",
+    "nl": "Houdt de originele HUD zichtbaar, met instellingen per HUD-onderdeel en een menu in het spel."
+  },
+  "how_to_use": {
+    "en": "Press Ctrl+F7 for the settings, Ctrl+F8 to switch it on or off for this session. Tested with VODKA 0.6.3 and ViceHook 0.6.1.",
+    "nl": "Druk op Ctrl+F7 voor de instellingen, Ctrl+F8 om het voor deze sessie aan of uit te zetten. Getest met VODKA 0.6.3 en ViceHook 0.6.1."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+F7",
+      "Ctrl+F8"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/neocromicon/KeepMyHUD/releases/download/v1.0.0/KeepMyHUD-1.0.0-windows-x64.zip",
+        "sha256": "b731b36626fc5aafbd512bab023472de8b47ba1d3c1210391460f16be98bafec",
+        "size": 208907
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "KeepMyHUD.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "KeepMyHUD.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/KeepMyHUD.ini"
+      ]
+    }
+  ]
+}

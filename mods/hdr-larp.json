@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "hdr-larp",
+  "name": "hdr-larp",
+  "author": "sov87",
+  "homepage": "https://github.com/sov87/hdr-larp",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Fixes HDR for larp and its forks: tone mapping before the UI and a working ReShade HDR overlay.",
+    "nl": "Repareert HDR voor larp en zijn forks: tonemapping voor de UI en een werkende HDR-overlay van ReShade."
+  },
+  "how_to_use": {
+    "en": "Needs ReShade 6.8.0 or newer with full add-on support, installed on larp.exe (DirectX 12), and Windows HDR switched on. aVIary places the add-on next to larp.exe; ReShade loads it.",
+    "nl": "Vereist ReShade 6.8.0 of nieuwer met volledige add-on-ondersteuning, geïnstalleerd op larp.exe (DirectX 12), en Windows HDR aan. aVIary zet de add-on naast larp.exe; ReShade laadt hem."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.3.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/sov87/hdr-larp/releases/download/v1.3.0/hdr-larp-v1.3.0.zip",
+        "sha256": "7bfe975522a7532cd8b9dc66292c05aa77692f71d6db322888943b2552956cd2",
+        "size": 858860
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "larp-hdr.addon64",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

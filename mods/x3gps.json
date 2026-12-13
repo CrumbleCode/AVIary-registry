@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "x3gps",
+  "name": "x3GPS",
+  "author": "Alexr03",
+  "homepage": "https://github.com/Alexr03/x3GPS",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Better GPS navigation, with its own menu.",
+    "nl": "Betere gps-navigatie, met een eigen menu."
+  },
+  "how_to_use": {
+    "en": "Press Home in the game to open the menu. Works on game build 1.0.2.1 only.",
+    "nl": "Druk in het spel op Home om het menu te openen. Werkt alleen op spelbuild 1.0.2.1."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Home"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.1.0/x3GPS-v0.1.0.zip",
+        "sha256": "4572c3e3e5193301840d0fb25f1150ccf66a51a7950def45f3ccf8bae29b026e",
+        "size": 111326
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "x3GPS.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "x3gps.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/x3gps.ini"
+      ]
+    }
+  ]
+}

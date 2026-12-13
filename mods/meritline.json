@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "meritline",
+  "name": "Meritline",
+  "author": "iamdopamine",
+  "homepage": "https://github.com/iamdopamine/Meritline",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Achievement overlay with live tracking and controller support, like on console.",
+    "nl": "Achievement-overlay met live bijhouden en controllerondersteuning, zoals op console."
+  },
+  "description": {
+    "en": "Do not use together with another achievements mod.",
+    "nl": "Gebruik niet samen met een andere achievements-mod."
+  },
+  "how_to_use": {
+    "en": "Press Ctrl+Shift+F8 (controller: the Xbox or PS button) to open the overlay.",
+    "nl": "Druk op Ctrl+Shift+F8 (controller: de Xbox- of PS-knop) om de overlay te openen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+Shift+F8"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "local-achievements",
+    "sumonoir-achievements",
+    "chiev-vi"
+  ],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/iamdopamine/Meritline/releases/download/v1.2.0/Achievements.dll",
+        "sha256": "7fa89602a9791eb199d73d695c37e94c2b52741172a310eaa9491a5d0a9c8241",
+        "size": 2459648
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

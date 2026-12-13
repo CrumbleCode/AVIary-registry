@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "gottwoapples",
+  "name": "GotTwoApples",
+  "author": "TideOPL",
+  "homepage": "https://github.com/TideOPL/GotTwoApples",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "menus",
+    "coop"
+  ],
+  "summary": {
+    "en": "Trainer menu with experimental peer-to-peer co-op for LarpCity.",
+    "nl": "Trainermenu met experimentele peer-to-peer co-op voor LarpCity."
+  },
+  "how_to_use": {
+    "en": "Press F7 in the game (controller: RB + D-pad left). Host co-op from the menu under Testing > Online, or start the server with the button in aVIary. Controller menu input needs LARP_TRAINER=1 in larp's launch settings.",
+    "nl": "Druk in het spel op F7 (controller: RB + D-pad links). Host co-op vanuit het menu onder Testing > Online, of start de server met de knop in aVIary. Menubediening met een controller vraagt LARP_TRAINER=1 in de startinstellingen van larp."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{exe}/dxgi.dll"
+    ],
+    "hotkeys": [
+      "F7"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/TideOPL/GotTwoApples/releases/download/v1.1.0/GotTwoApples-1.1.0.zip",
+        "sha256": "3c94bfc5f2d333d558c9a5db38726368072697e5647c90345cbd5419cb2b2ba4",
+        "size": 22228526
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "files/dxgi.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "files/GotTwoApples/*.exe",
+          "to": "{exe}/GotTwoApples/",
+          "program": true
+        },
+        {
+          "from": "files/GotTwoApples/*.json",
+          "to": "{exe}/GotTwoApples/"
+        },
+        {
+          "from": "files/GotTwoApples/languages/**",
+          "to": "{exe}/GotTwoApples/languages/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "files/GotTwoApples/gottwoapples-server.exe",
+          "label": {
+            "en": "Start GotTwoApples server",
+            "nl": "Start GotTwoApples-server"
+          }
+        }
+      ]
+    }
+  ]
+}
