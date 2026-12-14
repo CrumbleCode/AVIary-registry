@@ -21,7 +21,10 @@
     "en": "Take out your phone and press Y / Triangle (O on the keyboard) to open the TRAP app. VISE loads at most 8 scripts: switch off other VISE script mods if it does not show. On VODKA, VISE's own mouse-and-keyboard plugin can get in the way.",
     "nl": "Pak je telefoon en druk op Y / Driehoek (O op het toetsenbord) om de TRAP-app te openen. VISE laadt hoogstens 8 scripts: zet andere VISE-scriptmods uit als hij niet verschijnt. Op VODKA kan de muis-en-toetsenbordplugin van VISE zelf in de weg zitten."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Sylvester404/VICEHUSTLING/main/banner-1920x1080.png",
+    "https://raw.githubusercontent.com/Sylvester404/VICEHUSTLING/main/gallery-2-growing-weed.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

@@ -21,7 +21,9 @@
     "en": "In the installer pick your game folder and larp folder and press Install. In the game, load a story save and press F4 (use the numpad on larp).",
     "nl": "Kies in de installer je spelmap en je larp-map en druk op Install. Laad in het spel een verhaal-save en druk op F4 (gebruik het numeriek klavier op larp)."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Lechefdev/chiev-vi/main/docs/chiev-vi-logo-dark.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

@@ -21,7 +21,9 @@
     "en": "In the game, press F11 (controller: RB + D-pad left).",
     "nl": "Druk in het spel op F11 (controller: RB + D-pad links)."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/mikakod/MKTrainerVI/main/resources/LogoBanner.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

@@ -21,7 +21,9 @@
     "en": "In the game, press F5 to open the menu.",
     "nl": "Druk in het spel op F5 om het menu te openen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/eyyun/Cron/main/art/cron-banner.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

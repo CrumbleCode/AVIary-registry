@@ -18,7 +18,9 @@
     "en": "Jump with a bike and steer while in the air.",
     "nl": "Spring met een fiets of motor en stuur in de lucht."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/RealDCLN/glideline/main/assets/banner.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

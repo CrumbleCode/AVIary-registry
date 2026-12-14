@@ -18,7 +18,10 @@
     "en": "In the game, press F3 to open the menu.",
     "nl": "Druk in het spel op F3 om het menu te openen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/affifuddin-hazam/persistent-bodyguard/main/art/banner-1280x720.png",
+    "https://raw.githubusercontent.com/affifuddin-hazam/persistent-bodyguard/main/art/gallery-1-guard.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

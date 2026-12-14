@@ -21,7 +21,11 @@
     "en": "In the game, press F1 (controller: LB + RB) to open the menu.",
     "nl": "Druk in het spel op F1 (controller: LB + RB) om het menu te openen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/crxhvrd/simplecameraVI/main/banner.png",
+    "https://raw.githubusercontent.com/crxhvrd/simplecameraVI/main/screenshots/2.png",
+    "https://raw.githubusercontent.com/crxhvrd/simplecameraVI/main/screenshots/3.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

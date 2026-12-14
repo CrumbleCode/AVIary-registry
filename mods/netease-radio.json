@@ -21,7 +21,9 @@
     "en": "In the game, press F5 and choose the first item to log in, then pick a playlist.",
     "nl": "Druk in het spel op F5 en kies het eerste item om in te loggen, en kies dan een afspeellijst."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/VideoStarVox/gtavi-netease-radio/main/assets/banner-en.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
