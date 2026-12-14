@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "autosave-ring",
+  "name": "AutosaveRing (Kerosene addon)",
+  "author": "wuruoye",
+  "homepage": "https://github.com/wuruoye/GTA6-Mods",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Keeps your last 30 autosaves, so you can go back to an earlier one.",
+    "nl": "Bewaart je laatste 30 autosaves, zodat je naar een eerdere kunt teruggaan."
+  },
+  "description": {
+    "en": "Your manual save slots are never touched. The copies are kept in mods\\Kerosene\\addons\\wuruoye.autosave-ring\\history and stay there when you uninstall. Its page in the Kerosene menu is in Simplified Chinese.",
+    "nl": "Je handmatige saveplaatsen worden nooit aangeraakt. De kopieën staan in mods\\Kerosene\\addons\\wuruoye.autosave-ring\\history en blijven staan als je de mod verwijdert. De pagina in het Kerosene-menu is in het Vereenvoudigd Chinees."
+  },
+  "how_to_use": {
+    "en": "Open the Kerosene menu (F4): Addons > 自动存档历史 (autosave history). After restoring one, open Pause Menu > Game > Load Game and load the (Autosave) slot.",
+    "nl": "Open het Kerosene-menu (F4): Addons > 自动存档历史 (autosave-geschiedenis). Na het terugzetten: Pauzemenu > Game > Load Game en laad de (Autosave)-plaats."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.10.1-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.0.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/wuruoye/GTA6-Mods/releases/download/autosave-ring-v2.0.0/AutosaveRing-v2.0.0-win64.zip",
+        "sha256": "8e72ca453e5de67487a6f730ca2c2b46ca103d04d449234407b1dd4dd48747d9",
+        "size": 133244
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/AutosaveRing.asi",
+          "to": "{mods}/"
+        }
+      ]
+    }
+  ]
+}

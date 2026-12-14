@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "always-non-lethal",
+  "name": "AlwaysNonLethal (Kerosene addon)",
+  "author": "wuruoye",
+  "homepage": "https://github.com/wuruoye/GTA6-Mods",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "People you hit are knocked out instead of killed, and your criminal profile doesn't get worse for it.",
+    "nl": "Mensen die je raakt worden knock-out geslagen in plaats van gedood, en je crimineel profiel gaat er niet op achteruit."
+  },
+  "description": {
+    "en": "Works for gunfire, melee, vehicles and fire. Jason, Lucia and animals are not changed. Switch it off for a mission that needs a target to die. Its page in the Kerosene menu is in Simplified Chinese.",
+    "nl": "Werkt voor kogels, slagen, voertuigen en vuur. Jason, Lucia en dieren blijven zoals ze zijn. Zet hem uit voor een missie waarin een doelwit moet sterven. De pagina in het Kerosene-menu is in het Vereenvoudigd Chinees."
+  },
+  "how_to_use": {
+    "en": "Open the Kerosene menu (F4): Addons > 杀人永远非致命 (always non-lethal).",
+    "nl": "Open het Kerosene-menu (F4): Addons > 杀人永远非致命 (altijd niet-dodelijk)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.10.1-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/wuruoye/GTA6-Mods/releases/download/always-non-lethal-v1.1.0/AlwaysNonLethal-v1.1.0-win64.zip",
+        "sha256": "9dfa3937a09273ac2c75ca7a5b95d7e9bfec1f9643513ab4065019ddfd2323b1",
+        "size": 156127
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/AlwaysNonLethal.asi",
+          "to": "{mods}/"
+        }
+      ]
+    }
+  ]
+}

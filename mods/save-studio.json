@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "save-studio",
+  "name": "SaveStudio (Kerosene addon)",
+  "author": "wuruoye",
+  "homepage": "https://github.com/wuruoye/GTA6-Mods",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Ten slots to remember places you explored, with a compass and height guide that leads you back.",
+    "nl": "Tien plaatsen om verkende plekken te onthouden, met een kompas en hoogtegids die je terugleidt."
+  },
+  "description": {
+    "en": "A slot keeps where you stood, which way you faced, who you played and the time of day. It does not teleport and does not roll back missions: keep using the game's own saves for story progress. Remove SaveAnywhere or SaveAnywhereLite first if you have them. The optional SaveArchive.exe from the release is not installed. Its page in the Kerosene menu is in Simplified Chinese.",
+    "nl": "Een plaats bewaart waar je stond, welke kant je op keek, wie je speelde en het uur van de dag. Hij teleporteert niet en draait geen missies terug: gebruik voor je verhaal de saves van het spel zelf. Verwijder eerst SaveAnywhere of SaveAnywhereLite als je die hebt. Het optionele SaveArchive.exe uit de release wordt niet geïnstalleerd. De pagina in het Kerosene-menu is in het Vereenvoudigd Chinees."
+  },
+  "how_to_use": {
+    "en": "Open the Kerosene menu (F4): Addons > 存档管理 (save manager).",
+    "nl": "Open het Kerosene-menu (F4): Addons > 存档管理 (savebeheer)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.10.1-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "3.0.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/wuruoye/GTA6-Mods/releases/download/save-studio-v3.0.0/SaveStudio-v3.0.0-win64.zip",
+        "sha256": "c293c89a5376a5c49d506a6da345d3d92e69cdc4a4f5a2359800224e9397c873",
+        "size": 207681
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/SaveStudio.asi",
+          "to": "{mods}/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "wanted-manager",
+  "name": "WantedManager (Kerosene addon)",
+  "author": "wuruoye",
+  "homepage": "https://github.com/wuruoye/GTA6-Mods",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Clear your wanted level in one click, with optional timed auto-clear, police ignore and a vitals refill.",
+    "nl": "Wis je opsporingsniveau met één klik, met optioneel automatisch wissen, politie die je negeert en een keer bijvullen van je gezondheid."
+  },
+  "description": {
+    "en": "The timed helpers are off by default and stop by themselves during missions, loading screens and character switches. It never writes saves. Ctrl+Shift+End stops everything at once. Its page in the Kerosene menu is in Simplified Chinese.",
+    "nl": "De getimede hulpjes staan standaard uit en stoppen vanzelf tijdens missies, laadschermen en wisselen van personage. Hij schrijft nooit in saves. Ctrl+Shift+End stopt alles in één keer. De pagina in het Kerosene-menu is in het Vereenvoudigd Chinees."
+  },
+  "how_to_use": {
+    "en": "In free roam, open the Kerosene menu (F4): Addons > 通缉管理 (wanted manager). Switch the helpers off before starting a mission or loading a save.",
+    "nl": "In vrij rondrijden, open het Kerosene-menu (F4): Addons > 通缉管理 (opsporing). Zet de hulpjes uit voor je een missie start of een save laadt."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+Shift+End"
+    ]
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.10.1-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/wuruoye/GTA6-Mods/releases/download/wanted-manager-v1.0.1/WantedManager-v1.0.1-win64.zip",
+        "sha256": "a529b917ad0a212cebe301a557d9f4356ddf556d07d65e6191b025b6a9a0506f",
+        "size": 82360
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/WantedManager.asi",
+          "to": "{mods}/"
+        }
+      ]
+    }
+  ]
+}
