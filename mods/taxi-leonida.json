@@ -18,7 +18,10 @@
     "en": "Get into the driver's seat of a Stanier G2 or Sojourn and press T.",
     "nl": "Ga achter het stuur van een Stanier G2 of Sojourn zitten en druk op T."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/v3ry/taxi-leonida/main/media/portwatch/banner.png",
+    "https://raw.githubusercontent.com/v3ry/taxi-leonida/main/media/portwatch/gallery-express.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

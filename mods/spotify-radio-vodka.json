@@ -157,6 +157,28 @@
       "changelog": {
         "en": "## English\n\n**Spotify Radio 1.3.2**: a new station on the GTA VI radio wheel (VODKA emulator) that plays your PC's Spotify, with a Brazilian trunk-bass rattle.\n\nWhat's fixed:\n- **Loading a save no longer crashes the game.** When you loaded a manual save in game, the mod put its station icon in place while the game was still streaming the original icon back in, and the game crashed. Now the mod waits for the icon to settle first. After a load, the Spotify icon on the wheel can take a few seconds to show up.\n\nEverything from 1.3.1 stays.\n\n**Install / update:** extract the zip next to `vodka.exe`, so `spotify-radio.dll` and `rattle_long.wav` end up in the `mods` folder (replace the old files).\n"
       }
+    },
+    {
+      "version": "1.4.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/vinioliveiras/gta6-spotify-radio/releases/download/v1.4.1/spotify-radio.zip",
+        "sha256": "d98906830a39db5e0a9ec64e69f27372b450ed14245257884bee094d603a3bf2",
+        "size": 329365
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\n\n**Spotify Radio 1.4.1**: a new station on the GTA VI radio wheel (VODKA emulator) that plays your PC's Spotify, with a Brazilian trunk-bass rattle, and in nightclubs too.\n\nWhat's changed:\n- **Nightclubs follow Spotify.** A nightclub plays Spotify only while Spotify is playing. With Spotify paused, closed or not found, the nightclub plays its own music again. The mod no longer plays or pauses Spotify when you walk into or out of a nightclub; you control it in Spotify.\n- The car is unchanged: tuning in the Spotify station plays Spotify, leaving it pauses it.\n\nEverything from 1.4.0 stays.\n\n**Install / update:** extract the zip next to `vodka.exe`, so `spotify-radio.dll` and `rattle_"
+      }
     }
   ]
 }

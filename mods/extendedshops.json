@@ -90,6 +90,102 @@
       "changelog": {
         "en": "Many more styles converted for Jason and Lucia, presets, a pause-menu icon and fixes."
       }
+    },
+    {
+      "version": "1.0.21",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/iMex6K/ExtendedShops/releases/download/v1.0.21/ExtendedShops-1.0.21.zip",
+        "sha256": "689ee19bf66db1cd86d99acfafc8fea97c77ea58a74366b449d52571d13364f4",
+        "size": 12924449
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ExtendedShops-1.0.21/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ExtendedShops-1.0.21/bin/plugins/ExtendedShops/esconvert.exe",
+          "to": "{exe}/plugins/ExtendedShops/",
+          "program": true
+        },
+        {
+          "from": "ExtendedShops-1.0.21/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Fixed\r\n\r\n- A hairstyle of the game bought at the barber stays on after leaving the shop; the hairstyle worn before no longer comes back a few seconds later (issue #146).\n\n<!-- virustotal -->\n### VirusTotal\n\n| File | Engines reporting it | |\n|---|---|---|\n| `ExtendedShops-1.0.21.zip` | 0 / 66 | [report](https://www.virustotal.com/gui/file/689ee19bf66db1cd86d99acfafc8fea97c77ea58a74366b449d52571d13364f4) |\n| `ExtendedShops-Setup-1.0.21.exe` | 0 / 69 | [report](https://www.virustotal.com/gui/file/8313fceb34a2eda867df59d94487085416c600aaafdf2e33367041a907775c40) |\n| `ExtendedShops.asi` | 0 / 69 | [report](https://www.virustotal.com/gui/file/b0e7ea1cbe102e07efb77eb393257751eb440b63b8b177538a1"
+      }
+    },
+    {
+      "version": "1.0.20",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/iMex6K/ExtendedShops/releases/download/v1.0.20/ExtendedShops-1.0.20.zip",
+        "sha256": "38370eeef2b54368573d46314ba0cc6c2c460b9df6fd12bc0a04bbbcb3b2970b",
+        "size": 12922712
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ExtendedShops-1.0.20/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ExtendedShops-1.0.20/bin/plugins/ExtendedShops/esconvert.exe",
+          "to": "{exe}/plugins/ExtendedShops/",
+          "program": true
+        },
+        {
+          "from": "ExtendedShops-1.0.20/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Fixed\r\n\r\n- A bought NPC beard (or other style) no longer goes off and on again every few seconds while NPCs are around or a\r\n  conversion runs.\r\n- Tattoo studio, Head & Neck: the hair switch (T / L3) acts at once, also when the visit began with the own\r\n  hairstyle; before, it only showed after moving to another tile.\r\n- A kept random look keeps its hairstyle after saving and loading, also when no barber was visited yet (both\r\n  characters were bald after a fresh install).\r\n- NPC hairstyles know their place in the inventory from the first start, not only after a barber visit.\r\n- A character is never left bald: when no hairstyle is worn outside shops and the random look, the own hairstyle"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/iMex6K/ExtendedShops/releases/download/v1.0.0/ExtendedShops-1.0.0.zip",
+        "sha256": "502e7ab488d2426feceadd81dc70186f916895a194a55ab0dc046f6336416f63",
+        "size": 12886038
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ExtendedShops-1.0.0/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ExtendedShops-1.0.0/bin/plugins/ExtendedShops/esconvert.exe",
+          "to": "{exe}/plugins/ExtendedShops/",
+          "program": true
+        },
+        {
+          "from": "ExtendedShops-1.0.0/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The first public release.\r\n\r\n- **Every style in every shop:** barbers, tattoo studios and nail salons sell all hairstyles, beards, hair colours,\r\n  make-up, tattoos, piercings, grillz and nails of the game, not only the few each shop had.\r\n- **Jason and Lucia:** each of them can buy the other one's styles.\r\n- **Over 5,000 NPC styles**, unlocked and converted to fit Jason and Lucia, in their own tabs in the normal shop menus.\r\n- **Fitted to your body:** a converter fits the styles to your character's head and body once, in the background.\r\n- **Random look:** a new look at the push of a button, or in a loop, with your own rules for what may change.\r\n- **Your rules:** a setup on the first start"
+      }
     }
   ]
 }

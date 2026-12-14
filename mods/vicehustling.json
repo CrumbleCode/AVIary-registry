@@ -237,6 +237,33 @@
       "changelog": {
         "en": "New release; one zip for every build. See the mod's CHANGELOG."
       }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Sylvester404/VICEHUSTLING/releases/download/1.2.1/VICEHUSTLING-1.2.1.zip",
+        "sha256": "2154c74ca8d1e9e582e2948e6a15cdef0c48ca13c395598d536e5a5eca327ac7",
+        "size": 974385
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VICEHUSTLING-1.2.1/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VICEHUSTLING-1.2.1/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "VICEHUSTLING 1.2.1 for VODKA\r\nDownload VICEHUSTLING-1.2.1.zip below and run Install.bat: it finds your VODKA folder by itself. Prefer to copy files by hand? Get VICEHUSTLING-1.2.1-VODKA.zip instead. Needs GTA VI 1.0.2.1 through VODKA and VISE 0.5.0 or newer.\r\n\r\nFixes\r\nWorkers no longer vanish in your trap house. Your hired cooks and growers are yours from the moment they appear, and the clear-out waits 10 seconds before removing anyone the game placed.\r\nMap markers act like map markers, not objectives. Trap houses, drug labs, the Plug, the Cook and gang zones are always on the big map, but only show on your radar when you're close.\r\nTrap house names on the map (partly fixed): every trap hous"
+      }
     }
   ]
 }

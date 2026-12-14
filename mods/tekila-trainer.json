@@ -165,6 +165,29 @@
       "changelog": {
         "en": "﻿## Tekila Trainer v1.3.1 (Vice Neon Edition)\n\n### Correções críticas (VODKA & Multi-Mods)\n- **Corrigido \u000bmhook::alloc_near:** agora busca memória livre acima e abaixo do jogo (±2 GB), resolvendo falhas de hook no port **VODKA**.\n- **Corrigido scriptthread & gamethread:** seleção multi-nativo (9 nativos de alta frequência), encadeamento automático de hooks \u0000xE9 existentes (compatível com VODKA, TrueKeys, Kerosene e VISE) e watchdog de auto-recuperação (ensure_alive).\n- **Teleporte (Locais + Waypoint), Sandbox (24 brinquedos), Kits e Loadouts** restaurados no VODKA e demais ports.\n- **Loadouts & Kits:** detecção de armas no corpo verifica IS_PED_CARRYING_WEAPON + HAS_PED_GOT_WEAPON (funciona "
       }
+    },
+    {
+      "version": "1.3.2",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/ianjos1993/TekilaTrainerGTAVI/releases/download/v1.3.2/tekila-trainer.dll",
+        "sha256": "924ef7dd9e449a775b94cc7b5219cdc18ca469314450faa3cfe85266d25bffe5",
+        "size": 8122368
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tekila-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿## Tekila Trainer v1.3.2\n\n### Correções\n- **Blindagem total do teclado com o menu aberto (Modo Moderno e Compacto):**\n  - Hook de baixo nível (WH_KEYBOARD_LL) + desvio de Raw Input (mouse + keyboard) + filtro WndProc impedem que teclas digitadas na busca (como M, N, F, E, Espaço, WASD, Esc) vazem para o GTA VI, TrueKeys, VODKA ou LARP.\n  - Digitação direta no painel moderno com suporte completo a layout ABNT2 PT-BR (ToUnicodeEx) e colar com Ctrl+V.\n  - Proteção EATEN_KEYS evita teclas presas ao abrir/fechar o menu e mantém F8, F6, F1–F12, Alt+Tab e Alt+F4 funcionando normalmente.\r\n"
+      }
     }
   ]
 }
