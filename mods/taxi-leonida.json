@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "taxi-leonida",
+  "name": "Taxi Leonida",
+  "author": "v3ry",
+  "homepage": "https://github.com/v3ry/taxi-leonida",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A taxi career in story mode: pick up passengers, drive them to their stop and unlock harder fares.",
+    "nl": "Een taxicarrière in de verhaalmodus: pik passagiers op, breng ze naar hun halte en speel moeilijkere ritten vrij."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Get into the driver's seat of a Stanier G2 or Sojourn and press T.",
+    "nl": "Ga achter het stuur van een Stanier G2 of Sojourn zitten en druk op T."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "T"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/v3ry/taxi-leonida/releases/download/v1.0.0/Taxi-Leonida-v1.0.0.zip",
+        "sha256": "f82b065a19ef99cc31240bccccb33d40e251c823ee1b25b8283db2f77bb51db1",
+        "size": 9881
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "taxi-leonida-service.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## First public release\n\n- Run a taxi service with real NPC passengers, GPS pickups, curbside drop-offs and in-game fares.\n- Progress through five difficulty tiers, including multi-stop rides.\n- Press **T** in the driver's seat of a supported vehicle to start or stop the service.\n\nInstall **`Taxi-Leonida-v1.0.0.zip`** on VISE v0.5.2 / GTA VI 1.0.2.1 story mode. See the included English README for setup and limitations. In-game prompts are in French.\n\nThe optional **TOTO spawner** is available in the source under `experimental/` and is not part of this ZIP: the Taxi 1 preset can hide the car body on the tested runner. Existing Stanier G2 and Sojourn vehicles work with the mission script without the spawner.\n"
+      }
+    }
+  ]
+}

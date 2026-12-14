@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "gyro-vi",
+  "name": "GyroVI",
+  "author": "caitlynfyre",
+  "homepage": "https://github.com/caitlynfyre/GyroVI",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Aim with your controller's gyro (DualSense, Switch Pro and others).",
+    "nl": "Richt met de gyro van je controller (DualSense, Switch Pro en andere)."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F3, go to SETUP and choose Quick Setup.",
+    "nl": "Druk op F3, ga naar SETUP en kies Quick Setup."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/caitlynfyre/GyroVI/releases/download/v0.4.1/GyroVI-0.4.1.zip",
+        "sha256": "546f434c9490206967426c44028c3d26c7df67c95914815a3c16af10519728c1",
+        "size": 281550
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/gyro-aim.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/gyro-aim/**",
+          "to": "{exe}/plugins/gyro-aim/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/gyro-aim.ini"
+      ],
+      "changelog": {
+        "en": "- Fixed: choosing food in a cupboard or fridge could open the Gyro Aim menu. VISE still counted the pause menu entry as selected.\r\n- Fixed: on the pause menu page, moving down (or any other direction) closed the page.\r\n- The log now says how the menu was opened, and which GyroVI version runs.\r\n"
+      }
+    }
+  ]
+}

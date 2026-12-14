@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "french-touch",
+  "name": "French Touch",
+  "author": "frenchievi",
+  "homepage": "https://github.com/frenchievi/french-touch",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "A fan-made French dub: voice actors' recordings play in place of the English voices.",
+    "nl": "Een Franse fan-dub: opnames van stemacteurs spelen in plaats van de Engelse stemmen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Nothing to do: dubbed scenes play in French by themselves.",
+    "nl": "Niets te doen: de nagesynchroniseerde scènes spelen vanzelf in het Frans."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/frenchievi/french-touch/releases/download/v0.3.0/french-touch-0.3.0.zip",
+        "sha256": "ba39da16d362340ab3edfaf0282303c3b095d2b96b6a7c8f0cbc7548dfc27d47",
+        "size": 3691769
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The first cutscene is now dubbed to its end, with its subtitles. What each release contains: `docs/CONTENT.md`.\r\n\r\n### What's new\r\n\r\n- The second part of the first cutscene is dubbed, with subtitles written for the dub.\r\n- Subtitles are now served by the mod from a text file (`mods\\french-touch\\ch01-cs01-text.ftt`) instead of being written into the game's archive. Lines have no length limit any more, so none had to be shortened. The installer removes the old subtitle patch.\r\n- Clearer voice where a French line falls on a quiet moment of the English track, where the game leaves very little room for sound: no more crackle there.\r\n- Fixed a few milliseconds of glitch at two points of the cutscene, where the game chains two blocks of sound.\r\n- For contributors and forks: with an empty file `mods\\french-touch\\textlog.on`, the log lists the code and text of every line the game shows (see `docs/SUBTITLES.md`).\r\n\r\n### Known issues\r\n\r\n- One short line in the middle of the cutscene stays in English: it is not in the recording.\r\n- The new subtitle system is tested in game on VODKA. On LarpCity and MiniXS, reports are welcome.\r\n- The larp forks (such as larp-amd) use the same mod loader and should work, but are not tested yet.\r\n\r\n### En bref\r\n\r\nToute la première cinématique est doublée, avec ses sous-titres. Les sous-titres sont maintenant fournis par le mod depuis un fichier texte : plus de limite de longueur, aucune réplique n'a dû être raccourcie. La voix est plus propre là où une réplique française tombe sur un silence de la version anglaise, et un petit raté du son à deux endroits de la cinématique est corrigé.\r\n\r\n## Download\r\n\r\n**`french-touch-0.3.0.zip`**: extract the whole zip anywhere, then double-click `install.cmd` and pick your runner. To update, run the new `install.cmd`: it replaces the old files.\r\n\r\n**`french-touch-0.3.0-SHA256SUMS.txt`**: the SHA-256 of the zip and of every file in it.\r\n\r\nRequires GTA VI, Xbox Series build **v1.0.2.1**, on PC with a runner that "
+      }
+    }
+  ]
+}

@@ -1,1 +1,110 @@
-[]
+[
+  {
+    "repo": "ItsNotPasttelito/ItsNotPasttelito-VI",
+    "reason": "bundles a runner (larp.exe), its own ViceHook and a script that adds a Defender exclusion"
+  },
+  {
+    "repo": "kaueyago/Kaue-Modz-Menu",
+    "reason": "bundles its own ViceHook and xinput1_4.dll and updates itself with batch scripts"
+  },
+  {
+    "repo": "AntiDajjal/m0-mod-menu",
+    "reason": "single-exe setup, booster and trainer with an auto-updater: malware pattern"
+  },
+  {
+    "repo": "2archiver/Shiraz",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "DismalWraps/Palmline",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "Linox-IDK/LNX-xsp",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "LowBacon/NonbigR",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "NitricAcidDev/Omega-VI",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "RicerBoy/DropItLikeItsHot",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "foldedapples/chocolate",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "readmet3xt-lab/Beer-by-Foxhound",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "DnDev77/GTAPortKit",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "DeV2047real/VIctoryLarp2077",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "DennysOliveira/whisky-cl",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "jthmz/Vice-Visor",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "larpcity/larpcity-neo",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "larpxiaohu/xiaohu-launcher",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "trustxix/larp-community",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "awages2017/Vodka-For-3060",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "eroo62/GTA-VI-VODKA-PC",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "isaac-btw/AmericasLauncher",
+    "reason": "a launcher that sets up runners, not a mod"
+  },
+  {
+    "repo": "ACGN-leilei/gta6-leimeng-launcher",
+    "reason": "a launcher (standalone exe), not a mod"
+  },
+  {
+    "repo": "FaZeBuns/Pocket-iOS-GTA6",
+    "reason": "a launcher (standalone exe), not a mod"
+  },
+  {
+    "repo": "0x000NULL/vicerpf",
+    "reason": "an archive tool for modders, not a mod"
+  },
+  {
+    "repo": "AltursSimracer/OpenSimWheel-Linux-Bridge-",
+    "reason": "a sim-racing telemetry app, not a mod"
+  },
+  {
+    "repo": "daguilarc/frogg3rs",
+    "reason": "a music synthesizer, unrelated"
+  },
+  {
+    "repo": "sizzlins/gtavimap-native",
+    "reason": "a standalone map app outside the game, not a mod"
+  }
+]

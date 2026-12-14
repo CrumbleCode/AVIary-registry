@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "vise-manuals",
+  "name": "VISE Manuals",
+  "author": "garrisoneel",
+  "homepage": "https://github.com/garrisoneel/vise-manuals",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "A manual gearbox that drives the game's own transmission, with a gear HUD.",
+    "nl": "Een manuele versnellingsbak die de eigen transmissie van het spel stuurt, met een versnellingsdisplay."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Get in a car and switch to manual in the VISE menu (F4). Shift with B and X.",
+    "nl": "Stap in een auto en zet manueel aan in het VISE-menu (F4). Schakel met B en X."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/garrisoneel/vise-manuals/releases/download/v1.1.0/vise_manuals-1.1.0-flat.zip",
+        "sha256": "82505466ba2b2f5263dd853017114f54bf23dcdbac807f5b88bbed382acc67a3",
+        "size": 115050
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿# VISE Manuals 1.1.0\n\nA manual gearbox for GTA VI `1.0.2.1` on VISE that drives the game's own transmission instead of replacing it.\n\n## What's new in 1.1.0\n\n- **Removed reverse-as-a-gear entirely.** The `reverse` setting, menu action, environment variable, protocol key and selector path are gone. Reverse is only the game's own path: the mod never selects R, and while held in 1st the lowest allowed gear stays at the reverse index so holding LT backs up normally.\n- **Complete-stop roll to 1st.** In manual, a car that has been moving (> 0.25 m/s) and comes to a complete stop (<= 0.05 m/s) rolls the selection back to its lowest forward gear (normally 1st) once per stop, so the stock LT brake-to-reverse works from any gear. Shifting up while stationary is respected until the car moves again.\n- **Phone/calls temporarily revert to automatic.** While the phone is open or a call is active (`phone.is_open()` or `call_state().is_on_call`), the script reports `phone_active`; the detour passes through to the stock automatic transmission, B/X are released and the HUD hides. When the phone/call ends, `manual_ready` is disarmed before the gate drops, the old selection is cleared, and manual resumes in the gear the car is currently in from a fresh snapshot (1st at a light, 6th on the highway) instead of the pre-call gear.\n- **HUD palette update.** The gear card now uses deep-purple glass with a pink/lilac accent, border and soft pink-white gear number taken from the GTA VI purple/pink palette.\n- `manual_ready` gating: the detour only clamps when the tick has a current, initialised manual selection, preventing stale-gear holds during phone, mode-switch and car-change transitions.\n\n## Downloads\n\n- `vise_manuals-1.1.0-package.zip` — for VISE builds with package support. Extract so `packages/vise_manuals/` contains `vise.mod.json`, `scripts/`, `plugins/` and `assets/`.\n- `vise_manuals-1.1.0-flat.zip` — for any VISE 0.5.x. Merge `bin/` contents into the runner's `bin/`: `scripts/vise_m"
+      }
+    }
+  ]
+}

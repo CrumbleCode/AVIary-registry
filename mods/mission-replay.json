@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "mission-replay",
+  "name": "Mission Replay",
+  "author": "bwcon",
+  "homepage": "https://github.com/bwcon/vice-mission-replay",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Replay finished story missions, from the start or from your favourite part.",
+    "nl": "Speel afgewerkte verhaalmissies opnieuw, vanaf het begin of vanaf je favoriete stuk."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Get out of your car and press F5 (or LB + left stick click) to pick a mission.",
+    "nl": "Stap uit je auto en druk op F5 (of LB + linkerstick indrukken) om een missie te kiezen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F5"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.14.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/bwcon/vice-mission-replay/releases/download/v0.14.0/MissionReplay-0.14.0.zip",
+        "sha256": "ce632ad9d39b1d8e1468acd428903b8c6c31b912a05444c29d51f70964d4d553",
+        "size": 388023
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MissionReplay.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "MissionReplay/*.txt",
+          "to": "{mods}/MissionReplay/"
+        },
+        {
+          "from": "MissionReplay/*.md",
+          "to": "{mods}/MissionReplay/"
+        },
+        {
+          "from": "MissionReplay/LICENSE",
+          "to": "{mods}/MissionReplay/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Play your finished story missions again, from the beginning or from your favorite part.\n\n> [!CAUTION]\n> **Save by hand first. Never save by hand during a replay. Load your manual save when you are done.** A replay uses your autosave slot. The [README](https://github.com/bwcon/vice-mission-replay#readme) tells more.\n\n**Install:**\n\n1. Close the game.\n2. Install [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest) 0.9.0 or later: open its zip and double-click `install.bat`.\n3. Open the zip, and copy `MissionReplay.asi` and the folder `MissionReplay` into your `mods` folder.\n4. Open `mods\\MissionReplay` and double-click **Get lists.cmd**. This step is necessary.\n5. Type **Y** for the download of [vicerpf](https://github.com/0x000NULL/vicerpf) (5 MB), and wait until it says \"Done\". It makes the mission data, the story pictures and the recaps from your own game.\n6. Start the game and press **F5** (or LB + left stick click).\n\n- Finished missions by chapter, with side missions and missed missions\n- Start at the beginning or at a part, and keep favorites\n- A copy of your saves before each replay\n- Your car, your partner, the GPS and the time of day are set for you\n\nThis is the first public version, for game build 1.0.2.1 in LarpCity and Vodka. Not every mission is tested yet, and some can have problems. If you find one, please open an issue with `replay.log`.\n\n**Thanks** to Ethan Aldrich for ViceHook, vicerpf and the mission list, and to everyone in the [README](https://github.com/bwcon/vice-mission-replay#thanks).\n"
+      }
+    }
+  ]
+}

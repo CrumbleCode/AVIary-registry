@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "vise-street-scene",
+  "name": "VISE Street Scene",
+  "author": "null-pointer-it",
+  "homepage": "https://github.com/null-pointer-it/vise-street-scene",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Free-roam street races: race the driver next to you, follow tips to races or visit car meets.",
+    "nl": "Straatraces in vrij rijden: race tegen de bestuurder naast je, volg tips naar races of bezoek car meets."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Get in a car and honk at a driver next to you to race.",
+    "nl": "Stap in een auto en toeter naar een bestuurder naast je om te racen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.3.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/null-pointer-it/vise-street-scene/releases/download/v1.3.0/VISE-Street-Scene-v1.3.0.zip",
+        "sha256": "54c96cdb66d0c69f1193e44fd3656ace1d084f00f39f2503e13e5d653f13aa24",
+        "size": 166117
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE-Street-Scene/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/street_scene_settings.luau"
+      ],
+      "changelog": {
+        "en": "## New in this release\r\n\r\n**Car meets.** Every now and then your phone pings about a car meet and a purple icon shows where it is on the map. They're rare, about one every half hour. Stop next to one of the parked cars and press the prompt to race it, with rep and bets like any other race.\r\n\r\n**Map icons.** Race spots now show as a checkered flag, rivals as red cars and the boss as a gold car. Needs VISE 0.5.2; on older versions you get the old coloured dots.\r\n\r\n## Fixes\r\n\r\n- The route to a race spot no longer disappears before you get there.\r\n- Races you skip or turn down don't leave cars sitting around anymore.\r\n\r\n## Install\r\n\r\nNeeds VISE 0.5.2 or newer. Copy `street_scene.luau`, `street_scene_settings.luau` and the `street_race` folder into VISE's `scripts` folder, replacing the old ones."
+      }
+    }
+  ]
+}

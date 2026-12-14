@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "npc-clothing-filter",
+  "name": "NPC Clothing Filter",
+  "author": "schr5500",
+  "homepage": "https://github.com/schr5500/npc-clothing-filter",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Choose which clothes NPCs wear across the game, with separate filters for men and women.",
+    "nl": "Kies welke kleren NPC's dragen in het hele spel, met aparte filters voor mannen en vrouwen."
+  },
+  "description": {
+    "en": "Built on Protagonist Swap and uses the same file name, so the two cannot be on together.",
+    "nl": "Gebouwd op Protagonist Swap en gebruikt dezelfde bestandsnaam, dus de twee kunnen niet tegelijk aan."
+  },
+  "how_to_use": {
+    "en": "In the game, press F5 for the menu.",
+    "nl": "Druk in het spel op F5 voor het menu."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{mods}/protagonist-swap.dll"
+    ],
+    "hotkeys": [
+      "F5"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "protagonist-swap"
+  ],
+  "versions": [
+    {
+      "version": "1.3.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/schr5500/npc-clothing-filter/releases/download/v1.3.0/NPC-Clothing-1.3.0-Easy.zip",
+        "sha256": "a771bc6fa53f2b1af34139642ad438c5cba96c09c461c3f357effb8ecb521a9f",
+        "size": 748898
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "protagonist-swap.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public testing release of NPC Clothing Filter.\r\n- Automatic NPC clothing filtering\r\n- 13 individually configurable clothing categories\r\n- Separate preferences for men and women\r\n- Native outfit selection filtering\r\n- Story character clothing adjustments\r\n- Automatic settings saving\r\n- Manual scene cover\r\nDownload the Easy ZIP, follow the included installation instructions and press F5 in-game.\r\n\r\nFeedback and bug reports are welcome!"
+      }
+    }
+  ]
+}
