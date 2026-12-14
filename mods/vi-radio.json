@@ -87,6 +87,29 @@
       "changelog": {
         "en": "Album covers on the wheel, one `.asi` file for any loader, and local files as loud as everything else.\n\n## What's new\n\n- **Album cover (optional):** put `album_art = true` in `vi_radio.toml` and the station's icon on the wheel shows the cover of the song that's playing (the one Spotify gives Windows' media controls, cropped square). A song without a cover shows the Spotify icon. Off by default.\n- **One file, `vi_radio.asi`:** the mod now finds the game by its code instead of by larp's name for it. larp loads it from `Larp\\mods\\` as before; other runtimes for build 1.0.2.1 should load it through an .asi loader such as [VISE](https://github.com/letilav0/VISE) or [ViceASI](https://github.com/PE"
       }
+    },
+    {
+      "version": "0.3.2",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/c4k3ss/GTA-VI-Spotify-Radio/releases/download/v0.3.2/vi_radio.zip",
+        "sha256": "584084a054447be11c2feeaf8acf4b81c7b57125a613427e28ec0c5fa742300a",
+        "size": 491619
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Bug fixes; the station icon is now built into the plugin."
+      }
     }
   ]
 }

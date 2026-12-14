@@ -56,6 +56,39 @@
       "keep_on_update": [],
       "changelog": {
         "en": "⚠️ Work in progress: back up your saves before testing.\n\nEvery barber, hair salon, nail salon and tattoo studio offers every style for Jason and Lucia, including locked styles (magazines, chapters, editions, packs) and about 1,300 styles the game only gives to NPCs.\n\nWhat's new in 0.10.0\n- Renamed from AllStyles to ExtendedShops. Your settings are taken over from AllStyles.ini on the first start.\n- New option \"Put NPC styles back on after loading\" (redress_after_load): bought NPC styles are remembered per character and put back on after a saved game was loaded.\n- Cleaned up: research tracer and diagnostics removed, far fewer hooks.\n\nInstallation\n1. Copy the contents of the bin folder from …"
+      },
+      "available": false
+    },
+    {
+      "version": "1.0.22",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/iMex6K/ExtendedShops/releases/download/v1.0.22/ExtendedShops-1.0.22.zip",
+        "sha256": "ba94df062224684e612aa9c05bed46c7e3c82c59f337ea9b23fabec3571ceea0",
+        "size": 12924970
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ExtendedShops-1.0.22/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ExtendedShops-1.0.22/bin/plugins/ExtendedShops/esconvert.exe",
+          "to": "{exe}/plugins/ExtendedShops/",
+          "program": true
+        },
+        {
+          "from": "ExtendedShops-1.0.22/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Many more styles converted for Jason and Lucia, presets, a pause-menu icon and fixes."
       }
     }
   ]

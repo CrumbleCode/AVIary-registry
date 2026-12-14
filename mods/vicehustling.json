@@ -210,6 +210,33 @@
       "changelog": {
         "en": "VICEHUSTLING 1.0.7: easy install for VODKA\r\n\r\nUnpack the zip, close the game, double-click Install.bat. It finds VODKA (AmericasLauncher's build too), copies the mod in, switches VISE's overlay on, keeps to VISE's 8 scripts, and switches off VISE's mouse-and-keyboard plugin, which puts a fake controller in place of yours on VODKA.\r\n\r\nNew in 1.0.7\r\n- Turf wars rebuilt: up to 24 gang zones across the map, 8 to 12 men each, backup, shot callers and a 2-minute hold to take one.\r\n- Gangs fight back: they come for corners you took, border gangs attack yours, drive-bys after you kill their men, and a boss once a gang has no zones left.\r\n- Every corner pays protection money each game day; upgrades f"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Sylvester404/VICEHUSTLING/releases/download/1.2.0/VICEHUSTLING-1.2.0.zip",
+        "sha256": "6755b67378741d47d9bb40adb628d80f99f61d70eecfb4996533ef8d61978687",
+        "size": 841216
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VICEHUSTLING-1.2.0/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VICEHUSTLING-1.2.0/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New release; one zip for every build. See the mod's CHANGELOG."
+      }
     }
   ]
 }
