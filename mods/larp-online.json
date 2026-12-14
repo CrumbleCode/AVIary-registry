@@ -76,7 +76,8 @@
       ],
       "changelog": {
         "en": "This free-roam playtest uses **protocol 16**. Update the mod and server together. The Windows ZIP contains the mod, host tools, and setup guides. The Linux archive contains the dedicated server and relay.\n\n- The race countdown now cancels when a driver leaves the grid, changes cars, disconnects, or stops sending movement.\n- Checkpoints score a continuous crossing from outside the gate. If a connection interruption puts you inside a gate, drive outside its radius and cross it again.\n- The experimental host-authored rally missions have been removed. Co-op for the game's built-in missions is in development.\n\n[Player …"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.0-playtest.3",
@@ -125,7 +126,8 @@
       ],
       "changelog": {
         "en": "﻿## Downloads\n\n- **Windows x64 mod and server tools** for players and Windows hosts.\n- **Linux x64 dedicated server and relay** for headless hosts.\n\nThis playtest uses **protocol 16**. Update both the DLL and the server from the same release. Keep your existing client configuration and the server's persistent data directory. Players need their own supported Larp and game installation.\n\n## What's in this playtest\n\n- Host-authored cooperative rally missions, street races, and event arenas.\n- Optional private position checkpoints, server-managed doors, and shared ambient population.\n- A test bot with interactive chat and slash commands for local smoke tests.\n\nTwo isolated game clients on one PC"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.0-playtest.2",
@@ -174,7 +176,8 @@
       ],
       "changelog": {
         "en": "This update corrects the F1 through F4 controls in the guides and includes a PowerShell helper for chat and commands on Larp builds without overlay input capture. Playtest 1 and Playtest 2 both use protocol 8.\n\n## Downloads\n\n- **Windows x64 playtest ZIP** includes the Larp Online DLL, dedicated server, UDP relay, connection tester, directory validator, client config template, and setup guides.\n- **Linux x64 server bundle** includes the dedicated server, relay, connection tester, directory validator, hosting guide, and systemd service examples. Players still install the mod on Windows.\n\n## Get started\n\n- [Install and play](https://github.com/smacket-dev/LarpOnline/blob/v0.1.0-playtest.2/docs/"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.0-playtest.1",
@@ -223,7 +226,8 @@
       ],
       "changelog": {
         "en": "## Downloads\n\n- **Windows x64 playtest ZIP** includes the Larp Online DLL, dedicated server, UDP relay, connection tester, directory validator, client config template, and setup guides.\n- **Linux x64 server bundle** includes the dedicated server, relay, connection tester, directory validator, hosting guide, and systemd service examples. Players still install the mod on Windows.\n\n## Get started\n\n- [Install and play](https://github.com/smacket-dev/LarpOnline/blob/v0.1.0-playtest.1/docs/PLAYING.md)\n- [Host a server on Windows or Linux](https://github.com/smacket-dev/LarpOnline/blob/v0.1.0-playtest.1/docs/HOSTING.md)\n- [Public server directory](https://raw.githubusercontent.com/smacket-dev/LarpO"
-      }
+      },
+      "available": false
     }
   ]
 }

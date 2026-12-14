@@ -13,6 +13,7 @@
     "en": "A free-roaming spectator camera that flies in every direction.",
     "nl": "Een vrije toeschouwerscamera die in alle richtingen vliegt."
   },
+  "description": {},
   "how_to_use": {
     "en": "Press F7 (controller: LB + RB + R3) to switch the camera on and off.",
     "nl": "Druk op F7 (controller: LB + RB + R3) om de camera aan en uit te zetten."
@@ -49,7 +50,8 @@
           "to": "{exe}/plugins/"
         }
       ],
-      "keep_on_update": []
+      "keep_on_update": [],
+      "available": false
     }
   ]
 }
