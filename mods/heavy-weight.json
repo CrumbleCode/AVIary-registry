@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "heavy-weight",
+  "name": "Heavy Weight (Kerosene addon)",
+  "author": "sweetbellly",
+  "homepage": "https://github.com/sweetbellly/heavy-weight-kerosene",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Ten more body fat stages for Jason and Lucia on top of the game's four, gained and lost night by night.",
+    "nl": "Tien extra vetstadia voor Jason en Lucia bovenop de vier van het spel, per nacht erbij of eraf."
+  },
+  "description": {
+    "en": "Eat too much and sleep and they gain a stage; train and eat less and they lose one. Body, face and clothes follow, with a body editor, belly physics and garment fit settings. Stages are kept per save slot. Made and tested under VODKA. Don't use Kerosene's own Wardrobe > Body Shape for Jason and Lucia at the same time.",
+    "nl": "Te veel eten en slapen geeft een stadium erbij; trainen en minder eten haalt er een af. Lichaam, gezicht en kleding volgen mee, met een lichaamseditor, buikfysica en pasvorm per kledingstuk. De stadia worden per savebestand bewaard. Gemaakt en getest onder VODKA. Gebruik niet tegelijk Kerosenes eigen Wardrobe > Body Shape voor Jason en Lucia."
+  },
+  "how_to_use": {
+    "en": "Open the Kerosene menu (F4): Addons > Heavy Weight.",
+    "nl": "Open het Kerosene-menu (F4): Addons > Heavy Weight."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/sweetbellly/heavy-weight-kerosene/main/screenshots/lucia-on-the-couch.jpg",
+    "https://raw.githubusercontent.com/sweetbellly/heavy-weight-kerosene/main/screenshots/jason.jpg",
+    "https://raw.githubusercontent.com/sweetbellly/heavy-weight-kerosene/main/screenshots/lucia-at-the-store.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.10.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.27.2",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/sweetbellly/heavy-weight-kerosene/releases/download/0.27.2/HeavyWeight-0.27.2.zip",
+        "sha256": "65329b9f226755daf3e5c4bb0cd6e7ef42e18cf3e9753dc615cbd2aa018ed8a9",
+        "size": 506108
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Kerosene/addons/heavy-weight/garments.ini"
+      ]
+    }
+  ]
+}

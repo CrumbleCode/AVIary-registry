@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "bodyguards-plus",
+  "name": "Bodyguards+ (Kerosene addon)",
+  "author": "atatotata",
+  "homepage": "https://github.com/atatotata/kerosene-bodyguards-plus",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Your own bodyguard squad with loadouts that follows you and joins pursuits.",
+    "nl": "Je eigen team lijfwachten met uitrusting dat je volgt en mee achtervolgt."
+  },
+  "description": {
+    "en": "Untested pre-release: its maker says nobody has run this build in the game yet. It is separate from Kerosene's built-in Bodyguards.",
+    "nl": "Ongeteste pre-release: de maker zegt dat nog niemand deze versie in het spel heeft gedraaid. Staat los van de ingebouwde Bodyguards van Kerosene."
+  },
+  "how_to_use": {
+    "en": "Open the Kerosene menu (F4): Addons > Bodyguards+.",
+    "nl": "Open het Kerosene-menu (F4): Addons > Bodyguards+."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.11.0-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/atatotata/kerosene-bodyguards-plus/releases/download/v0.1.0/kerosene-bodyguards-plus-v0.1.0.zip",
+        "sha256": "57e9a3cd51e4a26fccba85dca80d4e4387d9c603bf065e0455b853dd9f6a3c43",
+        "size": 168849
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ]
+    }
+  ]
+}
