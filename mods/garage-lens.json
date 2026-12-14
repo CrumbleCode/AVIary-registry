@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "garage-lens",
+  "name": "Garage Lens",
+  "author": "GreyTheImp",
+  "homepage": "https://github.com/GreyTheImp/Garage-Lens",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Shows a picture of the vehicle you highlight in the Scooter Bros app, so you see what you buy.",
+    "nl": "Toont een afbeelding van het voertuig dat je selecteert in de Scooter Bros-app, zodat je ziet wat je koopt."
+  },
+  "description": {
+    "en": "Beta. Comes with 194 studio portraits; some are AI-generated and may differ from the game. It reads the name on screen with Windows OCR, locally: nothing is saved or sent. Needs borderless windowed mode. aVIary switches on the VISE overlay it needs.",
+    "nl": "Bèta. Komt met 194 studioportretten; sommige zijn met AI gemaakt en kunnen afwijken van het spel. Hij leest de naam op het scherm met Windows-OCR, lokaal: er wordt niets bewaard of verstuurd. Werkt in randloos venster. aVIary zet de VISE-overlay aan die hij nodig heeft."
+  },
+  "how_to_use": {
+    "en": "Play in borderless windowed mode and highlight a vehicle in Scooter Bros. Ctrl+Shift+L turns the previews off and on.",
+    "nl": "Speel in randloos venster en selecteer een voertuig in Scooter Bros. Ctrl+Shift+L zet de voorbeelden uit en aan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/GreyTheImp/Garage-Lens/main/docs/elegy-venturas-in-game.jpg",
+    "https://raw.githubusercontent.com/GreyTheImp/Garage-Lens/main/docs/studio.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+Shift+L"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.4.1/Garage-Lens-0.4.1-manual.zip",
+        "sha256": "e4c6e2de03ad2e0471e392461d91c50fbcb051702960a99666703df4f6ff280b",
+        "size": 53176181
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/GarageLens/GarageLens.ini",
+        "{exe}/plugins/GarageLens/aliases.txt"
+      ],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ]
+    }
+  ]
+}
