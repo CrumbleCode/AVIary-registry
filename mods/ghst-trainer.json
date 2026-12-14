@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "ghst-trainer",
+  "name": "ghst trainer",
+  "author": "ghstace",
+  "homepage": "https://github.com/ghstace/ghst-trainer",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "Trainer menu for VIctory and Darner: money, weapons, vehicles, spawning and more.",
+    "nl": "Trainermenu voor VIctory en Darner: geld, wapens, voertuigen, spawnen en meer."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "In the game, press F4 (or RB + d-pad left) for the menu.",
+    "nl": "Druk in het spel op F4 (of RB + d-pad links) voor het menu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.5.4",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/ghstace/ghst-trainer/releases/download/v0.5.4/ghst-trainer.dll",
+        "sha256": "09c5a9b25bf9d0199c7e10f569eab9d0fa318a80ef0ce6deaaa465075efe8e24",
+        "size": 1434624
+      },
+      "builds": {
+        "victory": "untested",
+        "darner": "untested"
+      },
+      "install": [
+        {
+          "from": "ghst-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ghst-trainer.ini"
+      ],
+      "changelog": {
+        "en": "**Back up your save first.** Nothing in v0.5.4 was tried in the game before release. Every new row has the orange star. No hotkeys were added.\n\n## What's new\n\n- **Add to BuckMe bank.** Money page > BuckMe: +$10k, +$100k, +$1M, +$10M, one press each. The money goes in through the game's own bank deposit transaction; the balance is never written directly, and it is read back to confirm the deposit. The hint says to back up your save first.\n- **Full car customization.** Vehicles > More vehicle options > Customize fits parts with the game's add / remove part natives: Max all performance, Engine, Transmission, Brakes, Suspension, Primary / Secondary / Third colour, Window tint, Neon kit, Wheel style, a searchable Rims page (475) and Random custom.\n- **Unlock race-locked stuff.** Vehicles > More vehicle options > Unlocks: Unlock race-locked items (one press) and Keep unlocked (re-applies every 10 s). Vehicle parts and weapons, plus paid award lists; clothes are left alone. Only tested on a simulator upstream; back up your save first.\n- **Spawn all my cars around me.** Vehicles > More vehicle options > My cars: List my cars (read only), Spawn all my cars around me (up to 40, in a ring, a few per batch) and Clear my spawned cars. Cars that can't be linked to their garage record stay as the same model in the ring, and the notice says how many.\n- **Safe extras.** Refuel, Infinite fuel, Speedometer (bottom right, menu closed, in a vehicle), Health regen, Undo teleport. Teleport to waypoint now brings the vehicle you drive (boats onto water, land vehicles onto the ground) and refuses when the vehicle is more than 30 m away, you're not the driver, its model can't be read, or it is an aircraft or a train.\n\n## Still dimmed\n\n- **Stock:** the remove native ignores the parts a paint or neon kit stands for.\n- **Neon front / sides / rear:** the game's neon is one kit for every zone; use Neon kit.\n- **Light colour:** v0.4.2 crashed the game after the fifth change through an unverified n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "larp-speedometer",
+  "name": "LarpSpeedometer",
+  "author": "Miatafreak-LC-Mods",
+  "homepage": "https://github.com/Miatafreak-LC-Mods/LarpSpeedometer",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Speedometer and rev counter on screen while you drive, with themes and an in-game layout editor.",
+    "nl": "Snelheids- en toerenteller op het scherm tijdens het rijden, met thema's en een opmaakeditor in het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Get in a car; the gauges appear by themselves. Settings are in mods/speedo/hud.ini.",
+    "nl": "Stap in een auto; de meters verschijnen vanzelf. Instellingen staan in mods/speedo/hud.ini."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.10",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Miatafreak-LC-Mods/LarpSpeedometer/releases/download/v1.0.10/LarpSpeedometer-1.0.10.zip",
+        "sha256": "9353d0abe3036ca75034c90996ccec200d45450e00b02ef6239d7a364d01f3aa",
+        "size": 3075963
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Speedometer.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/speedo/**",
+          "to": "{mods}/speedo/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/speedo/hud.ini"
+      ],
+      "changelog": {
+        "en": "Speedometer and tachometer HUD for LarpCity. Full details are in the [README](https://github.com/Miatafreak-LC-Mods/LarpSpeedometer#readme).\n\n## Which download\n\nThe mod needs one script hook: ViceHook **or** VISE. Pick by what you already have.\n\n| Option # | Download | Description |\n|---|---|---|\n| 1 | `LarpSpeedometer-1.0.10-installer.zip` | **Automatic install.** Detects your setup and installs the right files: the mod only if you already have VISE or ViceHook, or the mod plus ViceHook 0.9.0 if you have no script hook.<br><br>Extract the zip and run `Install-LarpSpeedometer.cmd`. |\n| 2 | `LarpSpeedometer-1.0.10.zip` | **Manual install.** Mod only. Use it if you already have VISE (`bin\\vise_core.dll`) or ViceHook (`mods\\ViceHook.dll`); your script hook is left alone. VISE is what [GTA 6 Custom Radio Station](https://github.com/kunaiss/GTA-6-Custom-Radio-Station) installs. |\n| 3 | `LarpSpeedometer-1.0.10-with-ViceHook.zip` | **Manual install.** Mod plus ViceHook 0.9.0. Use it only if you have no script hook. |\n\nDo not use option 3 if you already have VISE or ViceHook: two script hooks conflict.\n\n## How to install\n\nClose the game first.\n\n- **Option 1 (automatic):** extract the zip anywhere and double-click `Install-LarpSpeedometer.cmd`. Its menu offers **Install or update**, **Classic** (the original dials on every vehicle) and **Custom** (three questions).\n- **Options 2 and 3 (manual):** extract the zip into the LarpCity root folder, the one that contains `bin` and `mods` (commonly `%LOCALAPPDATA%\\CNF-Larp-Community`), and let it merge.\n\nThen start the game and enter a vehicle.\n\n## Changes in 1.0.10\n\n- **Shift light:** seven lamps above the tachometer light in sequence (green, amber, red) over the upper rev range and flash red at the limiter. `shift_light=0` in `mods\\speedo\\hud.ini` turns it off.\n- **Start-up sweep:** on entering a vehicle, both needles sweep to the end of the scale and back. `sweep=0` turns it off.\n"
+      }
+    }
+  ]
+}
