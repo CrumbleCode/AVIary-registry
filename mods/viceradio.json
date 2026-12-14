@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "viceradio",
+  "name": "ViceRadio",
+  "author": "Ember-ReD",
+  "homepage": "https://github.com/Ember-ReD/ViceRadio",
+  "license": "AGPL-3.0",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Your own radio stations on the wheel, playing your music folders (FLAC and MP3), up to 100 of them.",
+    "nl": "Je eigen radiozenders op het wiel, met je eigen muziekmappen (FLAC en MP3), tot 100 zenders."
+  },
+  "description": {
+    "en": "The stations sit beside the game's own and play live through the game's audio, like any other station. With nothing set up, a station called My Radio plays your Windows Music folder.",
+    "nl": "De zenders komen naast die van het spel en spelen live via het geluid van het spel, zoals elke andere zender. Zonder instellingen speelt een zender My Radio je Windows-map Muziek."
+  },
+  "how_to_use": {
+    "en": "Press Home in the game to open the menu: add a station, give it a name and pick a folder. Arrow keys and Enter; Esc goes back.",
+    "nl": "Druk op Home in het spel om het menu te openen: voeg een zender toe, geef hem een naam en kies een map. Pijltjestoetsen en Enter; Esc gaat terug."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Ember-ReD/ViceRadio/main/assets/readme/banner.png",
+    "https://raw.githubusercontent.com/Ember-ReD/ViceRadio/main/assets/readme/menu.png",
+    "https://raw.githubusercontent.com/Ember-ReD/ViceRadio/main/assets/readme/cover.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Home"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.0.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Ember-ReD/ViceRadio/releases/download/v2.0.0/viceradio-2.0.0.zip",
+        "sha256": "14337c1012eef8f920e8e01e2dbbc835f87b205b806d62ad7299e5237113a3cd",
+        "size": 1209042
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "viceradio.asi",
+          "to": "{mods}/"
+        }
+      ]
+    }
+  ]
+}

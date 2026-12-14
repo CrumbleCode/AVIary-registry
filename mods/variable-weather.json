@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "variable-weather",
+  "name": "VarIable Weather Everywhere",
+  "author": "Adstar123",
+  "homepage": "https://github.com/Adstar123/VarIable-Weather-Everywhere",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "More, and more varied, weather in every chapter: rain, storms and the odd hurricane instead of endless sun.",
+    "nl": "Meer en wisselender weer in elk hoofdstuk: regen, onweer en af en toe een orkaan in plaats van eindeloze zon."
+  },
+  "description": {
+    "en": "The weather comes in spells on the game's own clock: fair spells where the game plays its own weather, and unsettled spells with clouds, rain, thunder and storms. Settings (share of fair weather, spell lengths, forcing a weather) are in VarIableWeather.ini in the mods folder.",
+    "nl": "Het weer komt in periodes op de klok van het spel: rustige periodes waarin het spel zijn eigen weer speelt, en wisselvallige periodes met wolken, regen, onweer en stormen. De instellingen (aandeel mooi weer, lengte van de periodes, een weer forceren) staan in VarIableWeather.ini in de mods-map."
+  },
+  "how_to_use": {
+    "en": "Nothing to press: start the game and the weather starts to change. What it does is written to VarIableWeather.log.",
+    "nl": "Niets in te drukken: start het spel en het weer begint te wisselen. Wat het doet staat in VarIableWeather.log."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Adstar123/VarIable-Weather-Everywhere/main/docs/hurricane.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Adstar123/VarIable-Weather-Everywhere/releases/download/v0.1.1/VarIable-Weather-Everywhere-0.1.1.zip",
+        "sha256": "7c6d96a7f056d9ace4f82d54a8d4f2e0f00cdf68ddd7accde417e7edf1d09d7f",
+        "size": 181911
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VarIable-Weather-Everywhere/VarIableWeather.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VarIable-Weather-Everywhere/VarIableWeather.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/VarIableWeather.ini"
+      ]
+    }
+  ]
+}

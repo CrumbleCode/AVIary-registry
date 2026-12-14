@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "hud-meters",
+  "name": "HUD Meters",
+  "author": "bwcon",
+  "homepage": "https://github.com/bwcon/vice-hud-meters",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Live meters for your relationship and criminal profile on screen, with controls to change them.",
+    "nl": "Live meters voor je relatie en crimineel profiel op het scherm, met knoppen om ze te wijzigen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Start the game: the message \"HUD Meters on\" shows it works. See its README for the keys.",
+    "nl": "Start het spel: de melding \"HUD Meters on\" toont dat het werkt. Zie de README voor de toetsen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/bwcon/vice-hud-meters/main/docs/media/banner.jpg",
+    "https://raw.githubusercontent.com/bwcon/vice-hud-meters/main/docs/media/always-on.jpg",
+    "https://raw.githubusercontent.com/bwcon/vice-hud-meters/main/docs/media/how-to-read.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.3",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/bwcon/vice-hud-meters/releases/download/v1.0.3/HudMeters-1.0.3.zip",
+        "sha256": "b20608c56cea5f3b9cca901166d9997e34a2e2ab5e2919d4bdb9fe1a50745b52",
+        "size": 1228444
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "HudMeters.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "HudMeters/icons-default/**",
+          "to": "{mods}/HudMeters/icons-default/"
+        },
+        {
+          "from": "HudMeters/README.md",
+          "to": "{mods}/HudMeters/"
+        },
+        {
+          "from": "HudMeters/LICENSE",
+          "to": "{mods}/HudMeters/"
+        }
+      ]
+    }
+  ]
+}

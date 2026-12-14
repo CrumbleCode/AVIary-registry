@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "the-contractor",
+  "name": "The Contractor by ZazaTsar",
+  "author": "ZazaTsar",
+  "homepage": "https://github.com/ZazaTsar/the-contractor",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Hit contracts as an app on the phone: marks, disguises, silent kills, a yacht job and pay into your bank.",
+    "nl": "Huurmoordcontracten als app op je telefoon: doelwitten, vermommingen, stille kills, een klus op een jacht en betaling op je bank."
+  },
+  "description": {
+    "en": "Beta. Made for VISE 0.5.0 on VODKA. It uses the helper plugin of the VICEHUSTLING drug dealing mod (drug-inv.asi) for payments, so that mod comes along. aVIary installs only the Contractor's own files and leaves VISE to the VISE mod. GPL-3.0 with extra terms that keep the author's name; its pictures are the author's.",
+    "nl": "Bèta. Gemaakt voor VISE 0.5.0 op VODKA. Hij gebruikt de hulpplugin van de drugsdealmod VICEHUSTLING (drug-inv.asi) voor betalingen, dus die mod komt mee. aVIary installeert alleen de eigen bestanden van de Contractor en laat VISE aan de VISE-mod over. GPL-3.0 met extra voorwaarden die de naam van de maker beschermen; de afbeeldingen zijn van de maker."
+  },
+  "how_to_use": {
+    "en": "Take your phone out (Up arrow or D-pad up) and tap the cicada tile, or press RB (Q or mouse button 5).",
+    "nl": "Neem je telefoon (pijl omhoog of D-pad omhoog) en tik op de cicade-tegel, of druk op RB (Q of muisknop 5)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ZazaTsar/the-contractor/main/img/app-home.webp",
+    "https://raw.githubusercontent.com/ZazaTsar/the-contractor/main/img/app-accepted.jpg",
+    "https://raw.githubusercontent.com/ZazaTsar/the-contractor/main/img/app-stealth.jpg",
+    "https://raw.githubusercontent.com/ZazaTsar/the-contractor/main/img/beach-approach.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.0"
+    },
+    {
+      "id": "vicehustling"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.0-beta.2",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/ZazaTsar/the-contractor/releases/download/v2.0-beta.2/The-Contractor-by-ZazaTsar-v2.0-beta.2.zip",
+        "sha256": "18d56689a0fc60dafa63dad2b52c0c10bb29afa551d84950423f4c57edf637a7",
+        "size": 2514868
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-dress.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-pay.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor_cover.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor.readme.txt",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/lib/contractor_*",
+          "to": "{exe}/scripts/lib/"
+        }
+      ]
+    }
+  ]
+}

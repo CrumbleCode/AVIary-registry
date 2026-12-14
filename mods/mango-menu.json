@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "mango-menu",
+  "name": "Mango Menu",
+  "author": "Lorkydey",
+  "homepage": "https://github.com/Lorkydey/MangoMenu",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "Compact offline story mode menu: player, vehicles, locations, flight and a gallery. Beta.",
+    "nl": "Compact menu voor de verhaalmodus offline: speler, voertuigen, locaties, vliegen en een galerij. Bèta."
+  },
+  "description": {
+    "en": "Comes with its own build of ViceHook, so it replaces the ViceHook mod while it is on. Money, inventory and character changes can stay in your save: try it on a separate story profile first.",
+    "nl": "Komt met een eigen versie van ViceHook en vervangt dus de ViceHook-mod zolang hij aan staat. Wijzigingen aan geld, inventaris en personage kunnen in je save blijven: probeer hem eerst op een apart verhaalprofiel."
+  },
+  "how_to_use": {
+    "en": "Once you control your character, press F11. Arrow keys move, Enter selects, Backspace goes back. F4 toggles flight (WASD, Space/Ctrl).",
+    "nl": "Zodra je je personage bestuurt, druk op F11. Pijltjestoetsen bewegen, Enter kiest, Backspace gaat terug. F4 zet vliegen aan/uit (WASD, Spatie/Ctrl)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Lorkydey/MangoMenu/main/resources/banner.png",
+    "https://raw.githubusercontent.com/Lorkydey/MangoMenu/main/docs/home.png",
+    "https://raw.githubusercontent.com/Lorkydey/MangoMenu/main/docs/player.png"
+  ],
+  "claims": {
+    "files": [
+      "{mods}/ViceHook.dll"
+    ],
+    "hotkeys": [
+      "F11",
+      "F4"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "vicehook"
+  ],
+  "versions": [
+    {
+      "version": "1.1.0-beta.4",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.4/MangoMenu-1.1.0-beta.4-win64.zip",
+        "sha256": "f50263197ccc92234dcb21bd143f6c62c9b5d861d85fce33fa031ecd1f595100",
+        "size": 6930723
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MangoMenu/settings.ini"
+      ]
+    }
+  ]
+}

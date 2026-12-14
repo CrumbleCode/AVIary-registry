@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "apple-music-radio",
+  "name": "VI Radio: Apple Music",
+  "author": "Emerydomic",
+  "homepage": "https://github.com/Emerydomic/VI-Radio-Apple-Music",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Apple Music as a station on the radio wheel, with skip, play/pause and shuffle from the controller.",
+    "nl": "Apple Music als zender op het radiowiel, met overslaan, afspelen/pauze en shuffle via de controller."
+  },
+  "description": {
+    "en": "The Apple Music edition of VI Radio; it cannot be on together with VI Radio (Spotify). Start Apple Music and play a track before the game. Pre-release.",
+    "nl": "De Apple Music-versie van VI Radio; kan niet samen met VI Radio (Spotify) aan staan. Start Apple Music en speel een nummer voor je het spel start. Pre-release."
+  },
+  "how_to_use": {
+    "en": "With the radio wheel open, hold D-pad left: Circle skips, Square goes back, Triangle plays/pauses, R1 shuffles. F5 opens the control panel, but VODKA also uses F5: open the panel with the button here instead.",
+    "nl": "Met het radiowiel open, houd D-pad links: Cirkel slaat over, Vierkant gaat terug, Driehoek speelt/pauzeert, R1 shufflet. F5 opent het bedieningspaneel, maar VODKA gebruikt F5 ook: open het paneel daarom met de knop hier."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Emerydomic/VI-Radio-Apple-Music/main/docs/images/banner-apple-music.png",
+    "https://raw.githubusercontent.com/Emerydomic/VI-Radio-Apple-Music/main/docs/images/screenshot-1.png",
+    "https://raw.githubusercontent.com/Emerydomic/VI-Radio-Apple-Music/main/docs/images/screenshot-2.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [
+    "vi-radio"
+  ],
+  "versions": [
+    {
+      "version": "apple-v0.3.2",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Emerydomic/VI-Radio-Apple-Music/releases/download/apple-v0.3.2/VI-Radio-Apple-Music-v0.3.2.zip",
+        "sha256": "68f787ed6efd8170188b737be5ee9c4d64b770781568b992b3428d020e3b5c13",
+        "size": 593893
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-Radio-Apple-Music-v0.3.2/apple_radio.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-Radio-Apple-Music-v0.3.2/apple_radio.toml",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-Radio-Apple-Music-v0.3.2/apple_icon_rgba.bin",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-Radio-Apple-Music-v0.3.2/AppleControls.exe",
+          "to": "{mods}/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/apple_radio.toml"
+      ],
+      "launch": [
+        {
+          "from": "VI-Radio-Apple-Music-v0.3.2/AppleControls.exe",
+          "label": {
+            "en": "Open Apple Music controls",
+            "nl": "Apple Music-bediening openen"
+          }
+        }
+      ]
+    }
+  ]
+}

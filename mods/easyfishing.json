@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "easyfishing",
+  "name": "EasyFishing",
+  "author": "Koma431",
+  "homepage": "https://github.com/Koma431/GTA6-EasyFishing",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Fishing without the line breaking: easier, steadier reeling.",
+    "nl": "Vissen zonder dat de lijn breekt: makkelijker en rustiger binnenhalen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "F6 switches it on and off in the game. Settings are in EasyFishing.ini in the mods folder.",
+    "nl": "F6 zet hem aan en uit in het spel. De instellingen staan in EasyFishing.ini in de mods-map."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Koma431/GTA6-EasyFishing/releases/download/v1.0.0/EasyFishing-v1.0.0.zip",
+        "sha256": "e4b5acd146ab82e319068ea6c009e2575e0ce07dc685f5ff9c29dda82163e48d",
+        "size": 84860
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EasyFishing.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "EasyFishing.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/EasyFishing.ini"
+      ]
+    }
+  ]
+}

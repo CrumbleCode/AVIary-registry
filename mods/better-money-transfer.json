@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "better-money-transfer",
+  "name": "BetterMoneyTransfer",
+  "author": "neocromicon",
+  "homepage": "https://github.com/neocromicon/BetterMoneyTransfer",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Type the exact amount at an ATM with your keyboard, or use an on-screen keypad with a controller.",
+    "nl": "Typ het exacte bedrag aan een geldautomaat met je toetsenbord, of gebruik een schermtoetsenbord met een controller."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the deposit or withdrawal menu of an ATM and type the amount (numpad works too). Backspace removes a digit. A notification confirms the mod is ready when the game starts.",
+    "nl": "Open het menu storten of opnemen van een geldautomaat en typ het bedrag (numeriek klavier werkt ook). Backspace wist een cijfer. Bij het starten van het spel bevestigt een melding dat de mod klaar is."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/neocromicon/BetterMoneyTransfer/main/screenshots/controller-keypad.png",
+    "https://raw.githubusercontent.com/neocromicon/BetterMoneyTransfer/main/screenshots/startup-notification.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.2",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/neocromicon/BetterMoneyTransfer/releases/download/v0.2.2/BetterMoneyTransfer-v0.2.2.zip",
+        "sha256": "5db4f952b9e970888e057a87959892e412b7e4f1ce8fb5f933deafdb2078e393",
+        "size": 139381
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ]
+    }
+  ]
+}
