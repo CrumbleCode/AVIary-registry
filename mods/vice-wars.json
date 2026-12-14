@@ -40,6 +40,36 @@
   "conflicts": [],
   "versions": [
     {
+      "version": "0.4.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vice-wars/releases/download/v0.4.0/ViceWars-0.4.0.zip",
+        "sha256": "fd2de61701da2ac8c992d9b6b46cec48b8c7c17b47643652bd336d7171b68e96",
+        "size": 557970
+      },
+      "builds": {
+        "vodka": "works",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/TurfWar.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/TurfWar/**",
+          "to": "{mods}/TurfWar/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TurfWar.ini"
+      ],
+      "changelog": {
+        "en": "Crew roster with names, tiers, traits and levels; armory, guards on your turfs, hospital instead of losing crew. Rival sentries, standing with every gang, gang pages and a turf map. Rivals now counter-attack your turfs; buy intel for a warning. Saves from 0.3.0 carry over.",
+        "nl": "Crewlijst met namen, rangen, eigenschappen en levels; wapenkamer, bewakers op je turfs, ziekenhuis in plaats van crew kwijt. Wachters bij rivalen, je verhouding met elke gang, gangpagina's en een turfkaart. Rivalen vallen nu je turfs aan; koop info voor een waarschuwing. Saves van 0.3.0 blijven werken."
+      }
+    },
+    {
       "version": "0.3.0",
       "released": "2026-12-14",
       "asset": {
