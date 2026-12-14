@@ -54,6 +54,56 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "3.1.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Sumo1433/SumoNoir-Achievements/releases/download/v3.1.0/SumoNoir-Achievements-3.1.0.zip",
+        "sha256": "7ada175213d52e0abc0bc50573e2e505d3d83894b20fc64068171434701ec612",
+        "size": 2155186
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**SumoNoir Achievements 3.1.0.** The 100% tab now reads the game itself.\n\n**Install:** put `Achievements.dll` into your port's `mods` folder over the old one. Nothing else changes: settings and progress stay.\n\n- 100% tab: every line of the checklist now comes from the game's own stats while it runs, so the lines with no achievement show their count too (underwater discoveries, animals, standard weapons and the rest), and counts go on past an achievement's goal up to the checklist's.\n- 100% tab: the share at the top is the loaded game's real total, marked \"Now in the game\". Before it came from the newest save file, which is not the loaded one after loading an older save.\n- Optional tasks are "
+      }
+    },
+    {
+      "version": "3.0.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/Sumo1433/SumoNoir-Achievements/releases/download/v3.0.0/SumoNoir-Achievements-3.0.0.zip",
+        "sha256": "95c7192a810afd04251c5a029884f610987a8b41b7a3bc6b750b2873066be610",
+        "size": 2138153
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**SumoNoir Achievements 3.0.0.** Unlock notifications, a progress list and the 100% checklist for the GTA VI ports.\n\n**Install:** put `Achievements.dll` into your port's `mods` folder. That is the whole install: names, descriptions in five languages and the icons are inside the DLL. Coming from 2.x, delete the old `achievements` folder and `get-icons.bat` from `mods`.\n\n- The mod is called SumoNoir Achievements.\n- Everything in one DLL: names and descriptions in five languages and the 54 icons are built in. A pack folder or own pictures beside it still take over.\n- Three themes, each with its own notification, list and sound: Own, Xbox style and PlayStation style. Opening, tabs and notificati"
+      }
     }
   ]
 }

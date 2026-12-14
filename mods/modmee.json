@@ -177,6 +177,29 @@
       "changelog": {
         "en": "## New in 0.31.16\n\n- **Items wheel** keeps your custom Jason or Lucia look when you adjust a hat, glasses or face covering. Quick reversals and queued accessory changes now respect the last successful choice.\n- **Wardrobe** handles delayed head information after changing Jason's clothes.\n- **Hair colour** adds separate tips, a 0–100% Streaks slider and a four-group gradient preview. Go to **F5 → Hair and beard → Hair colour → Custom**.\n- **Freeze pose** holds the editor preview still while you adjust the face. Select **Resume movement** or close F5 to release it.\n- **More people and wardrobe choices.** Search for **M7 Mara** under **Someone's look** or find an item by its eight-digit ID, wit"
       }
+    },
+    {
+      "version": "0.31.18",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.31.18/ModmeeCharacterEditor-0.31.18.zip",
+        "sha256": "427a18bdec4b7832b1c43d2b7bdb59ffeec11ab205c6d510bd51af64b755103c",
+        "size": 4503199
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## New in 0.31.18\n\n- **Items wheel.** Undoing an accessory change while an outfit loads restores the pieces you had equipped. Newer choices take priority over pending requests.\n- **Watches and bracelets.** Removing a watch in F5 leaves your bracelet in place. Cancelling a second preview, changing clothes or closing the editor right away keeps the watch off. You can still select it again.\n- **Jason in shops.** Modmee skips a redundant outfit change that could override a newer watch preview or cancellation.\n- **Jewellery after F5.** When the game leaves a piece out of a confirmed outfit, Modmee stops requesting it while that outfit is current.\n- **Lucia in cutscenes.** The logs now distinguish"
+      }
     }
   ]
 }

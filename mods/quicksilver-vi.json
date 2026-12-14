@@ -13,6 +13,7 @@
     "en": "Quicksilver powers: slow down the world while Jason keeps moving, and walk on water.",
     "nl": "Quicksilver-krachten: vertraag de wereld terwijl Jason blijft bewegen, en loop over water."
   },
+  "description": {},
   "how_to_use": {
     "en": "Press E to toggle slow motion; T and G raise and lower Jason's speed, Y resets it. Keys are in quicksilver.ini.",
     "nl": "Druk op E voor slow motion; T en G maken Jason sneller en trager, Y zet het terug. De toetsen staan in quicksilver.ini."
@@ -59,6 +60,35 @@
       "keep_on_update": [
         "{exe}/quicksilver.ini"
       ]
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/ApolloVulpez/QuicksilverVI/releases/download/v0.1.0/QuicksilverVI-0.1.0.zip",
+        "sha256": "b67c22a5153c517d11f7686c9732348f02b1430a4060b9b47b78db39c48de64f",
+        "size": 207295
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/quicksilver.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "quicksilver.ini",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/quicksilver.ini"
+      ],
+      "changelog": {
+        "en": "Initial release 0.1.0. Keyboard controls: E toggles slow motion, T speeds up, G slows down, Y resets. All keyboard keys and gamepad buttons are in quicksilver.ini. Install: unzip into the runner bin folder. You get plugins/quicksilver.asi and quicksilver.ini. Requires VISE."
+      }
     }
   ]
 }

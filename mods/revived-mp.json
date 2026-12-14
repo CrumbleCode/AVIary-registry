@@ -252,6 +252,60 @@
       "changelog": {
         "en": "ReVIved 0.1.73 · Launcher 4.0.1\r\n\r\nDownload **ReVIved-0.1.73-Multiplayer-Windows.zip**, extract it, open `START-HERE.md`. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\r\n\r\nEveryone in a session needs this build for the police and traffic changes. The zip has `WHATS-NEW.md` (what changed), checks to try at the top of `TESTS.md` and `Hosting-a-ReVIvedMP-server.pdf` (24/7 servers step by step, including the optional Docker setup). After playing, everyone runs `tools\\Send-Logs.cmd` and sends the ZIP it makes.\r\n\r\nNew in 0.1.73 (since 0.1.23):\r\n\r\n### Police\r\n- **Lights work for everyone.** Police cars (and other special vehicles) are made on your screen as th"
       }
+    },
+    {
+      "version": "0.1.90",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/ReVIvedMP/ReVIved-MP/releases/download/v0.1.90/ReVIved-0.1.90-Multiplayer-Windows.zip",
+        "sha256": "8341894440685cb4fec2e5a2c5b473cead2909e6ab926f8456b0cef212f9b11f",
+        "size": 10592026
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ReVIved-0.1.90/mods/*.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ReVIved-0.1.90/ReVIved-Launcher.exe",
+          "to": "{mods}/ReVIved/",
+          "program": true
+        },
+        {
+          "from": "ReVIved-0.1.90/server/revived-server.exe",
+          "to": "{mods}/ReVIved/server/",
+          "program": true
+        },
+        {
+          "from": "ReVIved-0.1.90/server/plugins/**",
+          "to": "{mods}/ReVIved/server/plugins/"
+        },
+        {
+          "from": "ReVIved-0.1.90/presets/**",
+          "to": "{mods}/ReVIved/presets/"
+        },
+        {
+          "from": "ReVIved-0.1.90/START-HERE.md",
+          "to": "{mods}/ReVIved/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "ReVIved-0.1.90/ReVIved-Launcher.exe",
+          "label": {
+            "en": "Open ReVIved launcher",
+            "nl": "Open ReVIved-launcher"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "ReVIved 0.1.90 · Launcher 4.0.4\r\n\r\nDownload **ReVIved-0.1.90-Multiplayer-Windows.zip**, extract it, open `START-HERE.md`. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\r\n\r\nThe zip has `WHATS-NEW.md` (everything that changed, and known issues) and `Hosting-a-ReVIvedMP-server.pdf`. After playing, everyone runs `tools\\Send-Logs.cmd` and sends the ZIP it makes.\r\n\r\nNew in 0.1.90 (since 0.1.73):\r\n\r\n### Proximity voice chat\r\n- **Talk to the players near you**, built in: nothing to install. You hear everyone within 20 m, louder the closer they are, from the side they're on.\r\n- On a server with voice, type `/voice on` in chat (`/voice off` to leave).\r\n- **Launch"
+      }
     }
   ]
 }

@@ -13,6 +13,7 @@
     "en": "Fixes HDR for larp and its forks: tone mapping before the UI and a working ReShade HDR overlay.",
     "nl": "Repareert HDR voor larp en zijn forks: tonemapping voor de UI en een werkende HDR-overlay van ReShade."
   },
+  "description": {},
   "how_to_use": {
     "en": "Needs ReShade 6.8.0 or newer with full add-on support, installed on larp.exe (DirectX 12), and Windows HDR switched on. aVIary places the add-on next to larp.exe; ReShade loads it.",
     "nl": "Vereist ReShade 6.8.0 of nieuwer met volledige add-on-ondersteuning, geïnstalleerd op larp.exe (DirectX 12), en Windows HDR aan. aVIary zet de add-on naast larp.exe; ReShade laadt hem."
@@ -43,6 +44,94 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/sov87/hdr-larp/releases/download/v1.2.1/hdr-larp-v1.2.1.zip",
+        "sha256": "2a1d4343358b793a6c9519699d84c5b0579a62993f0e535cc655bf217cb2b8d1",
+        "size": 693601
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "larp-hdr.addon64",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### What's New in v1.2.1\n\n- **Live `Screen Gradient (Dark Edges)` Slider (`0%–100%`, Bilateral-Grid-Safe):**\n  - Controls the game's timecycle top/bottom/side dark-edge screen gradient (`postfx_grad_*`, `0x290..0x2d0`), which darkens the bottom (~0.3×) and top (~0.1×) of the screen independently of radial vignettes — even on builds where the host holds `Screen gradient` ON (e.g., `larp-dilih 1.2.4.2` `#203`).\n  - Defaults to **`0%`** (dark edges removed) in all active presets and **`100%`** in `Off (Vanilla)`, auto-saved as `ScreenGradientStrength` in `larp-hdr.ini`.\n  - Keeps `_1412` matched to `CS_ComputeLuminanceBilateralGrid` when the host has not stripped the compute pass (preventing bi"
+      }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/sov87/hdr-larp/releases/download/v1.2.0/hdr-larp-v1.2.0.zip",
+        "sha256": "42cbaca7d4d5294a6b890e14884c1848ef96c4fc6f1a455b9b80f9e2d3b3db74",
+        "size": 690171
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "larp-hdr.addon64",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### What's New in v1.2.0 — Full Multi-Resolution & PostFX Strip Parity\n\n- **Full Feature Parity Across All Resolutions (4K, 1440p, 1080p, 21:9 / 32:9 Ultrawide, 16:10 Letterboxed, Series S):**\n  - Hooks `larp`'s host `planes` compositor for both the 2-plane UI overlay (`blend = true`) and base-plane stretch/letterbox/exposure pass (`blend = false`).\n  - **UI Brightness (`50–500 nits`)** works live at every resolution in both 1-plane and 2-plane modes (including DLSS/FSR Frame Generation).\n  - **Standalone HDR10 Unlock (without `LARP_HDR=1`):** Automatically enables PQ conversion (`flags |= 2`) on the 2-plane sRGB UI overlay and PQ exposure handling (`flags |= 1`) on the base plane when stret"
+      }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/sov87/hdr-larp/releases/download/v1.1.1/hdr-larp-v1.1.1.zip",
+        "sha256": "92db51975bae5e91835977d7ebfd4c417f5924e119e48a9ad797f66ae5d1ef74",
+        "size": 688061
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "larp-hdr.addon64",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### What's Fixed in v1.1.1\n\n- **2-Plane HDR UI Brightness Support (1440p / 1080p / Ultrawide / Custom Resolutions / Series S):**\n  - Previously, the **UI Brightness** slider only hooked the 1-plane native 4K HDR UI shader (`886e627b`), so users running custom / non-4K resolutions (where `larp` composites a separate 8-bit sRGB UI plane over the HDR10 scene plane via its host `planes` compositor) remained locked to `LARP_HDR_PAPER_WHITE` (default 150 nits).\n  - `v1.1.1` automatically detects `larp`'s host 2-plane UI compositor PSO (`blend_enable`, ST.2084 PQ + BT.709->BT.2020 signature, dynamic `RDEF` offset lookup across forks) and live-overrides `paper_white_nits` from the **UI Brightness** "
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/sov87/hdr-larp/releases/download/v1.1.0/hdr-larp-v1.1.0.zip",
+        "sha256": "141849ef420b0a946ee016cc308e656ac69321f6afc85f116c6ef949c529ae25",
+        "size": 684742
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "larp-hdr.addon64",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## hdr-larp v1.1.0\n\nMajor color-science, highlight-headroom, true-black, and UI-brightness upgrade across all 12 composite variants plus the PQ output and HDR UI shaders.\n\n### What's New\n- **Full-Range Highlight Uncompression:** Eliminates the `0.65× peak` (~520-nit) uncompressor dead-zone so daylight skies, sun, bloom, and specular highlights scale cleanly up to your display's full peak brightness while keeping shadows, midtones, Focus Mode, and Pause Menu grading 100% intact.\n- **OKLab / OKLCh Perceptual Color Science:** Replaces linear AP1 RGB lerps across tone-map finishing, `Hue Correction (OKLCh)`, `Saturation (OKLab)`, `Highlight Saturation (OKLab)`, and `Blowout (OKLab)` — eliminatin"
+      }
     }
   ]
 }

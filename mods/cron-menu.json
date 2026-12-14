@@ -59,6 +59,90 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/eyyun/Cron/releases/download/v1.2.1/Cron-v1.2.1-larp.zip",
+        "sha256": "9ea9432430865ddf007575ec35a81fe75ef6551d54896bc442bb39b16eb8ebf7",
+        "size": 5117070
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Cron.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Cron/**",
+          "to": "{mods}/Cron/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Yenilikler (v1.2.1)\n\n- **Herkes Icin Tek Tikla 3D Motor Kurulumu (`Cron-3DMotorKur.cmd` / `Cron-KaliciKur.cmd`):** Standart `larp.exe` tespit edildiginde orijinali `bin\\larp.exe.cron-orig` olarak yedekler ve acik kaynak (GPL-3.0) [`eyyun/larp` (`avatar3d-v1.2.1`)](https://github.com/eyyun/larp/releases/tag/avatar3d-v1.2.1) 3D motorlu `larp.exe` surumunu SHA-256 dogrulamasiyla otomatik kurar (`Cron-Kaldir.cmd` kaldirirken orijinali geri yukler).\n- **Guvenli Gorunmezlik Korumasi:** 3D motor olmadan calistirildiginda Jason ve araci artik yanlislikla gizlemez; uyari verir ve normal sekilde calismaya devam eder.\n- **Dogal Animasyon Hizi & Kamera Kararliligi:** Kare basi `FORCE_PED_AI_AND_ANIMA"
+      }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/eyyun/Cron/releases/download/v1.2.0/Cron-v1.2.0-larp.zip",
+        "sha256": "5230ed348a529a3adfac90130447d0a40c38c63fc528631372f1886592a27e03",
+        "size": 5117222
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Cron.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Cron/**",
+          "to": "{mods}/Cron/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Cron v1.2.0 — Recep İvedik & Fiat 126 Bis (34 KYA 45) Özel 3D Mod + Vitrin Önizleme\n\n### Yenilikler\n- **Recep İvedik Özel 3D Karakter (mods\\Cron\\models\\recep_ivedik.glb):**\n  - Yüksek detaylı rijit yüz/çene eklemi (sıfır non-manifold kenar), temiz kol/gövde/kalça ağırlıklandırması ve canlı 17 kemik crSkeleton iskelet takibi.\n- **Kırmızı Fiat 126 Bis 34 KYA 45 Özel 3D Araç (mods\\Cron\\vehicles\\fiat_126_bis.glb):**\n  - Parlak kırmızı boya, TR | 34 KYA 45 ön/arka plakalar, A-sütunundan açılan kapılar ve yan aynalar, direksiyona/hıza bağlı dönen tekerlekler, 3D iç mekan, far/fren/geri vites ışıkları.\n- **1:1 Kompakt Araç Hitbox Eşleme:** Jason'ın varsayılan '70 Ganado kamyonetini park halindey"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-07",
+      "asset": {
+        "url": "https://github.com/eyyun/Cron/releases/download/v1.0.0/Cron-v1.0.0-larp.zip",
+        "sha256": "8613a9723677c230847cce0f998a35a530ccd1c35925f7b4827bd48f3081fb92",
+        "size": 1805984
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Cron.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Cron/**",
+          "to": "{mods}/Cron/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Cron v1.0.0 — GTA VI Türkçe Mod Menü & Trainer\n\n**ACDevkit/Kerosene v0.9.1-alpha** (MIT) tabanlı tam Türkçe yerelleştirme, yeni özel tasarım (reskin) ve oyun açıkken tek tıkla canlı aktif edici!\n\n### Yenilikler\n- **%100 Türkçe Arayüz:** 17 ana menünün tamamı, alt menüler, açıklamalar, bildirimler ve HUD'lar (varsayılan km/h hız göstergesi dahil) eksiksiz Türkçe ve \\Ç Ğ İ Ö Ş Ü\\ destekli.\n- **Özel Tasarım (Reskin):** Yeni \\Cron Kırmızı\\ varsayılan obsidyen/kırmızı-altın cam arayüz, özel \\CRON\\ banner görseli, 6 dahili Türkçe tema + \\mods\\Cron\\themes\\\\\\ canlı tema desteği.\n- **Oyun Açıkken Tek Tıkla Canlı Aktif Etme (\\Cron-AktifEt.cmd\\):** Oyunu kapatıp açmadan çalışan \\larp\\, \\VIctory\\, \\d"
+      }
     }
   ]
 }

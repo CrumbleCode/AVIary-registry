@@ -21,7 +21,12 @@
     "en": "See the author's page for the keys.",
     "nl": "De toetsen staan op de pagina van de maker."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/M4cs/vi-mods/master/docs/previews/director.png",
+    "https://raw.githubusercontent.com/M4cs/vi-mods/master/docs/previews/fitment.png",
+    "https://raw.githubusercontent.com/M4cs/vi-mods/master/docs/previews/analog.png",
+    "https://raw.githubusercontent.com/M4cs/vi-mods/master/docs/previews/coastline.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -51,6 +56,28 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "build-2.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/M4cs/vi-mods/releases/download/build-2.1/Director.zip",
+        "sha256": "7c2089d3bd276baa4a7b9b6a60b090af2db90bbef089dae1964ec4fd055ca3f8",
+        "size": 821996
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Director.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Windows x64 · Vodka · Offline story mode\n\nExtract your ZIP into the mods folder beside vodka.exe. Overlay mods include ViCore.dll. Pinpoint runs alone. Use one copy from this release. Keep the ScooterPreview folder beside its DLL.\n\n[Installation and controls](https://github.com/M4cs/vi-mods/blob/d9e2cb03c4d76b2aa9571ed8ee069882b0e6be29/README.md)\n\n**Full Changelog**: https://github.com/M4cs/vi-mods/compare/build-1.1...build-2.1"
+      }
     }
   ]
 }

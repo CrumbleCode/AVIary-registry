@@ -55,6 +55,75 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceMon/releases/download/v1.1.0/ViceMon-v1.1.0-win64.zip",
+        "sha256": "bd2802b2c6d72ed215ddce983c8f14717ee838143564267df313eec20ad77525",
+        "size": 496148
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceMon.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/PEVsufferer/ViceMon/compare/v1.0.1...v1.1.0"
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceMon/releases/download/v1.0.1/ViceMon-v1.0.1-win64.zip",
+        "sha256": "b885f7512736de1af54b01d633db1cfb81bcff53532fc8391ba01b91c9755e42",
+        "size": 1187598
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceMon.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### What's New in v1.0.1\r\n- **Minimal Mode Overhaul (Pill + Mini Sparkline):** Replaced bare floating text with a sleek dark translucent capsule pill featuring an inline live frametime sparkline so telemetry stays crisp and legible against bright skyboxes while keeping `CTRL+F4` corner snapping intact.\r\n- **Dynamic Frametime Graph Y-Axis:** Added dynamic scaling and subtle dashed reference lines (`8.3ms` / `16.6ms` / `33.3ms` / `66.7ms`) to the `LAST 120 FRAMES` chart in Full mode so frame-time spikes can be read at a glance across 30, 60, and 120 FPS targets.\r\n- **Docs:** Documented ViceMon's low-overhead in-process `IDXGISwapChain::Present` + `QueryPerformanceCounter` capture architecture."
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceMon/releases/download/v1.0.0/ViceMon-v1.0.0-win64.zip",
+        "sha256": "ec5abf920bfe2f6e056ceb8b4fceec476ffabfd70cdb27fc14e527b8fb9afb3b",
+        "size": 1184670
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceMon.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "ViceMon v1.0.0: DirectX 12 frametime overlay and launcher for Windows x64.\nWrites NVIDIA FrameView-style `_Log.csv` and summary files to a `ViceMon\\` folder next to `ViceMon.asi`.\nQuick Start is in the README. Hotkeys: `Ctrl+F1` HUD mode, `Ctrl+F2` benchmark, `Ctrl+F3` reset, `Ctrl+F4` corner.\n\n### SHA-256 Checksums\n```text\nf5a2767542b3ae8c50b332c8d5708375a5176a83cbcfbac173080248f5e5100c  ViceMon.asi\nc5b2cab3856c0179664070e2474874482bd5680defda021bf162b4be4b1f3f0b  ViceMonLauncher.exe\nec5abf920bfe2f6e056ceb8b4fceec476ffabfd70cdb27fc14e527b8fb9afb3b  ViceMon-v1.0.0-win64.zip\n```"
+      }
     }
   ]
 }

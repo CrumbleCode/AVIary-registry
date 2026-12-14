@@ -53,6 +53,98 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "0.1.3",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/armaku-mods/OberDriver/releases/download/v0.1.3/OberDriver-0.1.3.zip",
+        "sha256": "69e4e25a5bed575945bca96050ac125ddec2772cb57716fb6999ee8cad37eba7",
+        "size": 105816
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "OberDriver-0.1.3/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes\n- Fares at a house with only a mailbox walk off, also where the mailbox stands back from the street; before, they\n  vanished at it or got stuck walking to it.\n- Pickups: the shortest drive wins, so a fare close by behind a detour comes before one farther out.\n- Bikes: a fare holding the seat for 2 seconds counts as seated.\n\nNeeds VISE 0.4.0-ober.3 from [armaku-mods/VISE](https://github.com/armaku-mods/VISE/releases/latest).\n\nInstall: copy the `scripts` folder over VISE's `scripts` folder.\n"
+      }
+    },
+    {
+      "version": "0.1.2",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/armaku-mods/OberDriver/releases/download/v0.1.2/OberDriver-0.1.2.zip",
+        "sha256": "740817ac91c63fa18b7222a529e8603e4a60305ecfe985d239d61c439dd58b55",
+        "size": 104914
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "OberDriver-0.1.2/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Improvements\n- Pickups close by: within 800 m first, 1.6 km at most in town.\n- No waiting: the destination is chosen while you drive to the fare, the next pickup while you drive the fare;\n  its route follows right after the drop-off.\n- Fares wait where the game finds a walk to the street; fares at a house may come out of its door.\n- Fares wait facing the street.\n- Paid in cash before the story opens your BuckMe account.\n\nFixes\n- Pickup and drop-off stops no longer lie in crossings.\n- No more destinations or pickups without a road to them, and no long route search on a mountain.\n- Fares find doors up stairs and round fences.\n- Fares no longer vanish at a mailbox.\n- Bikes: the fare mounts from"
+      }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/armaku-mods/OberDriver/releases/download/v0.1.1/OberDriver-0.1.1.zip",
+        "sha256": "985834b13801533a42210dfdf07c2781c6846da721064bad28384d47f1760401",
+        "size": 98544
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "OberDriver-0.1.1/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Faster destination and pickup choice: a place the route planner cannot reach no longer makes the search try other starting points around the car again and again.\n- Needs VISE 0.4.0-ober.2 from [armaku-mods/VISE](https://github.com/armaku-mods/VISE/releases/latest).\n\nInstall: copy the `scripts` folder over VISE's `scripts` folder.\n"
+      }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/armaku-mods/OberDriver/releases/download/v0.1.0/OberDriver-0.1.0.zip",
+        "sha256": "ea9e8461aad7f2a183a98a8481b7805c2ac5cd405d3bad746b74f1d306c0ad7a",
+        "size": 98336
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "OberDriver-0.1.0/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release. A ride-hailing job on the phone: start a shift in the Ober app and drive fares in almost any vehicle, to 1,916 houses and places. Pay of 12 $ plus 15 $ per km, a tip for a quick ride, less for damage.\n\nNeeds VISE 0.4.0-ober.1 from [armaku-mods/VISE](https://github.com/armaku-mods/VISE/releases/latest). Install: copy the `scripts` folder over VISE's `scripts` folder. See the README for features and known issues.\n"
+      }
     }
   ]
 }

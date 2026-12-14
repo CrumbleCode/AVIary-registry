@@ -60,6 +60,64 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/TheImZguy/IMZMapEditor/releases/download/v1.0.1/IMZMapEditor-v1.0.1.zip",
+        "sha256": "e69387fcd40ea1c48e5d3aa5a16b6429bd80afc0b0ce6780c6158335c51b337e",
+        "size": 521544
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "IMZMapEditor.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "IMZMapEditor/**",
+          "to": "{mods}/IMZMapEditor/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes from the first day of testing:\n\n- **Crash:** opening and closing the editor a few times could crash the game (the mouse reader made Windows load a second copy of the plugin).\n- **Mouse look:** the camera turned in circles under larp; the mouse is now read with Raw Input.\n- **Controller:** larp's keyboard and mouse echo on its virtual pad is ignored while you use the keyboard or mouse.\n\n**Install:** copy `IMZMapEditor.asi` and the `IMZMapEditor` folder from the zip into your `mods` folder.\n**Needs:** GTA VI 1.0.2.1 on PC through a port that loads `.asi` plugins (tested on LarpCity), and ViceHook.\n\nF1 opens the editor on keyboard, LB + R3 on a controller. See the README for all keys."
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/TheImZguy/IMZMapEditor/releases/download/v1.0.0/IMZMapEditor-v1.0.0.zip",
+        "sha256": "b87edbaa6b30d87dbee4fb0853f95dce57abbdb50ccbc39abe9fb493dc9313a2",
+        "size": 520232
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "IMZMapEditor.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "IMZMapEditor/**",
+          "to": "{mods}/IMZMapEditor/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Use v1.0.1 instead:** this build can crash the game after opening and closing the editor a few times, and its mouse look turns in circles under larp.\n\nFirst release.\n\n**Install:** copy `IMZMapEditor.asi` and the `IMZMapEditor` folder from the zip into your `mods` folder.\n**Needs:** GTA VI 1.0.2.1 on PC through a port that loads `.asi` plugins (tested on LarpCity), and ViceHook.\n\nF1 opens the editor on keyboard, LB + R3 on a controller. See the README for all keys."
+      }
     }
   ]
 }

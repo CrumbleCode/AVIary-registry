@@ -14,6 +14,7 @@
     "en": "Makes the first-person driving camera move with the car: head sway, look into corners, G-forces.",
     "nl": "Laat de rijcamera in eerste persoon meebewegen met de auto: hoofdbeweging, in bochten kijken, g-krachten."
   },
+  "description": {},
   "how_to_use": {
     "en": "Drive in first person. Settings are in fp-drivecam.ini in the mods folder and apply while you play.",
     "nl": "Rij in eerste persoon. Instellingen staan in fp-drivecam.ini in de mods-map en werken meteen tijdens het spelen."
@@ -49,6 +50,114 @@
       "keep_on_update": [
         "{mods}/fp-drivecam.ini"
       ]
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/reqlay/fp-drivecam/releases/download/v0.5.1/fp_drivecam.dll",
+        "sha256": "cf8434116b90338c88697b6677f7e5a16112d4aa8fe85373cca0e10003ccb122",
+        "size": 297984
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "fp_drivecam.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "### Changes\n- **Speed and acceleration FOV:** The first-person view in land and water vehicles widens with speed (up to `speed_fov_deg = 6.0`) and follows throttle and braking (up to `accel_fov_max_deg = 3.0` either way). Aircraft are unaffected.\n- **Wheelie peek side:** `bike_wheelie_peek_side` fixes the side-peek to `left` or `right`. The default, `lean`, follows the bike's lean.\n- **Persistent toggle:** The in-game camera-cycle choice is saved to `drivecam_active` and survives a restart.\n- **Slope fix:** Bikes parked or stopped on a slope no longer read as wheelies.\n- **Stability:** Game memory reads are guarded against access violations, and the camera-cycle prompt hooks skip unneeded po"
+      }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/reqlay/fp-drivecam/releases/download/v0.5.0/fp_drivecam.dll",
+        "sha256": "ae9355ed5bb513b0d2e91da0c86a716e4e146d548f3ecee90f22b66f30a06efc",
+        "size": 289792
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "fp_drivecam.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "### Changes\n- **Brake-to-stop suspension rebound:** Adds damped pitch-back and head-back rebound (`brake_stop_rebound = 0.5`) when braking hard to a full stop on cars, motorbikes, and quads.\n- **Side-slope camber leveling:** Keeps the head subtly level with the horizon (`camber_roll_level = 0.25`) on off-road side-slopes and banked cambers for cars and quads.\n- **High-speed swerve and landing tuning:** Clamped centripetal subtraction prevents opposite-sign yaw/pitch lag during fast S-swerves and crests from fabricating false side-impact kicks; raised vertical landing spring frequency for snappier jump/wave touchdowns.\n- **Cornering roll and plane horizon tuning:** Flipped car cornering roll "
+      }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/reqlay/fp-drivecam/releases/download/v0.4.0/fp_drivecam.dll",
+        "sha256": "65654a59f62f6a37d487a875f0908f55df0cd691e39433cae1781b1fbc964260",
+        "size": 284160
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "fp_drivecam.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "### Changes\n- **Planes and helicopters:** Added dedicated `Plane` (`eVehicleType = 1`) and `Helicopter` (`eVehicleType = 5`) profiles, enabled by default with `aircraft_enabled = true` and integrated with the in-game `1/2` / `2/2` camera-cycle toggle (blimps remain excluded).\n- **Specific-force 3D flight physics:** Models proper acceleration (`a - g`) for sustained G-load seat compression/float (including zero-G push-overs and inverted flight), climb/dive backrest and harness shifts, and coordinated-turn lateral cancellation.\n- **3D roll inertia and turn look-ahead:** Gimbal-free roll inertia damps fast roll transitions and light-plane cruise turbulence without fighting steep banks or invert"
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/reqlay/fp-drivecam/releases/download/v0.3.0/fp_drivecam.dll",
+        "sha256": "4762816ddbda579f4bfaf268496c7124fa26235db139fdd21e24be18aae61766",
+        "size": 281600
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "fp_drivecam.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "### Changes\n- **Watercraft (boats, jet skis, and kayaks):** Added a dedicated watercraft profile (`eVehicleType = 9, 10`) with steering-rate turn look-ahead (ignoring stern-out slip), wave pitch and roll horizon leveling, speed-gated inward carve lean, stronger vertical bump travel, and horizontal-only freelook fading.\n- **Jump and wave-landing impacts:** Added a vertical landing impulse channel (`impact_vertical_shift_m = 0.055`) that compresses the camera downward with a forward pitch nod and damped rebound on hard wave splashdowns and jump landings across ground vehicles and watercraft, compensated against curved-path centripetal load and gated to upright landings.\n- **Automatic INI migra"
+      }
     }
   ]
 }

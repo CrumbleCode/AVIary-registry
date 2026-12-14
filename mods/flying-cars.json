@@ -14,11 +14,16 @@
     "en": "The San Andreas flying cars cheat: call CJ and take off.",
     "nl": "De vliegende-auto's-cheat uit San Andreas: bel CJ en stijg op."
   },
+  "description": {},
   "how_to_use": {
     "en": "Type RIPAZHA or press Ctrl+Shift+U (or call Carl Johnson on the phone). Drive about 60 km/h and press Num5 or Arrow Down to take off.",
     "nl": "Typ RIPAZHA of druk op Ctrl+Shift+U (of bel Carl Johnson met je telefoon). Rij ongeveer 60 km/u en druk op Num5 of pijl omlaag om op te stijgen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/iMex6K/FlyingCarsGTAVI/main/docs/images/flying-city.jpg",
+    "https://raw.githubusercontent.com/iMex6K/FlyingCarsGTAVI/main/docs/images/flying-airport.jpg",
+    "https://raw.githubusercontent.com/iMex6K/FlyingCarsGTAVI/main/docs/images/phone-contact.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

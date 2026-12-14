@@ -13,6 +13,7 @@
     "en": "Keeps the bank vault door open.",
     "nl": "Houdt de deur van de bankkluis open."
   },
+  "description": {},
   "how_to_use": {
     "en": "Nothing to do: the vault door stays open.",
     "nl": "Niets te doen: de kluisdeur blijft open."
@@ -55,6 +56,64 @@
       "keep_on_update": [
         "{exe}/plugins/vault-open.ini"
       ]
+    },
+    {
+      "version": "build-4",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/S3RAPH-1M/OpenVault/releases/download/build-4/OpenVault-0.1.0-build4.zip",
+        "sha256": "f7bb869385c6a90f3057ac3c81b9d44a9e8ba997d9240632bac6a809340e2bf4",
+        "size": 179465
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vault-open.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "vault-open.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vault-open.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/S3RAPH-1M/OpenVault/compare/build-3...build-4"
+      }
+    },
+    {
+      "version": "build-3",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/S3RAPH-1M/OpenVault/releases/download/build-3/OpenVault-0.1.0-build3.zip",
+        "sha256": "eb03060a73b39b8161674c7b83a7bda58177e3f5bbddf03f9a94c3610ca2da7c",
+        "size": 179440
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vault-open.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "vault-open.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vault-open.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/S3RAPH-1M/OpenVault/commits/build-3"
+      }
     }
   ]
 }

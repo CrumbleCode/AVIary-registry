@@ -14,11 +14,17 @@
     "en": "Better GPS navigation, with its own menu.",
     "nl": "Betere gps-navigatie, met een eigen menu."
   },
+  "description": {},
   "how_to_use": {
     "en": "Press Home in the game to open the menu. Works on game build 1.0.2.1 only.",
     "nl": "Druk in het spel op Home om het menu te openen. Werkt alleen op spelbuild 1.0.2.1."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Alexr03/x3GPS/main/docs/x3gps-title.png",
+    "https://raw.githubusercontent.com/Alexr03/x3GPS/main/docs/x3gps-menu.png",
+    "https://raw.githubusercontent.com/Alexr03/x3GPS/main/docs/x3gps-example-1.png",
+    "https://raw.githubusercontent.com/Alexr03/x3GPS/main/docs/x3gps-example-2.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

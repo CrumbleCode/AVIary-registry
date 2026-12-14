@@ -13,6 +13,7 @@
     "en": "Shows what you are doing in the game on your Discord profile.",
     "nl": "Toont op je Discord-profiel wat je in het spel doet."
   },
+  "description": {},
   "how_to_use": {
     "en": "Keep the Discord app open while you play.",
     "nl": "Houd de Discord-app open terwijl je speelt."
@@ -56,6 +57,68 @@
       "keep_on_update": [
         "{mods}/ViceRPC.ini"
       ]
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/ohkaelynn/ViceRPC/releases/download/v1.0.1/ViceRPC-win64.zip",
+        "sha256": "6aa70c9e58ff862241395e1f5506ce56d045ff3809ecd504668b0e76b2779bfe",
+        "size": 1448071
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceRPC.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ViceRPC.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ViceRPC.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/ohkaelynn/ViceRPC/compare/v1.0.0...v1.0.1"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/ohkaelynn/ViceRPC/releases/download/v1.0.0/ViceRPC-win64.zip",
+        "sha256": "d67a5e141e8b14a11a2c22f118591f90c0d6a288b31aabfcaf9ab0bb36ed95dc",
+        "size": 1451585
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceRPC.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ViceRPC.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ViceRPC.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/ohkaelynn/ViceRPC/commits/v1.0.0"
+      }
     }
   ]
 }

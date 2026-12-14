@@ -14,6 +14,7 @@
     "en": "A phone app to buy, keep and use trailers, with storage space in each trailer.",
     "nl": "Een telefoon-app om trailers te kopen, te houden en te gebruiken, met opbergruimte in elke trailer."
   },
+  "description": {},
   "how_to_use": {
     "en": "Open the Trailer app on the in-game phone. Needs VISE 0.5.0 for money and saves.",
     "nl": "Open de Trailer-app op de telefoon in het spel. Vereist VISE 0.5.0 voor geld en opslaan."
@@ -54,6 +55,60 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "0.4.3",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/bagelshootingvertigo/vise-trailer/releases/download/v0.4.3/vise-trailer-0.4.3.zip",
+        "sha256": "6900f53fa9b8a1366b8b03ed389e0ae67dec76e1c79087b294ee7a7427c008a8",
+        "size": 1232618
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Trailer Hoes: a phone app for GTA VI 1.0.2.1 that lets you buy, keep and use trailers. Now on **VISE 0.5.0**.\r\n\r\n## What's new in 0.4.3\r\n\r\n- **Real game money**: buying and selling are booked on your bank account the way the game does it, with the game's own money notice. This is done by the included plugin `vise-trailer-cash.asi`; without it nothing is bought or sold.\r\n- **Opens from the phone's icon** (VISE 0.5.0), no RB prompt needed.\r\n- **Trailers live in your story saves**: each save keeps its own trailers. Trailers from 0.3.x are moved into the loaded save on the first start.\r\n- **Mark on GPS**: one press sets a GPS route to your trailer. The route goes away by itself when you get ther"
+      }
+    },
+    {
+      "version": "0.3.65",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/bagelshootingvertigo/vise-trailer/releases/download/v0.3.65/vise-trailer-0.3.65.zip",
+        "sha256": "78180ff99068cda73163df7b97beec62ae44784f37e51b8ebc951606d819886b",
+        "size": 1213480
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Trailer Hoes: a phone app for GTA VI 1.0.2.1 that lets you buy, keep and use trailers. Runs on VISE 0.4.0.\r\n\r\n## What it does\r\n\r\n- **Phone app \"Trailer Hoes\"**: take out your phone and press **RB** (keyboard: Page Up)\r\n- **Buy trailers**: 11 models, delivered to you, or bought in person from the trailer dealer on the map\r\n- **My trailers**: they stay where you park them, also after a restart or loading a save; have one delivered to you or sell it\r\n- **Trailer storage**: stand behind your trailer and press **X** to stow your stash bag or take one out, with the game's own trunk animation. Capacity is set per model (`storage_spaces`)\r\n- English, German, French, Spanish, Italian, Portuguese, Pol"
+      }
     }
   ]
 }

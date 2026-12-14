@@ -50,6 +50,98 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.2.13",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/ianjos1993/TekilaTrainerGTAVI/releases/download/v1.2.13/tekila-trainer.dll",
+        "sha256": "32fba976dfdf4ad4c7c217be3c2f673ddf65ccfbb46617ca4080c52238acb896",
+        "size": 6136320
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tekila-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Tekila Trainer v1.2.13\n\n### Isolamento de Mouse no VODKA (e TrueKeys / VISE / SDL3)\n- Corrigido o vazamento de movimentos e cliques do mouse do Modo Moderno para o jogo no port **VODKA** (que usa uma thread dedicada `vodka-raw-mouse` em janela `HWND_MESSAGE` da classe `\"Message\"` com `RIDEV_INPUTSINK`).\n- Captura e restauração automática do Raw Input do processo (`RegisterRawInputDevices`) para mouse (`0x01:0x02`) e teclado ao digitar na busca (`0x01:0x06`), além de subclassing lock-free nos sinks `HWND_MESSAGE` (`TruekeysRawMouseInput`, `ViseMnkRawInputMsgWnd`, `SDLHelperWindowInputCatcher`).\n- Detecção da janela do jogo aprimorada para ignorar overlays transparentes/toolwindow (como VIS"
+      }
+    },
+    {
+      "version": "1.2.11",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/ianjos1993/TekilaTrainerGTAVI/releases/download/v1.2.11/tekila-trainer.dll",
+        "sha256": "2b682bb36597f9a98333708cb9856bcb21275ce9f80c2579aadb79034e62d324",
+        "size": 6030848
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tekila-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Ajusta o HUD do velocímetro: aproxima o painel da borda inferior e desloca a leitura de velocidade para baixo no mostrador, liberando o ponteiro. Asset publicado: somente tekila-trainer.dll."
+      }
+    },
+    {
+      "version": "1.2.10",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/ianjos1993/TekilaTrainerGTAVI/releases/download/v1.2.10/tekila-trainer.dll",
+        "sha256": "3150a0d3f190230584322f2e4c3f9f03b65c53f04b8eaf4e219e05ae15ba0ef1",
+        "size": 6030848
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tekila-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Ajuste do HUD\n\n- Aproxima o velocímetro das bordas inferior e direita da tela.\n\n**Arquivo:** `tekila-trainer.dll` (somente a DLL nesta publicação)."
+      }
+    },
+    {
+      "version": "1.2.9",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/ianjos1993/TekilaTrainerGTAVI/releases/download/v1.2.9/tekila-trainer.dll",
+        "sha256": "e813c6f2195b07ee1c140ceb161311f87807178d1c544a0267ec18cbd1662d92",
+        "size": 6029312
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tekila-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Correções\n\n- Inclui os catálogos completos de veículos (327 entradas), nomes, pedestres, armas, locais e cenários diretamente na DLL.\n- Cria `%LOCALAPPDATA%\\Tekila Trainer` e copia os catálogos para lá no primeiro uso, sem sobrescrever arquivos já existentes.\n- Migra configurações e arquivos da pasta antiga `%LOCALAPPDATA%\\UnBK Trainer`.\n- Renomeia a pasta de dados e o log para Tekila Trainer.\n\n**Arquivo:** `tekila-trainer.dll` (somente a DLL nesta publicação).\r\n"
+      }
     }
   ]
 }

@@ -13,6 +13,7 @@
     "en": "Glide on bicycles and motorcycles in the air, like in GTA V.",
     "nl": "Zweef met fietsen en motoren door de lucht, zoals in GTA V."
   },
+  "description": {},
   "how_to_use": {
     "en": "Jump with a bike and steer while in the air.",
     "nl": "Spring met een fiets of motor en stuur in de lucht."
@@ -49,6 +50,29 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/RealDCLN/glideline/releases/download/v1.0.0/glideline-v1.0.0.zip",
+        "sha256": "c6eef95b9f32aee3e042ccbf152312ca5cf355453ca6033659cf917ef03f36d4",
+        "size": 165299
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# GlideLine v1.0.0\n\nBrings GTA V's bike glide back to GTA VI, for bicycles **and** motorcycles.\n\nHold a nose-up angle just past the top of a jump and the bike keeps flying\ninstead of dropping. Lean too far and you stall out; lean too little and it\njust falls. Speed matters too: under ~8 m/s nothing happens, and the lift\nbuilds up as you approach ~24 m/s.\n\n## Install\n\n1. Have [VISE](https://github.com/xdyujx/VISE) 0.4.0+ installed in your runner\n   folder (the folder with `vise_core.dll`).\n2. Copy `scripts/glideline.luau` and `scripts/fonts/` into that folder's\n   `scripts/` directory.\n3. Launch the game. Press **F9** to toggle the mod, **Insert** to open the\n   VISE overlay and its settings."
+      }
     }
   ]
 }

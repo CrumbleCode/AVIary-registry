@@ -183,6 +183,43 @@
       "changelog": {
         "en": "\n\n### Features\n\n* run Lua, JavaScript and C# scripts as plugins ([#34](https://github.com/modpapi/scripthook-vi/issues/34)) ([2322ad6](https://github.com/modpapi/scripthook-vi/commit/2322ad63c986b1cd85075f2c15777b326d2474f5))\n\n\n## Install\n\nDownload the zip for your setup and follow `INSTALL.txt` inside it, or the\n[install guide](https://github.com/modpapi/scripthook-vi/blob/v0.3.0/README.md#install).\n\n| Zip | For |\n|---|---|\n| `scripthook-vi-0.3.0-runner.zip` | Xbox exe 1.0.2.1 under larp (LarpCity), beside `larp.exe` |\n| `scripthook-vi-0.3.0-mods-folder.zip` | Xbox exe 1.0.2.1 under an unpatched VIctory, a VIctory fork or darner |\n| `scripthook-vi-0.3.0-game-folder.zip` | VIctory with `load"
       }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/modpapi/scripthook-vi/releases/download/v0.6.0/scripthook-vi-0.6.0-mods-folder.zip",
+        "sha256": "a069006a3162150a7f10bdb9324ec57fc72ddf75387958ffce52fa6a16082d07",
+        "size": 12030345
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ScriptHookVI.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/shvi/dotnet/**",
+          "to": "{mods}/shvi/dotnet/"
+        },
+        {
+          "from": "mods/shvi/natives/**",
+          "to": "{mods}/shvi/natives/"
+        },
+        {
+          "from": "mods/shvi/plugins/*.asi",
+          "to": "{mods}/shvi/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n\n### Features\n\n* **nativedb:** name the Bink movie, sprite and map-entity natives ([#49](https://github.com/modpapi/scripthook-vi/issues/49)) ([cee9d10](https://github.com/modpapi/scripthook-vi/commit/cee9d102d7d028b961499b35b1da25593434e69c))\n* vehicle pictures in the spawn menu and a vehicle class filter ([#40](https://github.com/modpapi/scripthook-vi/issues/40)) ([28aa5ee](https://github.com/modpapi/scripthook-vi/commit/28aa5eee8a33608d655a613ead81a43b48f8e4d4))\n\n\n### Fixes\n\n* **dotnet:** limit native return copies to four slots ([#42](https://github.com/modpapi/scripthook-vi/issues/42)) ([ecefa01](https://github.com/modpapi/scripthook-vi/commit/ecefa018d3b45feb531a27cc29191ddc11914694))"
+      }
     }
   ]
 }
