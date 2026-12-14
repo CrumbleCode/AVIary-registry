@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "gyro-aim",
   "name": "Gyro Aim",
-  "author": "mlmarcus",
-  "homepage": "https://github.com/mlmarcus/vodka-gyro-aim",
+  "author": "o0vreine",
+  "homepage": "https://github.com/o0vreine/vodka-gyro-aim",
   "license": "GPL-3.0",
   "kind": "mod",
   "category": [
@@ -35,7 +35,7 @@
       "version": "0.2.0",
       "released": "2026-12-13",
       "asset": {
-        "url": "https://github.com/mlmarcus/vodka-gyro-aim/releases/download/v0.2.0/GyroAim-0.2.0.zip",
+        "url": "https://github.com/o0vreine/vodka-gyro-aim/releases/download/v0.2.0/GyroAim-0.2.0.zip",
         "sha256": "44fc29e076a52a706eca9984c310c31100b358fc1c82764684e100201136792b",
         "size": 149151
       },
