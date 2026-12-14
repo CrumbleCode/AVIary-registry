@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "hidden-map-blips",
+  "name": "HiddenMapBlips",
+  "author": "wuruoye",
+  "homepage": "https://github.com/wuruoye/GTA6-Mods",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Map markers for 358 hidden things: unique weapons and vehicles, murals, shipwrecks and clues, gone once you find them.",
+    "nl": "Kaartmarkeringen voor 358 verborgen dingen: unieke wapens en voertuigen, muurschilderingen, scheepswrakken en aanwijzingen, weg zodra je ze vindt."
+  },
+  "description": {
+    "en": "No menu and no keys. Markers your save has already found or picked up are hidden. It never changes your save.",
+    "nl": "Geen menu en geen toetsen. Wat je save al gevonden of opgeraapt heeft, wordt verborgen. Hij wijzigt je save nooit."
+  },
+  "how_to_use": {
+    "en": "Nothing to press: start the game and look at the pause map or the minimap.",
+    "nl": "Niets in te drukken: start het spel en kijk op de pauzekaart of de minikaart."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.10.1-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "4.3.2",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/wuruoye/GTA6-Mods/releases/download/hidden-map-blips-v4.3.2/HiddenMapBlips-v4.3.2-no-cards-win64.zip",
+        "sha256": "b6f61fba1b07007fb3c584b4b388164ca630c1e2363db6bc8569a40e2ea737e7",
+        "size": 216299
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/HiddenMapBlips.asi",
+          "to": "{mods}/"
+        }
+      ]
+    }
+  ]
+}
