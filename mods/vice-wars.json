@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vice-wars",
+  "name": "Vice Wars",
+  "author": "CrumbleCode",
+  "homepage": "https://github.com/CrumbleCode/vice-wars",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Start a small gang, take over blocks of the city one by one and grow into the power of the area.",
+    "nl": "Begin een kleine bende, verover blok voor blok de stad en groei uit tot de macht in de buurt."
+  },
+  "description": {
+    "en": "Five rival gangs of its own hold turfs marked on the map. Win wars to take them, earn cash and street cred from your turfs, rise in rank and grow your crew. Gangs, turfs and the economy are plain text files in mods/TurfWar that you can edit.",
+    "nl": "Vijf eigen rivaliserende bendes hebben wijken op de kaart. Win oorlogen om ze in te pikken, verdien geld en street cred met je wijken, stijg in rang en laat je crew groeien. Bendes, wijken en de economie staan in tekstbestanden in mods/TurfWar die je kan aanpassen."
+  },
+  "how_to_use": {
+    "en": "In the game, press F11 for the Vice Wars menu.",
+    "nl": "Druk in het spel op F11 voor het menu van Vice Wars."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/CrumbleCode/vice-wars/main/docs/screenshots/war.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vice-wars/main/docs/screenshots/product.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vice-wars/releases/download/v0.3.0/ViceWars-0.3.0.zip",
+        "sha256": "f61b5da19119aa99db467d7a340082d87e4b6e5e69c13f88f31b99206f017a35",
+        "size": 504916
+      },
+      "builds": {
+        "vodka": "works",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/TurfWar.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/TurfWar/**",
+          "to": "{mods}/TurfWar/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TurfWar.ini"
+      ],
+      "changelog": {
+        "en": "First public release: small turfs in Key Lento and Vice City, turf wars with a named lieutenant as last defender, a crew that follows and fights with you, an economy with bank, street cred and 9 ranks, and five rival gangs of its own. Balance is still rough."
+      }
+    }
+  ]
+}
