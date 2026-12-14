@@ -1,7 +1,8 @@
 name: Watch
 # Every hour: add new releases of listed mods whose files fit the existing rules, screenshots for
 # mods without any, and mark mods whose repository is gone (deleted, private or taken down) as
-# unavailable, on the branch bot/new-versions. Reports in an issue in THIS repo with a link
+# unavailable, on the branch bot/new-versions. GitHub often skips scheduled runs, so each run also
+# starts the next one about an hour later (the job "next"); the schedule is only a backup. Reports in an issue in THIS repo with a link
 # to open the pull request; a curator reviews it as any other. Releases that do not fit the rules
 # are listed in the issue for a curator to look at.
 on:
@@ -12,13 +13,14 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 
 concurrency:
   group: watch
   cancel-in-progress: false
 
 env:
-  TOOLS_REV: ec7c61df0374736c5371a916504db90984f5e7b8
+  TOOLS_REV: 275f7fd318d65e2b5d8607f3cbb6f4815c382424
 
 jobs:
   watch:
@@ -38,7 +40,17 @@ jobs:
         id: branch
         run: |
           if git diff --quiet -- mods; then echo "changed=no" >> "$GITHUB_OUTPUT"; exit 0; fi
-          registry-tools validate .
+          # One bad change must not hold back the rest: undo the files that fail and report them.
+          if ! registry-tools validate . > validate.txt 2>&1; then
+            cat validate.txt
+            for f in $(grep -oE '^mods/[a-z0-9-]+\.json' validate.txt | sort -u); do
+              git checkout -- "$f"
+              why=$(grep -A1 "^$f:" validate.txt | tail -1 | sed 's/^ *- //')
+              echo "$(basename "$f" .json): new release needs a curator ($why)" >> versions.txt
+            done
+            registry-tools validate .
+          fi
+          if git diff --quiet -- mods; then echo "changed=no" >> "$GITHUB_OUTPUT"; exit 0; fi
           git config user.name "aviary-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B bot/new-versions
@@ -88,3 +100,27 @@ jobs:
             gh issue close "$n" --repo "$repo" --reason "not planned" || true
           done
           gh issue create --repo "$repo" --title "Mod updates $(date '+%F %H:%M') UTC" --label update --body-file issue.md
+
+  next:
+    # Keeps the hourly rhythm when GitHub drops scheduled runs. A run that is still waiting replaces
+    # an older waiting one (concurrency above), so this never piles up.
+    needs: watch
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - name: Start the next check in about an hour
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          repo="${{ github.repository }}"
+          # Also start the daily and weekly workflows when GitHub skipped them.
+          due() {
+            last=$(gh run list --repo "$repo" -w "$1" -L 1 --json createdAt -q '.[0].createdAt // "1970-01-01T00:00:00Z"')
+            [ $(( $(date +%s) - $(date -d "$last" +%s) )) -gt "$2" ]
+          }
+          due publish.yml $((25 * 3600)) && gh workflow run publish.yml --repo "$repo" --ref main || true
+          due downloads.yml $((8 * 86400)) && gh workflow run downloads.yml --repo "$repo" --ref main || true
+          due scout.yml $((8 * 86400)) && gh workflow run scout.yml --repo "$repo" --ref main || true
+          sleep 3300
+          gh workflow run watch.yml --repo "$repo" --ref main
