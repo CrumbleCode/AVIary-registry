@@ -11,7 +11,7 @@ permissions:
   issues: write
 
 env:
-  TOOLS_REV: ec7c61df0374736c5371a916504db90984f5e7b8
+  TOOLS_REV: 275f7fd318d65e2b5d8607f3cbb6f4815c382424
 
 jobs:
   check:

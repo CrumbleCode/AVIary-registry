@@ -3,7 +3,7 @@
   "id": "vi-mp",
   "name": "VI:MP",
   "author": "bcortezf",
-  "homepage": "https://github.com/bcortezf/VI-MP",
+  "homepage": "https://github.com/VI-MP/VI-MP",
   "license": "GPL-3.0",
   "kind": "mod",
   "category": [
@@ -39,7 +39,7 @@
       "version": "0.2.6",
       "released": "2026-12-11",
       "asset": {
-        "url": "https://github.com/bcortezf/VI-MP/releases/download/v0.2.6/VI-MP-v0.2.6-windows-x64.zip",
+        "url": "https://github.com/VI-MP/VI-MP/releases/download/v0.2.6/VI-MP-v0.2.6-windows-x64.zip",
         "sha256": "29027965702875693ec0c6ba85e3748f325bef24028ff2c6e71e4cf0c90f8ca0",
         "size": 4602699
       },
@@ -100,7 +100,7 @@
       "version": "0.2.5",
       "released": "2026-12-11",
       "asset": {
-        "url": "https://github.com/bcortezf/VI-MP/releases/download/v0.2.5/VI-MP-v0.2.5-windows-x64.zip",
+        "url": "https://github.com/VI-MP/VI-MP/releases/download/v0.2.5/VI-MP-v0.2.5-windows-x64.zip",
         "sha256": "1f7c1b82bbb90c7d6f4836e325ed9eaf390cbe3bca08e852fe7ed2636d5f3661",
         "size": 4573499
       },
@@ -161,7 +161,7 @@
       "version": "0.2.4",
       "released": "2026-12-10",
       "asset": {
-        "url": "https://github.com/bcortezf/VI-MP/releases/download/v0.2.4/VI-MP-v0.2.4-windows-x64.zip",
+        "url": "https://github.com/VI-MP/VI-MP/releases/download/v0.2.4/VI-MP-v0.2.4-windows-x64.zip",
         "sha256": "f6f3f513572b26f3b855e42a204840771cc83c31c10342dd3c6391656ab5b554",
         "size": 3877661
       },
@@ -222,7 +222,7 @@
       "version": "0.2.3",
       "released": "2026-12-10",
       "asset": {
-        "url": "https://github.com/bcortezf/VI-MP/releases/download/v0.2.3/VI-MP-v0.2.3-windows-x64.zip",
+        "url": "https://github.com/VI-MP/VI-MP/releases/download/v0.2.3/VI-MP-v0.2.3-windows-x64.zip",
         "sha256": "f206ca6387389a0cec9701057ce7c7633168406063d1c9f6f02f11238749cf2d",
         "size": 3874833
       },
@@ -283,7 +283,7 @@
       "version": "0.2.2",
       "released": "2026-12-10",
       "asset": {
-        "url": "https://github.com/bcortezf/VI-MP/releases/download/v0.2.2/VI-MP-v0.2.2-windows-x64.zip",
+        "url": "https://github.com/VI-MP/VI-MP/releases/download/v0.2.2/VI-MP-v0.2.2-windows-x64.zip",
         "sha256": "28741990b8c5794e37ad4820f343f6c1d78c5b44e4942876fccea7abff09e7c8",
         "size": 3883654
       },
@@ -344,7 +344,7 @@
       "version": "0.2.8",
       "released": "2026-12-13",
       "asset": {
-        "url": "https://github.com/bcortezf/VI-MP/releases/download/v0.2.8/VI-MP-v0.2.8-windows-x64.zip",
+        "url": "https://github.com/VI-MP/VI-MP/releases/download/v0.2.8/VI-MP-v0.2.8-windows-x64.zip",
         "sha256": "6cda25cd9446c5cd06d0c3a520908361d3e956a0392af890fe2176358e822f74",
         "size": 5221938
       },
@@ -405,7 +405,7 @@
       "version": "0.2.9",
       "released": "2026-12-13",
       "asset": {
-        "url": "https://github.com/bcortezf/VI-MP/releases/download/v0.2.9/VI-MP-v0.2.9-windows-x64.zip",
+        "url": "https://github.com/VI-MP/VI-MP/releases/download/v0.2.9/VI-MP-v0.2.9-windows-x64.zip",
         "sha256": "dff1a4da17310cc9506bf45de0a84128995c6faf804e161fac6c2324cba4f1cd",
         "size": 6492419
       },
