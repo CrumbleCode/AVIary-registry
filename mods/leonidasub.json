@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "leonidasub",
+  "name": "LeonidaSub",
+  "author": "Rakanrkk",
+  "homepage": "https://github.com/Rakanrkk/LeonidaSub",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music",
+    "tools"
+  ],
+  "summary": {
+    "en": "Chinese or bilingual subtitles for radio shows, songs, street talk and police calls.",
+    "nl": "Chinese of tweetalige ondertitels voor radioprogramma's, liedjes, gesprekken op straat en politieradio."
+  },
+  "description": {
+    "en": "Only the plugin is installed. The subtitle text is not included: you need a GameSub subtitle library you already have, for example from GameSub Overlay. Put it in mods/LeonidaSub/db, or point general.db_dir in LeonidaSub.toml at an existing GameSub Overlay db/GameSub folder. The pack tool and batch files from the download are not used.",
+    "nl": "Alleen de plugin wordt geïnstalleerd. De ondertiteltekst zit er niet bij: je hebt een GameSub-ondertitelbibliotheek nodig die je al hebt, bijvoorbeeld van GameSub Overlay. Zet die in mods/LeonidaSub/db, of laat general.db_dir in LeonidaSub.toml naar een bestaande map db/GameSub van GameSub Overlay wijzen. De pack-tool en batchbestanden uit de download worden niet gebruikt."
+  },
+  "how_to_use": {
+    "en": "In the game, press End to preview the layout (again to go back), Page Up to turn subtitles on or off and Page Down to switch between translated and bilingual lines.",
+    "nl": "Druk in het spel op End om de opmaak te bekijken (nog eens om terug te gaan), Page Up om ondertitels aan of uit te zetten en Page Down om te wisselen tussen vertaald en tweetalig."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Rakanrkk/LeonidaSub/v0.1.2/docs/assets/dispatch.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "End",
+      "PageUp",
+      "PageDown"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.2",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Rakanrkk/LeonidaSub/releases/download/v0.1.2/LeonidaSub-windows-x64.zip",
+        "sha256": "447e92695f91fb73688df4842b34217d02d9e13222459d4181a54638f112bdb4",
+        "size": 3484556
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaSub.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaSub.toml"
+      ],
+      "changelog": {
+        "en": "Car radio captions above the game's dialogue, police radio below it, and a dispatch board during pursuits. Fixes for stale pedestrian lines, late radio track changes and overlays left behind on pause."
+      }
+    }
+  ]
+}
