@@ -13,11 +13,15 @@
     "en": "Keeps the original HUD visible, with settings per HUD element and an in-game menu.",
     "nl": "Houdt de originele HUD zichtbaar, met instellingen per HUD-onderdeel en een menu in het spel."
   },
+  "description": {},
   "how_to_use": {
     "en": "Press Ctrl+F7 for the settings, Ctrl+F8 to switch it on or off for this session. Tested with VODKA 0.6.3 and ViceHook 0.6.1.",
     "nl": "Druk op Ctrl+F7 voor de instellingen, Ctrl+F8 om het voor deze sessie aan of uit te zetten. Getest met VODKA 0.6.3 en ViceHook 0.6.1."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/neocromicon/KeepMyHUD/main/screenshots/1.png",
+    "https://raw.githubusercontent.com/neocromicon/KeepMyHUD/main/screenshots/2.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -56,6 +60,34 @@
       "keep_on_update": [
         "{mods}/KeepMyHUD.ini"
       ]
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/neocromicon/KeepMyHUD/releases/download/v1.0.1/KeepMyHUD-1.0.1-windows-x64.zip",
+        "sha256": "da4a7030d6e9afbf64e85ec6258048fc118fdf817cd87803e53274db0a2d128f",
+        "size": 215638
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "KeepMyHUD.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "KeepMyHUD.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/KeepMyHUD.ini"
+      ],
+      "changelog": {
+        "en": "# KeepMyHUD 1.0.1\r\n\r\nKeep GTA VI's original HUD visible with independent settings for health, stamina, focus, bank balance and cash. This release adds SDK compatibility and a keyboard/controller settings menu that no longer depends on a specific runner's mouse backend.\r\n\r\n### Added\r\n\r\n- Support for ViceHook 0.9.1.\r\n- Keyboard and controller navigation for the settings menu.\r\n- Automatic navigation fallback when mouse capture is unavailable.\r\n- Visual highlighting of the selected menu item.\r\n\r\n### Improved\r\n\r\n- Runner-independent settings menu architecture.\r\n- More flexible ViceHook SDK compatibility checks.\r\n- Improved input handling and input release when closing the menu.\r\n- Better resilie"
+      }
     }
   ]
 }

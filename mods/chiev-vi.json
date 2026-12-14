@@ -207,6 +207,31 @@
       "changelog": {
         "en": "### Chiev VI v0.7.4: Car editor, slow motion while the menu is open, better search\n\n**Works with larp (1.1.8 to 1.3.1-rc.4), LarpCity Neo and VODKA.** Update if you have v0.7.3 or older.\n\nMost of this version is by **[4Sitam4](https://github.com/4Sitam4)**: thank you!\n\n### New\n- **Car editor** (Vehicles > Car editor, by 4Sitam4): sit in a car, and every part it can take is listed by category. **Left / Right** fits a part right away, with no garage and nothing locked. Also: Random look, Undo every change, saved looks per car model, pro builds, and a filter for the parts each mod shop sells.\n- **Custom colour and nitrous**, now at the top of the Car editor: any colour with red / green / blue s"
       }
+    },
+    {
+      "version": "0.7.5",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Lechefdev/chiev-vi/releases/download/v0.7.5/Chiev-VI-Setup.exe",
+        "sha256": "eab358ee6c3113b187d1695432ffc6a59f0f58e5ccef4738bce03d0b2db93cde",
+        "size": 8913408
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "Chiev-VI-Setup.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "### Chiev VI v0.7.5: menu blur, more PC layers, CHIEV VI banner\n\n**Works with larp (1.1.8 to 1.3.1-rc.4), LarpCity Neo and VODKA (0.5.5, 0.6.3, 0.7.0).** Update if you have v0.7.4 or older.\n\n### New\n- **Blur behind the menu** (Settings): the game's own pause-menu blur while the menu is open (VISE's AnimPostFX helpers, MIT).\n- **More PC layers**: the core also starts from the mods folder of **Clancy** (a larp fork), **mothercore**, **Luna** and **VIctory** builds. Setup finds `clancy.exe`, `mothercore.exe`, `luna.exe` and `MiniXS.exe` on its own.\n\n### Fixed\n- **The banner reads \"CHIEV VI\"** (it said \"CHIEF VI\").\n- **Setup replaces an older `shvi_core.dll`** in other layers' mods folders too ("
+      }
     }
   ]
 }

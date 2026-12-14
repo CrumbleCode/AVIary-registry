@@ -79,6 +79,31 @@
       "changelog": {
         "en": "## Highlights\r\n\r\n- **Lighter, Smoother Menu:** The menu overlay now skips redrawing when nothing on screen has changed and reuses its fonts and logo between frames, so it sits lighter on your system and stays smoother while open.\r\n- **Faster Vehicle Lists:** The vehicle catalogs now load faster when opening them.\r\n- **More Reliable Controller Support:** The gamepad hook now validates everything it touches before installing, so the button block that keeps menu presses out of gameplay comes up on more setups, and pad connection handling tolerates odd devices better.\r\n- **Mission Score Playing Marker:** The playing marker on the current mission score now refreshes while music plays.\r\n\r\n## Fixes"
       }
+    },
+    {
+      "version": "0.0.26",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/mikakod/MKTrainerVI/releases/download/v0.0.26/MKTrainerV0.0.26.zip",
+        "sha256": "29589ba21864a1c7a98d357c471a12ea3ddd8e65b730c68d74bf22b4a8dd4c71",
+        "size": 2399570
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mktrainervi.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\r\n\r\n- **Custom Radio *(Experimental)*:** Replace WKTT under **Radio > Custom Radio** with your own **Local Folder** (`mods/mktrainervi/music/` — MP3, FLAC, WAV, M4A, AAC, WMA) or **Spotify Desktop**. Includes **Shuffle**, **Subfolders**, **3D Exterior Audio** (muffled exterior panning, cabin attenuation, and indoor/outdoor occlusion), spotify/local music headbanging, and support for your vehicles, **Nearest Car Radio**, nearby NPC vehicles, and Clef earbuds/headphones. *(Custom Radio is an experimental feature — world stereos and boomboxes are not yet supported.)*\r\n- **Physics-Driven Fly / Jetpack:** Rebuilt **Player > Movement > Fly / Jetpack** with closed-loop hover and flight"
+      }
     }
   ]
 }

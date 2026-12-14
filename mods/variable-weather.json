@@ -56,6 +56,35 @@
       "keep_on_update": [
         "{mods}/VarIableWeather.ini"
       ]
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Adstar123/VarIable-Weather-Everywhere/releases/download/v0.1.0/VarIable-Weather-Everywhere-0.1.0.zip",
+        "sha256": "f419e7e85c0fd30974c8dcd9f2f5e2b8c474381a29182aed55c08ba6937d1b68",
+        "size": 180726
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VarIable-Weather-Everywhere/VarIableWeather.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VarIable-Weather-Everywhere/VarIableWeather.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/VarIableWeather.ini"
+      ],
+      "changelog": {
+        "en": "More, and more varied, weather for the Xbox Series build 1.0.2.1 running on PC under larp / LarpCity (and forks). One DLL for larp's `mods` folder: no launcher, no script hook, no menu.\n\n- **Weather in spells** of 4 to 48 in-game hours: about 40% the game's own chapter 1 weather, the rest unsettled — clouds, overcast, showers, rain, thunder, thunderstorms, tropical storms and the odd hurricane, moving back and forth freely.\n- Storm systems that can last up to two in-game days; sun can too.\n- Every change is a transition the game runs itself, so storms build on the horizon and roll over you. Lightning in storms.\n- Story missions keep their own weather.\n- `force = Hurricane` (or any weather) i"
+      }
     }
   ]
 }

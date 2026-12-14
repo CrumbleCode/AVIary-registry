@@ -191,6 +191,33 @@
       "changelog": {
         "en": "## Airfit\n\n- Three presets per vehicle (model + plate), storing **front/rear ride height, camber and total axle track**. Wheel diameter and wheel thickness remain separate.\n- **Save Preset 1/2/3**, Apply buttons and configurable preset hotkeys in the VI-Stance UI, including Ctrl/Shift/Alt combinations.\n- Smooth, interruptible transitions with **Front first / Rear first / All four**. Total duration: **0.25–10 seconds**, default **2 seconds**.\n- Optional automatic stopped/moving presets with a stop delay, speed hysteresis and manual priority until the next movement-state change.\n- Compensation for the native stopped/moving suspension height animation, preventing it from stacking on top of Airf"
       }
+    },
+    {
+      "version": "0.8.1-alpha.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/embrayage/VI-Stance/releases/download/v0.8.1-alpha.1/VI-Stance-v0.8.1-alpha.1-windows-x64.zip",
+        "sha256": "ef04e07fe0624b0025e148397c030ead10198e44e796202ad5c76a52b3902d60",
+        "size": 286790
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi-stance.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/vi-stance/**",
+          "to": "{exe}/plugins/vi-stance/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Airfit: Parked / engine-off preset\n\n- Add **Parked: Off / Preset 1 / 2 / 3** to Airfit's automatic-mode controls.\n- When configured, **engine off → Parked preset**, with priority over the speed-based stopped/moving state.\n- On engine restart, return to **Moving** above 2 km/h, otherwise **Stopped**. The resulting stance change uses the existing smooth transition and axle order.\n- Keep engine-state tracking and transitions active on tracked vehicles after the player exits.\n- Keep manual preset priority until the next real engine/movement-state change.\n- An unavailable engine-state read is treated as unknown, never as engine off.\n\n## How to use\n\n1. Save your desired stances into Preset 1/2/"
+      }
     }
   ]
 }

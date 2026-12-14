@@ -21,7 +21,9 @@
     "en": "In free roam, open the Kerosene menu (F4): Addons > 通缉管理 (wanted manager). Switch the helpers off before starting a mission or loading a save.",
     "nl": "In vrij rondrijden, open het Kerosene-menu (F4): Addons > 通缉管理 (opsporing). Zet de hulpjes uit voor je een missie start of een save laadt."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/wuruoye/GTA6-Mods/main/assets/screenshots/cover.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -53,7 +55,8 @@
           "from": "mods/WantedManager.asi",
           "to": "{mods}/"
         }
-      ]
+      ],
+      "keep_on_update": []
     }
   ]
 }

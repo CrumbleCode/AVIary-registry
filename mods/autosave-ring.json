@@ -21,7 +21,9 @@
     "en": "Open the Kerosene menu (F4): Addons > 自动存档历史 (autosave history). After restoring one, open Pause Menu > Game > Load Game and load the (Autosave) slot.",
     "nl": "Open het Kerosene-menu (F4): Addons > 自动存档历史 (autosave-geschiedenis). Na het terugzetten: Pauzemenu > Game > Load Game en laad de (Autosave)-plaats."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/wuruoye/GTA6-Mods/main/assets/screenshots/cover.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -51,7 +53,8 @@
           "from": "mods/AutosaveRing.asi",
           "to": "{mods}/"
         }
-      ]
+      ],
+      "keep_on_update": []
     }
   ]
 }

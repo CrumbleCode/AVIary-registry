@@ -229,6 +229,55 @@
       "changelog": {
         "en": "# VISE v0.5.0 Release Notes\n\n| Download | File | Who It's For |\n| :--- | :--- | :--- |\n| **VISE v0.5.0 for Windows** | `VISE-Runner-Bundle-0.5.0-windows-x64.zip` | **Windows players** (and Wine/Proton) — includes `Install-VISE.cmd`, VISE Core, `ViceHook.dll`, VISE Menu, M&K, VFS, Luau, and optional `vise-console.asi` |\n| **VISE v0.5.0 for Linux / SteamOS** | `VISE-Linux-Runner-Bundle-0.5.0-linux-x64.tar.gz` | **Native Linux / SteamOS players** — `libvise_core.so`, `libvise-luau.so`, and `vise-manage.sh` |\n| **VISE v0.5.0 Developer SDK** | `VISE-Developer-SDK-0.5.0-windows-x64.zip` | **Mod authors only** — C/C++ ABI 1.5 headers, ViceHook & ScriptHook-VI compat headers, CMake config, and offli"
       }
+    },
+    {
+      "version": "0.5.2",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/letilav0/VISE/releases/download/v0.5.2/VISE-Runner-Bundle-0.5.2-windows-x64.zip",
+        "sha256": "715c8f97e31bfd4db2ae50a44c9996ab4cdf128b8e2601503694243ea89fef4e",
+        "size": 5588438
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE-Runner-Bundle-0.5.2-windows-x64/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.5.2-windows-x64/vise_core.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.5.2-windows-x64/vise.ini",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.5.2-windows-x64/vise-bundle.json",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.5.2-windows-x64/plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.5.2-windows-x64/profiles/**",
+          "to": "{exe}/profiles/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.5.2-windows-x64/scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/vise.ini"
+      ],
+      "changelog": {
+        "en": "# VISE v0.5.2 Release Notes\n\n| Download | File | Who It's For |\n| :--- | :--- | :--- |\n| **VISE v0.5.2 for Windows** | `VISE-Runner-Bundle-0.5.2-windows-x64.zip` | **Windows players** (and Wine/Proton) — includes `Install-VISE.cmd`, VISE Core, `ViceHook.dll`, VISE Menu, M&K, VFS, Luau, and optional `vise-console.asi` |\n| **VISE v0.5.2 for Linux / SteamOS** | `VISE-Linux-Runner-Bundle-0.5.2-linux-x64.tar.gz` | **Native Linux / SteamOS players** — `libvise_core.so`, `libvise-luau.so`, and `vise-manage.sh` |\n| **VISE v0.5.2 Developer SDK** | `VISE-Developer-SDK-0.5.2-windows-x64.zip` | **Mod authors only** — C/C++ ABI 1.6 headers, ViceHook & ScriptHook-VI compat headers, CMake config, and offli"
+      }
     }
   ]
 }

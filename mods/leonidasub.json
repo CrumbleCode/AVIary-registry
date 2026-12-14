@@ -63,6 +63,78 @@
       "changelog": {
         "en": "Car radio captions above the game's dialogue, police radio below it, and a dispatch board during pursuits. Fixes for stale pedestrian lines, late radio track changes and overlays left behind on pause."
       }
+    },
+    {
+      "version": "0.1.3",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Rakanrkk/LeonidaSub/releases/download/v0.1.3/LeonidaSub-windows-x64.zip",
+        "sha256": "19b2dd7d3374b3c2030ea1eee890475de4c6afbe1c4535b53fc598e2654a555b",
+        "size": 3509747
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaSub.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaSub.toml"
+      ],
+      "changelog": {
+        "en": "**[Windows x64 ZIP](https://github.com/Rakanrkk/LeonidaSub/releases/download/v0.1.3/LeonidaSub-windows-x64.zip)** · [SHA-256](https://github.com/Rakanrkk/LeonidaSub/releases/download/v0.1.3/SHA256SUMS.txt) · [English guide](https://github.com/Rakanrkk/LeonidaSub/blob/v0.1.3/README.md) · [中文安装说明](https://github.com/Rakanrkk/LeonidaSub/blob/v0.1.3/README.zh-CN.md)\n\n![Dispatch details and the two radio caption positions](https://raw.githubusercontent.com/Rakanrkk/LeonidaSub/v0.1.3/docs/assets/dispatch.png)\n\n### Dispatch timing and report history\n\n- Police captions wait for playback to start. A call can sit in the queue longer than the whole recording. Captions now follow the sound through pause"
+      }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Rakanrkk/LeonidaSub/releases/download/v0.1.1/LeonidaSub-windows-x64.zip",
+        "sha256": "7371e5fee8b8c38c06086228cf672dddfdd11ba9c5ab9bc0d2f60eb23ab602f2",
+        "size": 3505757
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaSub.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaSub.toml"
+      ],
+      "changelog": {
+        "en": "## LeonidaSub v0.1.1\n\nNative in-memory 4-channel subtitle & 3D overhead NPC caption `.asi` plugin for **GTA VI PC** (Xbox Series `1.0.2.1`, build `1794606036`, ViceHook `0.3.x` / `0.9.0+`).\n\n### Highlights\n- **Zero-Latency Direct Memory Engine**: Reads all four ambient audio channels directly from game memory via 14 unique AOB anchors — no desktop audio capture, no ~2 GB acoustic fingerprint library, ~4–20 us/tick average overhead.\n- **Car Radio & 120/144/240 Hz Bilingual Scrolling Lyrics**: 0.01s playhead sync across 798 music tracks and 5,109 talk/news/podcast/ad segments. Right-side lyrics run on an independent DirectComposition visual subtree with hardware cubic-ease-out scrolling (zero "
+      }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Rakanrkk/LeonidaSub/releases/download/v0.1.0/LeonidaSub-windows-x64.zip",
+        "sha256": "99f5b00c3013b8159f8d08bc7d26ce1a9d8c7f41401f318dca7f60e690845f5c",
+        "size": 3478150
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaSub.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaSub.toml"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Rakanrkk/LeonidaSub/commits/v0.1.0"
+      }
     }
   ]
 }

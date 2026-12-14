@@ -217,6 +217,33 @@
       "changelog": {
         "en": "**SixM build 188**\n\nA small update for one big problem: people couldn't get into busy servers.\n\n**Stuck right now?** Leave the game open. After about a minute it loads the update by itself and tries again.\n\n## Joining\n- **You get into busy servers again.** Joining failed with \"connection lost (protocol: a message of 1416241 bytes)\", over and over. When you join, the server sends your game a list of every car and person in the world. Server programs from before build 185 send it as one big message, and games refused anything over 1 MB. With few players it fitted, with many nobody new got in. That's why it only happened sometimes. Your game now takes up to 12 MB for this one message, so it wor"
       }
+    },
+    {
+      "version": "p11.196",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/traidy2222/sixm/releases/download/p11.196/sixm-mod-p11.zip",
+        "sha256": "b958de71dee7b2e49d0a906def6da8746a8d7709c23a84232077518baff8779c",
+        "size": 10803407
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# SixM 191\n\nRaces where everyone gets their car, and chat commands that help you type.\n\n## 🏁 Car races\n- **Everyone gets their car.** On 190 all cars were made on the same spot, so only the first one appeared and the others waited for it to leave. Now every racer has a spot of their own, in two rows.\n- **Your car comes sooner.** It took about ten seconds after joining, because the server waited for your position. Now it makes the car as soon as you're near the start.\n- **The start waits for you.** If somebody isn't in their car yet, the countdown waits up to 20 seconds and the chat says so.\n\n## 💬 Chat commands\n- **Tab finishes what you type:** commands, players, and values like the weather. "
+      }
     }
   ]
 }

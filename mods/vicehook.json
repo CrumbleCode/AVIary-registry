@@ -118,6 +118,35 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\nThis is the first release since 0.6.1. It also carries everything from 0.7.0 and 0.8.0, which were never released on their own.\r\n\r\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). It finds the mods folder of each layer on the PC (VIctory, darner, larp, VODKA), puts ViceHook.dll and ViceMenu.asi there over the old ones, keeps ViceMenu.ini and your other mods, and lists the folders it changed. `-DryRun` only says what it would do. By hand: copy bin/ViceHook.dll and bin/ViceMenu.asi into your layer's mods folder. ViceMenu.ini from 0.6 to 0.8 works unchanged. The three saved positions from 0.6 b"
       }
+    },
+    {
+      "version": "0.9.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.9.1/ViceHook-0.9.1-windows-x64.zip",
+        "sha256": "0b6c9c6c129ca954ed0a4e02f0c4e2cb16fc832214a157d0a21dc8a090c149a6",
+        "size": 1632794
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\n\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). It now reads the ViceHook.dll already in each mods folder, without loading it, and knows every official release by its SHA-256. An older official ViceHook is replaced and a newer one kept. A ViceHook.dll another mod put there (Kerosene and several others ship a build of ACDevkit's fork) is replaced, and the installer names the mod that probably put it there: if that mod's installer or updater puts its copy back, ViceMenu says so in game. A replaced file that isn't an official build is first copied to `ViceHook-backup` beside the mods folder. A f"
+      }
     }
   ]
 }
