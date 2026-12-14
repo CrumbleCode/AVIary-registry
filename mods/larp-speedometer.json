@@ -59,6 +59,122 @@
       "changelog": {
         "en": "Speedometer and tachometer HUD for LarpCity. Full details are in the [README](https://github.com/Miatafreak-LC-Mods/LarpSpeedometer#readme).\n\n## Which download\n\nThe mod needs one script hook: ViceHook **or** VISE. Pick by what you already have.\n\n| Option # | Download | Description |\n|---|---|---|\n| 1 | `LarpSpeedometer-1.0.10-installer.zip` | **Automatic install.** Detects your setup and installs the right files: the mod only if you already have VISE or ViceHook, or the mod plus ViceHook 0.9.0 if you have no script hook.<br><br>Extract the zip and run `Install-LarpSpeedometer.cmd`. |\n| 2 | `LarpSpeedometer-1.0.10.zip` | **Manual install.** Mod only. Use it if you already have VISE (`bin\\vise_core.dll`) or ViceHook (`mods\\ViceHook.dll`); your script hook is left alone. VISE is what [GTA 6 Custom Radio Station](https://github.com/kunaiss/GTA-6-Custom-Radio-Station) installs. |\n| 3 | `LarpSpeedometer-1.0.10-with-ViceHook.zip` | **Manual install.** Mod plus ViceHook 0.9.0. Use it only if you have no script hook. |\n\nDo not use option 3 if you already have VISE or ViceHook: two script hooks conflict.\n\n## How to install\n\nClose the game first.\n\n- **Option 1 (automatic):** extract the zip anywhere and double-click `Install-LarpSpeedometer.cmd`. Its menu offers **Install or update**, **Classic** (the original dials on every vehicle) and **Custom** (three questions).\n- **Options 2 and 3 (manual):** extract the zip into the LarpCity root folder, the one that contains `bin` and `mods` (commonly `%LOCALAPPDATA%\\CNF-Larp-Community`), and let it merge.\n\nThen start the game and enter a vehicle.\n\n## Changes in 1.0.10\n\n- **Shift light:** seven lamps above the tachometer light in sequence (green, amber, red) over the upper rev range and flash red at the limiter. `shift_light=0` in `mods\\speedo\\hud.ini` turns it off.\n- **Start-up sweep:** on entering a vehicle, both needles sweep to the end of the scale and back. `sweep=0` turns it off.\n"
       }
+    },
+    {
+      "version": "1.0.9",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Miatafreak-LC-Mods/LarpSpeedometer/releases/download/v1.0.9/LarpSpeedometer-1.0.9.zip",
+        "sha256": "3c0ab6041a44e286c14cf57cbf24607772a8c87014a2c9f983afbe03dc7e7325",
+        "size": 3074343
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Speedometer.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/speedo/**",
+          "to": "{mods}/speedo/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/speedo/hud.ini"
+      ],
+      "changelog": {
+        "en": "Speedometer and tachometer HUD for LarpCity. Full details are in the [README](https://github.com/Miatafreak-LC-Mods/LarpSpeedometer#readme).\n\n## Which download\n\nThe mod needs one script hook: ViceHook **or** VISE. Pick by what you already have.\n\n| Option # | Download | Description |\n|---|---|---|\n| 1 | `LarpSpeedometer-1.0.9-installer.zip` | **Automatic install.** Detects your setup and installs the right files: the mod only if you already have VISE or ViceHook, or the mod plus ViceHook 0.9.0 if you have no script hook.<br><br>Extract the zip and run `Install-LarpSpeedometer.cmd`. |\n| 2 | `LarpSpeedometer-1.0.9.zip` | **Manual install.** Mod only. Use it if you already have VISE (`bin\\vise_c"
+      }
+    },
+    {
+      "version": "1.0.8",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Miatafreak-LC-Mods/LarpSpeedometer/releases/download/v1.0.8/LarpSpeedometer-1.0.8.zip",
+        "sha256": "a5d98956121d00048f4023d18e6fd60f450d86c454dadbe0e84e52d77df701a0",
+        "size": 3071734
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Speedometer.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/speedo/**",
+          "to": "{mods}/speedo/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/speedo/hud.ini"
+      ],
+      "changelog": {
+        "en": "Speedometer and tachometer HUD for LarpCity. Full details are in the [README](https://github.com/Miatafreak-LC-Mods/LarpSpeedometer#readme).\n\n## Which download\n\nThe mod needs one script hook: ViceHook **or** VISE. Pick by what you already have.\n\n| Option # | Download | Description |\n|---|---|---|\n| 1 | `LarpSpeedometer-1.0.8-installer.zip` | **Automatic install.** Detects your setup and installs the right files: the mod only if you already have VISE or ViceHook, or the mod plus ViceHook 0.9.0 if you have no script hook.<br><br>Extract the zip and run `Install-LarpSpeedometer.cmd`. |\n| 2 | `LarpSpeedometer-1.0.8.zip` | **Manual install.** Mod only. Use it if you already have VISE (`bin\\vise_c"
+      }
+    },
+    {
+      "version": "1.0.7",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Miatafreak-LC-Mods/LarpSpeedometer/releases/download/v1.0.7/LarpSpeedometer-1.0.7.zip",
+        "sha256": "c6c14e3100e797d2486669211c90e60be469a3199cf1b628d3392e5a555483a5",
+        "size": 3068648
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Speedometer.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/speedo/**",
+          "to": "{mods}/speedo/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/speedo/hud.ini"
+      ],
+      "changelog": {
+        "en": "Speedometer and tachometer HUD for LarpCity. Full details are in the [README](https://github.com/Miatafreak-LC-Mods/LarpSpeedometer#readme).\n\n## Which download\n\nThe mod needs one script hook: ViceHook **or** VISE. Pick by what you already have.\n\n| Option # | Download | Description |\n|---|---|---|\n| 1 | `LarpSpeedometer-1.0.7-installer.zip` | **Automatic install.** Detects your setup and installs the right files: the mod only if you already have VISE or ViceHook, or the mod plus ViceHook 0.9.0 if you have no script hook.<br><br>Extract the zip and run `Install-LarpSpeedometer.cmd`. |\n| 2 | `LarpSpeedometer-1.0.7.zip` | **Manual install.** Mod only. Use it if you already have VISE (`bin\\vise_c"
+      }
+    },
+    {
+      "version": "1.0.6",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Miatafreak-LC-Mods/LarpSpeedometer/releases/download/v1.0.6/LarpSpeedometer-1.0.6.zip",
+        "sha256": "1e69738d48a3ba2e61fe6b355c20b827d88d28fa3fb1e0703c9bcba6385e4ac4",
+        "size": 3068552
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Speedometer.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/speedo/**",
+          "to": "{mods}/speedo/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/speedo/hud.ini"
+      ],
+      "changelog": {
+        "en": "Speedometer and tachometer HUD for LarpCity. Full details are in the [README](https://github.com/Miatafreak-LC-Mods/LarpSpeedometer#readme).\n\n## Which download\n\nThe mod needs one script hook: ViceHook **or** VISE. Pick by what you already have.\n\n| Option # | Download | Description |\n|---|---|---|\n| 1 | `LarpSpeedometer-1.0.6-installer.zip` | **Automatic install.** Detects your setup and installs the right files: the mod only if you already have VISE or ViceHook, or the mod plus ViceHook 0.9.0 if you have no script hook.<br><br>Extract the zip and run `Install-LarpSpeedometer.cmd`. |\n| 2 | `LarpSpeedometer-1.0.6.zip` | **Manual install.** Mod only. Use it if you already have VISE (`bin\\vise_c"
+      }
     }
   ]
 }

@@ -18,7 +18,10 @@
     "en": "In the game, press F4 (or RB + d-pad left) for the menu.",
     "nl": "Druk in het spel op F4 (of RB + d-pad links) voor het menu."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/ghstace/ghst-trainer/main/design/ui-v0.3.1-preview.png",
+    "https://raw.githubusercontent.com/ghstace/ghst-trainer/main/design/ui-v0.4.0-preview.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -37,8 +40,8 @@
         "size": 1434624
       },
       "builds": {
-        "victory": "untested",
-        "darner": "untested"
+        "darner": "untested",
+        "victory": "untested"
       },
       "install": [
         {
@@ -51,6 +54,106 @@
       ],
       "changelog": {
         "en": "**Back up your save first.** Nothing in v0.5.4 was tried in the game before release. Every new row has the orange star. No hotkeys were added.\n\n## What's new\n\n- **Add to BuckMe bank.** Money page > BuckMe: +$10k, +$100k, +$1M, +$10M, one press each. The money goes in through the game's own bank deposit transaction; the balance is never written directly, and it is read back to confirm the deposit. The hint says to back up your save first.\n- **Full car customization.** Vehicles > More vehicle options > Customize fits parts with the game's add / remove part natives: Max all performance, Engine, Transmission, Brakes, Suspension, Primary / Secondary / Third colour, Window tint, Neon kit, Wheel style, a searchable Rims page (475) and Random custom.\n- **Unlock race-locked stuff.** Vehicles > More vehicle options > Unlocks: Unlock race-locked items (one press) and Keep unlocked (re-applies every 10 s). Vehicle parts and weapons, plus paid award lists; clothes are left alone. Only tested on a simulator upstream; back up your save first.\n- **Spawn all my cars around me.** Vehicles > More vehicle options > My cars: List my cars (read only), Spawn all my cars around me (up to 40, in a ring, a few per batch) and Clear my spawned cars. Cars that can't be linked to their garage record stay as the same model in the ring, and the notice says how many.\n- **Safe extras.** Refuel, Infinite fuel, Speedometer (bottom right, menu closed, in a vehicle), Health regen, Undo teleport. Teleport to waypoint now brings the vehicle you drive (boats onto water, land vehicles onto the ground) and refuses when the vehicle is more than 30 m away, you're not the driver, its model can't be read, or it is an aircraft or a train.\n\n## Still dimmed\n\n- **Stock:** the remove native ignores the parts a paint or neon kit stands for.\n- **Neon front / sides / rear:** the game's neon is one kit for every zone; use Neon kit.\n- **Light colour:** v0.4.2 crashed the game after the fifth change through an unverified n"
+      }
+    },
+    {
+      "version": "0.5.5",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/ghstace/ghst-trainer/releases/download/v0.5.5/ghst-trainer.dll",
+        "sha256": "c23759d4118f9d2a74c9c58fc45f2a0c91791356254cd89916441d0eb98e2dd4",
+        "size": 2233344
+      },
+      "builds": {
+        "darner": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "ghst-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ghst-trainer.ini"
+      ],
+      "changelog": {
+        "en": "## v0.5.5\n\nEvery new or changed row has the orange star (test it in the game). Nothing here was tried in the game before\nrelease. No hotkeys were added: every feature is a menu row.\n\n- **Auto repair** (changed). Vehicles > More vehicle options > Auto repair is **on every time the game starts**, and\n  now means the vehicle takes **no damage at all**: it repairs and also keeps the vehicle invincible and its tyres\n  from bursting, re-applied on every update, so a vehicle you get into later is covered too. It is separate from\n  God mode (yours stays off by default). Turn it off in the row and it stays off: the choice is kept in\n  `ghst-trainer.ini` as `auto_repair = no`; a missing key means on. "
+      }
+    },
+    {
+      "version": "0.5.3",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/ghstace/ghst-trainer/releases/download/v0.5.3/ghst-trainer.dll",
+        "sha256": "f276063c659198e2354a37fb2d6503d9182eca71e1194c8117316519c004328c",
+        "size": 1225728
+      },
+      "builds": {
+        "darner": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "ghst-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ghst-trainer.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/ghstace/ghst-trainer/compare/v0.5.2...v0.5.3\n\n- **No more action hotkeys** (changed). F5 (spawn vehicle), F6 (give weapons), Shift+F5 (clear wanted), Shift+F6\n  (never wanted), Shift+F10 (God mode), F10 (spawn companion), F11 (spawn prop), F12 (inspect) and Shift+F12 (what am\n  I looking at) are gone with their code (`leonida-menu/src/hotkeys.rs`), their `[keys]` lines in the ini and their\n  mentions in the menu help and README, so they no longer clash with Vodka's F5 to F10. Every action stays on its\n  menu row. The menu's own keys (F4 and navigation), F1 handing the keys back to VIctory and the NOS key stay. An\n  old `ghst-trainer.ini` with a `[keys]`"
+      }
+    },
+    {
+      "version": "0.5.2",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/ghstace/ghst-trainer/releases/download/v0.5.2/ghst-trainer.dll",
+        "sha256": "52693dfcfc5ad6f20c357f32b59b4020ff29f9c08773e33dbef830406aa58bb6",
+        "size": 1195008
+      },
+      "builds": {
+        "darner": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "ghst-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ghst-trainer.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/ghstace/ghst-trainer/compare/v0.5.1...v0.5.2\n\n**13 vehicle names corrected** (changed; green and orange)\nScriptHook VI's name table gives some models another vehicle's standout name, a standout's description or the wrong maker. Each is now the name in gta6master's `data/vehicles.tsv` (joined by model key), which agrees with the GTA Wiki's \"Vehicles in GTA VI\" list:\n\n| Model | Was | Now |\n|---|---|---|\n| phantom3 | Burnished Alvino | '81 JoBuilt Phantom Custom |\n| slamvan | Glitterbomb APOC | '56 Vapid Slamvan |\n| cypher | Cypher (custom Pegassi Vitello) | Übermacht Cypher |\n| shuttle | Shuttle (custom Progen Emerus) | Vapid Shuttle |\n| nepa | Nepa (cust"
+      }
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/ghstace/ghst-trainer/releases/download/v0.5.1/ghst-trainer.dll",
+        "sha256": "d49f2ce11bbcbda1d37150efa7fb74c9aefcb8e96a9d88473d527fdc094fdf22",
+        "size": 1194496
+      },
+      "builds": {
+        "darner": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "ghst-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ghst-trainer.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/ghstace/ghst-trainer/compare/v0.5.0...v0.5.1\n\n**In-world preview removed**\n- v0.5.0's floating, spinning copy of the highlighted vehicle is gone, code and all. Nothing is spawned or left behind for a preview.\n\n**Preview box under the menu** (new; green and orange)\n- While a vehicle or weapon row is highlighted, a box under the menu shows its picture and name (Settings > Previews turns it off).\n- **No pictures ship with GHST.** Put your own PNG or JPG files beside the DLL: `ghst-previews\\vehicles\\<model>.png` (for example `banshee.png`) and `ghst-previews\\weapons\\<name>.png` (lower case, `-` for spaces and signs, for example `duke-1922.png`). A row witho"
       }
     }
   ]

@@ -57,6 +57,114 @@
       "changelog": {
         "en": "﻿# VISE Manuals 1.1.0\n\nA manual gearbox for GTA VI `1.0.2.1` on VISE that drives the game's own transmission instead of replacing it.\n\n## What's new in 1.1.0\n\n- **Removed reverse-as-a-gear entirely.** The `reverse` setting, menu action, environment variable, protocol key and selector path are gone. Reverse is only the game's own path: the mod never selects R, and while held in 1st the lowest allowed gear stays at the reverse index so holding LT backs up normally.\n- **Complete-stop roll to 1st.** In manual, a car that has been moving (> 0.25 m/s) and comes to a complete stop (<= 0.05 m/s) rolls the selection back to its lowest forward gear (normally 1st) once per stop, so the stock LT brake-to-reverse works from any gear. Shifting up while stationary is respected until the car moves again.\n- **Phone/calls temporarily revert to automatic.** While the phone is open or a call is active (`phone.is_open()` or `call_state().is_on_call`), the script reports `phone_active`; the detour passes through to the stock automatic transmission, B/X are released and the HUD hides. When the phone/call ends, `manual_ready` is disarmed before the gate drops, the old selection is cleared, and manual resumes in the gear the car is currently in from a fresh snapshot (1st at a light, 6th on the highway) instead of the pre-call gear.\n- **HUD palette update.** The gear card now uses deep-purple glass with a pink/lilac accent, border and soft pink-white gear number taken from the GTA VI purple/pink palette.\n- `manual_ready` gating: the detour only clamps when the tick has a current, initialised manual selection, preventing stale-gear holds during phone, mode-switch and car-change transitions.\n\n## Downloads\n\n- `vise_manuals-1.1.0-package.zip` — for VISE builds with package support. Extract so `packages/vise_manuals/` contains `vise.mod.json`, `scripts/`, `plugins/` and `assets/`.\n- `vise_manuals-1.1.0-flat.zip` — for any VISE 0.5.x. Merge `bin/` contents into the runner's `bin/`: `scripts/vise_m"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/garrisoneel/vise-manuals/releases/download/v1.0.0/vise_manuals-1.0.0-flat.zip",
+        "sha256": "e02c3ac73576ae93ac4d5f01572d6c174c18070f8cf62b9e67bffa5aff8f0053",
+        "size": 114852
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿# VISE Manuals 1.0.0\n\nA manual gearbox for GTA VI `1.0.2.1` on VISE that drives the game's own transmission instead of replacing it.\n\n## Highlights\n\n- **Exact player vehicle → gearbox link:** resolves the player's vehicle handle (`GET_VEHICLE_PED_IS_USING`) through the GUID resolver to `CVehicle*`, reads the ECS handle at `+0x9C`, gets `CVehicleECS_C10` (`0x05056860`) and uses the gearbox embedded at `C10 + 0x10`. No throttle matching needed when the exact pointer is available.\n- **Manual gear control:** shift with B/X taps (masked from the game while driving manual), PageUp/PageDown or D-pad; the game handles clutch, shift time, torque cut, rev limiter and engine braking.\n- **Automatic is "
+      }
+    },
+    {
+      "version": "0.1.2",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/garrisoneel/vise-manuals/releases/download/v0.1.2/vise_manuals-0.1.2-flat.zip",
+        "sha256": "adddc13cd22be1d85cbbe213641c99cfd11f833f3cb9ec259b3593490b721f1e",
+        "size": 19698
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The gearbox read is now guarded: a build whose layout does not match, or a fault while reading, turns the mod off for the session with one warning in vise.log instead of taking the game down from a physics thread. Otherwise the same as 0.1.1."
+      }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/garrisoneel/vise-manuals/releases/download/v0.1.1/vise_manuals-0.1.1-flat.zip",
+        "sha256": "21f132cca96b3af170341f638b54a741bca82537fe5d8f80990ab5fa3a2f9d32",
+        "size": 19287
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Supersedes 0.1.0: a menu state sync is now guarded, so a VISE without the menu bridge cannot stop the script.\n\nA manual gearbox for GTA VI that drives the game's own transmission. The plugin clamps the gearbox's allowed range for the duration of one gearbox update; the game's clutch, shift timing, torque cut, limiter and engine braking do the rest.\n\n- No clutch. LT stays a brake; reverse is a gear you select, then RT drives backwards.\n- Needs VISE with the `hooks` capability (0.5.2+) and game build 1.0.2.1.\n- Package layout for a VISE with `packages` support; flat layout for any VISE 0.5.x.\n- Start with `VISE_MANUALS_DRY_RUN=1` and `VISE_MANUALS_LOG=1`; `docs/testing.md` has the in-game chec"
+      }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/garrisoneel/vise-manuals/releases/download/v0.1.0/vise_manuals-0.1.0-flat.zip",
+        "sha256": "c954904b5d8e602b41aa35f663fc29092d28ba84eaa576c092532fdf5b765e11",
+        "size": 19278
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First usable build. A manual gearbox for GTA VI that drives the game's own transmission: the plugin clamps the gearbox's allowed range for the duration of one gearbox update and lets the game's clutch, shift timing, torque cut, limiter and engine braking do the rest.\n\n- No clutch. LT stays a brake; reverse is a gear you select, then RT drives backwards.\n- Needs VISE 0.5.2+ (SDK ABI 1.6, \"hooks\") and game build 1.0.2.1.\n- Package layout for a VISE with `packages` support; flat layout for any VISE 0.5.x.\n- Start with `VISE_MANUALS_DRY_RUN=1` and `VISE_MANUALS_LOG=1`. `docs/testing.md` in the repo has the in-game checklist.\n- In-game behaviour is not yet verified by the author. Reverse-by-gear "
+      }
     }
   ]
 }

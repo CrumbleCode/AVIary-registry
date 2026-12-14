@@ -18,7 +18,12 @@
     "en": "Get out of your car and press F5 (or LB + left stick click) to pick a mission.",
     "nl": "Stap uit je auto en druk op F5 (of LB + linkerstick indrukken) om een missie te kiezen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/bwcon/vice-mission-replay/main/docs/media/chapter-list.jpg",
+    "https://raw.githubusercontent.com/bwcon/vice-mission-replay/main/docs/media/mission-list.jpg",
+    "https://raw.githubusercontent.com/bwcon/vice-mission-replay/main/docs/media/scene-list.jpg",
+    "https://raw.githubusercontent.com/bwcon/vice-mission-replay/main/docs/media/start-page.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

@@ -57,6 +57,64 @@
       "changelog": {
         "en": "## Companion Pets v1.0.2\n\nAttack targeting + vehicle seating fixes, cute GDI+ menu/HUD, and prior hang-on-load safety.\n\n### Assets\n- `companion-pets.dll` — drop into your build's `mods\\` folder\n- `companion-pets.ini` — default settings (also inside the zip)\n- `companion-pets-*.zip` — DLL + ini + docs + `breeds.json`\n\n\n## What's Changed\n* feat: v1.0.2 attack/vehicle fixes + cute GDI+ UI by @kadiratesdev in https://github.com/kadiratesdev/gta6-companion-pets/pull/11\n\n\n**Full Changelog**: https://github.com/kadiratesdev/gta6-companion-pets/compare/v1.0.1...v1.0.2"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/kadiratesdev/gta6-companion-pets/releases/download/v1.0.1/companion-pets-v1.0.1.zip",
+        "sha256": "bd1d69177403c74a25cf1445c51492c8dd0d0560ed75a42ba9c2d8612dd565c4",
+        "size": 238826
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "companion-pets.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "companion-pets.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/companion-pets.ini"
+      ],
+      "changelog": {
+        "en": "## Companion Pets v1.0.1\n\nHang-on-load fix for multi-mod setups (worldsmith / optiscaler), deferred breed validation, safer overlay HWND capture, and foreground-gated hotkeys.\n\n### Assets\n- `companion-pets.dll` — drop into your build's `mods\\` folder\n- `companion-pets.ini` — default settings (also inside the zip)\n- `companion-pets-*.zip` — DLL + ini + docs + `breeds.json`\n\n\n## What's Changed\n* docs: generic requirements - larp, vodka and other mods\\ DLL loaders by @kadiratesdev in https://github.com/kadiratesdev/gta6-companion-pets/pull/8\n* docs: remove VISE mention from READMEs by @kadiratesdev in https://github.com/kadiratesdev/gta6-companion-pets/pull/9\n* fix: hang-on-load with other mods"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/kadiratesdev/gta6-companion-pets/releases/download/v1.0.0/companion-pets-v1.0.0.zip",
+        "sha256": "fe6c7ad3ad5cad5079267a69648486334e62f1861e315ad6fcc922023725c6d7",
+        "size": 234623
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "companion-pets.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "companion-pets.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/companion-pets.ini"
+      ],
+      "changelog": {
+        "en": "# companion-pets v1.0.0\n\nFirst clean stable release of the Chop-style dog & cat companion mod for GTA VI, shipped as a single drop-in `companion-pets.dll`.\n\n## Requirements / install\n\nWorks with **larp, vodka and other builds that load DLLs from a `mods\\` folder** (no extra script hook or loader needed). Close the game, then put `companion-pets.dll` (and optionally `companion-pets.ini`, which is auto-created on first run) into your build's `mods\\` folder, for example `%LOCALAPPDATA%\\Larp-Ayran\\mods\\` for larp. Do not touch `winmm.dll`. Log: `mods\\companion-pets.log`; pet data: `mods\\companion-pets\\pets.json`. Game saves are never touched.\n\nThe natives/patterns were verified against the Scarl"
+      }
     }
   ]
 }
