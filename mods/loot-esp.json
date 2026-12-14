@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "loot-esp",
+  "name": "Loot ESP (Kerosene addon)",
+  "author": "atatotata",
+  "homepage": "https://github.com/atatotata/kerosene-lootesp",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Markers on screen for loot, weapons and cash around you.",
+    "nl": "Markeringen op het scherm voor buit, wapens en geld in de buurt."
+  },
+  "description": {
+    "en": "Untested pre-release: its maker says nobody has run this build in the game yet. If your Kerosene has its own Loot ESP, switch one of them off. The list of what is marked is in loot.txt.",
+    "nl": "Ongeteste pre-release: de maker zegt dat nog niemand deze versie in het spel heeft gedraaid. Heeft je Kerosene een eigen Loot ESP, zet er dan één uit. Wat er gemarkeerd wordt staat in loot.txt."
+  },
+  "how_to_use": {
+    "en": "Open the Kerosene menu (F4): Addons > Loot ESP.",
+    "nl": "Open het Kerosene-menu (F4): Addons > Loot ESP."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.11.0-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/atatotata/kerosene-lootesp/releases/download/v0.1.0/kerosene-lootesp-v0.1.0.zip",
+        "sha256": "c740795ce40fc33b6cd5f0ddedd05b07bc3a2aa0be3146457eb839718ff2a263",
+        "size": 193870
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Kerosene/addons/io.github.atatotata.lootesp/loot.txt"
+      ]
+    }
+  ]
+}

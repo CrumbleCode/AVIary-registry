@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "map-esp",
+  "name": "Map ESP (Kerosene addon)",
+  "author": "atatotata",
+  "homepage": "https://github.com/atatotata/kerosene-mapesp",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Community map markers on screen and as blips on the map.",
+    "nl": "Kaartmarkeringen van de community op het scherm en als punten op de kaart."
+  },
+  "description": {
+    "en": "Untested pre-release: its maker says nobody has run this build in the game yet. Everything is off by default. If your Kerosene has a built-in Map ESP, keep that one off.",
+    "nl": "Ongeteste pre-release: de maker zegt dat nog niemand deze versie in het spel heeft gedraaid. Alles staat standaard uit. Heeft je Kerosene een ingebouwde Map ESP, laat die dan uit."
+  },
+  "how_to_use": {
+    "en": "Open the Kerosene menu (F4): Addons > Map ESP, and turn it on.",
+    "nl": "Open het Kerosene-menu (F4): Addons > Map ESP, en zet hem aan."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.11.0-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/atatotata/kerosene-mapesp/releases/download/v0.1.0/kerosene-mapesp-v0.1.0.zip",
+        "sha256": "b4873cd133a4a2d74fdb8bf587e5c707bbc406be9385916ac2a315bc876564d2",
+        "size": 310069
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ]
+    }
+  ]
+}
