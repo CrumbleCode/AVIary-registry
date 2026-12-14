@@ -21,7 +21,9 @@
     "en": "Open the Kerosene menu (F4): Addons > 存档管理 (save manager).",
     "nl": "Open het Kerosene-menu (F4): Addons > 存档管理 (savebeheer)."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/wuruoye/GTA6-Mods/main/assets/screenshots/cover.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -51,7 +53,8 @@
           "from": "mods/SaveStudio.asi",
           "to": "{mods}/"
         }
-      ]
+      ],
+      "keep_on_update": []
     }
   ]
 }

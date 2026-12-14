@@ -18,7 +18,9 @@
     "en": "Nothing to do: the window title changes when the game starts.",
     "nl": "Niets te doen: de venstertitel verandert als het spel start."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/zro-zro-zro-zro/Window-Title/main/docs/cover.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

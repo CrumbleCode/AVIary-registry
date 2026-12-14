@@ -203,6 +203,34 @@
       "changelog": {
         "en": "# ViceNet changelog\r\n\r\n## 2.1.11\r\n\r\nBringFriend did nothing (session 05:30, ViceNet 2.1.10). From the log:\r\n\r\n- **\"BringFriend: unknown\":** every new friend was spawned through ViceHook's spawner, which often makes the person but hands back nothing (\"unknown\"). So the friend was given up on. Now ViceNet spawns everyone, people and cars, through its own create path, which gets the new person or car back from the game's create task. Since 2.1.5 that path was already spawning your companions with their saved looks, and it worked: this session's three companion respawns came back right away. ViceHook's spawner is only a fallback now. If it's used and answers \"unknown\", a new person of the right "
       }
+    },
+    {
+      "version": "2.1.26",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.1.26/ViceNet-2.1.26-vise.zip",
+        "sha256": "f69955421f59bddc312ac61618860220a99e0e0ac3135c11320429ac6bae5971",
+        "size": 12986183
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.1.26-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.1.26-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ViceNet changelog\r\n\r\n## 2.1.26 - Red lights: only real ones, once per ride, never when you're a passenger\r\n\r\nYour log from tonight showed two problems with the red-light check:\r\n- At 01:57 you got into the Emperor Vectre as the passenger with Marisol driving, and ViceNet still reported \"Jason ran a red light\" at 01:59, 02:02, 02:05 and 02:08. The check never looked at who was driving.\r\n- It fired 9 times in about 40 minutes. It counted any car stopped at a light within 15 m of you while you were moving fast, including cross traffic waiting at its red while you had a green.\r\n\r\nChanges:\r\n- A red light only counts when you're the driver.\r\n- It only counts when a car is stopped at the lights i"
+      }
     }
   ]
 }

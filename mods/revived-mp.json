@@ -306,6 +306,60 @@
       "changelog": {
         "en": "ReVIved 0.1.90 · Launcher 4.0.4\r\n\r\nDownload **ReVIved-0.1.90-Multiplayer-Windows.zip**, extract it, open `START-HERE.md`. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\r\n\r\nThe zip has `WHATS-NEW.md` (everything that changed, and known issues) and `Hosting-a-ReVIvedMP-server.pdf`. After playing, everyone runs `tools\\Send-Logs.cmd` and sends the ZIP it makes.\r\n\r\nNew in 0.1.90 (since 0.1.73):\r\n\r\n### Proximity voice chat\r\n- **Talk to the players near you**, built in: nothing to install. You hear everyone within 20 m, louder the closer they are, from the side they're on.\r\n- On a server with voice, type `/voice on` in chat (`/voice off` to leave).\r\n- **Launch"
       }
+    },
+    {
+      "version": "0.1.134",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/ReVIvedMP/ReVIved-MP/releases/download/v0.1.134/ReVIved-0.1.134-Multiplayer-Windows.zip",
+        "sha256": "cea632bd0f07a71104330c9dbcc72d4c66e8e0db606224154054f36b1edaf430",
+        "size": 11257235
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ReVIved-0.1.134/mods/*.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ReVIved-0.1.134/ReVIved-Launcher.exe",
+          "to": "{mods}/ReVIved/",
+          "program": true
+        },
+        {
+          "from": "ReVIved-0.1.134/server/revived-server.exe",
+          "to": "{mods}/ReVIved/server/",
+          "program": true
+        },
+        {
+          "from": "ReVIved-0.1.134/server/plugins/**",
+          "to": "{mods}/ReVIved/server/plugins/"
+        },
+        {
+          "from": "ReVIved-0.1.134/presets/**",
+          "to": "{mods}/ReVIved/presets/"
+        },
+        {
+          "from": "ReVIved-0.1.134/START-HERE.md",
+          "to": "{mods}/ReVIved/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "ReVIved-0.1.134/ReVIved-Launcher.exe",
+          "label": {
+            "en": "Open ReVIved launcher",
+            "nl": "Open ReVIved-launcher"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "ReVIved 0.1.134 · Launcher 4.1.4\n\nDownload **ReVIved-0.1.134-Multiplayer-Windows.zip**, extract it, open `START-HERE.md`. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\n\nNew in 0.1.134:\n- **Save-free sandbox (experimental):** start straight in free roam with no Story Mode save, for Join and Host (Settings › Game › Save-free sandbox). Needs a larp build with the free-roam hook; with stock larp the option isn't shown. Pause-menu map missing for now.\n- **Server scripts got big:** timers, plugins working together (`emit`, `exports`, `call`), a `config.json` per plugin, and functions that act in players' games: `teleport`, `heal`, `giveArmor`, `giveWeapon`, "
+      }
     }
   ]
 }

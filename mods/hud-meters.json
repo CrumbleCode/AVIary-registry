@@ -66,7 +66,45 @@
           "from": "HudMeters/LICENSE",
           "to": "{mods}/HudMeters/"
         }
-      ]
+      ],
+      "keep_on_update": []
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/bwcon/vice-hud-meters/releases/download/v1.0.2/HudMeters-1.0.2.zip",
+        "sha256": "5bd3f04cc72b4fd9eab80413e12f9807e5012645e6d04098c90535582af5a17e",
+        "size": 1228156
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "HudMeters.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "HudMeters/icons-default/**",
+          "to": "{mods}/HudMeters/icons-default/"
+        },
+        {
+          "from": "HudMeters/README.md",
+          "to": "{mods}/HudMeters/"
+        },
+        {
+          "from": "HudMeters/LICENSE",
+          "to": "{mods}/HudMeters/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "See **and control** your relationship and criminal profile in Vice City.\n\n**Install:** close the game, open the zip, and copy `HudMeters.asi` and the folder `HudMeters` into your `mods` folder. You need [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest) 0.9.0 or later. Then load your story and press **F12** (or RB + left stick click).\n\n- Live meters for both scores, with an icon for each level\n- Raise, lower, jump to a level, lock, and undo\n- Your saves are copied before the first change\n- A page in VISE Menu, if you use it\n\nTested with game build 1.0.2.1 in Vodka. The page in VISE Menu and the install with VISE need more tests in the game: please report problems in the issues"
+      }
     }
   ]
 }

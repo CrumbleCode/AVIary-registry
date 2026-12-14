@@ -50,7 +50,33 @@
           "from": "GTA6RPC.asi",
           "to": "{mods}/"
         }
-      ]
+      ],
+      "keep_on_update": []
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/ras-rap/gta6-rpc/releases/download/v1.2.0/GTA6RPC-1.2.0.zip",
+        "sha256": "8661c57e8d26e0acea02f3a2fb7013f27e0b16c450b5e764853f9a62d98e0095",
+        "size": 211011
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6RPC.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Discord Rich Presence for **Grand Theft Auto VI** story mode, as a `.asi` plugin. It needs a plugin host, not a\nparticular layer: **VISE** or **ViceHook**, over any layer that supports mods (VIctory, larp, darner, VODKA, foxhound,\na fork).\n\n```\nPlaying Grand Theft Auto VI\nJason · VODKA 0.7.1\nJason's House · 09:48 · 3/148 missions\n[ VODKA 0.7.1 ]        <- button, linking to the layer's page\n```\n\nDiscord counts the session's elapsed time by itself, from the card's start timestamp.\n\n## Install\n\nCopy `GTA6RPC.asi` into your host's plugin folder, then start the game. Nothing else: no Discord application, no\nconfig file, no key press.\n\n| Host | Where the `.asi` goes |\n|---|---|\n| **VISE** (its ow"
+      }
     }
   ]
 }

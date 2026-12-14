@@ -21,7 +21,9 @@
     "en": "Nothing to press: start the game and look at the pause map or the minimap.",
     "nl": "Niets in te drukken: start het spel en kijk op de pauzekaart of de minikaart."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/wuruoye/GTA6-Mods/main/assets/screenshots/cover.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -51,7 +53,8 @@
           "from": "mods/HiddenMapBlips.asi",
           "to": "{mods}/"
         }
-      ]
+      ],
+      "keep_on_update": []
     }
   ]
 }

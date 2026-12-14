@@ -169,6 +169,29 @@
       "changelog": {
         "en": "Fly a 5″ quad from the pilot’s point of view. The game renders the frame and each of the four propellers, with each prop driven by its own simulated motor.\r\n\r\n## Try tracked line of sight (LOS)\r\n\r\n1. In **F4 → Drone**, select **Freestyler 5″**, **270 Supra** or **PropEater**.\r\n2. **Hold F1** for about half a second. The camera moves to the pilot’s eyes and follows your quad. Release F1 to keep tracking.\r\n3. **Tap F1** to return to FPV.\r\n\r\nA quick tap of F1 from FPV still opens the standard outside view on every preset. The new model and tracked LOS are for unducted 5″ quads. Other presets keep the stock model.\r\n\r\n## Other changes\r\n\r\n- **Pedestrian reactions.** Whoops such as the Air65 and Me"
       }
+    },
+    {
+      "version": "0.12.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Printathan/LarpFPV/releases/download/v0.12.0/LarpFPV-v0.12.0.zip",
+        "sha256": "bf8eae77863f4a249c1b5cb58adf139c97b7c0333bb270e7a0d5ac83abcac6c2",
+        "size": 7684660
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fly the **Air65 II Freestyle** or **Meteor75 Pro** through a tight gap, check your reflection in a window, then hold **F1** to follow the quad from the pilot’s viewpoint.\n\n## Native whoops and reflections\n\n- Both whoops have game-rendered frames, blue ducts and animated props. Enable **Props in view** to see the front ducts through the FPV camera. The revised collision checks account for the guards and prop tips.\n- Hold **F1** for 0.6 seconds on either whoop or a supported 5″ quad. Release to stay in tracked LOS and tap **F1** to return to FPV. A quick tap from FPV still gives you the outside camera.\n- Reflections are on by default for these quads. Visibility depends on the glass and lightin"
+      }
     }
   ]
 }

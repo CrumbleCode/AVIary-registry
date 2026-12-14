@@ -60,6 +60,102 @@
       "keep_on_update": [
         "{mods}/MangoMenu/settings.ini"
       ]
+    },
+    {
+      "version": "1.1.0-beta.5",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.5/MangoMenu-1.1.0-beta.5-win64.zip",
+        "sha256": "58b46603f9a1e458fbe68c6ff159d287826f17b832af3ce332e08fde3e9a2d07",
+        "size": 11271548
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MangoMenu/settings.ini"
+      ],
+      "changelog": {
+        "en": "## Perspective previews and GitHub updates\n\n- **Aircraft** now use a perspective camera with a steady orbit. A larger hangar gives airliners more room. Press **PgUp / PgDn** to rotate, or **Tab** three times from the default view to keep the same camera and scale as you browse.\n- **3D Previews** also support a shop counter for compatible inventory items. [Prepare your own local gallery](https://github.com/Lorkydey/MangoMenu/blob/v1.1.0-beta.5/docs/gallery.md). Models and game data stay on your PC. Existing PNG previews still work.\n- **F11 → Settings → Updates** checks GitHub for newer releases. Check at Startup and Auto Update default to on. Saved choices take precedence. The updater verifie"
+      }
+    },
+    {
+      "version": "1.1.0-beta.3",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.3/MangoMenu-1.1.0-beta.3-win64.zip",
+        "sha256": "e43425ef08982f2c1cf2b7ee546cd3b8b59971d207f22b7440fdd0eeeb3fb9c5",
+        "size": 6918559
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MangoMenu/settings.ini"
+      ],
+      "changelog": {
+        "en": "## Car Hack in offline story mode\n\n**F11 → Vehicles → Car Hack**. Press Enter to toggle automatic access, including before Chapter 3. Spawn Vehicle shows the same switch. This replaces Auto Unlock and No Key Needed.\n\n- The public build defaults to OFF. Your choice is saved in Mango's own settings.\n- ON applies access when entering a car, sitting in the driver’s seat and spawning a vehicle. No story flags or inventory changes are needed.\n- OFF and Turn Everything Off cancel automatic retries. Cars already unlocked stay unlocked. Unlock Current Vehicle remains available for a one-time action.\n\nThis feature does not unlock the original Key Cloner mini-game.\n\n## Installation\n\nDownload **MangoMen"
+      }
+    },
+    {
+      "version": "1.1.0-beta.2",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.2/MangoMenu-1.1.0-beta.2-win64.zip",
+        "sha256": "f9dc25aef4c6d38ed8af3bc00468b1d5a712c4df93343570ee332482a6025bda",
+        "size": 6917819
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MangoMenu/settings.ini"
+      ],
+      "changelog": {
+        "en": "## Move your menu and browse faster\n\n- **Settings → Move & Resize** lets you move with the arrows and zoom from 75% to 150% with PgUp and PgDn. Hold Shift to nudge, press Tab to snap or Home to reset. Enter saves and Backspace cancels.\n- **Vehicle Preload** requests a single validated model after a 180 ms pause. The worker now checks for readiness every frame. Turn it off under Settings if you prefer.\n- Faster F11 and navigation. Local transparent previews gain lighting, contact shadows and surface detail. A 24 MiB gallery cache limits decoded bitmap memory. [Optional HD artwork](https://github.com/Lorkydey/MangoMenu/blob/v1.1.0-beta.2/INSTALL.md#vehicle-loading-and-local-previews) takes pri"
+      }
+    },
+    {
+      "version": "1.1.0-beta.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.1/MangoMenu-1.1.0-beta.1-win64.zip",
+        "sha256": "385e156dfff8eaba14b7ec3de754cd3f852fa770add8be31845d2b32f54aaaa1",
+        "size": 6903673
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MangoMenu/settings.ini"
+      ],
+      "changelog": {
+        "en": "## Mango Menu for Windows x64\n\nThe first public beta is for **offline story mode**, GTA VI Xbox Series build **1.0.2.1** running under **VODKA** with native mods enabled.\n\n**Download `MangoMenu-1.1.0-beta.1-win64.zip`** below. Back up your saves, close the game and copy the contents of the ZIP's `mods` folder into VODKA's `mods` folder. ViceHook is included. Keep only one copy of the loader. [Installation and removal](https://github.com/Lorkydey/MangoMenu/blob/v1.1.0-beta.1/INSTALL.md)\n\n- **F11** opens the menu. Use arrows, Enter and Backspace. **F4** toggles flight.\n- Five pages cover player stats and controls, vehicles, inventory, weather and time, and settings. English is the default.\n- O"
+      }
     }
   ]
 }

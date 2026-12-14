@@ -200,6 +200,29 @@
       "changelog": {
         "en": "## New in 0.31.18\n\n- **Items wheel.** Undoing an accessory change while an outfit loads restores the pieces you had equipped. Newer choices take priority over pending requests.\n- **Watches and bracelets.** Removing a watch in F5 leaves your bracelet in place. Cancelling a second preview, changing clothes or closing the editor right away keeps the watch off. You can still select it again.\n- **Jason in shops.** Modmee skips a redundant outfit change that could override a newer watch preview or cancellation.\n- **Jewellery after F5.** When the game leaves a piece out of a confirmed outfit, Modmee stops requesting it while that outfit is current.\n- **Lucia in cutscenes.** The logs now distinguish"
       }
+    },
+    {
+      "version": "0.31.21",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.31.21/ModmeeCharacterEditor-0.31.21.zip",
+        "sha256": "f197bf17dcd0de3af202c95d06bd4aae7bca78d8473840c0be33b07e6e475f9a",
+        "size": 4770353
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Wardrobe fixes in 0.31.21\n\n- **Undo a shirt change.** If you try two shirts in a row, Undo now steps back through the first pick to the outfit you opened the editor with. Redo also handles quick changes while the preview is loading.\n- **Keep your jacket or hoodie.** After you keep a shirt, you can go straight to a watch, cap, helmet, mask, glasses, haircut, headphones, eyebrows or grills while the outer layer returns. The editor keeps newer changes the game made to your outfit.\n- **Switch accessory categories.** Pressing Back and immediately trying something on another page now finishes cancelling the first preview. Undo also remembers the cap or helmet displaced by a try-on.\n- **Return t"
+      }
     }
   ]
 }

@@ -142,6 +142,29 @@
       "changelog": {
         "en": "## Correções\n\n- Inclui os catálogos completos de veículos (327 entradas), nomes, pedestres, armas, locais e cenários diretamente na DLL.\n- Cria `%LOCALAPPDATA%\\Tekila Trainer` e copia os catálogos para lá no primeiro uso, sem sobrescrever arquivos já existentes.\n- Migra configurações e arquivos da pasta antiga `%LOCALAPPDATA%\\UnBK Trainer`.\n- Renomeia a pasta de dados e o log para Tekila Trainer.\n\n**Arquivo:** `tekila-trainer.dll` (somente a DLL nesta publicação).\r\n"
       }
+    },
+    {
+      "version": "1.3.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/ianjos1993/TekilaTrainerGTAVI/releases/download/v1.3.1/tekila-trainer.dll",
+        "sha256": "6add379753fe63f12c0518c9f2f3fcc373c0fe5bed5af4909c161ff16e7921dd",
+        "size": 8120320
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tekila-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿## Tekila Trainer v1.3.1 (Vice Neon Edition)\n\n### Correções críticas (VODKA & Multi-Mods)\n- **Corrigido \u000bmhook::alloc_near:** agora busca memória livre acima e abaixo do jogo (±2 GB), resolvendo falhas de hook no port **VODKA**.\n- **Corrigido scriptthread & gamethread:** seleção multi-nativo (9 nativos de alta frequência), encadeamento automático de hooks \u0000xE9 existentes (compatível com VODKA, TrueKeys, Kerosene e VISE) e watchdog de auto-recuperação (ensure_alive).\n- **Teleporte (Locais + Waypoint), Sandbox (24 brinquedos), Kits e Loadouts** restaurados no VODKA e demais ports.\n- **Loadouts & Kits:** detecção de armas no corpo verifica IS_PED_CARRYING_WEAPON + HAS_PED_GOT_WEAPON (funciona "
+      }
     }
   ]
 }

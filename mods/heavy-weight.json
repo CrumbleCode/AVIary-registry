@@ -59,6 +59,81 @@
       "keep_on_update": [
         "{mods}/Kerosene/addons/heavy-weight/garments.ini"
       ]
+    },
+    {
+      "version": "0.27.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/sweetbellly/heavy-weight-kerosene/releases/download/0.27.1/HeavyWeight-0.27.1.zip",
+        "sha256": "76d11eb1891be36fb912ab43a6c96b558eb088bb596d6e0fb5c9bc2ff0108e87",
+        "size": 504873
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Kerosene/addons/heavy-weight/garments.ini"
+      ],
+      "changelog": {
+        "en": "## Body editor\r\n\r\n**Addons > Heavy Weight > Body Shapes** lets you make the body at Max yourself, for Lucia and Jason.\r\n\r\n- Sliders for chest, belly, hips, butt, legs, arms, back, neck and face, most of them up to 200 %.\r\n- You see every change on the character right away. It is saved when you go back.\r\n- The stages below Max grow evenly towards your body.\r\n- Ready-made bodies to start from: **Apple** (Lucia's new default), **Hourglass** and **Pear** for Lucia, **Default** for Jason.\r\n\r\n## Better hip avoidance and arm placement\r\n\r\n- Lucia's arms now follow the real shape of her hips, butt and thighs, and rest against them. Before, they were often held too far out, and hands could still sink "
+      }
+    },
+    {
+      "version": "0.25.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/sweetbellly/heavy-weight-kerosene/releases/download/0.25.1/HeavyWeight-0.25.1.zip",
+        "sha256": "498d5a815ce5672ceaad8a911c32bfa4dd59692e4177f91640562168f1faa5d2",
+        "size": 482302
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Kerosene/addons/heavy-weight/garments.ini"
+      ],
+      "changelog": {
+        "en": "A small update for Lucia's arms.\r\n\r\nWhat's new\r\n- Lucia's arms keep clear of her hips better when she has muscle. The distance now depends on her muscle level: one setting for Low, another for Medium and up. This should make arms lie closer to hips if she is at Muscles: Low.\r\n- The body files are shorter and easier to edit, and they explain what the arm settings do. Body shapes are the same as in 0.25.0.\r\n\r\nUpdating from 0.25.0\r\n1. Close the game.\r\n2. If you changed any of the .ini files in mods\\Kerosene\\addons\\heavy-weight, back them up: the zip replaces the body files and garments.ini.\r\n3. Copy the zip's \"mods\" folder over the one that has Kerosene.asi in it.\r\nYour stages are kept. Body fi"
+      }
+    },
+    {
+      "version": "0.25.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/sweetbellly/heavy-weight-kerosene/releases/download/0.25.0/HeavyWeight-0.25.0.zip",
+        "sha256": "6e0153c3441bc6be7024bfd7ce75a1a24ac091ffd41ae2250a4eddcd5c33914d",
+        "size": 481490
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Kerosene/addons/heavy-weight/garments.ini"
+      ],
+      "changelog": {
+        "en": "Heavy Weight 0.25.0\r\n\r\nTen more body fat stages for Lucia and Jason, on top of the game's four: Chubby 1-4, High 1-5 and Max.\r\n\r\n- Body, face and clothes follow the stage, also in the wardrobe, the pause menu and on your companion\r\n- Gain and lose stages by eating, training and sleeping, kept per save\r\n- Belly physics, and arms that keep clear of wide hips\r\n- Muscle shows on top of the fat\r\n- Stage names in the Fitness app, names and weight in the pause menu\r\n\r\nNeeds Kerosene 0.10.0 or newer (tested with 0.10.0 and 0.11.0) and game build 1.0.2.1.\r\nTested under Vodka only. Story mode, offline.\r\n\r\nInstall: close the game, back up your saves, and copy the zip's \"mods\" folder over the one that h"
+      }
     }
   ]
 }
