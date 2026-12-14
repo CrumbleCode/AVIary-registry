@@ -13,7 +13,7 @@ permissions:
   issues: write
 
 env:
-  TOOLS_REV: 7300bfe12f16258907d4bacf470c36c6b56ccd36
+  TOOLS_REV: 50b1075c59654011bb37613d95e6ea2570584ad0
 
 jobs:
   watch:

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "gore-limit",
+  "name": "Gore Limit (larp)",
+  "author": "Jose76Tron",
+  "homepage": "https://github.com/Jose76Tron/larp-gore-limit",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Raises how many limbs a person can lose from gunfire and explosions. Violent.",
+    "nl": "Verhoogt hoeveel ledematen iemand kan verliezen door kogels en explosies. Gewelddadig."
+  },
+  "description": {
+    "en": "Patches a few bytes in memory after checking them; the game files are never changed. What it did is in gore_limit.log in the mods folder.",
+    "nl": "Past enkele bytes in het geheugen aan nadat het ze controleerde; de spelbestanden worden nooit gewijzigd. Wat het deed staat in gore_limit.log in de mods-map."
+  },
+  "how_to_use": {
+    "en": "Nothing to press: start the game.",
+    "nl": "Niets in te drukken: start het spel."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Jose76Tron/larp-gore-limit/releases/download/v1.0.0/gore_limit.asi",
+        "sha256": "6f21e805b050bec75d3abb3ff5564ad18207b8039037bf86c14193858d89577f",
+        "size": 159232
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "gore_limit.asi",
+          "to": "{mods}/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "calymenu",
+  "name": "CalyMenu",
+  "author": "BruxinCore",
+  "homepage": "https://github.com/BruxinCore/CalyMenu",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "Story mode trainer with a side panel in the style of the game's own pause menu, four themes and a speedometer.",
+    "nl": "Trainer voor de verhaalmodus met een zijpaneel in de stijl van het pauzemenu van het spel, vier thema's en een snelheidsmeter."
+  },
+  "description": {
+    "en": "It opens with F4, the same key as ViceMenu (which comes with the ViceHook mod); both open together unless you change one of them.",
+    "nl": "Hij opent met F4, dezelfde toets als ViceMenu (die bij de ViceHook-mod zit); ze openen samen tenzij je er een anders instelt."
+  },
+  "how_to_use": {
+    "en": "F4 (or RB + D-pad left) opens and closes it. Arrow keys move, Enter selects, Page Up/Down jumps 10 items.",
+    "nl": "F4 (of RB + D-pad links) opent en sluit hem. Pijltjestoetsen bewegen, Enter kiest, Page Up/Down springt 10 items."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/BruxinCore/CalyMenu/releases/download/v1.0.0/CalyMenu.asi",
+        "sha256": "0ccbae22046936259c2c2dc5a3c06f5bad151d0af99e4b719b74bd7b138e57a5",
+        "size": 463360
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "CalyMenu.asi",
+          "to": "{mods}/"
+        }
+      ]
+    }
+  ]
+}

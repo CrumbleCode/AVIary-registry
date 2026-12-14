@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "runanywhere",
+  "name": "RunAnywhere",
+  "author": "SkyJinXX",
+  "homepage": "https://github.com/SkyJinXX/RunAnywhere",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Run and sprint in the places where the game makes you walk.",
+    "nl": "Lopen en sprinten op de plekken waar het spel je laat wandelen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "On by default once you are in the world; F6 turns it off and on. The key can be changed in RunAnywhere.ini.",
+    "nl": "Staat standaard aan zodra je in de wereld bent; F6 zet hem uit en aan. De toets kan je wijzigen in RunAnywhere.ini."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/SkyJinXX/RunAnywhere/releases/download/v1.0.0/RunAnywhere-1.0.0.zip",
+        "sha256": "1ab136a370155ef677b1ff97eb0c9da5f708ace4a284465e4ff3935357579359",
+        "size": 113946
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RunAnywhere.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "RunAnywhere.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/RunAnywhere.ini"
+      ]
+    }
+  ]
+}

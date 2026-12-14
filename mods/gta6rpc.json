@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "gta6rpc",
+  "name": "GTA6RPC",
+  "author": "ras-rap",
+  "homepage": "https://github.com/ras-rap/gta6-rpc",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Discord Rich Presence from inside the game: character, place, time and mission progress.",
+    "nl": "Discord Rich Presence vanuit het spel: personage, plek, tijd en missievoortgang."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Keep the Discord app open on the same PC and start the game; your status updates by itself.",
+    "nl": "Houd de Discord-app open op dezelfde pc en start het spel; je status werkt zichzelf bij."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.6.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/ras-rap/gta6-rpc/releases/download/v1.2.1/GTA6RPC-1.2.1.zip",
+        "sha256": "4871b25ca6ba08c378a0d928b988c70fb9b2d8b221c2f12871712eff5c0047d2",
+        "size": 212462
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6RPC.asi",
+          "to": "{mods}/"
+        }
+      ]
+    }
+  ]
+}

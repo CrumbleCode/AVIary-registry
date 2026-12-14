@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "kuro-mdrenu",
+  "name": "Kuro MDRenu",
+  "author": "ChuuniGuild",
+  "homepage": "https://github.com/ChuuniGuild/Kuro-MDRenu",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "One VISE menu with criminal profile presets, unlimited Focus, ragdoll and vehicle physics, no forced killcams and a hotwire bypass.",
+    "nl": "Eén VISE-menu met presets voor het criminele profiel, onbeperkte Focus, ragdoll- en voertuigfysica, geen geforceerde killcams en snel starten zonder sleutel."
+  },
+  "description": {
+    "en": "Based on Kerosene. Story Lock (on by default) blocks profile and unlock changes during missions and cutscenes. Settings are in KuroMDRenu.ini in the plugins folder.",
+    "nl": "Gebaseerd op Kerosene. Story Lock (standaard aan) blokkeert wijzigingen aan het profiel en ontgrendelingen tijdens missies en tussenfilmpjes. De instellingen staan in KuroMDRenu.ini in de map plugins."
+  },
+  "how_to_use": {
+    "en": "Open the menu with the key set in KuroMDRenu.ini (see its user guide on GitHub).",
+    "nl": "Open het menu met de toets uit KuroMDRenu.ini (zie de gebruikersgids op GitHub)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ChuuniGuild/Kuro-MDRenu/main/assets/b84.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.3.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/ChuuniGuild/Kuro-MDRenu/releases/download/v0.2.0/KuroMDRenu-v0.2.0.zip",
+        "sha256": "87acb1dfba94f0c71d4ed6be2d4f290cd4740a5094a421382ff3c9ff6b369f91",
+        "size": 332310
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "KuroMDRenu.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "KuroMDRenu.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "assets/**",
+          "to": "{exe}/plugins/assets/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/KuroMDRenu.ini"
+      ]
+    }
+  ]
+}
