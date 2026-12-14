@@ -21,7 +21,9 @@
     "en": "Nothing to do: mods that need an ASI loader work once it is on.",
     "nl": "Niets te doen: mods die een ASI-loader nodig hebben, werken zodra hij aan staat."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/PEVsufferer/ViceASI/main/assets/banner.png"
+  ],
   "claims": {
     "files": [
       "{exe}/winmm.dll"

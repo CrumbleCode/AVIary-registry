@@ -19,7 +19,9 @@
     "en": "Open the Trailer app on the in-game phone. Needs VISE 0.5.0 for money and saves.",
     "nl": "Open de Trailer-app op de telefoon in het spel. Vereist VISE 0.5.0 voor geld en opslaan."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/bagelshootingvertigo/vise-trailer/main/scripts/lib/vise_trailer_splash.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

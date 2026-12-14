@@ -19,7 +19,9 @@
     "en": "In the game, press F4.",
     "nl": "Druk in het spel op F4."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/ACDevkit/Kerosene/main/art/kerosene-menu-showcase.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

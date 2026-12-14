@@ -18,7 +18,11 @@
     "en": "Press F8 (controller: RB + D-pad left), open Player > Prone and switch on Weapons while prone. Press F3 to lie down.",
     "nl": "Druk op F8 (controller: RB + D-pad links), open Player > Prone en zet Weapons while prone aan. Druk op F3 om te gaan liggen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Zyder99/worldsmith-prone-firing/main/images/banner.png",
+    "https://raw.githubusercontent.com/Zyder99/worldsmith-prone-firing/main/images/menu-main.png",
+    "https://raw.githubusercontent.com/Zyder99/worldsmith-prone-firing/main/images/menu-player.png"
+  ],
   "claims": {
     "files": [
       "{mods}/worldsmith.dll"

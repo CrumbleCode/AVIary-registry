@@ -17,7 +17,9 @@
     "en": "Open the VISE menu (F4 or Insert) > Extensions > Karma.",
     "nl": "Open het VISE-menu (F4 of Insert) > Extensions > Karma."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/fartcannon420/karma-control/main/assets/banner.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

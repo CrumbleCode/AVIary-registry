@@ -21,7 +21,9 @@
     "en": "Open the Ober app on the phone and go online to get rides.",
     "nl": "Open de Ober-app op de telefoon en ga online om ritten te krijgen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/armaku-mods/OberDriver/main/docs/ober_icon.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

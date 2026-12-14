@@ -21,7 +21,12 @@
     "en": "In the game, press F1 to open the editor.",
     "nl": "Druk in het spel op F1 om de editor te openen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/TheImZguy/IMZMapEditor/main/images/banner.png",
+    "https://raw.githubusercontent.com/TheImZguy/IMZMapEditor/main/images/screenshot-1.png",
+    "https://raw.githubusercontent.com/TheImZguy/IMZMapEditor/main/images/screenshot-2.png",
+    "https://raw.githubusercontent.com/TheImZguy/IMZMapEditor/main/images/screenshot-3.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
