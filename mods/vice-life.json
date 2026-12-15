@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "vice-life",
+  "name": "Vice Life",
+  "author": "Mishkile",
+  "homepage": "https://github.com/Mishkile/vice-life",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Buy property and run businesses in story mode.",
+    "nl": "Koop eigendommen en run zaken in de verhaalmodus."
+  },
+  "how_to_use": {
+    "en": "Walk up to a property or business and use the prompt. Settings are on the Vice Life page of the VISE menu.",
+    "nl": "Loop naar een eigendom of zaak en gebruik de melding. Instellingen staan op de pagina Vice Life in het VISE-menu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.3.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.13d",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Mishkile/vice-life/releases/download/v0.4.13d/ViceLife-0.4.13d.zip",
+        "sha256": "299522fdfffd519f8633e0473b1fe172369a5939b5bcb4c9583b67ba47f98a2a",
+        "size": 515754
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public version of Vice Life: buy places and run businesses in GTA VI's offline story mode, through the game's own prompts and with your real story-mode money.\n\n**Contains:** core 0.3.7, Property 0.5.10, Business 0.4.13b and the wallet plugin 1.1.5.\n\n**Needs:** GTA VI 1.0.2.1 (Xbox Series, your own copy) running on a PC layer, and [VISE](https://github.com/letilav0/VISE) 0.3.2.\n\n**Install:** close the game, then copy `plugins\\vicelife_wallet.asi` from the zip into VISE's `plugins\\` folder and the contents of `scripts\\` into VISE's `scripts\\` folder. The [README](https://github.com/Mishkile/vice-life#readme) explains how to use it, how to remove it and the known limits.\n\n**Tested on:** VISE 0.3.2 only, on larp (LarpCity) and on VODKA v0.5.5 and v0.6.3, by its author on one PC. Not tested with VISE 0.4.0 or 0.5.0, or on any other layer.\n\n**Checksums (SHA-256):**\n\n- `ViceLife-0.4.13d.zip`: `299522fdfffd519f8633e0473b1fe172369a5939b5bcb4c9583b67ba47f98a2a`\n- `plugins/vicelife_wallet.asi` inside it: `18d609d38928d80d27ec6a10eeeb339fff4a5374eaf21cfd955118d3ba502783`\n\nVice Life contains no game files and works in offline story mode only. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.\n"
+      }
+    }
+  ]
+}

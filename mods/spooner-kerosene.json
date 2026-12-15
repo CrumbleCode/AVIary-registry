@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "spooner-kerosene",
+  "name": "Spooner for Kerosene",
+  "author": "Kyuhl",
+  "homepage": "https://github.com/Kyuhl/spooner-kerosene",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Place, drag, rotate and attach objects, cars and people from a free camera.",
+    "nl": "Plaats, versleep, draai en koppel objecten, auto's en mensen met een vrije camera."
+  },
+  "how_to_use": {
+    "en": "Open Kerosene's menu > Addons > Spooner, or press F2.",
+    "nl": "Open het Kerosene-menu > Addons > Spooner, of druk op F2."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F2"
+    ]
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.10.0-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/Kyuhl/spooner-kerosene/releases/download/v0.2.0/Spooner-0.2.0.zip",
+        "sha256": "1819b318deb9b97b0abf2d552df6cb2bff5f2d8f3d6ff2cf8d026082fa841e36",
+        "size": 225675
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Spooner.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release of **Spooner for Kerosene**, a Menyoo-style object spooner for GTA VI, as a [Kerosene](https://github.com/ACDevkit/Kerosene) add-on.\n\n## What it does\n\n- **Spooner mode** (F2): a free camera with a crosshair. Whatever you point at gets a box and its name.\n- **Select and drag** any object (map props included), vehicle or ped with the mouse. The wheel pushes it nearer or farther; Shift / Alt / Ctrl + wheel turn it (yaw / pitch / roll).\n- **Spawn** objects, vehicles and peds from Kerosene's own lists, at the crosshair.\n- **Edit exactly**: position, rotation, frozen, collision, visibility and opacity. Keys for place on ground, level, copy, spawn again and delete.\n- **Attach** objects, vehicles and peds to vehicles. **Solid** attachments (the default) are hit by other vehicles.\n- **Every key can be changed** on Spooner > Controls.\n\n## Requirements\n\n- Kerosene 0.10.0 or later (add-on API 1.1)\n- GTA VI build 1.0.2.1 (Xbox). On other builds spawning is refused.\n- Tested with **larp** only. Other launchers that run Kerosene may work, but haven't been tried.\n\n## Install\n\nCopy `Spooner.asi` into your mods folder, next to `Kerosene.asi` and `ViceHook.dll`. Then start the game, or press Insert in game. It shows under **Addons > Spooner** in Kerosene's menu.\n\n`Spooner-0.2.0.zip` holds the same `Spooner.asi` with the README, license and notices.\n\n## Known limits\n\n- Solid attachments are moved with the vehicle every frame rather than being part of it. The vehicle carrying one doesn't feel hits on it, and a fast car can clip in a little before it bounces. Turn **Attach Solid** off for the game's own attach, which is perfectly smooth but which other vehicles drive through.\n- There is no scale: GTA VI has no way to scale an entity, and a visual-only scale couldn't change collision.\n- Layouts can't be saved or loaded yet.\n\nSHA-256 of `Spooner.asi`: `10DA9ECD92EBBBA2AF401AFD568D3C201F5C66CE1B462371499794AC2A20272B`\n"
+      }
+    }
+  ]
+}

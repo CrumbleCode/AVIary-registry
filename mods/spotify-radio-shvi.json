@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "spotify-radio-shvi",
+  "name": "Spotify Radio for ScriptHook VI",
+  "author": "dazacode",
+  "homepage": "https://github.com/dazacode/gta6-spotify-radio",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Spotify as a station on the radio wheel, with album art and a Now Playing panel.",
+    "nl": "Spotify als zender op het radiowiel, met albumhoes en een paneel met wat er speelt."
+  },
+  "how_to_use": {
+    "en": "Play music in the Spotify app, then pick the Spotify station in a car.",
+    "nl": "Speel muziek in de Spotify-app en kies de Spotify-zender in een auto."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "scripthook-vi",
+      "min": "0.4.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/dazacode/gta6-spotify-radio/releases/download/v1.0.0/spotify-radio-v1.0.0.zip",
+        "sha256": "e9a6c2f971688396b46830e4472f61d314a5840e3978c186bc4d0e00da62bf90",
+        "size": 906155
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dazacode.spotify-radio/spotify_radio.asi",
+          "to": "{mods}/shvi/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release.\n\n### Added\n\n- Spotify as a real station on the radio wheel, named \"Spotify\", with the song's album cover as its tile and the\n  title and artist in the wheel's own text (GTA VI Xbox build 1.0.2.1, VODKA image `b99f876b74d4a77f`).\n- Audio through the game's own mixer: car speakers, distance and the game's radio volume apply. A helper process,\n  embedded in the plugin, captures the Spotify app while Windows plays it at -80 dB.\n- Seamless playback in the pause menu, the map and during hitches: the mod crossfades to its own output and back.\n- Now Playing panel under the radio wheel: cover, title, artist, album, a scrubber with the time left,\n  shuffle / previous / play-pause / next / repeat, volume, and key hints that fade out.\n- Song toasts in the top right corner.\n- Titles in any script: the panel draws Japanese, Korean, Chinese, Cyrillic, Arabic and others with DirectWrite.\n  The wheel gets a romanized title: Japanese and Chinese through a kanji reading table built from Unihan,\n  other scripts through Windows' ICU.\n- Keys for next, previous, play/pause, shuffle, repeat and volume, rebindable in `spotify_radio.ini`.\n- Fallback for other game builds: the radio's Off slot plays Spotify, with a car-speaker effect that fades with\n  distance from the car.\n- Spotify is controlled through Windows' media controls (SMTC): no Spotify login or API key, nothing leaves the PC.\r\n"
+      }
+    }
+  ]
+}

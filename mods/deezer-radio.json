@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "deezer-radio",
+  "name": "Deezer Radio",
+  "author": "Johan0o0",
+  "homepage": "https://github.com/Johan0o0/GTA-VI-Deezer-Radio",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Deezer as a station on the radio wheel, with album art and song text.",
+    "nl": "Deezer als zender op het radiowiel, met albumhoes en songtekst."
+  },
+  "description": {
+    "en": "Needs Windows 11. The mod updates itself from its own GitHub page.",
+    "nl": "Werkt op Windows 11. De mod werkt zichzelf bij vanaf zijn eigen GitHub-pagina."
+  },
+  "how_to_use": {
+    "en": "Play music in the Deezer app, then pick the station in a car. Hold d-pad left and press B or X to skip.",
+    "nl": "Speel muziek in de Deezer-app en kies de zender in een auto. Hou d-pad links en druk op B of X om te wisselen."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{mods}/vi_radio.asi"
+    ],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [
+    "vi-radio",
+    "vi-radio-plus"
+  ],
+  "versions": [
+    {
+      "version": "0.4.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Johan0o0/GTA-VI-Deezer-Radio/releases/download/v0.4.0/vi_radio.zip",
+        "sha256": "ac12dfaf6f3fe92fb8bed89dd8cc892cf82ae3079f74e168013ad2d376d9645d",
+        "size": 427254
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/vi_radio.toml"
+      ],
+      "changelog": {
+        "en": "First release of **GTA VI Deezer Radio**, a Deezer port of GTA VI Spotify Radio.\r\n\r\n* **Deezer on the radio wheel:** a \"Deezer\" station with its own icon, played through the game's own audio (car\r\n  speakers, distance, radio volume, ducking).\r\n* **Any Deezer desktop install:** the app from deezer.com and the Microsoft Store version are both detected; Free and\r\n  Premium accounts work the same. No account, token or API key is used.\r\n* **Same loudness as the game's stations:** Deezer's normalized stream matches the game's -14 LUFS target.\r\n* **Song text, album cover on the wheel (on by default), beat-synced dance**, controller skip (d-pad left + B / X), and\r\n  the station follows the radio (plays when tuned in, pauses when you leave it).\r\n* **One file:** `vi_radio.asi`, with the Deezer icon embedded. An optional `icon_rgba.bin` overrides it.\r\n* **Self-update** from this repository's releases (release builds only), with SHA-256 and rollback checks.\r\n\r\nInstall: close the game, copy `vi_radio.asi` into `Larp\\mods\\`, start Deezer and the game, get in a car and pick\r\n**Deezer** on the radio wheel (it is added as the last station, about two minutes after the world loads).\r\n\n\n**Full Changelog**: https://github.com/Johan0o0/GTA-VI-Deezer-Radio/commits/v0.4.0"
+      }
+    }
+  ]
+}

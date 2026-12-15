@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "safehouses-standalone",
+  "name": "Safehouses Standalone",
+  "author": "dsvipeer",
+  "homepage": "https://github.com/dsvipeer/safehouses-standalone",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Claim any safehouse, motel or house: sleep, save, change clothes and heal there.",
+    "nl": "Maak van elke schuilplaats, elk motel of huis je eigen plek: slapen, opslaan, omkleden en genezen."
+  },
+  "how_to_use": {
+    "en": "Press Insert for the menu (controller: hold View + d-pad down).",
+    "nl": "Druk op Insert voor het menu (controller: hou View + d-pad omlaag)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Insert"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/dsvipeer/safehouses-standalone/releases/download/v0.1.0/safehouses-standalone-0.1.0.zip",
+        "sha256": "6b24c92f9d6679c6e9d7de043eda976a4d23d7172922b093deac1668f53d7bbe",
+        "size": 476911
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "safehouses_standalone.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "safehouses/**",
+          "to": "{mods}/safehouses/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/safehouses/safehouses.toml"
+      ],
+      "changelog": {
+        "en": "First release, for GTA VI Xbox Series build 1.0.2.1 under VODKA / LARP.\n\nCopy the zip's contents into your runner's mods folder:\n\n```\nmods\\safehouses_standalone.dll\nmods\\safehouses\\viper_safehouses.dll\nmods\\safehouses\\safehouses.toml\n```\n\nKeys: **Insert** opens the menu (controller: hold View/Create + D-pad down). Change them in `safehouses\\safehouses.toml`.\n\nNot yet confirmed in a full game session: checked offline against VODKA's prepared game image (hook and link block, with and without Chiev VI). After the first start, `safehouses\\loader.log` should show a `hooked:` line.\n\n`viper_safehouses.dll` is built unchanged from https://github.com/viper-mods/mod-safehouses at `1445e3537e48d86f9b2fa7ffcd11dd70ebe2b0ee` (GPL-3.0-or-later).\n\nSHA-256 of the zip: `6b24c92f9d6679c6e9d7de043eda976a4d23d7172922b093deac1668f53d7bbe`\n"
+      }
+    }
+  ]
+}
