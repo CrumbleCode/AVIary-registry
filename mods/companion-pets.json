@@ -115,6 +115,35 @@
       "changelog": {
         "en": "# companion-pets v1.0.0\n\nFirst clean stable release of the Chop-style dog & cat companion mod for GTA VI, shipped as a single drop-in `companion-pets.dll`.\n\n## Requirements / install\n\nWorks with **larp, vodka and other builds that load DLLs from a `mods\\` folder** (no extra script hook or loader needed). Close the game, then put `companion-pets.dll` (and optionally `companion-pets.ini`, which is auto-created on first run) into your build's `mods\\` folder, for example `%LOCALAPPDATA%\\Larp-Ayran\\mods\\` for larp. Do not touch `winmm.dll`. Log: `mods\\companion-pets.log`; pet data: `mods\\companion-pets\\pets.json`. Game saves are never touched.\n\nThe natives/patterns were verified against the Scarl"
       }
+    },
+    {
+      "version": "1.0.4",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/kadiratesdev/gta6-companion-pets/releases/download/v1.0.4/companion-pets-v1.0.4.zip",
+        "sha256": "82e2c8e21c05c5056b540115708141dab1834877672ad0e89280bfa54c4b4c0d",
+        "size": 271024
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "companion-pets.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "companion-pets.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/companion-pets.ini"
+      ],
+      "changelog": {
+        "en": "## Companion Pets v1.0.4\n\nChop-style dog, cat, and alligator companion for GTA VI (larp / vodka / `mods\\` loaders, Scarlett 1.0.2.1).\n\n### Since v1.0.3\n\n- **Summon / dismiss on Numpad 0** — `F8` removed; among F-keys only `F6` opens the menu. Numpad `1–8` commands unchanged.\n- **Menu / overlay freeze fix** — foreground focus checks no longer block the game thread when the menu or hotkeys run.\n- **Safer dismiss / despawn** — summon and dismiss are serialized with a cooldown so rapid re-summon no longer crashes.\n- **HUD while focused** — mini corner HUD stays visible when the game window is in the foreground (`ShowHud=1`).\n- **Crash / hang diagnostics** — background watchdog logs stalls; one h"
+      }
     }
   ]
 }

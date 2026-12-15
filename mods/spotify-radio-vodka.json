@@ -179,6 +179,28 @@
       "changelog": {
         "en": "## English\n\n**Spotify Radio 1.4.1**: a new station on the GTA VI radio wheel (VODKA emulator) that plays your PC's Spotify, with a Brazilian trunk-bass rattle, and in nightclubs too.\n\nWhat's changed:\n- **Nightclubs follow Spotify.** A nightclub plays Spotify only while Spotify is playing. With Spotify paused, closed or not found, the nightclub plays its own music again. The mod no longer plays or pauses Spotify when you walk into or out of a nightclub; you control it in Spotify.\n- The car is unchanged: tuning in the Spotify station plays Spotify, leaving it pauses it.\n\nEverything from 1.4.0 stays.\n\n**Install / update:** extract the zip next to `vodka.exe`, so `spotify-radio.dll` and `rattle_"
       }
+    },
+    {
+      "version": "1.4.2",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/vinioliveiras/gta6-spotify-radio/releases/download/v1.4.2/spotify-radio.zip",
+        "sha256": "c78469e2118e19d6bf400c7de907dfcfc212b508245d137b7d4f03766c10128b",
+        "size": 329644
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\n\n**Spotify Radio 1.4.2**: a new station on the GTA VI radio wheel (VODKA emulator) that plays your PC's Spotify, with a Brazilian trunk-bass rattle, and in nightclubs too.\n\nWhat's fixed:\n- **No more stutter in the music.** When the game ran slow, it asked for sound in uneven bursts and the mod's small buffer of Spotify audio ran out, or skipped ahead: the music caught for a moment. The buffer is bigger now (a fraction of a second, which you don't hear on a radio).\n- `spotify-radio.log` now writes, every 30 s, how often the music ran out or skipped and how long the mod takes on the game's audio, to help when something sounds wrong.\n\nEverything from 1.4.1 stays.\n\n**Install / update:"
+      }
     }
   ]
 }

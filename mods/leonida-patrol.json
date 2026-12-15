@@ -178,6 +178,55 @@
       "changelog": {
         "en": "## Leonida Patrol 1.1.2\n\nDownload **LeonidaPatrolLauncher.exe** and run it. It sets up everything, including VISE.\n\n**Fix:** the \"Start as Series S\" switch from 1.1.1 was hidden behind the buttons. It now has its own row under START GAME\non the Play page (LarpCity only). Turn it on and START GAME starts the game as a Series S (same as `series-s.cmd`).\n\nSHA256: 70271bef22d82371cd366103282954318453d55f4251cfe36f0d010fe8fd0625\n"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Zockernext/leonida-patrol/archive/refs/tags/v1.1.1.zip",
+        "sha256": "fd5535f86bdf9c714183de520b897d68be7cbb598800db662c639b5b9ca3cda5",
+        "size": 4178648
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "leonida-patrol-1.1.1/scripts/leonida_patrol.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "leonida-patrol-1.1.1/scripts/leonida_patrol/**",
+          "to": "{exe}/scripts/leonida_patrol/"
+        },
+        {
+          "from": "leonida-patrol-1.1.1/scripts/lib/leonida_patrol_*.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "leonida-patrol-1.1.1/plugins/leonida_native.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "max_source_bytes",
+          "value": "262144"
+        }
+      ],
+      "changelog": {
+        "en": "## Leonida Patrol 1.1.1\n\nDownload **LeonidaPatrolLauncher.exe** and run it. It sets up everything, including VISE.\n\n**New: \"Start as Series S\" switch on the Play page (LarpCity).** The launcher always started the game as a Series X,\nwhich runs very slowly on weaker PCs. Turn the switch on and START GAME starts it as a Series S (same as `series-s.cmd`).\nYour choice is remembered. VODKA has its own launcher and is not affected.\n\nEverything else is unchanged from 1.1.0.\n\nSHA256: cc98f9b04a41dc3deedc5e0a8f7f2868a3a79c630cc1a167661866f44325a6ae\n"
+      }
     }
   ]
 }

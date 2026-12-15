@@ -58,6 +58,29 @@
       "changelog": {
         "en": "## First public release\n\n- Run a taxi service with real NPC passengers, GPS pickups, curbside drop-offs and in-game fares.\n- Progress through five difficulty tiers, including multi-stop rides.\n- Press **T** in the driver's seat of a supported vehicle to start or stop the service.\n\nInstall **`Taxi-Leonida-v1.0.0.zip`** on VISE v0.5.2 / GTA VI 1.0.2.1 story mode. See the included English README for setup and limitations. In-game prompts are in French.\n\nThe optional **TOTO spawner** is available in the source under `experimental/` and is not part of this ZIP: the Taxi 1 preset can hide the car body on the tested runner. Existing Stanier G2 and Sojourn vehicles work with the mission script without the spawner.\n"
       }
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/v3ry/taxi-leonida/releases/download/v1.5.0/Taxi-Leonida-v1.5.0.zip",
+        "sha256": "58f240cc9226066a52792446266ac69d12533e4c4f442aed8cc45ecffecece9e",
+        "size": 1569506
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "taxi-leonida-service.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Friend pickups only at intermediate stops\n\nThe first passenger stays in the taxi while a friend boards (+$50). If the friend cannot be staged, the fare goes straight to the destination. No more simulated calls, errands, address checks or timed round-trip waits. Rush fares and destination changes remain available.\n\n### Fast GPS update — same v1.5.0 download\n\nThe taxi now looks for a curb while the passenger boards. The destination and fare timer still wait for boarding confirmation. Failed curb searches retry sooner, and friend pickups still require a confirmed second passenger before the waypoint appears. If you already installed v1.5.0, download the refreshed ZIP and replace only `taxi-"
+      }
     }
   ]
 }

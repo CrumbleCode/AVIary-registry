@@ -186,6 +186,38 @@
       "changelog": {
         "en": "The first public release.\r\n\r\n- **Every style in every shop:** barbers, tattoo studios and nail salons sell all hairstyles, beards, hair colours,\r\n  make-up, tattoos, piercings, grillz and nails of the game, not only the few each shop had.\r\n- **Jason and Lucia:** each of them can buy the other one's styles.\r\n- **Over 5,000 NPC styles**, unlocked and converted to fit Jason and Lucia, in their own tabs in the normal shop menus.\r\n- **Fitted to your body:** a converter fits the styles to your character's head and body once, in the background.\r\n- **Random look:** a new look at the push of a button, or in a loop, with your own rules for what may change.\r\n- **Your rules:** a setup on the first start"
       }
+    },
+    {
+      "version": "1.0.31",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/iMex6K/ExtendedShops/releases/download/v1.0.31/ExtendedShops-1.0.31.zip",
+        "sha256": "327e8f05276e6817bb55dd6aa2d617712de07e632529b3c1e36b9011cc1378b6",
+        "size": 12687470
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ExtendedShops-1.0.31/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ExtendedShops-1.0.31/bin/plugins/ExtendedShops/esconvert.exe",
+          "to": "{exe}/plugins/ExtendedShops/",
+          "program": true
+        },
+        {
+          "from": "ExtendedShops-1.0.31/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Changed\r\n\r\n- When the fitted (converted) styles are off, because their folder is missing or the last session ended while\r\n  they were on, the mod says so in its own dark window in the middle of the screen once the world is up. It stays\r\n  until you press Enter or A; other keys do nothing while it is up.\r\n- Fewer messages on screen: styles put back after loading, after a character switch or after a cutscene, booking a\r\n  random look for the save, and make-ups/nails that could not be cleared now only go into `ExtendedShops.log`.\r\n\r\n### Fixed\r\n\r\n- No crash after the start when the folder `converted` is missing while the last conversion was cut off: the mod\r\n  no longer uses that run's files"
+      }
     }
   ]
 }

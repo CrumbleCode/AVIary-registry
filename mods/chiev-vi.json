@@ -232,6 +232,31 @@
       "changelog": {
         "en": "### Chiev VI v0.7.5: menu blur, more PC layers, CHIEV VI banner\n\n**Works with larp (1.1.8 to 1.3.1-rc.4), LarpCity Neo and VODKA (0.5.5, 0.6.3, 0.7.0).** Update if you have v0.7.4 or older.\n\n### New\n- **Blur behind the menu** (Settings): the game's own pause-menu blur while the menu is open (VISE's AnimPostFX helpers, MIT).\n- **More PC layers**: the core also starts from the mods folder of **Clancy** (a larp fork), **mothercore**, **Luna** and **VIctory** builds. Setup finds `clancy.exe`, `mothercore.exe`, `luna.exe` and `MiniXS.exe` on its own.\n\n### Fixed\n- **The banner reads \"CHIEV VI\"** (it said \"CHIEF VI\").\n- **Setup replaces an older `shvi_core.dll`** in other layers' mods folders too ("
       }
+    },
+    {
+      "version": "0.7.6",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Lechefdev/chiev-vi/releases/download/v0.7.6/Chiev-VI-Setup.exe",
+        "sha256": "e644db42349915177a90ceaccf942b81fa9e3d63d21ee79a62e8ae3a60301819",
+        "size": 8955392
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "Chiev-VI-Setup.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "### Chiev VI v0.7.6: slow motion fixed, adjustable blur, your options back\n\n**Works with larp (1.1.8 to 1.3.1-rc.4), LarpCity Neo and VODKA (0.5.5 to 0.7.3).** Update if you have v0.7.5 or older.\n\n### Fixed\n- **Slow motion while the menu is open works again** (Settings > While the menu is open: 50 %, 25 % or paused). The game could keep its own speed and ignore the menu's.\n- **Options that disappeared are back.** If you used Chiev VI before 9 December, the options marked experimental (about 150) were hidden after an update: they show again. New players get a one-time hint, and **Settings > Show experimental options** now says how many are hidden.\n- **An older `shvi_core.dll` that hides some "
+      }
     }
   ]
 }

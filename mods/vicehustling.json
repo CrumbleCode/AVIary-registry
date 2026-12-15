@@ -264,6 +264,33 @@
       "changelog": {
         "en": "VICEHUSTLING 1.2.1 for VODKA\r\nDownload VICEHUSTLING-1.2.1.zip below and run Install.bat: it finds your VODKA folder by itself. Prefer to copy files by hand? Get VICEHUSTLING-1.2.1-VODKA.zip instead. Needs GTA VI 1.0.2.1 through VODKA and VISE 0.5.0 or newer.\r\n\r\nFixes\r\nWorkers no longer vanish in your trap house. Your hired cooks and growers are yours from the moment they appear, and the clear-out waits 10 seconds before removing anyone the game placed.\r\nMap markers act like map markers, not objectives. Trap houses, drug labs, the Plug, the Cook and gang zones are always on the big map, but only show on your radar when you're close.\r\nTrap house names on the map (partly fixed): every trap hous"
       }
+    },
+    {
+      "version": "1.3.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Sylvester404/VICEHUSTLING/releases/download/1.3.1/VICEHUSTLING-1.3.1.zip",
+        "sha256": "d4e09d73f38eff9821ffa99e490252d6de51f565a54c3451651c4500e746175e",
+        "size": 979832
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VICEHUSTLING-1.3.1/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VICEHUSTLING-1.3.1/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "🚀 VICEHUSTLING 1.3.1\r\n🧯 1.3.1: Fewer attacks\r\n😮‍💨 Gangs calm down faster. A gang war angers a gang once, not for every man you kill, and anger fades twice as fast.\r\n🚗💨 Drive-bys are rarer. None in your first 10 minutes of play, then about one every half hour at most (was about every 12 minutes).\r\n🤝 Fighting off a drive-by calms the gang down more.\r\n🔫 Fewer robberies at deals. 7 in 100 customers are robbers (was 12), and 4 in 100 drop-offs are gang traps (was 8).\r\n🏙️ 1.3.0: Gang turf, San Andreas style\r\n🗺️ 21 territories in the hoods, each held by one of 8 gangs from the start, shown as red rings on your map.\r\n👥 12 gang members are spread across each territory.\r\n⚔️ Gang wars. Hit one of their"
+      }
     }
   ]
 }

@@ -165,6 +165,33 @@
       "changelog": {
         "en": "First usable build. A manual gearbox for GTA VI that drives the game's own transmission: the plugin clamps the gearbox's allowed range for the duration of one gearbox update and lets the game's clutch, shift timing, torque cut, limiter and engine braking do the rest.\n\n- No clutch. LT stays a brake; reverse is a gear you select, then RT drives backwards.\n- Needs VISE 0.5.2+ (SDK ABI 1.6, \"hooks\") and game build 1.0.2.1.\n- Package layout for a VISE with `packages` support; flat layout for any VISE 0.5.x.\n- Start with `VISE_MANUALS_DRY_RUN=1` and `VISE_MANUALS_LOG=1`. `docs/testing.md` in the repo has the in-game checklist.\n- In-game behaviour is not yet verified by the author. Reverse-by-gear "
       }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/garrisoneel/vise-manuals/releases/download/v1.2.1/vise_manuals-1.2.1-flat.zip",
+        "sha256": "9603fb69e2b03597a1b600ad04e81f3989f681a8b27694e8891b8ccbccec6075",
+        "size": 121075
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# VISE Manuals 1.2.1\n\nA manual gearbox for GTA VI `1.0.2.1` on VISE that drives the game's own transmission instead of replacing it.\n\n## What's new in 1.2.1\n\n- **Service station list menu joins the UI gate.** The REFUEL / REPAIR / BACK screen (and the game's other vertical list menus) is tracked through the global UI manager (`image_base + 0x074F8AE8`, row count `+0x16C`, item pointer `+0x170`, SEH-guarded reads). While open, `ui_blocked` releases B/X so **B backs out**, hides the HUD and blocks shifts.\n- **Phones opened directly into a text/app are covered.** The native tick checks the `cellphone` (`0xC44A10D7`) and `cellphone_camera` (`0x85F484DE`) HUD screens (state byte `2 || 3`) and set"
+      }
     }
   ]
 }

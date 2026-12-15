@@ -175,6 +175,53 @@
       "changelog": {
         "en": "**Jason and Lucia train from the menu, the Spooner places objects, vehicles and peds from a free camera, a Sandbox page brings 24 toys, anything the game has spawns or goes on by its hash, and the Wardrobe gets every piece the game's NPCs wear.** Strength, cardio and focus for either lead, with their max health and stamina. Spooner Mode on its own key, with an object browser in the camera and full controller support. Tornado, Black Hole, Vehicle Gun, Super Punch, Ground Slam and 19 more. Police, SWAT and military gear, novelty masks and animal costumes. Masks the game put on stay on and save with your outfits.\n\n**And a safety net:** a restore point that brings back an invisible Jason or Luci"
       }
+    },
+    {
+      "version": "0.12.1-alpha",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.12.1-alpha/Kerosene-0.12.1-alpha-larp.zip",
+        "sha256": "c37936f81447fedcf4291df5c6453ef8808c725db894169f2a0861d62d47b806",
+        "size": 7825247
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Kerosene.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Kerosene/*.txt",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/banner.png",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/locales/**",
+          "to": "{mods}/Kerosene/locales/"
+        },
+        {
+          "from": "mods/Kerosene/pricedown/**",
+          "to": "{mods}/Kerosene/pricedown/"
+        },
+        {
+          "from": "mods/Kerosene/themes/**",
+          "to": "{mods}/Kerosene/themes/"
+        },
+        {
+          "from": "mods/Kerosene/xmas/**",
+          "to": "{mods}/Kerosene/xmas/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Silent aim, Linux install, the menu in Polish, Body Layers and Explosive Landing.** Weapons > Aim Assist puts your shots on the person nearest your crosshair (selebate's [#29](https://github.com/ACDevkit/Kerosene/pull/29)); Linux players install and update with `bash install.sh` and `bash update.sh` from the same two zips (herabel's [#42](https://github.com/ACDevkit/Kerosene/pull/42)); Kerosene speaks Polish (An0th3r's [#141](https://github.com/ACDevkit/Kerosene/pull/141)); and Super Jump lands with an explosion (Gamen0ut's [#138](https://github.com/ACDevkit/Kerosene/pull/138)).\n\n**Saved outfits bring back the pieces you put on with Wear by Hash.** Gloves, masks and anything else you wore "
+      }
     }
   ]
 }
