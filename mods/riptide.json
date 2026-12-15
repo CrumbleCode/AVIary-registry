@@ -199,6 +199,33 @@
       "changelog": {
         "en": "- **The Hulk jump is the one from 1.5.6 again**: one push, and the game does the rest. 1.6.0 carried him up by position.\n  Not play-tested after the change. In earlier tests under VODKA this jump sometimes barely left the ground.\n\n**Download:** `Riptide-1.6.1-darner.zip` for VODKA and darner, `Riptide-1.6.1-larp.zip` for LARP. Each has an `INSTALL.txt`.\n\nThe Hulk jump change hasn't been play-tested. Everything else is the same as [1.6.0](https://github.com/Dev-gu/Riptide/releases/tag/v1.6.0), which was play-tested under VODKA but not again under LARP or darner; see its notes for what's new.\n"
       }
+    },
+    {
+      "version": "1.6.2",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.6.2/Riptide-1.6.2-darner.zip",
+        "sha256": "5094d72c8db23e9a4db14d745b85ac9088348684328cfbccacf7768ef959d916",
+        "size": 2672762
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **Super Strength works again when you punch cars with X on a controller** (Space or X on the keyboard under VODKA).\n  1.6.0 and 1.6.1 counted that button only in a fist fight with a person, so cars never moved.\n\n**Download:** `Riptide-1.6.2-vodka.zip` for VODKA, `Riptide-1.6.2-darner.zip` for darner, `Riptide-1.6.2-larp.zip` for LARP. Each has an `INSTALL.txt`.\n\nThe Super Strength fix was checked in play under VODKA, with a controller. The Hulk jump from [1.6.1](https://github.com/Dev-gu/Riptide/releases/tag/v1.6.1) still hasn't been play-tested, and nothing since 1.6.0 was tested under LARP or darner. What's new in 1.6: [1.6.0](https://github.com/Dev-gu/Riptide/releases/tag/v1.6.0).\n"
+      }
     }
   ]
 }

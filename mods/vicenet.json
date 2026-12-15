@@ -231,6 +231,34 @@
       "changelog": {
         "en": "# ViceNet changelog\r\n\r\n## 2.1.26 - Red lights: only real ones, once per ride, never when you're a passenger\r\n\r\nYour log from tonight showed two problems with the red-light check:\r\n- At 01:57 you got into the Emperor Vectre as the passenger with Marisol driving, and ViceNet still reported \"Jason ran a red light\" at 01:59, 02:02, 02:05 and 02:08. The check never looked at who was driving.\r\n- It fired 9 times in about 40 minutes. It counted any car stopped at a light within 15 m of you while you were moving fast, including cross traffic waiting at its red while you had a green.\r\n\r\nChanges:\r\n- A red light only counts when you're the driver.\r\n- It only counts when a car is stopped at the lights i"
       }
+    },
+    {
+      "version": "2.1.30",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.1.30/ViceNet-2.1.30-vise.zip",
+        "sha256": "d257b2f7a951788666321f1a92375be8c8dccad8055293cb925f0410271dbfd9",
+        "size": 13097189
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.1.30-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.1.30-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ViceNet changelog\r\n\r\n## 2.1.30\r\n\r\n- **NPCs go with the flow.** When you ask someone to do something (come along, follow, help, have your back, get in, wait, go somewhere, do a job), they decide right away and act. They no longer quiz you about the plan, the reason, how long or what's in it for them. At most one short question per line, only when they really can't act without the answer, and never the same kind of question twice in a row. This applies to spoken dialogue, voice and text messages.\r\n- **Becoming a companion is easy.** BecomeCompanion now tells NPCs to say yes readily when asked, unless it truly goes against who they are or you wronged them. A short ask is enough. Before, it sa"
+      }
     }
   ]
 }

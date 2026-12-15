@@ -244,6 +244,33 @@
       "changelog": {
         "en": "# SixM 191\n\nRaces where everyone gets their car, and chat commands that help you type.\n\n## 🏁 Car races\n- **Everyone gets their car.** On 190 all cars were made on the same spot, so only the first one appeared and the others waited for it to leave. Now every racer has a spot of their own, in two rows.\n- **Your car comes sooner.** It took about ten seconds after joining, because the server waited for your position. Now it makes the car as soon as you're near the start.\n- **The start waits for you.** If somebody isn't in their car yet, the countdown waits up to 20 seconds and the chat says so.\n\n## 💬 Chat commands\n- **Tab finishes what you type:** commands, players, and values like the weather. "
       }
+    },
+    {
+      "version": "p11.197",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/traidy2222/sixm/releases/download/p11.197/sixm-mod-p11.zip",
+        "sha256": "56665340166dfb121aae83d0c6aa5d86560365139a299b8c0ae369f51537c3d7",
+        "size": 11229322
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# SixM 192\n\nA big one: smoother fights and cars, voice you can follow, a launcher for every runner, and a lot more for server owners and script makers. Fifteen people built it.\n\n## 🥊 Fights\n- **Other players' bodies move evenly, and their punches should show.** Bodies used to freeze now and then because their skeletons had no reserve (about 20% of the time in our tests, now under 1%). Their swings are now drawn from their own skeleton. We saw this with test players, not yet between two real people, so please tell us if punches still don't show.\n- **A player you punch no longer locks up on your screen.** After a hit, their body used to stand frozen or stay on the ground and stop following the"
+      }
     }
   ]
 }

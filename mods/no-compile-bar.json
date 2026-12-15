@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "no-compile-bar",
   "name": "No Compile Bar",
-  "author": "zro-zro-zro-zro",
-  "homepage": "https://github.com/zro-zro-zro-zro/NoCompileBar",
+  "author": "femurfracture",
+  "homepage": "https://github.com/femurfracture/NoCompileBar",
   "license": "MIT",
   "kind": "mod",
   "category": [
@@ -19,7 +19,7 @@
     "nl": "Niets te doen: de balk verschijnt niet meer."
   },
   "images": [
-    "https://raw.githubusercontent.com/zro-zro-zro-zro/NoCompileBar/main/docs/cover.png"
+    "https://raw.githubusercontent.com/femurfracture/NoCompileBar/main/docs/cover.png"
   ],
   "claims": {
     "files": [],
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "released": "2026-12-11",
       "asset": {
-        "url": "https://github.com/zro-zro-zro-zro/NoCompileBar/releases/download/v1.0.0/NoCompileBar-1.0.0.zip",
+        "url": "https://github.com/femurfracture/NoCompileBar/releases/download/v1.0.0/NoCompileBar-1.0.0.zip",
         "sha256": "acc5353ea0e70e4ec442a1c82a63a061601f90f3d95869e6b6d2eb49ef2e6176",
         "size": 96227
       },
@@ -50,6 +50,28 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/femurfracture/NoCompileBar/releases/download/v1.0.1/NoCompileBar-1.0.1.zip",
+        "sha256": "aa01206014044aec2bf0df8231d313d3f33ffdedc415f4950475885a155a0ec5",
+        "size": 98996
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/NoCompileBar.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A maintenance rebuild of 1.0.0. It works the same.\n\nInstall it from Ignition's Mods tab, or copy the zip's plugins folder into larp's bin folder next to VISE.\n"
+      }
     }
   ]
 }

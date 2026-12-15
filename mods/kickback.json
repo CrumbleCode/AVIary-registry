@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "kickback",
   "name": "Kickback",
-  "author": "zro-zro-zro-zro",
-  "homepage": "https://github.com/zro-zro-zro-zro/Kickback",
+  "author": "femurfracture",
+  "homepage": "https://github.com/femurfracture/Kickback",
   "license": "MIT",
   "kind": "mod",
   "category": [
@@ -19,7 +19,7 @@
     "nl": "Vraagt een DualSense. Druk in het spel op 0 om het aan of uit te zetten."
   },
   "images": [
-    "https://raw.githubusercontent.com/zro-zro-zro-zro/Kickback/main/docs/cover.png"
+    "https://raw.githubusercontent.com/femurfracture/Kickback/main/docs/cover.png"
   ],
   "claims": {
     "files": [],
@@ -38,7 +38,7 @@
       "version": "1.8.1",
       "released": "2026-12-12",
       "asset": {
-        "url": "https://github.com/zro-zro-zro-zro/Kickback/releases/download/v1.8.1/Kickback-1.8.1.zip",
+        "url": "https://github.com/femurfracture/Kickback/releases/download/v1.8.1/Kickback-1.8.1.zip",
         "sha256": "a8cfb0751153845b14a70f1c0d785c411211a24371c3ac26d083b129628cf146",
         "size": 176698
       },
@@ -60,7 +60,7 @@
       "version": "1.8.0",
       "released": "2026-12-12",
       "asset": {
-        "url": "https://github.com/zro-zro-zro-zro/Kickback/releases/download/v1.8.0/Kickback-1.8.0.zip",
+        "url": "https://github.com/femurfracture/Kickback/releases/download/v1.8.0/Kickback-1.8.0.zip",
         "sha256": "694b8c4952c65d4bdbac5a3b7a95eafa5ea4385b0833233559527f492005adc8",
         "size": 176403
       },
@@ -82,7 +82,7 @@
       "version": "1.7.0",
       "released": "2026-12-11",
       "asset": {
-        "url": "https://github.com/zro-zro-zro-zro/Kickback/releases/download/v1.7.0/Kickback-1.7.0.zip",
+        "url": "https://github.com/femurfracture/Kickback/releases/download/v1.7.0/Kickback-1.7.0.zip",
         "sha256": "1446dc01eab3d5b6b03da9a7964346c13718cc19590e7ade91b9fe7361494a38",
         "size": 175068
       },
@@ -104,7 +104,7 @@
       "version": "1.5.3",
       "released": "2026-12-11",
       "asset": {
-        "url": "https://github.com/zro-zro-zro-zro/Kickback/releases/download/v1.5.3/Kickback-1.5.3.zip",
+        "url": "https://github.com/femurfracture/Kickback/releases/download/v1.5.3/Kickback-1.5.3.zip",
         "sha256": "bc9d09d22046ffb2c670622440a1c9a2df19bf54f225201142f12d3dd43f99e1",
         "size": 169997
       },
@@ -120,6 +120,28 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Kickback gives the DualSense's adaptive triggers a real feel in every car in larp, instead of the one bump at 70% on R2.\n\n* R2 and L2 get their own resistance for every vehicle type, shaped a little differently for every car by its weight and top speed\n* Both triggers kick back like a gun on full auto when the tyres skid, on a burnout or when you rev high standing still\n* With the engine off both triggers are free\n* Press 0 in game to turn it on and off and compare\n\nInstall it from Ignition's Mods tab, or copy the zip's plugins folder into larp's bin folder next to VISE. Settings are in plugins\\Kickback.ini.\n\nNeeds a DualSense and larp with adaptive triggers on.\n"
+      }
+    },
+    {
+      "version": "1.8.2",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/femurfracture/Kickback/releases/download/v1.8.2/Kickback-1.8.2.zip",
+        "sha256": "79b3e28b41ace5f69679c1459cb0a99ad6cde7acdfe93905eb13692493ff3fec",
+        "size": 182659
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A maintenance rebuild of 1.8.1. It plays the same.\n\nInstall it from Ignition's Mods tab, or copy the zip's plugins folder into larp's bin folder next to VISE.\n\nNeeds a DualSense and larp with adaptive triggers on.\n"
       }
     }
   ]

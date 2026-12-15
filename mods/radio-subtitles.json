@@ -93,6 +93,38 @@
       "changelog": {
         "en": "在 GTA VI 的电台轮盘里播放自己的音乐，查看原版歌曲、节目和播客的中文字幕。整合包已包含 ViceHook 和字幕表，无需额外安装播放器或开启麦克风。\r\n\r\n## 安装\r\n\r\n1. 下载下方 Assets 中的 **`radio-subtitles-v0.1.0-larp.zip`**。GitHub 自动生成的 Source code 仅供开发使用。\r\n2. 退出游戏，将压缩包直接解压到 **Larp 启动器根目录**，合并同名的 `bin` 和 `mods` 文件夹。已有兼容的 ViceHook 时可保留现有两份 DLL。\r\n3. 启动游戏，按 **Ctrl + Alt + 7** 打开设置。原版电台字幕默认开启。使用自电台时，选择音乐目录并点击「扫描」，完成后在轮盘选台。\r\n\r\n## 首版功能\r\n\r\n- **自电台**　递归扫描本地音乐，读取歌曲标签和同名 LRC 歌词。支持随机或顺序播放、自定义台名和图标。普通文件名可直接使用，QQ 音乐的歌名和歌手解析可单独开启。\r\n- **电台字幕**　歌曲显示滚动歌词，已有双语内容时同步显示。播客、主持人对白、广告和新闻只显示当前句。部分音轨暂缺字幕。\r\n- **警用无线电（实验）**　蓝色显示调度，橙色显示警员回复摘要。可能出现漏报、误分类、未翻译内容或其他案件的消息。可在「字幕显示 → 警用无线电（实验）」单独关闭。\r\n\r\n## 兼容与升级\r\n\r\n- 目前仅验证 Windows x64、LarpCity v1.3.1、ViceHook 0.3.2 和 Xbox Series 1.0.2.1 游戏镜像。默认使用独立音频输出，"
       }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Rxdey/radio-subtitles-mod/releases/download/v0.2.0/radio-subtitles-v0.2.0-larp.zip",
+        "sha256": "c2b246823d28825ba4f28f2a73d04f957ac9caed280ec3115732a16121d14b3e",
+        "size": 11244411
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/radio-subtitles.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/radio-subtitles.tsv",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/self-radio/**",
+          "to": "{mods}/self-radio/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/self-radio/config.ini"
+      ],
+      "changelog": {
+        "en": "## 自电台\n\n- 修复使用原生混音时按 Insert 重载插件后自电台失效的问题。重载会重新连接轮盘和混音器，当前歌曲可能重新选择。\n- 改进轮盘歌名与歌手的刷新，切歌或重载后会在歌曲信息就绪时主动更新。\n\n## 警用无线电（实验功能）\n\n- 扩充调度对白、地点和动态变量的中文翻译。部分播报采用简译，部分地名为自行翻译。\n- 调度显示蓝色，警员显示橙色，有明确空中警组录音标识时显示绿色。按 Ctrl+Shift+F2 可预览三色字幕。\n- 仍可能出现漏报、身份误判或听不到声音的调度。警员回复为事件摘要，可在 Ctrl+Alt+7 → 字幕显示中单独关闭警用无线电。\n\n**发行版关闭警用采样和原生音源诊断**，旧配置中的 `PoliceCapture=true` 不会启动采样，正常字幕不受影响。\n\n## 安装与升级\n\n1. 完整退出游戏，下载附件 `radio-subtitles-v0.2.0-larp.zip`。源码压缩包不含可直接使用的插件。\n2. 解压至 Larp 启动器目录，合并 `bin` 和 `mods`，覆盖同名文件。安装包附带 ViceHook，不含个人配置、曲库缓存或自定义图标。\n3. 重新启动游戏。跨版本升级时请勿仅按 Insert 重载。\n\n[安装和配置说明](https://github.com/Rxdey/radio-subtitles-mod/blob/v0.2.0/README.md) · [完整变更](https://github.com/Rxdey/radio-subtitles-mod/compare/v0.1.1...v0.2.0)\n\n安装"
+      }
     }
   ]
 }
