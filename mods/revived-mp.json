@@ -414,60 +414,6 @@
       "changelog": {
         "en": "ReVIved 0.1.149 · Launcher 4.1.11\n\nDownload **ReVIved-0.1.149-Multiplayer-Windows.zip**, extract it, open `START-HERE.md`. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\n\nRollback 0.1.149 (for 0.1.147 and 0.1.148):\n- **Rollback to 0.1.134:** 0.1.147 and 0.1.148 didn't work well enough for everyone, so this is the 0.1.134 build again. Updating installs it over 0.1.147/0.1.148.\n- The in-game loading screens, the Esc menu, Spotify and 48-player servers are off until a fixed update.\n- Servers whose settings were changed for 0.1.147/0.1.148 still start: more than 16 players becomes 16, and `experimental_players` is skipped.\n\nSHA-256 of the zip: `2b4e8a959aab"
       }
-    },
-    {
-      "version": "0.1.169",
-      "released": "2026-12-15",
-      "asset": {
-        "url": "https://github.com/ReVIvedMP/ReVIved-MP/releases/download/v0.1.169/ReVIved-0.1.169-Multiplayer-Windows.zip",
-        "sha256": "bfddac4a16f4a9466730568142e7e50c81a6ee6ce57e7a25214008e39078b80b",
-        "size": 16384020
-      },
-      "builds": {
-        "larpcity": "untested",
-        "vodka": "untested"
-      },
-      "install": [
-        {
-          "from": "ReVIved-0.1.169/mods/*.dll",
-          "to": "{mods}/"
-        },
-        {
-          "from": "ReVIved-0.1.169/ReVIved-Launcher.exe",
-          "to": "{mods}/ReVIved/",
-          "program": true
-        },
-        {
-          "from": "ReVIved-0.1.169/server/revived-server.exe",
-          "to": "{mods}/ReVIved/server/",
-          "program": true
-        },
-        {
-          "from": "ReVIved-0.1.169/server/plugins/**",
-          "to": "{mods}/ReVIved/server/plugins/"
-        },
-        {
-          "from": "ReVIved-0.1.169/presets/**",
-          "to": "{mods}/ReVIved/presets/"
-        },
-        {
-          "from": "ReVIved-0.1.169/START-HERE.md",
-          "to": "{mods}/ReVIved/"
-        }
-      ],
-      "keep_on_update": [],
-      "launch": [
-        {
-          "from": "ReVIved-0.1.169/ReVIved-Launcher.exe",
-          "label": {
-            "en": "Open ReVIved launcher",
-            "nl": "Open ReVIved-launcher"
-          }
-        }
-      ],
-      "changelog": {
-        "en": "ReVIved 0.1.169 · Launcher 4.1.14\r\n\r\nDownload **ReVIved-0.1.169-Multiplayer-Windows.zip**, extract it, open `START-HERE.md`. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\r\n\r\n**What's new since the 0.1.149 rollback**\r\n\r\n0.1.149 / Launcher 4.1.11 rolled the public build back to the 0.1.134 code. Everything below is new compared to it:\r\nthe work that came back on top of the rollback (0.1.150) and everything since, up to 0.1.169 / Launcher 4.1.14.\r\n\r\n### Bigger servers and joining\r\n- **48 players** supported; **49-128 experimental** (server `experimental_players = true`; the launcher's Host\r\n  slider goes 2-48, with an Experimental switch up to 128).\r\n- **"
-      }
     }
   ]
 }

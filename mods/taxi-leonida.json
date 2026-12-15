@@ -193,6 +193,39 @@
       "changelog": {
         "en": "Fixes an issue where the taxi HUD stayed in English even with French subtitles enabled. Automatic detection now recognizes hashed language codes as well as legacy numeric IDs. The French code observed in-game was tested in both signed and unsigned form.\n\n**Updating from v1.6.0:** Close the game and replace only `vodka-win64/scripts/taxi-leonida-service.luau`. Keep `taxi_us/`. No career reset or save migration is needed. Leave `LANGUAGE_OVERRIDE` set to `\"auto\"` for automatic detection.\n\n**New install:** Download `Taxi-Leonida-v1.6.1.zip` below and place the script and `taxi_us/` together in `vodka-win64/scripts/`. Press **T** in a supported vehicle. Back up your save before upgrading from v1"
       }
+    },
+    {
+      "version": "1.6.2",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/v3ry/taxi-leonida/releases/download/v1.6.2/Taxi-Leonida-v1.6.2.zip",
+        "sha256": "4de3ada424a366bbfe6b245ff6fe5e3d14e1950a19e865bbfec48e01becb4a4c",
+        "size": 1582523
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "taxi-leonida-service.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "taxi_us/**",
+          "to": "{exe}/scripts/taxi_us/"
+        },
+        {
+          "from": "lib/taxi_leonida_config.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/taxi_leonida_config.luau"
+      ],
+      "changelog": {
+        "en": "Taxi Leonida v1.6.2 — Roadside Pickup & Longer Fares\n\n- Look for a sidewalk first, then a road edge, then an estimated shoulder if edge data is missing. Occupied pickup sites trigger another search instead of ending the shift. Estimated shoulders may still have obstacles.\n- Plan longer rides using road nodes, then refine the stop within 210 m. Four distance targets per tier, with VIP targets up to 5.5 km. Friend pickups still require a real passenger.\n- Cornering no longer counts as braking. Hard braking affects comfort and tips but cannot cancel a ride by itself. Brief mission flags suspend the fare before a confirmed mission ends the shift.\n- Show the actual GPS conflict instead of a misle"
+      }
     }
   ]
 }

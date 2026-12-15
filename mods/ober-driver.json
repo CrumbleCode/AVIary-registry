@@ -14,12 +14,12 @@
     "nl": "Een taxi-app op de telefoon: pik passagiers op en rij ze rond voor een ritprijs."
   },
   "description": {
-    "en": "Needs VISE 0.5.0 or newer.",
-    "nl": "Heeft VISE 0.5.0 of nieuwer nodig."
+    "en": "Needs VISE 0.6.0 or newer.",
+    "nl": "Heeft VISE 0.6.0 of nieuwer nodig."
   },
   "how_to_use": {
-    "en": "Open the Ober app on the phone and go online to get rides.",
-    "nl": "Open de Ober-app op de telefoon en ga online om ritten te krijgen."
+    "en": "In a car, open the Ober Driver app on the phone and press Start to get rides.",
+    "nl": "Open in een auto de Ober Driver-app op de telefoon en druk op Start om ritten te krijgen."
   },
   "images": [
     "https://raw.githubusercontent.com/armaku-mods/OberDriver/main/docs/ober_icon.png"
@@ -31,7 +31,7 @@
   "requires": [
     {
       "id": "vise",
-      "min": "0.5.0"
+      "min": "0.6.0"
     }
   ],
   "conflicts": [],
@@ -146,6 +146,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "First release. A ride-hailing job on the phone: start a shift in the Ober app and drive fares in almost any vehicle, to 1,916 houses and places. Pay of 12 $ plus 15 $ per km, a tip for a quick ride, less for damage.\n\nNeeds VISE 0.4.0-ober.1 from [armaku-mods/VISE](https://github.com/armaku-mods/VISE/releases/latest). Install: copy the `scripts` folder over VISE's `scripts` folder. See the README for features and known issues.\n"
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/armaku-mods/OberDriver/releases/download/v0.3.0/OberDriver-0.3.0.zip",
+        "sha256": "34b5639dbd82a2eb1fbc56b587ca58aabca46ca698fd07c7420a38d5b31f3760",
+        "size": 595850
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Most of Ober is rewritten on a closer look at how the game handles people, doors, paths and the phone.\n\nNew\n- Own Ober Driver app, drawn into the phone: today's earnings, totals, records and one button for the shift.\n- Ride offers with pickup and destination. Decline one, and the next follows.\n- Turn indicators above the minimap on the way to the fare and to the destination (with the game's GPS Turn\n  Indicators setting on).\n- Fares act more like people in the game: better pathfinding to the car and back to the door, natural reactions to\n  what happens around them.\n- New stats: today, best run of rides in a row, most visited area.\n\nChanges\n- 2,280 pickup and drop-off points, all reachable from the street.\n- Places and areas you just visited come up less often.\n- Needs VISE 0.6.0 or newer.\n\nFixes\n- Nothing happens to a ride while the game is paused.\n- The route comes back once you remove your own map waypoint.\n\nNeeds VISE 0.6.0 or newer from [letilav0/VISE](https://github.com/letilav0/VISE/releases/latest).\n\nInstall: copy the `scripts` folder over VISE's `scripts` folder.\n"
       }
     }
   ]

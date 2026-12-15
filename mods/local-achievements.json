@@ -13,7 +13,10 @@
     "en": "Achievements kept on your own PC, with a list, progress and backups.",
     "nl": "Prestaties die op je eigen pc bewaard worden, met een lijst, voortgang en back-ups."
   },
-  "description": {},
+  "description": {
+    "en": "The photos on the map are a separate download (about 650 MB) on the mod's release page; everything else works without it.",
+    "nl": "De foto's op de kaart zijn een aparte download (ongeveer 650 MB) op de releasepagina van de mod; al de rest werkt zonder."
+  },
   "how_to_use": {
     "en": "In the game, press F7 (or the Xbox / PS button) for the list.",
     "nl": "Druk in het spel op F7 (of de Xbox- / PS-knop) voor de lijst."

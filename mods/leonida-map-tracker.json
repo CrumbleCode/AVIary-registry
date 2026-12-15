@@ -196,6 +196,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.9** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveautés depuis la 1.8\n\n- **Filtres gardés d'une partie à l'autre** : les catégories que vous affichez ou masquez sont enregistrées dans `LeonidaMap\\filters.txt` dès que vous les changez, et retrouvées au lancement suivant. Avant, le préréglage *Essentiels* revenait à chaque fois.\n- Les boutons "
       }
+    },
+    {
+      "version": "1.11",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.11/Leonida-Map-Tracker-1.11.zip",
+        "sha256": "c87c8b12141c215972af7d554afafcbd4225713a63994f11fbf808e5004b71a3",
+        "size": 1824973
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.11/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.11** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveautés depuis la 1.10\n\n- **Vos préréglages de filtres** : dans l'onglet Filtres du menu (`N`), `+ Enregistrer ces filtres` garde la sélection affichée sous un nom (« Cartes », « Braquages »…), et un clic sur ce nom la rappelle. Jusqu'à 8 préréglages, gardés dans `LeonidaMap\\presets.txt`.\n- En"
+      }
     }
   ]
 }
