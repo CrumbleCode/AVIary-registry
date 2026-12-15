@@ -75,6 +75,10 @@
         {
           "from": "taxi-leonida-service.luau",
           "to": "{exe}/scripts/"
+        },
+        {
+          "from": "taxi_us/**",
+          "to": "{exe}/scripts/taxi_us/"
         }
       ],
       "keep_on_update": [],
