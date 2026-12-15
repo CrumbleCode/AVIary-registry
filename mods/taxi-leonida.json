@@ -85,6 +85,87 @@
       "changelog": {
         "en": "### Friend pickups only at intermediate stops\n\nThe first passenger stays in the taxi while a friend boards (+$50). If the friend cannot be staged, the fare goes straight to the destination. No more simulated calls, errands, address checks or timed round-trip waits. Rush fares and destination changes remain available.\n\n### Fast GPS update — same v1.5.0 download\n\nThe taxi now looks for a curb while the passenger boards. The destination and fare timer still wait for boarding confirmation. Failed curb searches retry sooner, and friend pickups still require a confirmed second passenger before the waypoint appears. If you already installed v1.5.0, download the refreshed ZIP and replace only `taxi-"
       }
+    },
+    {
+      "version": "1.4.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/v3ry/taxi-leonida/releases/download/v1.4.1/Taxi-Leonida-v1.4.1.zip",
+        "sha256": "af8d72e87df52a32b6381d7699e5c8a156cc0119bbfd6498e958ac127e69a9e4",
+        "size": 1568578
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "taxi-leonida-service.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "taxi_us/**",
+          "to": "{exe}/scripts/taxi_us/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Pickup and boarding stability\n\n- Search up to six pickup locations per attempt before counting a technical failure. Retry a busy spawn queue without duplicating accepted requests.\n- Recognize passengers who use a different seat. If boarding stalls while parked, retry once, preferring another free seat. A technical boarding timeout no longer resets the streak.\n- Allow brief movement during boarding and two extra seconds to finish a stop when already stationary within five metres of the destination.\n- Log the failed phase and pickup conditions for troubleshooting.\n\n**Upgrade from v1.4.0:** replace only `taxi-leonida-service.luau`. For a fresh install, extract the script and `taxi_us/` from "
+      }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/v3ry/taxi-leonida/releases/download/v1.4.0/Taxi-Leonida-v1.4.0.zip",
+        "sha256": "10194f086352ad35d04fbf71305254cc3fb25a4c3dbb518aab46696ff8ce925b",
+        "size": 1567801
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "taxi-leonida-service.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "taxi_us/**",
+          "to": "{exe}/scripts/taxi_us/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## v1.4.0 — special fares\n\nThe five scenarios rotate automatically from Multi-stop onward, starting with a friend pickup at 9 and 14 completed fares. Earlier tiers introduce rush and rerouting. Press T only to start or end the shift. All bonuses are part of the final tip, never separate cash payments.\n\n- Friend: board a second NPC in a separate seat (+$50). Wait for both to get out. If staging the friend fails the job becomes a grocery pickup.\n- Grocery pickup: park for 16 seconds while the rider gets out for a curbside order (+$45). Order preparation is simulated on the HUD, not a shop interior or inventory transaction.\n- Address change: inside 125 m of the last stop, a new viable curb can "
+      }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/v3ry/taxi-leonida/releases/download/v1.3.0/Taxi-Leonida-v1.3.0.zip",
+        "sha256": "44f1effdc6cb42b833c33a4e1fe00e5f1372485dd88c7d518fa27dac8929dc35",
+        "size": 1564737
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "taxi-leonida-service.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "taxi_us/**",
+          "to": "{exe}/scripts/taxi_us/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Passenger stops and game-time countdowns\n\nOn Multi-stop and VIP fares, the rider gets out for a private call (9 seconds) or an address check (6 seconds). Stay parked until the rider is back in the taxi. Waiting earns an extra $25 or $40 respectively by tier, included in the final tip. The HUD describes the errand; no phone animation is simulated.\n\nTimers, fare logic and HUD messages stop when the game clock freezes. If the game clock is unavailable, the script logs a warning and falls back to host time. Audio already playing may finish. Tested with simulated pauses, reboarding and payments, not a full in-game run.\n\nInstall the script and `taxi_us/` from `Taxi-Leonida-v1.3.0.zip` in `vodka"
+      }
     }
   ]
 }

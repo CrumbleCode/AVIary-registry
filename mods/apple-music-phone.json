@@ -13,11 +13,16 @@
     "en": "Your Apple Music library as a radio station, with an app on the in-game phone.",
     "nl": "Je Apple Music-bibliotheek als radiozender, met een app op de telefoon in het spel."
   },
+  "description": {},
   "how_to_use": {
     "en": "Sign in to the Apple Music app for Windows, then pick APPLE MUSIC on the radio wheel (in place of WKTT).",
     "nl": "Meld je aan in de Apple Music-app voor Windows en kies APPLE MUSIC op het radiowiel (in de plaats van WKTT)."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Dowflamingow/apple-music-radio-gta6/main/docs/screenshots/now-playing-card.png",
+    "https://raw.githubusercontent.com/Dowflamingow/apple-music-radio-gta6/main/docs/screenshots/phone-home.webp",
+    "https://raw.githubusercontent.com/Dowflamingow/apple-music-radio-gta6/main/docs/screenshots/phone-app.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

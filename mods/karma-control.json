@@ -13,6 +13,7 @@
     "en": "See and change your karma (sanity) level from the VISE menu.",
     "nl": "Bekijk en wijzig je karma (sanity) vanuit het VISE-menu."
   },
+  "description": {},
   "how_to_use": {
     "en": "Open the VISE menu (F4 or Insert) > Extensions > Karma.",
     "nl": "Open het VISE-menu (F4 of Insert) > Extensions > Karma."
@@ -79,6 +80,32 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Karma Control 1.1.1\r\n\r\n**Tier names now match the game.**\r\n\r\n### Changes\r\n- The two lowest tiers are now called **Violent** and **Psycho**, as in the game (were Ruthless and Psychopathic).\r\n\r\n### Install / update\r\nClose the game and copy the `bin` folder from the zip over your runner's `bin` folder (replaces\r\n`karma_adjust.luau`; your `karma.ini` and menu settings are kept).\r\n\r\nVISE 0.4.0 mod, tested on Larpcity, game version 1.0.2.1. Single player.\r\n"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/fartcannon420/karma-control/releases/download/v1.1.0/KarmaControl-1.1.0.zip",
+        "sha256": "78ebeddf34ab8cb2aa8dedeb7a265ca1c2b17e794dbde916bed5bb4500a8d2f8",
+        "size": 115977
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/karma_control.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/karma_adjust.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Karma Control 1.1.0\n\n**The on-screen karma UI notification is now accurate.**\n\nBefore, a crime that raised your karma in Psycho mode still popped up as a karma loss.\n\n### Changes\n- Made karma UI notification accurate. Disable with `[hud] reroute=0` in `bin\\plugins\\karma.ini`\n\n### Install / update\nClose the game and copy the `bin` folder from the zip over your runner's `bin` folder (replaces\n`karma_control.asi`; your `karma.ini` and menu settings are kept).\n\nVISE 0.4.0 mod, tested on Larpcity, game version 1.0.2.1. Single player.\n"
       }
     }
   ]

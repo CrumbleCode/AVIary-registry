@@ -13,11 +13,14 @@
     "en": "Place, drag, rotate and attach objects, cars and people from a free camera.",
     "nl": "Plaats, versleep, draai en koppel objecten, auto's en mensen met een vrije camera."
   },
+  "description": {},
   "how_to_use": {
     "en": "Open Kerosene's menu > Addons > Spooner, or press F2.",
     "nl": "Open het Kerosene-menu > Addons > Spooner, of druk op F2."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Kyuhl/spooner-kerosene/master/docs/screenshot.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

@@ -13,11 +13,14 @@
     "en": "Set Jason's and Lucia's criminal profile, with a bar on screen.",
     "nl": "Stel het criminele profiel van Jason en Lucia in, met een balk op het scherm."
   },
+  "description": {},
   "how_to_use": {
     "en": "Press F5 > Addons > Criminal Profile.",
     "nl": "Druk op F5 > Addons > Criminal Profile."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Emichuru/gta6-criminal-profile/main/docs/bar.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
