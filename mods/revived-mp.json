@@ -143,7 +143,8 @@
       ],
       "changelog": {
         "en": "ReVIved 0.1.18 · Launcher 3.1.10\r\n\r\nDownload **ReVIved-0.1.18-Multiplayer-Windows.zip**, extract it, and run **ReVIved-Launcher.exe**. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\r\n\r\nThe first 0.1 release: accounts, a public server list and hosting with no setup.\r\n\r\n**Hosting with no setup**\r\n- Host > **Public (relay)** > START: your server goes up and is listed. No port forwarding, no VPN or LAN, no playit.gg tunnel. Players connect through the ReVIvedMP relay, and your home address is never shown.\r\n\r\n**Accounts and friends**\r\n- Make a ReVIvedMP account at accounts.revivedmp.online with only an @username: no email needed.\r\n- Sign in from the launcher"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.17",
@@ -197,7 +198,8 @@
       ],
       "changelog": {
         "en": "ReVIved 0.1.17 · Launcher 3.1.9\r\n\r\nDownload **ReVIved-0.1.17-Multiplayer-Windows.zip**, extract it, and run **ReVIved-Launcher.exe**. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\r\n\r\nThe first 0.1 release: accounts, a public server list and hosting with no setup.\r\n\r\n**Hosting with no setup**\r\n- Host > **Public (relay)** > START: your server goes up and is listed. No port forwarding, no VPN or LAN, no playit.gg tunnel. Players connect through the ReVIvedMP relay, and your home address is never shown.\r\n\r\n**Accounts and friends**\r\n- Make a ReVIvedMP account at accounts.revivedmp.online with only an @username: no email needed.\r\n- Sign in from the launcher "
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.73",
@@ -251,7 +253,8 @@
       ],
       "changelog": {
         "en": "ReVIved 0.1.73 · Launcher 4.0.1\r\n\r\nDownload **ReVIved-0.1.73-Multiplayer-Windows.zip**, extract it, open `START-HERE.md`. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\r\n\r\nEveryone in a session needs this build for the police and traffic changes. The zip has `WHATS-NEW.md` (what changed), checks to try at the top of `TESTS.md` and `Hosting-a-ReVIvedMP-server.pdf` (24/7 servers step by step, including the optional Docker setup). After playing, everyone runs `tools\\Send-Logs.cmd` and sends the ZIP it makes.\r\n\r\nNew in 0.1.73 (since 0.1.23):\r\n\r\n### Police\r\n- **Lights work for everyone.** Police cars (and other special vehicles) are made on your screen as th"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.90",
@@ -305,7 +308,8 @@
       ],
       "changelog": {
         "en": "ReVIved 0.1.90 · Launcher 4.0.4\r\n\r\nDownload **ReVIved-0.1.90-Multiplayer-Windows.zip**, extract it, open `START-HERE.md`. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\r\n\r\nThe zip has `WHATS-NEW.md` (everything that changed, and known issues) and `Hosting-a-ReVIvedMP-server.pdf`. After playing, everyone runs `tools\\Send-Logs.cmd` and sends the ZIP it makes.\r\n\r\nNew in 0.1.90 (since 0.1.73):\r\n\r\n### Proximity voice chat\r\n- **Talk to the players near you**, built in: nothing to install. You hear everyone within 20 m, louder the closer they are, from the side they're on.\r\n- On a server with voice, type `/voice on` in chat (`/voice off` to leave).\r\n- **Launch"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.134",
@@ -359,7 +363,8 @@
       ],
       "changelog": {
         "en": "ReVIved 0.1.134 · Launcher 4.1.4\n\nDownload **ReVIved-0.1.134-Multiplayer-Windows.zip**, extract it, open `START-HERE.md`. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\n\nNew in 0.1.134:\n- **Save-free sandbox (experimental):** start straight in free roam with no Story Mode save, for Join and Host (Settings › Game › Save-free sandbox). Needs a larp build with the free-roam hook; with stock larp the option isn't shown. Pause-menu map missing for now.\n- **Server scripts got big:** timers, plugins working together (`emit`, `exports`, `call`), a `config.json` per plugin, and functions that act in players' games: `teleport`, `heal`, `giveArmor`, `giveWeapon`, "
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.149",
@@ -413,7 +418,8 @@
       ],
       "changelog": {
         "en": "ReVIved 0.1.149 · Launcher 4.1.11\n\nDownload **ReVIved-0.1.149-Multiplayer-Windows.zip**, extract it, open `START-HERE.md`. Already on Launcher 3.0 or newer? Settings > Updates > Check now installs it for you.\n\nRollback 0.1.149 (for 0.1.147 and 0.1.148):\n- **Rollback to 0.1.134:** 0.1.147 and 0.1.148 didn't work well enough for everyone, so this is the 0.1.134 build again. Updating installs it over 0.1.147/0.1.148.\n- The in-game loading screens, the Esc menu, Spotify and 48-player servers are off until a fixed update.\n- Servers whose settings were changed for 0.1.147/0.1.148 still start: more than 16 players becomes 16, and `experimental_players` is skipped.\n\nSHA-256 of the zip: `2b4e8a959aab"
-      }
+      },
+      "available": false
     }
   ]
 }
