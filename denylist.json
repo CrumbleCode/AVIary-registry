@@ -106,5 +106,161 @@
   {
     "repo": "sizzlins/gtavimap-native",
     "reason": "a standalone map app outside the game, not a mod"
+  },
+  {
+    "repo": "Cr1TiKa7/frostbite",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "KubePixel/vodka-MVFG",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "Zk3619/zlarp",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "j1m1l0k0/v0",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "mcNapster/larp-swizz",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "themtadev/ayran",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "vi-gilante/vigilante",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "Amelo32/larp",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "ajufeng/vodka-copy",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "tomk134/vodka-fw",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "mathiash98/vodka-macos",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "IsaacTheG22/moonshine",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "LarxGames/LARX-NG",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "XcCVc/ViceLarp",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "triadwoozie/uniVIed",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "BenBJD/Hazy-Jane",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "momonxsty/vodka-zenrdna-experimental",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "contatoluisgibelli-star/GTA6-XUMA",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "dis1nfect/grand-theft-milos-vi",
+    "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners"
+  },
+  {
+    "repo": "JAlquezar/ScarlettLauncher",
+    "reason": "a launcher that installs or starts runners, not a mod"
+  },
+  {
+    "repo": "lvblight/NebulaLauncher",
+    "reason": "a launcher that installs or starts runners, not a mod"
+  },
+  {
+    "repo": "atef1995/LarpLauncher",
+    "reason": "a launcher that installs or starts runners, not a mod"
+  },
+  {
+    "repo": "godfathermurphy/DVR-Launcher",
+    "reason": "a launcher that installs or starts runners, not a mod"
+  },
+  {
+    "repo": "kaueyago/Kaue-Modz",
+    "reason": "a launcher that installs or starts runners, not a mod"
+  },
+  {
+    "repo": "bagelshootingvertigo/vise-stance",
+    "reason": "its car pictures are rendered from the game's own models: nothing extracted from the game is listed"
+  },
+  {
+    "repo": "tomk134/vodka-reflex2-framewarp-public",
+    "reason": "98 stars on a 2-day-old repo and only setup programs: malware pattern"
+  },
+  {
+    "repo": "ItsMK1/florinida-research-library",
+    "reason": "research data, not a mod"
+  },
+  {
+    "repo": "cedricmenec/agent-session-insights",
+    "reason": "not a GTA VI mod"
+  },
+  {
+    "repo": "soycodetrail/vibe-coding-gallery",
+    "reason": "not a GTA VI mod"
+  },
+  {
+    "repo": "vinjivani777/awesome-free-ai",
+    "reason": "not a GTA VI mod"
+  },
+  {
+    "repo": "gmh5225/awesome-game-security",
+    "reason": "not a GTA VI mod"
+  },
+  {
+    "repo": "toineenzo/stars",
+    "reason": "not a GTA VI mod"
+  },
+  {
+    "repo": "johnpuri/Open_Source_RepoHub",
+    "reason": "not a GTA VI mod"
+  },
+  {
+    "repo": "mary-ext/atproto-scraping",
+    "reason": "not a GTA VI mod"
+  },
+  {
+    "repo": "pbsds/starred",
+    "reason": "not a GTA VI mod"
+  },
+  {
+    "repo": "D3XX3R/starred",
+    "reason": "not a GTA VI mod"
+  },
+  {
+    "repo": "sigfriedCub1990/github-stars-tracker",
+    "reason": "not a GTA VI mod"
+  },
+  {
+    "repo": "rochacbruno/my-awesome-stars",
+    "reason": "not a GTA VI mod"
+  },
+  {
+    "repo": "marcelscruz/public-apis",
+    "reason": "not a GTA VI mod"
   }
 ]

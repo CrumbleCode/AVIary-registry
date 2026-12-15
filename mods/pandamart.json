@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "pandamart",
+  "name": "PandaMart",
+  "author": "Leering",
+  "homepage": "https://github.com/Leering/PandaMart",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A shop app on the in-game phone: buy homes, garages, businesses, vehicles and more with your money.",
+    "nl": "Een winkelapp op de telefoon in het spel: koop huizen, garages, bedrijven, voertuigen en meer met je geld."
+  },
+  "how_to_use": {
+    "en": "Open PandaMart on the in-game phone. Native mods must be on in the VODKA launcher.",
+    "nl": "Open PandaMart op de telefoon in het spel. Native mods moet aan staan in de VODKA-launcher."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "4.1",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Leering/PandaMart/releases/download/v4.1/PandaMart-v4.1.zip",
+        "sha256": "2a2cea86be4cdcbcc358545db67902094b9caea65b081842dee11fd7f67ddd62",
+        "size": 108566694
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "## What's changed\n\n- **Kettlebells** start the game's workout at home. Press F or Y and use the on-screen prompt to put the weight down. You can use the phone and leave the house afterward.\n- **Boat deliveries** check for clear water near shore if ScooterBros drops a boat on land. This includes repeat requests for the Yakuruna. Your character stays on shore.\n- **Wallet payments** check spendable cash before BuckMe unlocks.\n- **Property guards** check ownership farther out at entrances and driveways, including Watson Bay.\n\n## Install or update\n\nClose the game and back up your saves and settings. Remove older PandaMart plugins from your mods folders. Keep only one PandaMart DLL enabled.\n\n- New players and older installs can use **PandaMart-v4.1.zip**. Merge its mods folder beside vodka.exe. Keep your customized pandamart.ini if prompted.\n- Upgrading from v4 or v3.2 with all 204 catalog photos and the configuration already installed? Copy **phonemod-v4.1.dll** into mods.\n- If an earlier workout left you stuck, restart the game before trying again.\n\n[Installation guide](https://github.com/Leering/PandaMart/blob/main/PandaMartDLL/README.txt) · [Matching source](https://github.com/Leering/PandaMart/tree/v4.1)\n\nOffline story mode on stock VODKA. The full install ZIP includes source code. GitHub's automatic source archives are for developers."
+      }
+    }
+  ]
+}

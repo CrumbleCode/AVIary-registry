@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "tsunami-mod",
+  "name": "TsunamiHook",
+  "author": "naufalardh",
+  "homepage": "https://github.com/naufalardh/tsunamihook",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Flood the whole city with a rising ocean or a tsunami, with wave and speed settings.",
+    "nl": "Zet de hele stad onder water met een stijgende zee of een tsunami, met instellingen voor golven en snelheid."
+  },
+  "how_to_use": {
+    "en": "Press F6 (or LB + d-pad down) for the menu, F5 to start or stop the tsunami.",
+    "nl": "Druk op F6 (of LB + d-pad omlaag) voor het menu, F5 om de tsunami te starten of te stoppen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F5",
+      "F6",
+      "PageUp"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.9.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.3",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/naufalardh/tsunamihook/releases/download/v1.0.3/TsunamiMod-1.0.3.zip",
+        "sha256": "216e39b2ac73f229281d483edbbdf640fe621b6e58e7a1bac6695a28ec876433",
+        "size": 96262
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "TsunamiMod.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "TsunamiMod.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TsunamiMod.ini"
+      ],
+      "changelog": {
+        "en": "## TsunamiHook v1.0.3 (GTA VI PC / VODKA + ViceHook 0.9.1+)\n\n### Highlights\n- Full-city tsunami & rising ocean with no shoreline walls (all 4080 WaterMgr grid cells + 9 culling/bounds hooks)\n- Uniform 3D ocean waves & surface texture across flooded land (ocean wave-mask UV override)\n- Companion drown protection (keeps Lucia/Jason alive underwater)\n- Dynamic ViceHook unload-handler lookup for full compatibility with ViceHook 0.9.1+\n- Live **F6** menu (**F5** / **Page Up** quick toggle)\n\n### Install\nExtract `TsunamiMod.asi` and `TsunamiMod.ini` into your VODKA `mods\\` folder next to `ViceHook.dll`.\n\n*Inspired by [FabulousHotdog/GTA6FLOODMOD](https://github.com/FabulousHotdog/GTA6FLOODMOD) and built on [0x000NULL/vicehook](https://github.com/0x000NULL/vicehook).*"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "apple-music-phone",
+  "name": "Apple Music Radio (with phone app)",
+  "author": "Dowflamingow",
+  "homepage": "https://github.com/Dowflamingow/apple-music-radio-gta6",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Your Apple Music library as a radio station, with an app on the in-game phone.",
+    "nl": "Je Apple Music-bibliotheek als radiozender, met een app op de telefoon in het spel."
+  },
+  "how_to_use": {
+    "en": "Sign in to the Apple Music app for Windows, then pick APPLE MUSIC on the radio wheel (in place of WKTT).",
+    "nl": "Meld je aan in de Apple Music-app voor Windows en kies APPLE MUSIC op het radiowiel (in de plaats van WKTT)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Dowflamingow/apple-music-radio-gta6/releases/download/v1.0.0/apple-music-radio-gta6-1.0.0.zip",
+        "sha256": "45b225f882fe75fc95d978d7c9db85a27172e597c6f86d702dadadee92dae4eb",
+        "size": 166861
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release. / Première version.\n\n**Install:** unzip into the game folder (where VISE 0.5.2 is), then move `plugins\\vise-menu.asi` to `plugins\\.disabled\\` (recommended). See the README.\n\n**Installation :** décompresse dans le dossier du jeu (là où se trouve VISE 0.5.2), puis déplace `plugins\\vise-menu.asi` dans `plugins\\.disabled\\` (recommandé). Voir le README.\n\nRequires GTA VI 1.0.2.1, VISE 0.5.2 and the Apple Music app for Windows. Car radio only. Unofficial, not affiliated with Apple, Rockstar Games or Take-Two."
+      }
+    }
+  ]
+}
