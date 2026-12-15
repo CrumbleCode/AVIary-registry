@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  TOOLS_REV: 275f7fd318d65e2b5d8607f3cbb6f4815c382424
+  TOOLS_REV: 6bc2fbe8c363edfcf144d4ab6118ec1ce9c46b26
 
 jobs:
   watch:
@@ -78,6 +78,14 @@ jobs:
               echo
               echo "**[Open the pull request](https://github.com/${{ github.repository }}/compare/main...bot/new-versions?expand=1)** (CI checks every download)."
               echo
+              if grep -q ": new files are not" versions.txt; then
+                echo "### Check before merging"
+                echo
+                echo "These releases have new files that the copied install rules skip. Add a rule if the mod needs them:"
+                echo
+                grep -h ": new files are not" versions.txt | sed 's/^/- /' || true
+                echo
+              fi
             fi
             if grep -q ": new release needs a curator" versions.txt; then
               echo "## Needs a curator"
