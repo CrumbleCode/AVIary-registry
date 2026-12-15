@@ -20,9 +20,7 @@
   },
   "images": [
     "https://raw.githubusercontent.com/dazacode/gta6-spotify-radio/main/docs/images/ingame-wheel.png",
-    "https://raw.githubusercontent.com/dazacode/gta6-spotify-radio/main/docs/images/player.png",
-    "https://raw.githubusercontent.com/dazacode/gta6-spotify-radio/main/docs/images/ingame.png",
-    "https://raw.githubusercontent.com/dazacode/gta6-spotify-radio/main/docs/images/player-paused.png"
+    "https://raw.githubusercontent.com/dazacode/gta6-spotify-radio/main/docs/images/player.png"
   ],
   "claims": {
     "files": [],
