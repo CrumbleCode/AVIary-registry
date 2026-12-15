@@ -22,6 +22,7 @@
     "nl": "Druk in het spel op F11 voor het menu van Vice Wars."
   },
   "images": [
+    "https://raw.githubusercontent.com/CrumbleCode/vice-wars/main/assets/cover.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vice-wars/main/docs/screenshots/war.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vice-wars/main/docs/screenshots/product.jpg"
   ],
