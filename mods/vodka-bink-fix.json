@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "vodka-bink-fix",
+  "name": "VODKA Bink Fix",
+  "author": "jannes-31",
+  "homepage": "https://github.com/jannes-31/vodka-bink-fix",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Stops one VODKA crash that happens while a cutscene video plays (Bink, 0xC0000005).",
+    "nl": "Stopt één crash van VODKA tijdens het afspelen van een filmpje (Bink, 0xC0000005)."
+  },
+  "how_to_use": {
+    "en": "Nothing to do. Native mods must be on in the VODKA launcher.",
+    "nl": "Niets te doen. Native mods moet aan staan in de VODKA-launcher."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.3.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/jannes-31/vodka-bink-fix/releases/download/v1.3.0/vodka-bink-fix-v1.3.0.zip",
+        "sha256": "e6fc77f8fef7832c543cc4c8c32ea6ef2245e096bb69808e6cafc42d8115976b",
+        "size": 14098
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vodka-bink-fix.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release.\n\n- The same exception handler as 1.2, the version tested in game.\n- `LARP_ARENA_KEEP=4096` is now set only on PCs with more than 16 GB of RAM. On 16 GB or less vodka keeps 64 MB on purpose, and the setting did not prevent the crash on its own.\n- Built reproducibly with mingw-w64 by GitHub Actions; the tests run under Wine on every change.\n\n## Install\n\nCopy `vodka-bink-fix.dll` (from the zip) into vodka's mods folder: in the vodka launcher, open **Mods** and then the **Mods folder** (the `mods` folder next to `vodka.exe`). Details are in the [README](https://github.com/jannes-31/vodka-bink-fix#install).\n\n## SHA-256\n\n```\na888727d73d05d6fb77cfee5e50102bc1e967a54c2e7cc5593b1558ffa2e848b  vodka-bink-fix.dll\ne6fc77f8fef7832c543cc4c8c32ea6ef2245e096bb69808e6cafc42d8115976b  vodka-bink-fix-v1.3.0.zip\n```\n"
+      }
+    }
+  ]
+}
