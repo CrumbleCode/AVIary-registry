@@ -14,8 +14,8 @@
     "nl": "Begin een kleine bende, verover blok voor blok de stad en groei uit tot de macht in de buurt."
   },
   "description": {
-    "en": "Five rival gangs of its own hold turfs marked on the map. Win wars to take them, earn cash and street cred from your turfs, rise in rank and grow your crew. Gangs, turfs and the economy are plain text files in mods/TurfWar that you can edit.",
-    "nl": "Vijf eigen rivaliserende bendes hebben wijken op de kaart. Win oorlogen om ze in te pikken, verdien geld en street cred met je wijken, stijg in rang en laat je crew groeien. Bendes, wijken en de economie staan in tekstbestanden in mods/TurfWar die je kan aanpassen."
+    "en": "Five rival gangs hold 142 turfs in 28 districts on the map. Win wars to take turfs, hold a whole district for a perk, build grow houses, labs or a clinic, and train specialists for your crew. Gangs, turfs and the economy are plain text files in mods/TurfWar that you can edit. Early development.",
+    "nl": "Vijf rivaliserende bendes hebben 142 wijken in 28 districten op de kaart. Win oorlogen om wijken in te pikken, hou een heel district voor een voordeel, bouw kweekhuizen, labs of een kliniek en leid specialisten op voor je crew. Bendes, wijken en de economie staan in tekstbestanden in mods/TurfWar die je kan aanpassen. Nog volop in ontwikkeling."
   },
   "how_to_use": {
     "en": "In the game, press F11 for the Vice Wars menu.",
@@ -24,6 +24,7 @@
   "images": [
     "https://raw.githubusercontent.com/CrumbleCode/vice-wars/main/assets/cover.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vice-wars/main/docs/screenshots/war.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vice-wars/main/docs/screenshots/growhouse.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vice-wars/main/docs/screenshots/product.jpg"
   ],
   "claims": {
@@ -126,6 +127,35 @@
       ],
       "changelog": {
         "en": "Vice Wars 0.5.0: real drive-bys, bigger wars, and a crew that pulls its weight.\n\n**Requires** GTA VI 1.0.2.1 on PC through a runner that loads ViceHook (tested on VODKA) and **ViceHook 0.9.0** or newer, installed separately.\n\n**Install:** unzip into the game's `mods` folder: `mods/TurfWar.asi` and `mods/TurfWar/logo.png`. Menu: **F11**. Your save from 0.4.0 carries over.\n\n### What's new\n- **Real drive-bys:** a rival car comes past your turf with its people shooting from the windows, then makes a run for it. Your crew shoots back from your car.\n- **Wars in three waves**, with a breather in between and the lieutenant in the last one.\n- **Every gang has its own strength:** from 8 soldiers for t"
+      }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vice-wars/releases/download/v0.6.0/ViceWars-0.6.0.zip",
+        "sha256": "66c7acf326320e557982d22ba04e9a71c538e6e2b6150a74523c93a5adf901bd",
+        "size": 798207
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "mods/TurfWar.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/TurfWar/**",
+          "to": "{mods}/TurfWar/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TurfWar.ini"
+      ],
+      "changelog": {
+        "en": "Vice Wars 0.6.0: run whole districts, build out your turfs, and walk with people who have a trade.\n\n**Requires** GTA VI 1.0.2.1 on PC through a runner that loads ViceHook (tested on VODKA) and **ViceHook 0.9.0** or newer, installed separately.\n\n**Install:** unzip into the game's `mods` folder: `mods/TurfWar.asi` and `mods/TurfWar/logo.png`. Menu: **F11**. Your save from 0.5.0 carries over; the files that are updated get a backup beside them.\n\n![Building a grow house](https://raw.githubusercontent.com/CrumbleCode/vice-wars/v0.6.0/docs/screenshots/growhouse.jpg)\n\n### What's new\n- **The whole map:** 142 turfs in 28 districts. All of them show when you open the big map.\n- **Run a district:** hol"
       }
     }
   ]
