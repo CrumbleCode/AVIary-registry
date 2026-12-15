@@ -214,9 +214,15 @@
         {
           "from": "taxi_us/**",
           "to": "{exe}/scripts/taxi_us/"
+        },
+        {
+          "from": ".data/taxi-leonida-service.json",
+          "to": "{exe}/scripts/.data/"
         }
       ],
-      "keep_on_update": [],
+      "keep_on_update": [
+        "{exe}/scripts/.data/taxi-leonida-service.json"
+      ],
       "changelog": {
         "en": "Taxi Leonida v1.6.2 — Roadside Pickup & Longer Fares\n\n- Look for a sidewalk first, then a road edge, then an estimated shoulder if edge data is missing. Occupied pickup sites trigger another search instead of ending the shift. Estimated shoulders may still have obstacles.\n- Plan longer rides using road nodes, then refine the stop within 210 m. Four distance targets per tier, with VIP targets up to 5.5 km. Friend pickups still require a real passenger.\n- Cornering no longer counts as braking. Hard braking affects comfort and tips but cannot cancel a ride by itself. Brief mission flags suspend the fare before a confirmed mission ends the shift.\n- Show the actual GPS conflict instead of a misle"
       }

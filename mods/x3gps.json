@@ -58,6 +58,30 @@
       "keep_on_update": [
         "{mods}/x3gps.ini"
       ]
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.2.0/x3GPS-v0.2.0.zip",
+        "sha256": "1834e9fb1d71f5a5bc9c174db24402a30cc508ad559cd2c42bfe00b556cc756a",
+        "size": 127452
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "x3GPS.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/x3gps.ini"
+      ],
+      "changelog": {
+        "en": "New setting to keep routes off highways: off, on a bicycle or scooter (the default), or always. The mod now makes x3gps.ini itself when you first change a setting."
+      }
     }
   ]
 }
