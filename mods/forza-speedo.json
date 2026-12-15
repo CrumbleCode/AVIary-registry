@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "forza-speedo",
+  "name": "ForzaSpeedoVI",
+  "author": "Suxto",
+  "homepage": "https://github.com/Suxto/ForzaSpeedoVI",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "A round speedometer with rev counter, gear and pedals.",
+    "nl": "Een ronde snelheidsmeter met toerenteller, versnelling en pedalen."
+  },
+  "how_to_use": {
+    "en": "Get in a car. F7 switches km/h and mph, Ctrl+F7 hides it.",
+    "nl": "Stap in een auto. F7 wisselt km/u en mph, Ctrl+F7 verbergt hem."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F7",
+      "Ctrl+F7"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/Suxto/ForzaSpeedoVI/releases/download/v1.0.0/forza-speedo.dll",
+        "sha256": "a0552430ac003fde3e19446adceeef6740bbbb8f079e84807678cea95a52ae19",
+        "size": 488970
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "forza-speedo.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Initial open-source release of **ForzaSpeedoVI** (\forza-speedo.dll).\n\n### Highlights\n- Standalone GDI+ vector HUD speedometer (zero D3D12 hooks, 100% DLSS / FSR / Streamline FrameGen compatible)\n- Direct GTA VI 1.0.2.1 engine telemetry: real 3D speed, real transmission gear (P/N/R/1..9), real engine RPM & redline, real throttle/brake/handbrake\n- Auto-hides on foot, pause, map, and unfocused windows\n- Hotkeys: F7 (KM/H ↔ MPH), Ctrl + F7 (Show/Hide)\n\n### Verification\n- \forza-speedo.dll SHA-256: `a0552430ac003fde3e19446adceeef6740bbbb8f079e84807678cea95a52ae19`"
+      }
+    }
+  ]
+}

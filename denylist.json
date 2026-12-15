@@ -262,5 +262,37 @@
   {
     "repo": "marcelscruz/public-apis",
     "reason": "not a GTA VI mod"
+  },
+  {
+    "repo": "Jose76Tron/larp-ue-unlock",
+    "reason": "bypasses the licence check of paid content"
+  },
+  {
+    "repo": "Uploadtreclip/gta6-gta-6-pc-updated",
+    "reason": "keyword-stuffed repo with an \"Installer\" zip and no mod: malware pattern"
+  },
+  {
+    "repo": "neutronattorneygraph/gta6-pc-gta-6-updated",
+    "reason": "keyword-stuffed repo with an \"Installer\" zip and no mod: malware pattern"
+  },
+  {
+    "repo": "ProtectorProvide71/gta-6-pc-port",
+    "reason": "keyword-stuffed repo with an \"Installer\" zip and no mod: malware pattern"
+  },
+  {
+    "repo": "PlaneShieldRivet/gta-6-pc-port",
+    "reason": "keyword-stuffed repo with an \"Installer\" zip and no mod: malware pattern"
+  },
+  {
+    "repo": "Shivarobin/lucia-love",
+    "reason": "no source code in the repository"
+  },
+  {
+    "repo": "joeplenty/menyoo-dx12",
+    "reason": "the core is closed source"
+  },
+  {
+    "repo": "ianjos1993/TekilaPhoneAppsGTAVI",
+    "reason": "no source code in the repository, only the built dll"
   }
 ]

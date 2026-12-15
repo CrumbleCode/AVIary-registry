@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "impulse-triggers-vi",
+  "name": "ImpulseTriggersVI",
+  "author": "okone1995",
+  "homepage": "https://github.com/okone1995/ImpulseTriggersVI",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Trigger vibration on Xbox controllers: feel braking, grip, drifting and gear shifts.",
+    "nl": "Trillende triggers op Xbox-controllers: voel remmen, grip, driften en schakelen."
+  },
+  "how_to_use": {
+    "en": "Connect the controller with USB or the Xbox wireless adapter (not Bluetooth) and drive.",
+    "nl": "Verbind de controller via USB of de draadloze Xbox-adapter (geen Bluetooth) en ga rijden."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/okone1995/ImpulseTriggersVI/releases/download/v0.1.0/ImpulseTriggersVI-v0.1.0.zip",
+        "sha256": "497f5b80668725cd41c3cd3ccc1460295b92025a3c6de243878ed36d0c9d7b2f",
+        "size": 197158
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "ImpulseTriggersVI.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ImpulseTriggersVI.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ImpulseTriggersVI.ini"
+      ],
+      "changelog": {
+        "en": "## ImpulseTriggersVI v0.1.0\n\nXbox impulse-trigger haptics for GTA VI (Scarlett 1.0.2.1 / larp / DelusionFix).\n\n### 中文\n- 保留原版握把震动，新增左/右扳机反馈\n- 左扳机：制动 + 15Hz 帧率无关 ABS\n- 右扳机：起步牵引力、漂移滑移角、升挡脉冲、引擎损伤\n- 撞击/落地：双扳机短脉冲\n- 支持 Xbox One / Xbox Series，USB 或官方无线适配器\n- 安装：把 `ImpulseTriggersVI.dll` 放进 `mods\\`，首次运行生成 INI\n\n### English\n- Keeps original grip rumble, adds left/right trigger feedback\n- LT: braking + 15 Hz frame-rate-independent ABS\n- RT: launch traction, drift slip angle, upshift pulses, engine damage\n- Impact/landing: short pulses on both triggers\n- Xbox One / Xbox Series, USB or the official wireless adapter\n- Install: copy `ImpulseTriggersVI.dll` into `mods\\`; the INI is generated on first run\n\nSee the README for configuration and troubleshooting."
+      }
+    }
+  ]
+}

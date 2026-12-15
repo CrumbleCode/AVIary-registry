@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "criminal-profile",
+  "name": "Criminal Profile",
+  "author": "Emichuru",
+  "homepage": "https://github.com/Emichuru/gta6-criminal-profile",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Set Jason's and Lucia's criminal profile, with a bar on screen.",
+    "nl": "Stel het criminele profiel van Jason en Lucia in, met een balk op het scherm."
+  },
+  "how_to_use": {
+    "en": "Press F5 > Addons > Criminal Profile.",
+    "nl": "Druk op F5 > Addons > Criminal Profile."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.10.0-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.2.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Emichuru/gta6-criminal-profile/releases/download/v2.2.0/CriminalProfile-2.2.0.zip",
+        "sha256": "7a73f3acbdfa5b6ab0ca38bb26b6e98b574cef55b432b6a02968854529260f6a",
+        "size": 249350
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vicehook/CriminalProfile.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "vicehook/Kerosene/**",
+          "to": "{mods}/Kerosene/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release.\n\n- Set Jason's and Lucia's criminal profile tier (Professional, Hardened, Violent, Psycho, Irredeemable), fine-tune the score, keep a tier, or undo.\n- Profile bar with the game's tier icons: hold D-pad down to show it for 10 s, for the character you're playing.\n- Needs ViceHook + Kerosene 0.10.0 or newer.\n\nInstall: extract the zip's vicehook folder into the folder that holds your game's vicehook folder, then open F5 > Addons > Criminal Profile. Back up your saves first."
+      }
+    }
+  ]
+}

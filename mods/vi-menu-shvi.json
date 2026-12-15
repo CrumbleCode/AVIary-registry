@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "vi-menu-shvi",
+  "name": "VI Menu (dazacode)",
+  "author": "dazacode",
+  "homepage": "https://github.com/dazacode/vi-menu",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "Mod menu for ScriptHook VI: player, weapons, vehicles, teleport, weather and camera.",
+    "nl": "Modmenu voor ScriptHook VI: speler, wapens, voertuigen, teleporteren, weer en camera."
+  },
+  "how_to_use": {
+    "en": "Press F4 in the game.",
+    "nl": "Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [
+    {
+      "id": "scripthook-vi",
+      "min": "0.4.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/dazacode/vi-menu/releases/download/v0.3.0/dazacode.vi-menu.zip",
+        "sha256": "bf6b99ae600ae6a6fdb6b14d20337fb0f68853a65e56e07766af78a8ee837328",
+        "size": 346092
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dazacode.vi-menu/vi_menu.asi",
+          "to": "{mods}/shvi/plugins/"
+        },
+        {
+          "from": "dazacode.vi-menu/vi-menu_models.txt",
+          "to": "{mods}/shvi/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A mod menu for GTA VI (Xbox Series build 1.0.2.1 on a PC port), as a [Keystone](https://github.com/dazacode/keystone) mod for ScriptHook VI. About 190 features: player, weapons, vehicles, spawning, teleport and no-clip, time and game speed, weather, world, camera. **F4** opens it. With [phone-kit](https://github.com/dazacode/phone-kit) 0.3+ and its `dazacode.phone-vi-menu` app, the same menu is on the in-game phone too.\r\n\r\n**Install:** unzip into your game's `mods\\` folder (you get `mods\\dazacode.vi-menu\\`), with ScriptHook VI 0.4+ installed as `mods\\modpapi.scripthook-vi\\` and its full native table. Then `keystone play`. Remove ScriptHook VI's own `trainer.asi` and `menu_demo.asi` from `shvi\\plugins\\`: they also open on F4.\r\n\r\nBuilt by CI from this tag's source. Built on the ScriptHook VI trainer by modpapi. GPL-3.0-or-later. Single player only. Not affiliated with Rockstar Games or Take-Two.\r\n"
+      }
+    }
+  ]
+}
