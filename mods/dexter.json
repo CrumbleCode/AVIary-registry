@@ -88,6 +88,31 @@
       "changelog": {
         "en": "First public beta.\n\n**The loop** — pick a target (K), bring it to your kill room, SHRED it into four bags (J), carry them by hand, trunk and boat, and sink all four in the lake. That is one slay, and you get paid.\n\n**Witnesses and police** — a witness must be within 20 m, alive, on your level and facing you. Police from level 1, scaling with level: one star you can run from, then one star per witness, then a longer search, then patrols.\n\n**Levels and economy** — 10 levels (one per 3 slays) with new rules at 3, 5, 7, 9 and 10. Pay per job with clean, fast, witness and late modifiers, plus clean-streak multipliers. Random events. DEXTER MARKET: permanent gear, weapon upgrades and supplies. Rec"
       }
+    },
+    {
+      "version": "0.10.1-beta",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/VertexDev190/dexter/releases/download/v0.10.1-beta/dexter-0.10.1-beta-win64.zip",
+        "sha256": "5ddfb903f2344135efb77a807a1c75ba7abc01aa2b825bb4e4bba6efc4c878c4",
+        "size": 11106185
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dexter/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/dexter.ini"
+      ],
+      "changelog": {
+        "en": "Small fix for 0.10.0-beta.\n\n**Map blips are back.** Each open case file's person has a named marker that follows them (\"Rosa Pruitt\"), or the search circle if the person cannot be found. The detective shows as a red blip that follows him. Turn them off with `[rules] map_blips=0`.\n\n**The detective closes in now.** The detective's tasks (go to you / chase you), his mission-entity claim and the begging hands-up need a game script context. They now run on the game's script thread, in order, so the detective walks toward you instead of drifting off. Begging works for the same reason.\n\n**Case people stay put.** Case people are mission entities while the case is open, so the game no longer despawns"
+      }
     }
   ]
 }

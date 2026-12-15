@@ -56,7 +56,8 @@
       ],
       "keep_on_update": [
         "{mods}/ViceRPC.ini"
-      ]
+      ],
+      "available": false
     },
     {
       "version": "1.0.1",
@@ -87,7 +88,8 @@
       ],
       "changelog": {
         "en": "**Full Changelog**: https://github.com/ohkaelynn/ViceRPC/compare/v1.0.0...v1.0.1"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.0.0",
@@ -118,7 +120,8 @@
       ],
       "changelog": {
         "en": "**Full Changelog**: https://github.com/ohkaelynn/ViceRPC/commits/v1.0.0"
-      }
+      },
+      "available": false
     }
   ]
 }

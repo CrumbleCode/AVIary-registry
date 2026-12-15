@@ -269,6 +269,29 @@
       "changelog": {
         "en": "## Copy one part of a look\n\nOpen **F5 → Someone's look**, pick **Everything**, **Clothes**, **Body**, **Head**, **Hair**, **Makeup & tattoos** or **Walk**, then choose an adult from the list or the nearest person. Press **Ctrl+Z** to undo a copy.\n\n- **Skin Match** follows the head and body currently worn. Match the body to the head or the head to the body, and use **Match strength** to fine-tune the result. Some undertones can still differ.\n- **Back to the original** restores the original body. Changing clothes no longer brings a previously copied body back.\n- **Face → Teeth** adds automatic fitting and manual position adjustments. **Body → More** corrects the head-size label and supports me"
       }
+    },
+    {
+      "version": "0.36.2",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.36.2/ModmeeCharacterEditor-0.36.2.zip",
+        "sha256": "556b6f06507ea98ff5d520abc18b1c5b06ee5fd97ae0a9b7d52673c5c385ac30",
+        "size": 6733055
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Clothing filter\n\nOpen **F5 → Settings → Wardrobe → Clothing filter**. The switch is also in **Outfits** and at the top of **Clothes**. If the list opens on the item you’re wearing, scroll up.\n\n- **Fits body** shows cuts made for your current body, including a copied body. It uses the game’s catalogue, so reshaped bodies may still clip.\n- **All clothes** keeps the full selection available and prefers a matching cut when one exists. Other cuts can clip or leave gaps. This remains the default.\n\nModmee remembers your choice across characters. Switching modes keeps your search and restores your outfit if you were trying an item on. Saved outfits keep their existing body restrictions.\n\n## Insta"
+      }
     }
   ]
 }

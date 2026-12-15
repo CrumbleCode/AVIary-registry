@@ -158,6 +158,33 @@
       "changelog": {
         "en": "### Changes\n- **Watercraft (boats, jet skis, and kayaks):** Added a dedicated watercraft profile (`eVehicleType = 9, 10`) with steering-rate turn look-ahead (ignoring stern-out slip), wave pitch and roll horizon leveling, speed-gated inward carve lean, stronger vertical bump travel, and horizontal-only freelook fading.\n- **Jump and wave-landing impacts:** Added a vertical landing impulse channel (`impact_vertical_shift_m = 0.055`) that compresses the camera downward with a forward pitch nod and damped rebound on hard wave splashdowns and jump landings across ground vehicles and watercraft, compensated against curved-path centripetal load and gated to upright landings.\n- **Automatic INI migra"
       }
+    },
+    {
+      "version": "0.5.3",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/reqlay/fp-drivecam/releases/download/v0.5.3/fp_drivecam.dll",
+        "sha256": "5f236eba3ea275fb0d446141d4eefb822ff1cea129d0f5d07a489d41613eced6",
+        "size": 301568
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "fp_drivecam.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "### Changes\n- Reduced drivecam effect while the phone is out (half by default, configurable with `phone_motion_scale`).\n- Fixed steep hills and crests falsely triggering free-look in cars and planes.\n- Smoother transitions during photo mode, cutscenes, and other camera switches.\n- Fixed throwables leaving drivecam stuck off.\n\n### New `fp-drivecam.ini` key (added automatically on launch)\n```ini\n# Safety clamps and spring response\nphone_motion_scale = 0.5\n```\n"
+      }
     }
   ]
 }

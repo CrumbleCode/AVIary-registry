@@ -73,6 +73,30 @@
       "changelog": {
         "en": "## Downloads\n\n- **New players and older installations** — Unzip [PandaMart-v4.zip](https://github.com/Leering/PandaMart/releases/download/v4/PandaMart-v4.zip) and merge its `mods` folder beside `vodka.exe`. Includes the DLL, settings, all 204 photos and source.\n- **Updating a complete v3.2 installation** — Move the old PandaMart DLL out of `mods`, then put [phonemod-v4.dll](https://github.com/Leering/PandaMart/releases/download/v4/phonemod-v4.dll) there. Keep your catalog, settings and saves.\n\nClose the game and back up your saves before updating. Enable only one PandaMart DLL. Use stock VODKA with Native mods enabled in offline story mode.\n\n## Changes\n\n- Reduced accidental app switches and "
       }
+    },
+    {
+      "version": "5",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Leering/PandaMart/releases/download/v5/PandaMart-v5.zip",
+        "sha256": "37d81e5472e4c89f59178629d4158c42f0092a2e80b57cd032a1af8488dc0cbc",
+        "size": 118564340
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "## A memo from the PandaMart CEO\n\nShareholders, we bought an airfield. Your plane finally has somewhere to park.\n\n- **A hangar for your aircraft** — Buy Northern Airfield & Hangar under Homes → Garages. Request supported planes and helicopters on foot at the Northern Airfield marker. The same deed covers runway trespassing at Vice City Airport while you're off mission with no wanted level. Existing stars and other crimes still count.\n- **Three new addresses** — Gellhorn Motor Lodge, East Grace House and Vice Seven Sky Loft have their own upgrades. Watson Bay House owners can use the gate and yard entrances, with better protection from hostile locals.\n- **Home gyms** — Budget homes offer one "
+      }
     }
   ]
 }
