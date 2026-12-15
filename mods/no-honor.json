@@ -21,7 +21,9 @@
     "en": "Nothing to set up. Options: F4 > Extensions & Custom Menus > No Honor.",
     "nl": "Niets in te stellen. Opties: F4 > Extensions & Custom Menus > No Honor."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/noburuboer/gta6-no-honor/main/assets/icon.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

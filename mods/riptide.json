@@ -172,6 +172,33 @@
       "changelog": {
         "en": "Every item below was run in the game (LARP) before this build was handed over.\n\n- **Hulk Mode** (Player > Hulk Mode): **Turn Into Hulk** makes you Kyle's monster from the story (his own model, so\n  he walks, runs and swings with his own moves), with a ground shockwave as you change; **Back to Normal** puts you\n  back as yourself. While you're him:\n  - **Kick** (Y, controller R3): he swings with his own attack and everything in front of him flies: people, cars,\n    trucks. Tested: a pickup truck sent flying.\n  - **Grab / Throw** (H, controller d-pad right): lifts the nearest person into a bear hug, or a car onto his back;\n    press again to throw it where you're looking. A car with people ins"
       }
+    },
+    {
+      "version": "1.6.1",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.6.1/Riptide-1.6.1-darner.zip",
+        "sha256": "3724ceb1bb88f9fc6aa4e04d6427b62d96eb69789aaa2a5e09b85f6b323ba3ae",
+        "size": 2672801
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **The Hulk jump is the one from 1.5.6 again**: one push, and the game does the rest. 1.6.0 carried him up by position.\n  Not play-tested after the change. In earlier tests under VODKA this jump sometimes barely left the ground.\n\n**Download:** `Riptide-1.6.1-darner.zip` for VODKA and darner, `Riptide-1.6.1-larp.zip` for LARP. Each has an `INSTALL.txt`.\n\nThe Hulk jump change hasn't been play-tested. Everything else is the same as [1.6.0](https://github.com/Dev-gu/Riptide/releases/tag/v1.6.0), which was play-tested under VODKA but not again under LARP or darner; see its notes for what's new.\n"
+      }
     }
   ]
 }

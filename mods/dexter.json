@@ -13,11 +13,16 @@
     "en": "A night-shift job: follow case files, find the guilty one, leave no traces and stay ahead of the detective.",
     "nl": "Een nachtelijke klus: volg dossiers, vind de schuldige, laat geen sporen na en blijf de rechercheur voor."
   },
+  "description": {},
   "how_to_use": {
     "en": "Press F1 for the menu. Use windowed or borderless mode, or the menu stays hidden.",
     "nl": "Druk op F1 voor het menu. Speel in venster- of randloze modus, anders blijft het menu verborgen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/VertexDev190/dexter/main/docs/screenshot-hud.png",
+    "https://raw.githubusercontent.com/VertexDev190/dexter/main/docs/screenshot-lake.png",
+    "https://raw.githubusercontent.com/VertexDev190/dexter/main/docs/screenshot-market.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -57,6 +62,31 @@
       ],
       "changelog": {
         "en": "Second public beta. Everything from 0.9.0-beta plus:\n\n**The Code** — a new CASES tab (up to 3 case files on real people in the city: name, sin, reward, a search circle on the map). With the Code rule on, killing someone who is not on the board counts as innocent: half pay, -$300, more suspicion. Stalking a file's person for 20 s at 12-45 m unseen identifies them (GUILTY label, +$300). An identified suspect raises their hands when you walk up to them.\n\n**Blood and suspicion** — SHRED leaves blood at the scene, the first trunk load leaves blood in the trunk. Clean it with J (4 s) or pay $150 per trace and suspicion when the job ends. Suspicion 0-100 is saved; at 100 a detective tails your next job. Stay 200 m away for 20 s to lose him; get caught with evidence within 8 m for 3 s and the job burns: -$1000 and the police.\n\n**Market** — Police look away ($2500): wanted ceiling 0 for 5 real minutes, not while you are wanted.\n\n**Input** — K now picks the person the game says you are aiming at, then the one in the middle of the screen, then the nearest.\n\n**Fixes** — the map blip crash at startup (code removed), reads of freed memory during the base search now use ReadProcessMemory, the previous log is kept as dexter.prev.log, J tells you to finish the previous job when the bags are still out, and the working bag model hash is back in the ini.\n\n**Credits** — the aim target, the hands-up task and the look-away follow PandaMart (Leering, MIT) findings on this same build: native addresses and argument shapes. No PandaMart code is copied.\n\n**Unverified in game** — the detective, begging, Police look away, blood cleaning and stalking identification have not been played through in the game yet. The detective and begging use the game's task natives; if it crashes, it may be one of them.\n\n**Requires** GTA VI Xbox build 1.0.2.1 under LARP (or VIctory/darner). Copy dexter.dll to mods\\.\n"
+      }
+    },
+    {
+      "version": "0.9.0-beta",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/VertexDev190/dexter/releases/download/v0.9.0-beta/dexter-0.9.0-beta-win64.zip",
+        "sha256": "01b67f21517a65f1df8921478e37c0ed257b1a13f4c66a2bf89fef705a43be9a",
+        "size": 11067877
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dexter/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/dexter.ini"
+      ],
+      "changelog": {
+        "en": "First public beta.\n\n**The loop** — pick a target (K), bring it to your kill room, SHRED it into four bags (J), carry them by hand, trunk and boat, and sink all four in the lake. That is one slay, and you get paid.\n\n**Witnesses and police** — a witness must be within 20 m, alive, on your level and facing you. Police from level 1, scaling with level: one star you can run from, then one star per witness, then a longer search, then patrols.\n\n**Levels and economy** — 10 levels (one per 3 slays) with new rules at 3, 5, 7, 9 and 10. Pay per job with clean, fast, witness and late modifiers, plus clean-streak multipliers. Random events. DEXTER MARKET: permanent gear, weapon upgrades and supplies. Rec"
       }
     }
   ]

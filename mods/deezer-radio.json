@@ -21,7 +21,9 @@
     "en": "Play music in the Deezer app, then pick the station in a car. Hold d-pad left and press B or X to skip.",
     "nl": "Speel muziek in de Deezer-app en kies de zender in een auto. Hou d-pad links en druk op B of X om te wisselen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Johan0o0/GTA-VI-Deezer-Radio/main/assets/banner.png"
+  ],
   "claims": {
     "files": [
       "{mods}/vi_radio.asi"

@@ -144,6 +144,35 @@
       "changelog": {
         "en": "## Companion Pets v1.0.4\n\nChop-style dog, cat, and alligator companion for GTA VI (larp / vodka / `mods\\` loaders, Scarlett 1.0.2.1).\n\n### Since v1.0.3\n\n- **Summon / dismiss on Numpad 0** — `F8` removed; among F-keys only `F6` opens the menu. Numpad `1–8` commands unchanged.\n- **Menu / overlay freeze fix** — foreground focus checks no longer block the game thread when the menu or hotkeys run.\n- **Safer dismiss / despawn** — summon and dismiss are serialized with a cooldown so rapid re-summon no longer crashes.\n- **HUD while focused** — mini corner HUD stays visible when the game window is in the foreground (`ShowHud=1`).\n- **Crash / hang diagnostics** — background watchdog logs stalls; one h"
       }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/kadiratesdev/gta6-companion-pets/releases/download/v1.0.3/companion-pets-v1.0.3.zip",
+        "sha256": "99eaed09c31791922f40ef99403fdba487b7a9e9475e77aca77c4ddb030cea36",
+        "size": 262700
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "companion-pets.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "companion-pets.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/companion-pets.ini"
+      ],
+      "changelog": {
+        "en": "## Companion Pets v1.0.3\n\nChop-style dog, cat, and alligator companion for GTA VI (larp / vodka / `mods\\` loaders, Scarlett 1.0.2.1).\n\n### Since v1.0.2\n\n- **Vehicle cabin hitch** — pet sits inside the cabin (seat/chassis bone + centreline offset). Tunable with `VehSeatOffsetX/Y/Z` (0 = auto).\n- **Lethal attack** — combat attributes + melee DPS while in range (`AttackLethal=1`, `AttackDps=45`). Returns to follow when the target dies.\n- **Menu height** — panel height fits every row at 1080p / 1440p / 4K (DPI-aware).\n- **Alligator species** — Timsah / Alligator / 鳄鱼; follow, attack, stay; no vehicle enter (teleport-follow while driving).\n- **Carry any size** — size gate removed; attach offset s"
+      }
     }
   ]
 }

@@ -21,7 +21,9 @@
     "en": "Press T for the radio and go to the station to start your duty.",
     "nl": "Druk op T voor de radio en ga naar het bureau om je dienst te starten."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/ItsMK1/florinida-fr/main/assets/branding/florinida-fr-banner.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -72,6 +74,82 @@
       ],
       "changelog": {
         "en": "**[Download Florinida FR 0.5.1.1 for Windows](https://github.com/ItsMK1/florinida-fr/releases/download/v0.5.1.1/FlorinidaFR-Setup-0.5.1.1.exe)** · [First shift and controls](https://github.com/ItsMK1/florinida-fr/blob/v0.5.1.1/README.md#your-first-shift) · [Report a problem](https://github.com/ItsMK1/florinida-fr/issues/new?template=playtest.yml)\n\nOne Windows x64 installer covers **LARP, LARP Frontier and VODKA** on game build **1.0.2.1**. The EXE is all you need for a normal installation. The ZIP is an alternative for manual setup.\n\n## Changelog since 0.5.1\r\n\r\n- **Radio fix.** Pressing T on LARP or LARP Frontier could leave the radio waiting for trainer input. Keyboard and mouse now work when the optional controller connection is absent. If it becomes available later, the radio picks it up between menus. An open trainer menu still takes priority.\r\n- **One installer for LARP, LARP Frontier and VODKA.** Setup checks Frontier's registered installation, recognizes its launcher alongside the Series scripts and identifies it in bug reports. It also checks for running Frontier game variants before making changes.\r\n- **Automatic Frontier configuration.** Install and Update add `LARP_TRAINER=1` to Frontier's `env.ini` when unset. Explicit values, including `0`, are preserved. Uninstall keeps the preference. Standard LARP and VODKA launcher settings stay untouched.\r\n\r\n## Install or update\r\n\r\n1. Close the game and launcher. Run **FlorinidaFR-Setup-0.5.1.1.exe**. The installer includes the mod and HUD. It needs internet access if it has to download ViceHook.\r\n2. Select your active installation and check the launcher name. For Frontier, select the folder containing `launcher.cmd` and `bin`. Choose **Install** or **Update**. Existing controls, station settings and MDT records stay in place.\r\n3. Start free roam, put the phone away and press **T**. Choose **Go on duty** and press **Enter**. Look for **Available** above the minimap.\r\n\r\n**Verification.** Installer checks used dispos"
+      }
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/ItsMK1/florinida-fr/releases/download/v0.5.1/Florinida-FR-0.5.1.zip",
+        "sha256": "028c7344ea7322337a6318194c0ed33b890e211da29071e6257874e141c6db3b",
+        "size": 7349440
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Florinida FR.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "FlorinidaHud.renderer",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR-station.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Florinida FR.ini",
+        "{mods}/Florinida FR-station.ini"
+      ],
+      "changelog": {
+        "en": "**[Download the Windows installer](https://github.com/ItsMK1/florinida-fr/releases/download/v0.5.1/FlorinidaFR-Setup-0.5.1.exe)** · [First shift and controls](https://github.com/ItsMK1/florinida-fr/blob/v0.5.1/README.md#your-first-shift) · [Report a problem](https://github.com/ItsMK1/florinida-fr/issues/new?template=playtest.yml)\n\nOne installer covers LARP and VODKA on Windows x64, game build **1.0.2.1**. The EXE includes the mod and HUD. Setup needs an internet connection if it has to download ViceHook.\n\n### Install or update\n\n1. Close the game. Run **FlorinidaFR-Setup-0.5.1.exe** and select the folder containing `vodka.exe` or your LARP `series-x.cmd` or `series-s.cmd` launcher.\n2. Select "
+      }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/ItsMK1/florinida-fr/releases/download/v0.5.0/Florinida-FR-0.5.0.zip",
+        "sha256": "79d9bbff5262971cf8d5e72f9cb003235ff31de80610b3c1278e872aac98ae65",
+        "size": 7335074
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Florinida FR.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "FlorinidaHud.renderer",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR-station.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Florinida FR.ini",
+        "{mods}/Florinida FR-station.ini"
+      ],
+      "changelog": {
+        "en": "[Download the Windows installer](https://github.com/ItsMK1/florinida-fr/releases/download/v0.5.0/FlorinidaFR-Setup-0.5.0.exe) · [First-shift tutorial](https://github.com/ItsMK1/florinida-fr/blob/v0.5.0/README.md#your-first-shift) · [Controls](https://github.com/ItsMK1/florinida-fr/blob/v0.5.0/README.md#controls)\r\n\r\n# Florinida FR 0.5.0\r\n\r\nStart with the Windows installer and the **Your first shift** tutorial in the README. Existing players can run Update to keep their settings, station customizations and MDT records.\r\n\r\n## What's in this release\r\n\r\n- **Dispatch** — Choose a call on the board or take timed radio offers. Stolen car replaces Stolen Buffalo with 16 equally likely vehicles. Shots"
       }
     }
   ]

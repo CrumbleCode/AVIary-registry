@@ -13,11 +13,15 @@
     "en": "Spotify as a station on the radio wheel, with album art and a Now Playing panel.",
     "nl": "Spotify als zender op het radiowiel, met albumhoes en een paneel met wat er speelt."
   },
+  "description": {},
   "how_to_use": {
     "en": "Play music in the Spotify app, then pick the Spotify station in a car.",
     "nl": "Speel muziek in de Spotify-app en kies de Spotify-zender in een auto."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/dazacode/gta6-spotify-radio/main/docs/images/ingame-wheel.png",
+    "https://raw.githubusercontent.com/dazacode/gta6-spotify-radio/main/docs/images/player.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
