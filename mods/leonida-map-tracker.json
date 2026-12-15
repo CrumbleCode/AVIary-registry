@@ -219,6 +219,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.11** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveautés depuis la 1.10\n\n- **Vos préréglages de filtres** : dans l'onglet Filtres du menu (`N`), `+ Enregistrer ces filtres` garde la sélection affichée sous un nom (« Cartes », « Braquages »…), et un clic sur ce nom la rappelle. Jusqu'à 8 préréglages, gardés dans `LeonidaMap\\presets.txt`.\n- En"
       }
+    },
+    {
+      "version": "1.12",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.12/Leonida-Map-Tracker-1.12.zip",
+        "sha256": "85cf5838cf2ff3461b9a84c80b8429fc973fbaf671836d0d3f527c5c826b100b",
+        "size": 1847612
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.12/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.12** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveautés depuis la 1.11\n\n- **Drones cochés tout seuls** : les 42 parcours Top Fun, dès qu'un parcours est terminé, même sans battre le temps.\n- **Défis de course cochés tout seuls** : les 13, dès la médaille de bronze.\n- **Stands de tir cochés tout seuls** : 12 stands, quand tous leurs niveaux "
+      }
     }
   ]
 }

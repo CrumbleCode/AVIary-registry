@@ -151,6 +151,44 @@
       "changelog": {
         "en": "[Download the Windows installer](https://github.com/ItsMK1/florinida-fr/releases/download/v0.5.0/FlorinidaFR-Setup-0.5.0.exe) · [First-shift tutorial](https://github.com/ItsMK1/florinida-fr/blob/v0.5.0/README.md#your-first-shift) · [Controls](https://github.com/ItsMK1/florinida-fr/blob/v0.5.0/README.md#controls)\r\n\r\n# Florinida FR 0.5.0\r\n\r\nStart with the Windows installer and the **Your first shift** tutorial in the README. Existing players can run Update to keep their settings, station customizations and MDT records.\r\n\r\n## What's in this release\r\n\r\n- **Dispatch** — Choose a call on the board or take timed radio offers. Stolen car replaces Stolen Buffalo with 16 equally likely vehicles. Shots"
       }
+    },
+    {
+      "version": "0.5.5",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/ItsMK1/florinida-fr/releases/download/v0.5.5/Florinida-FR-0.5.5.zip",
+        "sha256": "37343a3d14338900511639b57d33136e79a1be3db8df2f9022ed9859f1e1bba7",
+        "size": 7233935
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Florinida FR.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "FlorinidaHud.renderer",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR-station.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Florinida FR.ini",
+        "{mods}/Florinida FR-station.ini"
+      ],
+      "changelog": {
+        "en": "**[Download Florinida FR 0.5.5 for Windows](https://github.com/ItsMK1/florinida-fr/releases/download/v0.5.5/FlorinidaFR-Setup-0.5.5.exe)** · [First shift and controls](https://github.com/ItsMK1/florinida-fr/blob/v0.5.5/README.md#your-first-shift) · [Report a problem](https://github.com/ItsMK1/florinida-fr/issues/new?template=playtest.yml)\n\nOne Windows x64 installer covers **LARP, LARP Frontier and VODKA** on Scarlett build **1.0.2.1**. For a normal install or update, download just the EXE. The ZIP is for manual installation. VISE is optional.\n\n## Changelog since 0.5.1.1\r\n\r\n- **24/7 Store Alarm.** One to three robbers have a 90% chance of a waiting driver and a 10% chance of a standoff. The g"
+      }
     }
   ]
 }

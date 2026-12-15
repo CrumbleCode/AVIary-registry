@@ -104,6 +104,31 @@
       "changelog": {
         "en": "**SumoNoir Achievements 3.0.0.** Unlock notifications, a progress list and the 100% checklist for the GTA VI ports.\n\n**Install:** put `Achievements.dll` into your port's `mods` folder. That is the whole install: names, descriptions in five languages and the icons are inside the DLL. Coming from 2.x, delete the old `achievements` folder and `get-icons.bat` from `mods`.\n\n- The mod is called SumoNoir Achievements.\n- Everything in one DLL: names and descriptions in five languages and the 54 icons are built in. A pack folder or own pictures beside it still take over.\n- Three themes, each with its own notification, list and sound: Own, Xbox style and PlayStation style. Opening, tabs and notificati"
       }
+    },
+    {
+      "version": "3.2.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Sumo1433/SumoNoir-Achievements/releases/download/v3.2.0/SumoNoir-Achievements-3.2.0.zip",
+        "sha256": "fd5dd92176c3851f0377e449fc436edeac95972ef46010e626cba75312859bd3",
+        "size": 2211211
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- New look: Xbox and PlayStation themes much closer to the consoles, ten compact rows a page with a details panel; the own theme keeps its two columns with an English title.\r\n- Recently unlocked: the last five achievements on the All tab; the Unlocked tab goes from newest to oldest.\r\n- Play time from the game itself: total in the header, Jason, Lucia and together on the 100% tab.\r\n- Settings: **Test notification** shows a sample unlock with its sound.\r\n- A soft glow on unlock; the notification no longer blinks over the open list.\r\n- Achievements and the 100% tab in all 12 languages of the menu: Ukrainian, Spanish, Italian, Polish, Brazilian Portuguese, Turkish and Traditional Chinese join En"
+      }
     }
   ]
 }
