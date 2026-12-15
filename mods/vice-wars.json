@@ -49,8 +49,8 @@
         "size": 557970
       },
       "builds": {
-        "vodka": "works",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "works"
       },
       "install": [
         {
@@ -79,8 +79,8 @@
         "size": 504916
       },
       "builds": {
-        "vodka": "works",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "works"
       },
       "install": [
         {
@@ -97,6 +97,35 @@
       ],
       "changelog": {
         "en": "First public release: small turfs in Key Lento and Vice City, turf wars with a named lieutenant as last defender, a crew that follows and fights with you, an economy with bank, street cred and 9 ranks, and five rival gangs of its own. Balance is still rough."
+      }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vice-wars/releases/download/v0.5.0/ViceWars-0.5.0.zip",
+        "sha256": "83080b78027bbed7cbb9fa6a8e7bfde7b60e63ddff566c8e06b713bfa7b09b3c",
+        "size": 583619
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/TurfWar.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/TurfWar/**",
+          "to": "{mods}/TurfWar/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TurfWar.ini"
+      ],
+      "changelog": {
+        "en": "Vice Wars 0.5.0: real drive-bys, bigger wars, and a crew that pulls its weight.\n\n**Requires** GTA VI 1.0.2.1 on PC through a runner that loads ViceHook (tested on VODKA) and **ViceHook 0.9.0** or newer, installed separately.\n\n**Install:** unzip into the game's `mods` folder: `mods/TurfWar.asi` and `mods/TurfWar/logo.png`. Menu: **F11**. Your save from 0.4.0 carries over.\n\n### What's new\n- **Real drive-bys:** a rival car comes past your turf with its people shooting from the windows, then makes a run for it. Your crew shoots back from your car.\n- **Wars in three waves**, with a breather in between and the lieutenant in the last one.\n- **Every gang has its own strength:** from 8 soldiers for t"
       }
     }
   ]

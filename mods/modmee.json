@@ -246,6 +246,29 @@
       "changelog": {
         "en": "## Wardrobe and saved NPC looks\n\n- Switching from a suit or dress to separates restores the missing half from compatible wardrobe history or the original outfit when available.\n- Shirt fittings now check for lost bottoms. Clearing a category leaves other named garments in shared slots alone.\n- Custom waits through fitting and saves and can use the sole editable part of a clothing kit. Items with fixed textures still need stock colours.\n- Saved NPC looks check for missing head, upper and lower meshes before applying a replacement.\n\nTests covered 7,508 simulated fits, 500 random outfits and four Windows host checks. These simulations do not prove every mesh or material in game.\n\nSHA-256 `1495a"
       }
+    },
+    {
+      "version": "0.36.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.36.0/ModmeeCharacterEditor-0.36.0.zip",
+        "sha256": "3c159a7a11ae05884bf691f338a9a4a8af200b50157d983c2d9a2b853edce17c",
+        "size": 6623475
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Copy one part of a look\n\nOpen **F5 → Someone's look**, pick **Everything**, **Clothes**, **Body**, **Head**, **Hair**, **Makeup & tattoos** or **Walk**, then choose an adult from the list or the nearest person. Press **Ctrl+Z** to undo a copy.\n\n- **Skin Match** follows the head and body currently worn. Match the body to the head or the head to the body, and use **Match strength** to fine-tune the result. Some undertones can still differ.\n- **Back to the original** restores the original body. Changing clothes no longer brings a previously copied body back.\n- **Face → Teeth** adds automatic fitting and manual position adjustments. **Body → More** corrects the head-size label and supports me"
+      }
     }
   ]
 }

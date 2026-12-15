@@ -583,6 +583,67 @@
       "changelog": {
         "en": "The 0.3.1 series as one stable release: the whole sync plan behind server switches, a key of its own per server for\r\nevery player's license, the server deciding chat, player list, tags, blips, spawn point and player model, NUI closer\r\nto FiveM, a News tab and Discord presence in the launcher, and a launcher that shows the game starting after Connect.\r\nStable and Beta both get it.\r\n\r\n**A server of this version lets in only 0.3.1 or newer by default** (`vimp_min_client_version`): players on 0.3.0\r\nand on the 0.3.1 betas have to update. `set vimp_min_client_version off` in `server.cfg` lets any version in.\r\n**Most of what is new was built and tested but not yet played in a game**: see Warnings "
       }
+    },
+    {
+      "version": "0.3.2",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/VI-MP/VI-MP/releases/download/v0.3.2/VI-MP-v0.3.2-windows-x64.zip",
+        "sha256": "e1ff6e175e4f7a2c70a8d2e6e583353b2005ffc825883b8d696823043e52499f",
+        "size": 7350274
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-MP-v0.3.2-windows-x64/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.2-windows-x64/vimp.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.2-windows-x64/vimp.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.3.2-windows-x64/vimp-server.exe",
+          "to": "{mods}/VI-MP/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.3.2-windows-x64/server/**",
+          "to": "{mods}/VI-MP/server/"
+        },
+        {
+          "from": "VI-MP-v0.3.2-windows-x64/vimp.ini.example",
+          "to": "{mods}/VI-MP/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "VI-MP-v0.3.2-windows-x64/vimp.exe",
+          "label": {
+            "en": "Open VI:MP",
+            "nl": "Open VI:MP"
+          }
+        },
+        {
+          "from": "VI-MP-v0.3.2-windows-x64/vimp-server.exe",
+          "label": {
+            "en": "Start VI:MP server",
+            "nl": "Start VI:MP-server"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "The 0.3.2 series as one stable release: riding as a passenger without jacking the driver, other players' jumps that\r\nlook like jumps, optional name tags drawn by the game itself, outfits that dress the ped again, stricter ACE\r\npermissions, and two launcher fixes. Stable and Beta both get it.\r\n\r\n**A server of this version lets in only 0.3.2 or newer by default** (`vimp_min_client_version`): players on 0.3.1\r\nand on 0.3.2-beta.1 have to update. `set vimp_min_client_version off` in `server.cfg` lets any version in.\r\n**Most of what is new was not yet played by two real players**: see Warnings at the end.\r\n\r\nSee `README-RELEASE.txt` in the zip to install and play.\r\n\r\n## New\r\n\r\n### Name tags drawn"
+      }
     }
   ]
 }

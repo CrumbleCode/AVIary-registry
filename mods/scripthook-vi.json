@@ -71,7 +71,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "### Features\n\n* **nativedb:** name the two UI binding natives ([#47](https://github.com/modpapi/scripthook-vi/issues/47)) ([1c13ee4](https://github.com/modpapi/scripthook-vi/commit/1c13ee4336f408c7a0794d42a95bee4f93165fe3))\n* **sdk:** find, call and hook game code from plugins and scripts (ABI 1.14) ([#46](https://github.com/modpapi/scripthook-vi/issues/46)) ([cc8eaf0](https://github.com/modpapi/scripthook-vi/commit/cc8eaf09cc09c756d601f00df0116342f95780ca))\n* **sdk:** game_image in the plugin API (ABI 1.13) ([#44](https://github.com/modpapi/scripthook-vi/issues/44)) ([35f171f](https://github.com/modpapi/scripthook-vi/commit/35f171f6e3699853522bcdc7f9d2cd86c8f924b1))\n\n\n## Install\n\nDownload …"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.4.0",
@@ -108,7 +109,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "\n\n### Features\n\n* **release:** game build registry and a release manifest for tools ([#38](https://github.com/modpapi/scripthook-vi/issues/38)) ([6833933](https://github.com/modpapi/scripthook-vi/commit/6833933ff12d77ec8c6a8c1d38f8466c3b174eb6))\n\n\n## Install\n\nDownload the zip for your setup and follow `INSTALL.txt` inside it, or the\n[install guide](https://github.com/modpapi/scripthook-vi/blob/v0.4.0/README.md#install).\n\n| Zip | For |\n|---|---|\n| `scripthook-vi-0.4.0-runner.zip` | Xbox exe 1.0.2.1 under larp (LarpCity), beside `larp.exe` |\n| `scripthook-vi-0.4.0-mods-folder.zip` | Xbox exe 1.0.2.1 under an unpatched VIctory, a VIctory fork or darner |\n| `scripthook-vi-0.4.0-game-folder.zip` "
-      }
+      },
+      "available": false
     },
     {
       "version": "0.3.1",
@@ -145,7 +147,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "\n\n### Fixes\n\n* **sdk:** restore shvi_add_ps5_loader and load the PS5 add-on ([#36](https://github.com/modpapi/scripthook-vi/issues/36)) ([38e93ce](https://github.com/modpapi/scripthook-vi/commit/38e93cea610078799276fec9cad53204b5def614))\n\n\n## Install\n\nDownload the zip for your setup and follow `INSTALL.txt` inside it, or the\n[install guide](https://github.com/modpapi/scripthook-vi/blob/v0.3.1/README.md#install).\n\n| Zip | For |\n|---|---|\n| `scripthook-vi-0.3.1-runner.zip` | Xbox exe 1.0.2.1 under larp (LarpCity), beside `larp.exe` |\n| `scripthook-vi-0.3.1-mods-folder.zip` | Xbox exe 1.0.2.1 under an unpatched VIctory, a VIctory fork or darner |\n| `scripthook-vi-0.3.1-game-folder.zip` | VIctor"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.3.0",
@@ -182,7 +185,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "\n\n### Features\n\n* run Lua, JavaScript and C# scripts as plugins ([#34](https://github.com/modpapi/scripthook-vi/issues/34)) ([2322ad6](https://github.com/modpapi/scripthook-vi/commit/2322ad63c986b1cd85075f2c15777b326d2474f5))\n\n\n## Install\n\nDownload the zip for your setup and follow `INSTALL.txt` inside it, or the\n[install guide](https://github.com/modpapi/scripthook-vi/blob/v0.3.0/README.md#install).\n\n| Zip | For |\n|---|---|\n| `scripthook-vi-0.3.0-runner.zip` | Xbox exe 1.0.2.1 under larp (LarpCity), beside `larp.exe` |\n| `scripthook-vi-0.3.0-mods-folder.zip` | Xbox exe 1.0.2.1 under an unpatched VIctory, a VIctory fork or darner |\n| `scripthook-vi-0.3.0-game-folder.zip` | VIctory with `load"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.6.0",
@@ -219,7 +223,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "\n\n### Features\n\n* **nativedb:** name the Bink movie, sprite and map-entity natives ([#49](https://github.com/modpapi/scripthook-vi/issues/49)) ([cee9d10](https://github.com/modpapi/scripthook-vi/commit/cee9d102d7d028b961499b35b1da25593434e69c))\n* vehicle pictures in the spawn menu and a vehicle class filter ([#40](https://github.com/modpapi/scripthook-vi/issues/40)) ([28aa5ee](https://github.com/modpapi/scripthook-vi/commit/28aa5eee8a33608d655a613ead81a43b48f8e4d4))\n\n\n### Fixes\n\n* **dotnet:** limit native return copies to four slots ([#42](https://github.com/modpapi/scripthook-vi/issues/42)) ([ecefa01](https://github.com/modpapi/scripthook-vi/commit/ecefa018d3b45feb531a27cc29191ddc11914694))"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.7.0",
@@ -256,7 +261,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "\n\n### Features\n\n* **hosts:** let the platform give the portable host a game_hook backend ([#57](https://github.com/modpapi/scripthook-vi/issues/57)) ([4d0395c](https://github.com/modpapi/scripthook-vi/commit/4d0395cc488a5a9609302e5f60178529161ae191))\n\n\n### Fixes\n\n* **core:** prevent crashes and missed reloads in Lua and JavaScript ([#55](https://github.com/modpapi/scripthook-vi/issues/55)) ([ccfdeca](https://github.com/modpapi/scripthook-vi/commit/ccfdeca2edee482dae50e2236e0b209999519861))\n* **core:** skip unreadable script entries instead of the whole scan ([#59](https://github.com/modpapi/scripthook-vi/issues/59)) ([265b7c8](https://github.com/modpapi/scripthook-vi/commit/265b7c8950d905358"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.8.1",
@@ -293,7 +299,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "\n\n### Fixes\n\n* **release:** leave the menu_demo sample out of the player zips ([#66](https://github.com/modpapi/scripthook-vi/issues/66)) ([d225b9a](https://github.com/modpapi/scripthook-vi/commit/d225b9ad49ff184284232e04532b8d43d7a4f035))\n\n\n## Install\n\nDownload the zip for your setup and follow `INSTALL.txt` inside it, or the\n[install guide](https://github.com/modpapi/scripthook-vi/blob/v0.8.1/README.md#install).\n\n| Zip | For |\n|---|---|\n| `scripthook-vi-0.8.1-runner.zip` | Xbox exe 1.0.2.1 under larp (LarpCity), beside `larp.exe` |\n| `scripthook-vi-0.8.1-mods-folder.zip` | Xbox exe 1.0.2.1 under an unpatched VIctory, a VIctory fork or darner |\n| `scripthook-vi-0.8.1-game-folder.zip` | VIct"
-      }
+      },
+      "available": false
     }
   ]
 }

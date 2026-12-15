@@ -78,6 +78,29 @@
       "changelog": {
         "en": "Initial release of **Local Achievements** — an offline achievements mod for GTA VI on PC (VODKA, LarpCity, and other builds), delivered as a single `local_achievements.dll` file.\r\n\r\n### Features\r\n- **Unlock Popups & Audio:** On-screen notifications with custom sound effects, including a dedicated platinum sound and a counter when multiple achievements unlock at once.\r\n- **In-Game Overlay (`F7` or Xbox / PS button):** Browse locked and unlocked achievements with progress bars, points, completion percentages, unlock dates, tabs, and search.\r\n- **Controller & KBM Support:** Full support for Xbox, DualSense, and DualShock 4 controllers (USB & Bluetooth) with dynamic button prompts, plus keyboard"
       }
+    },
+    {
+      "version": "3.1.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Kindeeer/local-achievements/releases/download/v3.1.0/local-achievements-3.1.0.zip",
+        "sha256": "7d3e4229565c8f48846d91af2122188a3de0a70652a9aa99463b63227dd294a7",
+        "size": 21524712
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Local Achievements 3.1.0\r\n\r\n**A much smaller download, and screenshots with the list open.**\r\n\r\n### What's new\r\n- **The photos are their own file.** The mod (`local_achievements.dll`) is now about **30 MB**, with the whole map inside. The photos of places are in **`local_achievements.pak`** (about 650 MB), a separate download that only changes when the photos do.\r\n- **Works without the pack.** Achievements, the checklist and the map with its pins, guiding to a place and descriptions all work; only the place photos are missing, and the page's header tells you where to put the pack.\r\n- **Screenshots:** Win+Shift+S, the Snipping Tool, ShareX, Lightshot and Greenshot now work with the list op"
+      }
     }
   ]
 }

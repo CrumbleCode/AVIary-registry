@@ -21,7 +21,9 @@
     "en": "Press Ctrl+Shift+F8 (controller: the Xbox or PS button) to open the overlay.",
     "nl": "Druk op Ctrl+Shift+F8 (controller: de Xbox- of PS-knop) om de overlay te openen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/iamdopamine/Meritline/main/.github\\showcase.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
