@@ -13,6 +13,7 @@
     "en": "A police mod: go on duty, take calls, stop people and cars, arrest and book suspects.",
     "nl": "Een politiemod: ga in dienst, neem meldingen aan, houd mensen en auto's staande, arresteer en boek verdachten."
   },
+  "description": {},
   "how_to_use": {
     "en": "Press F8 to go on or off duty (controller: double-tap D-pad down). Beta.",
     "nl": "Druk op F8 om in of uit dienst te gaan (controller: twee keer D-pad omlaag). Bèta."
@@ -49,7 +50,8 @@
           "to": "{exe}/scripts/"
         }
       ],
-      "keep_on_update": []
+      "keep_on_update": [],
+      "available": false
     }
   ]
 }

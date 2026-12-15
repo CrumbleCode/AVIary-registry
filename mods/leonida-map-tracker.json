@@ -150,6 +150,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.0.0-fr.10** — French edition of Leonida Interactive Map (native map overlay), by Dimouch-Mod. Unofficial derivative of [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Game build `1794606036` (Xbox Series 1.0.2.1) only, VODKA with ViceHook 0.3.3. Tested on a single machine. Use at your own risk.\n\n## Installation (français)\n\n**Avant de commencer** : il faut le jeu lancé avec VODKA et **ViceHook** déjà installé (un fichier `ViceHook.dll` dans un dossier `mods`). Sans ViceHook, le mod ne se charge pas.\n\n1. **Fermer le jeu.**\n2. **Télécharger** `Leonida-Map-Tracker-1.0.0-fr.10.zip` sur la page"
       }
+    },
+    {
+      "version": "1.8",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.8/Leonida-Map-Tracker-1.8.zip",
+        "sha256": "37774eb8621d473deea75787e4f7b8f9e0019be2e56690f571290c8d655669b2",
+        "size": 1821998
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.8/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.8** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveautés depuis la 1.7\n\n- **Braquages cochés tout seuls** : supérettes, magasins d'alcool, fast-foods, bijouteries, prêteurs sur gage, banques et prêts sur salaire (168 lieux) sont lus dans les statistiques du jeu et cochés **dès le chargement**, y compris ceux braqués avant le mod, puis au fur "
+      }
     }
   ]
 }

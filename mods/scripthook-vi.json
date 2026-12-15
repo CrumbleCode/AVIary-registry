@@ -257,6 +257,43 @@
       "changelog": {
         "en": "\n\n### Features\n\n* **hosts:** let the platform give the portable host a game_hook backend ([#57](https://github.com/modpapi/scripthook-vi/issues/57)) ([4d0395c](https://github.com/modpapi/scripthook-vi/commit/4d0395cc488a5a9609302e5f60178529161ae191))\n\n\n### Fixes\n\n* **core:** prevent crashes and missed reloads in Lua and JavaScript ([#55](https://github.com/modpapi/scripthook-vi/issues/55)) ([ccfdeca](https://github.com/modpapi/scripthook-vi/commit/ccfdeca2edee482dae50e2236e0b209999519861))\n* **core:** skip unreadable script entries instead of the whole scan ([#59](https://github.com/modpapi/scripthook-vi/issues/59)) ([265b7c8](https://github.com/modpapi/scripthook-vi/commit/265b7c8950d905358"
       }
+    },
+    {
+      "version": "0.8.1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/modpapi/scripthook-vi/releases/download/v0.8.1/scripthook-vi-0.8.1-mods-folder.zip",
+        "sha256": "c3537767855499f22b734062f3aa91902fccba22ca327d3340285a3103765644",
+        "size": 10970188
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ScriptHookVI.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/shvi/dotnet/**",
+          "to": "{mods}/shvi/dotnet/"
+        },
+        {
+          "from": "mods/shvi/natives/**",
+          "to": "{mods}/shvi/natives/"
+        },
+        {
+          "from": "mods/shvi/plugins/*.asi",
+          "to": "{mods}/shvi/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n\n### Fixes\n\n* **release:** leave the menu_demo sample out of the player zips ([#66](https://github.com/modpapi/scripthook-vi/issues/66)) ([d225b9a](https://github.com/modpapi/scripthook-vi/commit/d225b9ad49ff184284232e04532b8d43d7a4f035))\n\n\n## Install\n\nDownload the zip for your setup and follow `INSTALL.txt` inside it, or the\n[install guide](https://github.com/modpapi/scripthook-vi/blob/v0.8.1/README.md#install).\n\n| Zip | For |\n|---|---|\n| `scripthook-vi-0.8.1-runner.zip` | Xbox exe 1.0.2.1 under larp (LarpCity), beside `larp.exe` |\n| `scripthook-vi-0.8.1-mods-folder.zip` | Xbox exe 1.0.2.1 under an unpatched VIctory, a VIctory fork or darner |\n| `scripthook-vi-0.8.1-game-folder.zip` | VIct"
+      }
     }
   ]
 }

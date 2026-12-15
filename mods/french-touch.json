@@ -96,6 +96,29 @@
       "changelog": {
         "en": "First public release. The opening of the first in-engine cutscene now plays in French, with subtitles written for the dub.\r\n\r\n### Dubbed\r\n\r\n| Scene | Part | Subtitles |\r\n|---|---|---|\r\n| First in-engine cutscene (`ch01-cs01`) | 0:00 to 1:48 | French, adapted to the dub |\r\n\r\n### What's in it\r\n\r\n- French voices recorded by voice actors, placed on the game's own voice track: the close sound effects, the music and the scene's reverb stay those of the game.\r\n- Subtitles rewritten to follow what the French voices say, not the official translation.\r\n- The mod changes the game's data as it is read: nothing on disk is modified, and memory use does not grow with the number of dubbed scenes.\r\n- On any "
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/frenchievi/french-touch/releases/download/v0.4.0/french-touch-0.4.0.zip",
+        "sha256": "216702e7e26afbb7d273daa9f05ce26fe2b0133e1f95d16ff7dcbca209b5553e",
+        "size": 10040484
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Three more scenes of chapter 1 are dubbed, with their subtitles. What each release contains: `docs/CONTENT.md`.\r\n\r\n### What's new\r\n\r\n- The parole interview is dubbed, before and after the robbery.\r\n- In the fishing mission, the end of the boat conversation and the scene with the gun are dubbed.\r\n- Cleaner sound: the echo of the English voice no longer lingers under the French one, in the first cutscene too.\r\n- For contributors and forks: `devtools/natspy` logs the calls the mission scripts make to the game, and `docs/CAPTURE.md` explains how a scripted conversation is found and dubbed like a cutscene.\r\n\r\n### Known issues\r\n\r\n- The robbery between the two parts of the interview, and the start "
+      }
     }
   ]
 }

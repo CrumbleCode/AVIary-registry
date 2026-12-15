@@ -155,6 +155,31 @@
       "changelog": {
         "en": "**Full Changelog**: https://github.com/ghstace/ghst-trainer/compare/v0.5.0...v0.5.1\n\n**In-world preview removed**\n- v0.5.0's floating, spinning copy of the highlighted vehicle is gone, code and all. Nothing is spawned or left behind for a preview.\n\n**Preview box under the menu** (new; green and orange)\n- While a vehicle or weapon row is highlighted, a box under the menu shows its picture and name (Settings > Previews turns it off).\n- **No pictures ship with GHST.** Put your own PNG or JPG files beside the DLL: `ghst-previews\\vehicles\\<model>.png` (for example `banshee.png`) and `ghst-previews\\weapons\\<name>.png` (lower case, `-` for spaces and signs, for example `duke-1922.png`). A row witho"
       }
+    },
+    {
+      "version": "0.5.9",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/ghstace/ghst-trainer/releases/download/v0.5.9/ghst-trainer.dll",
+        "sha256": "d1cb58895fda5a7071a14ad5c39cfcabd38bc3282f137141343fb30d1c574fd6",
+        "size": 2280448
+      },
+      "builds": {
+        "darner": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "ghst-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ghst-trainer.ini"
+      ],
+      "changelog": {
+        "en": "Fix for the instant crash when Traffic is switched off (solo, Vodka). Nothing here was tried in the game before\nrelease; Traffic and Pedestrians keep their orange star. No new rows, no hotkeys, and still only auto_repair is saved.\n\n- **Switching Traffic off no longer crashes the game** (fixed). The log of the crashed session ends on the line that\n  says Traffic went off, and the breadcrumb file never reached the sweep's first step. Between those two points the\n  only thing new in v0.5.8 was the part that switched the random trains, boats and parked-car generators off while\n  Traffic was off; the density settings before it and the start of the sweep after it are the same code v0.5.7 ran\n  wit"
+      }
     }
   ]
 }

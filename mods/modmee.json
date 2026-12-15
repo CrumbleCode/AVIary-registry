@@ -223,6 +223,29 @@
       "changelog": {
         "en": "## Wardrobe fixes in 0.31.21\n\n- **Undo a shirt change.** If you try two shirts in a row, Undo now steps back through the first pick to the outfit you opened the editor with. Redo also handles quick changes while the preview is loading.\n- **Keep your jacket or hoodie.** After you keep a shirt, you can go straight to a watch, cap, helmet, mask, glasses, haircut, headphones, eyebrows or grills while the outer layer returns. The editor keeps newer changes the game made to your outfit.\n- **Switch accessory categories.** Pressing Back and immediately trying something on another page now finishes cancelling the first preview. Undo also remembers the cap or helmet displaced by a try-on.\n- **Return t"
       }
+    },
+    {
+      "version": "0.35.2",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.35.2/ModmeeCharacterEditor-0.35.2.zip",
+        "sha256": "1495a70f4f0c79ec7cc185ce11670132324f331baf310bda5ab1a3f8466a1d4a",
+        "size": 5957594
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Wardrobe and saved NPC looks\n\n- Switching from a suit or dress to separates restores the missing half from compatible wardrobe history or the original outfit when available.\n- Shirt fittings now check for lost bottoms. Clearing a category leaves other named garments in shared slots alone.\n- Custom waits through fitting and saves and can use the sole editable part of a clothing kit. Items with fixed textures still need stock colours.\n- Saved NPC looks check for missing head, upper and lower meshes before applying a replacement.\n\nTests covered 7,508 simulated fits, 500 random outfits and four Windows host checks. These simulations do not prove every mesh or material in game.\n\nSHA-256 `1495a"
+      }
     }
   ]
 }
