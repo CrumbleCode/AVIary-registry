@@ -157,6 +157,36 @@
       "changelog": {
         "en": "Vice Wars 0.6.0: run whole districts, build out your turfs, and walk with people who have a trade.\n\n**Requires** GTA VI 1.0.2.1 on PC through a runner that loads ViceHook (tested on VODKA) and **ViceHook 0.9.0** or newer, installed separately.\n\n**Install:** unzip into the game's `mods` folder: `mods/TurfWar.asi` and `mods/TurfWar/logo.png`. Menu: **F11**. Your save from 0.5.0 carries over; the files that are updated get a backup beside them.\n\n![Building a grow house](https://raw.githubusercontent.com/CrumbleCode/vice-wars/v0.6.0/docs/screenshots/growhouse.jpg)\n\n### What's new\n- **The whole map:** 142 turfs in 28 districts. All of them show when you open the big map.\n- **Run a district:** hol"
       }
+    },
+    {
+      "version": "0.7.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vice-wars/releases/download/v0.7.0/ViceWars-0.7.0.zip",
+        "sha256": "67b1a1fcca57a32f51e097558395bbb0f37feaa3f7097f871eb0d2681b736bb0",
+        "size": 810990
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "mods/TurfWar.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/TurfWar/**",
+          "to": "{mods}/TurfWar/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TurfWar.ini"
+      ],
+      "changelog": {
+        "en": "Pick your own car from twenty-one to have brought round, and buy a car that stays on your turf. Two new steps on the unlock board: Parking spots and Work trucks. Fixed: the medic hands you a real Zombix, and the check that keeps your crew off the roof of a car. Saves from 0.6.0 carry over. Not seen in the game yet: the car of a turf, the cars you still have to unlock and the rebuilt roof check.",
+        "nl": "Kies zelf welke auto je laat brengen, uit eenentwintig, en koop een auto die op je wijk blijft staan. Twee nieuwe stappen op het ontgrendelbord: parkeerplaatsen en werktrucks. Opgelost: de medic geeft je een echte Zombix, en de controle die je crew van het dak van een auto houdt. Saves van 0.6.0 blijven werken. Nog niet in het spel gezien: de auto van een wijk, de auto's die je nog moet ontgrendelen en de nieuwe dakcontrole."
+      }
     }
   ]
 }
