@@ -116,6 +116,10 @@
         {
           "from": "The Contractor by ZazaTsar/files/scripts/lib/contractor_*",
           "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/lib/disguise/**",
+          "to": "{exe}/scripts/lib/disguise/"
         }
       ],
       "keep_on_update": [],

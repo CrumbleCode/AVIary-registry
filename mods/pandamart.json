@@ -13,7 +13,10 @@
     "en": "A shop app on the in-game phone: buy homes, garages, businesses, vehicles and more with your money.",
     "nl": "Een winkelapp op de telefoon in het spel: koop huizen, garages, bedrijven, voertuigen en meer met je geld."
   },
-  "description": {},
+  "description": {
+    "en": "The maker asks you to switch the separate ViceHook mod off while you use PandaMart. PandaMart shows a warning if ViceHook is on. Mods that need ViceHook do not work then.",
+    "nl": "De maker vraagt om de aparte ViceHook-mod uit te zetten terwijl je PandaMart gebruikt. PandaMart toont een waarschuwing als ViceHook aan staat. Mods die ViceHook nodig hebben, werken dan niet."
+  },
   "how_to_use": {
     "en": "Open PandaMart on the in-game phone. Native mods must be on in the VODKA launcher.",
     "nl": "Open PandaMart op de telefoon in het spel. Native mods moet aan staan in de VODKA-launcher."
