@@ -165,6 +165,29 @@
       "changelog": {
         "en": "Same scenes and subtitles as 0.5.0, with the lines spoken in the office before the parole interview now in French too. What each release contains: `docs/CONTENT.md`.\r\n\r\n# INFORMATIONS ABOUT THE MOD STATE\r\nThe mod will not move forward with the content for the moment, I am waiting to find a way to have a good work relation with comedians. The last updates recevied was mod back-end features, and it's currently at the highest we can do. I am really hyped by the projet, you can still contact me on fluxer `frenchievi#5813`. Thanks y'all for the support !\r\n\r\n### What's new\r\n\r\n- The five lines in the office before the parole interview are dubbed. The game plays them apart from the cutscene, from a "
       }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/frenchievi/french-touch/releases/download/v0.6.1/french-touch-0.6.1.zip",
+        "sha256": "1dc86a1aa3cc2b63668657ab352ae0fb7530623280a15804cb36c7445212017f",
+        "size": 10144792
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Same scenes and subtitles as 0.6.0, without the crash some players had at the office scene before the parole interview. Thanks to @ChouneFox for the report and the log (#2). What each release contains: `docs/CONTENT.md`.\r\n\r\n### State of the mod\r\n\r\nNo new scenes for the moment: I am looking for a good way to work with voice actors. The latest releases brought features of the mod itself, and on that side it is now as far as it can go. I am really excited about this project, and you can still reach me on Fluxer: `frenchievi#5813`. Thanks, everyone, for the support!\r\n\r\n### What's new\r\n\r\n- No more crash when reaching the office scene at the end of the intro (#2). The game can keep more than one c"
+      }
     }
   ]
 }

@@ -705,6 +705,67 @@
       "changelog": {
         "en": "The **0.3.3** series as one stable release, bringing everything from `0.3.3-beta.1` through `0.3.3-beta.14`. Both the **Stable** and **Beta** update channels get this version.\r\n\r\nA server of this version lets in `0.3.3-beta.1` or newer by default (`vimp_min_client_version`). `set vimp_min_client_version off` in `server.cfg` lets any version in.\r\n\r\nSee `README-RELEASE.txt` in the zip to install and play.\r\n\r\n## Player Sync & Animations\r\n\r\n- **Natural walking, running & sprinting:** copies stop where their player stops, turn without snapping, keep running after mid-run jumps, and keep up when sprinting (`input_gait`, `run_horizon`).\r\n- **Standing jumps:** copies rise off the ground with the gam"
       }
+    },
+    {
+      "version": "0.3.4",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/VI-MP/VI-MP/releases/download/v0.3.4/VI-MP-v0.3.4-windows-x64.zip",
+        "sha256": "8d2f7d33b2d8efe2bba626260a3a5edb5a4cdec38075afaa4a0f800d34e40221",
+        "size": 8365573
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-MP-v0.3.4-windows-x64/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.4-windows-x64/vimp.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.4-windows-x64/vimp.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.3.4-windows-x64/vimp-server.exe",
+          "to": "{mods}/VI-MP/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.3.4-windows-x64/server/**",
+          "to": "{mods}/VI-MP/server/"
+        },
+        {
+          "from": "VI-MP-v0.3.4-windows-x64/vimp.ini.example",
+          "to": "{mods}/VI-MP/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "VI-MP-v0.3.4-windows-x64/vimp.exe",
+          "label": {
+            "en": "Open VI:MP",
+            "nl": "Open VI:MP"
+          }
+        },
+        {
+          "from": "VI-MP-v0.3.4-windows-x64/vimp-server.exe",
+          "label": {
+            "en": "Start VI:MP server",
+            "nl": "Start VI:MP-server"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "A fix release for **0.3.3**: its check of the game's program files put out players whose game was clean. Both the **Stable** and **Beta** update channels get this version; it brings everything from `0.3.4-beta.1` through `0.3.4-beta.3`.\r\n\r\n**Server owners on 0.3.3: update.** A server of 0.3.3 puts players out with \"Game files not allowed\" a moment after they join.\r\n\r\nA server of this version lets in `0.3.4` or newer by default (`vimp_min_client_version`), so players are asked to update; `set vimp_min_client_version 0.3.3` in `server.cfg` lets the previous version in.\r\n\r\nSee `README-RELEASE.txt` in the zip to install and play.\r\n\r\n## Nobody is put out for their game files for now (#222, #223)\r"
+      }
     }
   ]
 }

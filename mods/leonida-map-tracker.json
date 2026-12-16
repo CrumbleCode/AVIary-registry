@@ -288,6 +288,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.15** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.10.0 (version officielle) ou 0.3.3 (copie fournie avec Kerosene 0.11). Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveautés depuis la 1.14\n\n- **Téléportation plus sûre** : le mod attend que le sol soit chargé. S'il n'en trouve pas, il vous ramène à votre point de départ. En mer, vous arrivez à la surface, plus au fond.\n- **Délai de synchronis"
       }
+    },
+    {
+      "version": "1.18",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.18/Leonida-Map-Tracker-1.18.zip",
+        "sha256": "8cef3b87a9e308d6df366f751c1d698dc59af408c181a9902fa20bba6955b315",
+        "size": 1893403
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.18/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.18** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.10.0 (version officielle) ou 0.3.3 (copie fournie avec Kerosene 0.11). Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveautés depuis la 1.17\n\n- **Moins de travail pour le processeur quand la carte ne bouge pas** : le mod ne redessine ses icônes que si quelque chose change. Avant, il refaisait la même image à chaque rafraîchissement de l'écran, "
+      }
     }
   ]
 }

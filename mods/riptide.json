@@ -253,6 +253,33 @@
       "changelog": {
         "en": "**Search and Pinned Options**\n\n- **Search** is the first row of the main menu. Type what you want and the results are the options themselves: switch them, slide them or open them right there. It finds vehicles to spawn and places to go to as well.\n- **Pinned Options**: F on any option (hold A on a controller) pins it to its own page at the top of the main menu.\n\n**Vehicles**\n\n- **Auto Drive.** Your car drives itself to the destination on your map, to a saved location or to any named place, or just cruises around. Four styles, from Calm (stops for traffic and signs) to Off-Road. Any driving key, or Delete, gives you the wheel back.\n- **Mod Shop.** Every part the game lists for the vehicle you"
       }
+    },
+    {
+      "version": "1.10.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.10.0/Riptide-1.10.0-darner.zip",
+        "sha256": "509d34261307a3f7fab83b8a8360b47957fe13f7aa17ff0c2af4de40a9d98fc0",
+        "size": 3626408
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Auto Drive, rewritten**\n\n- **It sees traffic now.** In the Fast and Aggressive styles Riptide drives the car itself instead of leaving it to the game's\n  driver. It sees every vehicle up to about 300 m ahead, people and obstacles too, plans a few seconds ahead 20 times a second, changes lanes to\n  pass and brakes when there's no way round.\n- **Fast on highways.** Set to 190 km/h (about 120 mph), it averaged about 119 km/h (74 mph) through highway traffic in the\n  last test trips. 1.9.0 averaged 87 km/h (54 mph) on the same road.\n- **Styles.** Calm obeys traffic and stops at lights. Fast passes and runs red lights. Aggressive leaves smaller gaps and uses\n  oncoming lanes. Off-Road goes the "
+      }
     }
   ]
 }

@@ -116,6 +116,28 @@
       "changelog": {
         "en": "## Window Title 1.2.1\n\nA maintenance rebuild of 1.2.0. It works the same.\n\n### Install\n\nIgnition offers this update in its Mods tab. Or put `window-title.asi` in VISE's `plugins` folder (`bin\\plugins\\` beside larp.exe, or `darner\\plugins\\`), in place of the old one.\n"
       }
+    },
+    {
+      "version": "1.2.2",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/femurfracture/Window-Title/releases/download/v1.2.2/window-title.asi",
+        "sha256": "8018211b3c81d7dfd55a3935de35a248f5ad1dcbb64e3a3bb715beeca527cc3f",
+        "size": 178688
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "window-title.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Window Title 1.2.2\r\n\r\n- The window of the **victory-bogdy** build by ByBogdy is now titled Grand Theft Auto VI, and the taskbar shows that name in place of larp.exe.\r\n\r\n### Install\r\n\r\nIgnition offers this update in its Mods tab. Or put `window-title.asi` in VISE's `plugins` folder (`bin\\plugins\\` beside larp.exe, or `darner\\plugins\\`), in place of the old one.\r\n"
+      }
     }
   ]
 }
