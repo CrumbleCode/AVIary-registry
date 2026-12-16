@@ -162,6 +162,33 @@
       "changelog": {
         "en": "## What's Changed\n\n**PengVIn.** truekeys now works on PengVIn, the native Linux host. In the Linux installer, tick the PengVIn option (or run it with `--pengvin`). This adds a second file to the game folder and turns PengVIn's own keyboard and mouse mode off in its `config.toml`. Uninstall, or installing without the option, puts both back. Other hosts don't need the option.\n\n**Meditation (#62).** During the balancing part, WASD still moves the left target, and the mouse now moves the right one.\n\n**Alt+Tab with more than one monitor.** Coming back to the game puts the mouse back in its window right away. The click that brings the window to the front no longer reaches the game.\n\n**Weapon keys "
       }
+    },
+    {
+      "version": "0.5.2",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/FiveNine/truekeys/releases/download/v0.5.2/truekeys-0.5.2-windows.zip",
+        "sha256": "21e37bf870fc0165ccbc5699d61fb36391c9f2a971f9324008293352552c73b7",
+        "size": 2510300
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "truekeys-0.5.2/truekeys-installer.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "## What's Changed\n\n**Weapon wheel: hold left click to customize.** When you hover over a weapon with a \"Customize\" prompt in the weapon wheel (Tab), holding left click now opens it. Before, the wheel's left click only sent a short equip tap, so the hold never reached the game. A plain click still equips the hovered item.\n\nTo update, run the new installer and press **Update**. Your own `truekeys.ini` changes are kept, and the wheel's `Mouse1` line in `[wheel]` gets the customize hold.\n\nWindows: get `truekeys-0.5.2-windows.zip`, **extract all of it**, then run `truekeys-installer.exe` from that folder. Linux: `truekeys-installer`.\n\n## SHA-256\n\n```\n21e37bf870fc0165ccbc5699d61fb36391c9f2a971f932"
+      }
     }
   ]
 }

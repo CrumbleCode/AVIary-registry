@@ -192,6 +192,29 @@
       "changelog": {
         "en": "Fly the **Air65 II Freestyle** or **Meteor75 Pro** through a tight gap, check your reflection in a window, then hold **F1** to follow the quad from the pilot’s viewpoint.\n\n## Native whoops and reflections\n\n- Both whoops have game-rendered frames, blue ducts and animated props. Enable **Props in view** to see the front ducts through the FPV camera. The revised collision checks account for the guards and prop tips.\n- Hold **F1** for 0.6 seconds on either whoop or a supported 5″ quad. Release to stay in tracked LOS and tap **F1** to return to FPV. A quick tap from FPV still gives you the outside camera.\n- Reflections are on by default for these quads. Visibility depends on the glass and lightin"
       }
+    },
+    {
+      "version": "0.13.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Printathan/LarpFPV/releases/download/v0.13.0/LarpFPV-v0.13.0.zip",
+        "sha256": "a98f018cdfc648d36225a5719fdf24a80554aed8095b32fec45c7c5cf4a16862",
+        "size": 8274353
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fly a line once, then watch it from the goggles or position a free camera for a second angle. Change the time of day and play it again to get the same flight in different light.\n\n## Record and replay\n\n- **F4 → Replay → Record flights** is on by default. Land and disarm, select a recent or kept flight, then press **Play**. If you have no active quad, press **F2** first.\n- Choose **Goggles (DVR)** for the pilot’s view or **Free camera** to watch from outside. Close the menu to move the camera. Pause, seek, or change playback speed in the Replay tab. Press **Stop** to return to your live quad.\n- The quad follows its recorded path through the current world. Traffic and pedestrians can move into "
+      }
     }
   ]
 }

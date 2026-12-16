@@ -58,7 +58,33 @@
           "from": "viceradio.asi",
           "to": "{mods}/"
         }
-      ]
+      ],
+      "keep_on_update": []
+    },
+    {
+      "version": "2.1.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Ember-ReD/ViceRadio/releases/download/v2.1.0/viceradio-2.1.0.zip",
+        "sha256": "70de8b0a90e7d72f064cc179f7bb3cefafd4e2b069f8c1f6010e42808218f435",
+        "size": 1217025
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "viceradio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Your own music as live stations on GTA VI's radio wheel, played by the game's own audio engine.\n\nNew in 2.1.0:\n\n- Delete the songs you skip: turn on \"Ask to delete a skipped song\" in the menu's Settings (`ask_to_delete = yes` in `viceradio.ini`). After a skip on one of your stations, the song you left shows in the top right corner for 5 seconds: pressing `Delete` twice moves its file to the Recycle Bin and takes it off the station. Off by default.\n- Every key of the mod can be changed in Settings, the new delete key included (`delete` in `viceradio.ini`).\n- When a station's song list changes (songs added, removed or deleted), the song playing carries on instead of the station jumping to anot"
+      }
     }
   ]
 }

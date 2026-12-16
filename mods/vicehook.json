@@ -147,6 +147,35 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\n\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). It now reads the ViceHook.dll already in each mods folder, without loading it, and knows every official release by its SHA-256. An older official ViceHook is replaced and a newer one kept. A ViceHook.dll another mod put there (Kerosene and several others ship a build of ACDevkit's fork) is replaced, and the installer names the mod that probably put it there: if that mod's installer or updater puts its copy back, ViceMenu says so in game. A replaced file that isn't an official build is first copied to `ViceHook-backup` beside the mods folder. A f"
       }
+    },
+    {
+      "version": "0.10.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.10.1/ViceHook-0.10.1-windows-x64.zip",
+        "sha256": "06f5d2b45794b29a897557b386f3b77536f2192fe7f48bf83df447814d984616",
+        "size": 1701590
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\n\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first), as for 0.10.0: it knows every official release by its SHA-256 and replaces an older one. By hand: copy bin/ViceHook.dll and bin/ViceMenu.asi into your layer's mods folder. ViceMenu.ini from 0.6 on works unchanged.\n\nA small release with one fix.\n\n**Fix**\n- **Linux: the menu shows above a borderless-fullscreen game under Wine's X11 driver** (native X11, XWayland, Gamescope) (XandarNull, #60). There the overlay window had no owner, so the window manager stacked the fullscreen game over it. Under that driver its owner is now the game's window. Windo"
+      }
     }
   ]
 }

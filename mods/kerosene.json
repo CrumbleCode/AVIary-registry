@@ -222,6 +222,53 @@
       "changelog": {
         "en": "**Silent aim, Linux install, the menu in Polish, Body Layers and Explosive Landing.** Weapons > Aim Assist puts your shots on the person nearest your crosshair (selebate's [#29](https://github.com/ACDevkit/Kerosene/pull/29)); Linux players install and update with `bash install.sh` and `bash update.sh` from the same two zips (herabel's [#42](https://github.com/ACDevkit/Kerosene/pull/42)); Kerosene speaks Polish (An0th3r's [#141](https://github.com/ACDevkit/Kerosene/pull/141)); and Super Jump lands with an explosion (Gamen0ut's [#138](https://github.com/ACDevkit/Kerosene/pull/138)).\n\n**Saved outfits bring back the pieces you put on with Wear by Hash.** Gloves, masks and anything else you wore "
       }
+    },
+    {
+      "version": "0.13.0-alpha",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.13.0-alpha/Kerosene-0.13.0-alpha-larp.zip",
+        "sha256": "33a200f8edf30075c761b999ea4f0fbc10a15a06d10a95efa26d8c95dc9ac4a5",
+        "size": 8866618
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Kerosene.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Kerosene/*.txt",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/banner.png",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/locales/**",
+          "to": "{mods}/Kerosene/locales/"
+        },
+        {
+          "from": "mods/Kerosene/pricedown/**",
+          "to": "{mods}/Kerosene/pricedown/"
+        },
+        {
+          "from": "mods/Kerosene/themes/**",
+          "to": "{mods}/Kerosene/themes/"
+        },
+        {
+          "from": "mods/Kerosene/xmas/**",
+          "to": "{mods}/Kerosene/xmas/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Customize every weapon, Search All and Favorites, an Item Spawner, each vehicle's own picture, and the game's stuck weather fixed.** Weapons > Customize Weapons fits every part, finish, color and camo the game has on your guns, the game's own way, and you see it on the gun at once; Search All finds anything in the menu as you type; Favorites keeps your own shortlist; the Item Spawner brings back any of 1,627 items you missed; and the Vehicle Spawner shows each vehicle's own picture from the game.\n\n**Your guns, your way.** 85 weapons, every slot as a list with what each part does to Handling, Accuracy and Range, every color (192 a region), coating, wood stain, camo and pattern, the 639 buil"
+      }
     }
   ]
 }

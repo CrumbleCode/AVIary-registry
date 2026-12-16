@@ -242,6 +242,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.12** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveautés depuis la 1.11\n\n- **Drones cochés tout seuls** : les 42 parcours Top Fun, dès qu'un parcours est terminé, même sans battre le temps.\n- **Défis de course cochés tout seuls** : les 13, dès la médaille de bronze.\n- **Stands de tir cochés tout seuls** : 12 stands, quand tous leurs niveaux "
       }
+    },
+    {
+      "version": "1.13",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.13/Leonida-Map-Tracker-1.13.zip",
+        "sha256": "f386c8c01e47fc2bf636d6ec774fe35e576b4218288a9f325734d0b8a5442c5e",
+        "size": 1847990
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.13/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.13** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.10.0 (version officielle) ou 0.3.3 (copie fournie avec Kerosene 0.11). Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveautés depuis la 1.12\n\n- **Coffres-forts cochés tout seuls** : les 40, avec l'opération illégale dont ils font partie, une fois le lieu entièrement nettoyé. Ce que vous avez fait **avant d'installer le mod** est coché aussi, au"
+      }
     }
   ]
 }

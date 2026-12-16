@@ -271,6 +271,33 @@
       "changelog": {
         "en": "# SixM 192\n\nA big one: smoother fights and cars, voice you can follow, a launcher for every runner, and a lot more for server owners and script makers. Fifteen people built it.\n\n## 🥊 Fights\n- **Other players' bodies move evenly, and their punches should show.** Bodies used to freeze now and then because their skeletons had no reserve (about 20% of the time in our tests, now under 1%). Their swings are now drawn from their own skeleton. We saw this with test players, not yet between two real people, so please tell us if punches still don't show.\n- **A player you punch no longer locks up on your screen.** After a hit, their body used to stand frozen or stay on the ground and stop following the"
       }
+    },
+    {
+      "version": "p11.198",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/traidy2222/sixm/releases/download/p11.198/sixm-mod-p11.zip",
+        "sha256": "17ce5555365bb839ac92f324ea7042559efde528d4dcd241be434d893feec61f",
+        "size": 12302129
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# SixM 193\r\n\r\n**New players:** download `SixM-Windows-Launcher.zip`, extract it and double-click `launcher.bat`. It finds your runner, installs SixM, starts the game and keeps SixM updated by itself. The mod ZIP is still there for anyone who copies files by hand.\r\n\r\nA big one: less data for everyone, cars that keep all their parts, a radio key, and over twenty new things for script makers. Sixteen people built it. **Servers need 193 too:** from now on a server lets in only its own build, and games switch to it by themselves.\r\n\r\n## 🚗 Cars\r\n- **A car keeps all its parts, not just 64.** A stock Tulip has 155. Copies of cars, late joiners and rejoins used to stop at 64, so some cars looked half-"
+      }
     }
   ]
 }

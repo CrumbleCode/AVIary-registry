@@ -114,6 +114,35 @@
       "changelog": {
         "en": "**Full Changelog**: https://github.com/S3RAPH-1M/OpenVault/commits/build-3"
       }
+    },
+    {
+      "version": "build-6",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/S3RAPH-1M/OpenVault/releases/download/build-6/OpenVault-0.2.0-build6.zip",
+        "sha256": "67f269a96f7dfe75136b7ca88d453e7aff753c928200aa7f385b84aca748e203",
+        "size": 187796
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vault-open.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "vault-open.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vault-open.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/S3RAPH-1M/OpenVault/compare/build-5...build-6"
+      }
     }
   ]
 }
