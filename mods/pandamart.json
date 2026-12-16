@@ -148,6 +148,30 @@
       "changelog": {
         "en": "## A memo from the PandaMart CEO\n\nShareholders, we bought a waterfront villa and an upstairs apartment in Little Cuba. One comes with an ocean view. The other comes with somebody else's computer.\n\n- **Star Point House · $1,650,000** — Build a rooftop gym with two kettlebells, a treadmill and a bench press. The glass door opens as the owner approaches.\n- **Little Cuba Upstairs · $65,000** — Take the courtyard stairs to the south apartment and hold **Y** at the balcony door. There's room for one 35 lb kettlebell. The computer stays.\n- Both homes have map markers and interior and exterior photos. Open **Customize** for wardrobe and housekeeper upgrades. Make either property your main home to us"
       }
+    },
+    {
+      "version": "6",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Leering/PandaMart/releases/download/v6/PandaMart-v6.zip",
+        "sha256": "e401385c53767e2c4b07eebf736299115f539a0804543b025d52ea448e1fc156",
+        "size": 125881172
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "## A memo from the PandaMart CEO\r\n\r\nShareholders,\r\n\r\nA customer asked where we keep the money. We sold him the island.\r\n\r\n- **Panda Key** starts at $8,500,000 for the land. Buy the glass mansion, helipad, private dock and three-person roving security team separately. All four unlock the walk-in vault. The outdoor gym is optional.\r\n- **Sell all stock** pays 80% of the buyer price for eligible Empire stock, before distance bonuses. Wait in the mansion hall to watch couriers carry the bags into the vault. Hold **Y** at the back to collect into BuckMe. Anything above your bank limit stays in the vault.\r\n- **Vault deliveries** now stay on the raised walkway through the doorway. The couriers carry"
+      }
     }
   ]
 }
