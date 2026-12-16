@@ -20,10 +20,10 @@
     "nl": "Druk in het spel op F4 (controller: RB + d-pad links)."
   },
   "images": [
+    "https://raw.githubusercontent.com/Dev-gu/Riptide/main/docs/screenshots/menu-beach.jpg",
+    "https://raw.githubusercontent.com/Dev-gu/Riptide/main/docs/screenshots/auto-drive.jpg",
     "https://raw.githubusercontent.com/Dev-gu/Riptide/main/docs/screenshots/move-edit-hover.png",
-    "https://raw.githubusercontent.com/Dev-gu/Riptide/main/docs/screenshots/move-edit-carry.png",
-    "https://raw.githubusercontent.com/Dev-gu/Riptide/main/docs/screenshots/builder-saved-object.png",
-    "https://raw.githubusercontent.com/Dev-gu/Riptide/main/docs/screenshots/builder-mode.png"
+    "https://raw.githubusercontent.com/Dev-gu/Riptide/main/docs/screenshots/builder-mode.jpg"
   ],
   "claims": {
     "files": [],

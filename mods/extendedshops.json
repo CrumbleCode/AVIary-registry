@@ -4,25 +4,25 @@
   "name": "ExtendedShops",
   "author": "iMex6K",
   "homepage": "https://github.com/iMex6K/ExtendedShops",
-  "license": "GPL-3.0",
+  "license": "PolyForm-Strict-1.0.0",
   "kind": "mod",
   "category": [
     "gameplay"
   ],
   "summary": {
-    "en": "Wear what NPCs wear: 1,630 extra hairstyles, tattoos and more in the shops.",
-    "nl": "Draag wat NPC's dragen: 1.630 extra kapsels, tattoos en meer in de winkels."
+    "en": "Wear what NPCs wear: thousands of extra hairstyles, tattoos, nails and more in the shops.",
+    "nl": "Draag wat NPC's dragen: duizenden extra kapsels, tattoos, nagels en meer in de winkels."
   },
   "description": {},
   "how_to_use": {
-    "en": "Visit a clothing, hair or tattoo shop. Settings are in the F4 menu.",
-    "nl": "Ga naar een kleding-, kapper- of tattoowinkel. Instellingen staan in het F4-menu."
+    "en": "Visit a barber, tattoo studio or nail salon. Settings are in the pause menu under ExtendedShops.",
+    "nl": "Ga naar een kapper, tattoostudio of nagelsalon. Instellingen staan in het pauzemenu bij ExtendedShops."
   },
   "images": [
-    "https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/shop-3.jpg",
-    "https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/shop-4.jpg",
-    "https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/shop-2.jpg",
-    "https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/shop-1.jpg"
+    "https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/barber-npc-tab.jpg",
+    "https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/hair-variants.jpg",
+    "https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/nails.jpg",
+    "https://raw.githubusercontent.com/iMex6K/ExtendedShops/main/docs/screenshots/tattoo-camera.jpg"
   ],
   "claims": {
     "files": [],
@@ -30,7 +30,8 @@
   },
   "requires": [
     {
-      "id": "vise"
+      "id": "vise",
+      "min": "0.5.0"
     }
   ],
   "conflicts": [],
@@ -254,7 +255,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Buying locked and NPC styles works next to mods that use the same game function. Jason and Lucia keep their own eyebrows and lashes after removing make-up. Fixes for hairstyles at the barber."
-      }
+      },
+      "available": false
     },
     {
       "version": "1.2.0",
