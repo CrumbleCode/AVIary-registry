@@ -104,6 +104,31 @@
       "changelog": {
         "en": "## Highlights\r\n\r\n- **Custom Radio *(Experimental)*:** Replace WKTT under **Radio > Custom Radio** with your own **Local Folder** (`mods/mktrainervi/music/` — MP3, FLAC, WAV, M4A, AAC, WMA) or **Spotify Desktop**. Includes **Shuffle**, **Subfolders**, **3D Exterior Audio** (muffled exterior panning, cabin attenuation, and indoor/outdoor occlusion), spotify/local music headbanging, and support for your vehicles, **Nearest Car Radio**, nearby NPC vehicles, and Clef earbuds/headphones. *(Custom Radio is an experimental feature — world stereos and boomboxes are not yet supported.)*\r\n- **Physics-Driven Fly / Jetpack:** Rebuilt **Player > Movement > Fly / Jetpack** with closed-loop hover and flight"
       }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/mikakod/MKTrainerVI/releases/download/v0.1.1/MKTrainerV0.1.1.zip",
+        "sha256": "328f5fdfbee0f106818495b9c67d2346c7a31be81981ffd939d853e4dad7e65d",
+        "size": 5532011
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mktrainervi.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\r\n\r\n### New in 0.1.1\r\n\r\n- **Smaller DLL** — The trainer is about 5.7 MB smaller and still includes all 186,847 world model names. \r\n(Compressed the buildings/props lists)\r\n\r\n### Major features from 0.1.0\r\n\r\n- **Button Icons** — See available actions as PlayStation symbols or Xbox and Nintendo letters. **Auto** follows the last controller used. Choose **PC**, **PlayStation** or **Xbox** under **Settings > Appearance > Button Icons** to override it. Aftermarket DualSense style controllers should have significantly better support, especially Victrix controllers.\r\n- **Menu** — Clearer labels, group dividers, separate **Population** and **Chaos** pages, and a logo that matches your t"
+      }
     }
   ]
 }

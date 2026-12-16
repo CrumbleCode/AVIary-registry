@@ -78,7 +78,50 @@
           "from": "The Contractor by ZazaTsar/files/scripts/lib/contractor_*",
           "to": "{exe}/scripts/lib/"
         }
-      ]
+      ],
+      "keep_on_update": []
+    },
+    {
+      "version": "2.0-beta.4",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/ZazaTsar/the-contractor/releases/download/v2.0-beta.4/The-Contractor-by-ZazaTsar-v2.0-beta.4.zip",
+        "sha256": "c30cc880082466171afe3dc58746fd73fc732057770db24696851065465dfe62",
+        "size": 2751776
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-dress.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-pay.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor_cover.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor.readme.txt",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/lib/contractor_*",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## The Contractor by ZazaTsar, v2.0 beta 4: the disguise update (early beta, open source)\n\n> **Early beta.** Please report bugs with your `vise.log` (beside `vodka.exe`) on the Issues page.\n\n**Needs:** GTA VI build 1.0.2.1 on PC through VODKA. Everything else is in the zip.\n\n### New in beta 4\n- **Every uniform in the game is known.** Police, security, construction, airport staff, boat crews, firefighters, medics, the military, the navy and workplace staff (533 kinds of people).\n- **Their clothes give you their role.** Their group takes you for one of them, and their ground is open to you: a police station, a building site, an airport, a base.\n- **Perks you can see.** When a disguise goes on,"
+      }
     }
   ]
 }

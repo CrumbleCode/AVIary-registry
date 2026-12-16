@@ -97,6 +97,30 @@
       "changelog": {
         "en": "## A memo from the PandaMart CEO\n\nShareholders, we bought an airfield. Your plane finally has somewhere to park.\n\n- **A hangar for your aircraft** — Buy Northern Airfield & Hangar under Homes → Garages. Request supported planes and helicopters on foot at the Northern Airfield marker. The same deed covers runway trespassing at Vice City Airport while you're off mission with no wanted level. Existing stars and other crimes still count.\n- **Three new addresses** — Gellhorn Motor Lodge, East Grace House and Vice Seven Sky Loft have their own upgrades. Watson Bay House owners can use the gate and yard entrances, with better protection from hostile locals.\n- **Home gyms** — Budget homes offer one "
       }
+    },
+    {
+      "version": "5.2.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Leering/PandaMart/releases/download/v5.2.1/PandaMart-v5.2.1.zip",
+        "sha256": "0fb8d1b0cb405224fe80dbea3d46e10b7b3efa75eef28f7cb029c34cd7baa467",
+        "size": 121524762
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "## A memo from the PandaMart CEO\n\nShareholders, our support department has promoted “Do you have ViceHook installed?” to a Windows pop-up.\n\n- If standalone **ViceHook.dll** loads at startup, PandaMart shows one warning with the exact file path, even if the phone app never opens.\n- Close the game, disable that copy in **VODKA → Mods**, then restart. **Keep VISE's own ViceHook bridge enabled.** PandaMart leaves your files and settings alone.\n- The warning also appears in `phonemod.log`. If the shop fails to start, the log now reports the failure.\n\n### Installing or updating\n\nClose the game, back up your saves and move older PandaMart DLLs out of your mods folders. Enable only **phonemod-v5.2.1"
+      }
     }
   ]
 }

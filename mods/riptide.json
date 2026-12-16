@@ -226,6 +226,33 @@
       "changelog": {
         "en": "- **Super Strength works again when you punch cars with X on a controller** (Space or X on the keyboard under VODKA).\n  1.6.0 and 1.6.1 counted that button only in a fist fight with a person, so cars never moved.\n\n**Download:** `Riptide-1.6.2-vodka.zip` for VODKA, `Riptide-1.6.2-darner.zip` for darner, `Riptide-1.6.2-larp.zip` for LARP. Each has an `INSTALL.txt`.\n\nThe Super Strength fix was checked in play under VODKA, with a controller. The Hulk jump from [1.6.1](https://github.com/Dev-gu/Riptide/releases/tag/v1.6.1) still hasn't been play-tested, and nothing since 1.6.0 was tested under LARP or darner. What's new in 1.6: [1.6.0](https://github.com/Dev-gu/Riptide/releases/tag/v1.6.0).\n"
       }
+    },
+    {
+      "version": "1.9.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.9.0/Riptide-1.9.0-darner.zip",
+        "sha256": "65a2ec6281ec27a2dfcec3c27748f761a5d2dd475686a8398d960a14dc3f5228",
+        "size": 3585473
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Search and Pinned Options**\n\n- **Search** is the first row of the main menu. Type what you want and the results are the options themselves: switch them, slide them or open them right there. It finds vehicles to spawn and places to go to as well.\n- **Pinned Options**: F on any option (hold A on a controller) pins it to its own page at the top of the main menu.\n\n**Vehicles**\n\n- **Auto Drive.** Your car drives itself to the destination on your map, to a saved location or to any named place, or just cruises around. Four styles, from Calm (stops for traffic and signs) to Off-Road. Any driving key, or Delete, gives you the wheel back.\n- **Mod Shop.** Every part the game lists for the vehicle you"
+      }
     }
   ]
 }

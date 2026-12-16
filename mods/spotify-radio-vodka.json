@@ -201,6 +201,28 @@
       "changelog": {
         "en": "## English\n\n**Spotify Radio 1.4.2**: a new station on the GTA VI radio wheel (VODKA emulator) that plays your PC's Spotify, with a Brazilian trunk-bass rattle, and in nightclubs too.\n\nWhat's fixed:\n- **No more stutter in the music.** When the game ran slow, it asked for sound in uneven bursts and the mod's small buffer of Spotify audio ran out, or skipped ahead: the music caught for a moment. The buffer is bigger now (a fraction of a second, which you don't hear on a radio).\n- `spotify-radio.log` now writes, every 30 s, how often the music ran out or skipped and how long the mod takes on the game's audio, to help when something sounds wrong.\n\nEverything from 1.4.1 stays.\n\n**Install / update:"
       }
+    },
+    {
+      "version": "1.4.6",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/vinioliveiras/gta6-spotify-radio/releases/download/v1.4.6/spotify-radio.zip",
+        "sha256": "65aabe6ed19276705baab495008f27cc991ce66ae92673410ccfa71d514599b5",
+        "size": 327198
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\n\n**Spotify Radio 1.4.6**: a new station on the GTA VI radio wheel (VODKA emulator) that plays your PC's Spotify, with a Brazilian trunk-bass rattle, and in nightclubs too.\n\nWhat's new:\n- **Closing the game pauses Spotify**, if it was playing through the game (the station in the car or a nightclub). It also works if the game crashes. If you were only listening on the PC, it's left alone. Turn it off with `pauseonexit=0` under `[station]` in `spotify-radio.ini`.\n\nEverything from 1.4.5 stays.\n\n**Install / update:** extract the zip next to `vodka.exe`, so `spotify-radio.dll` and `rattle_long.wav` end up in the `mods` folder (replace the old files). Your `spotify-radio.ini` is kept; ad"
+      }
     }
   ]
 }
