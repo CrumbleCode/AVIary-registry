@@ -176,6 +176,35 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\n\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first), as for 0.10.0: it knows every official release by its SHA-256 and replaces an older one. By hand: copy bin/ViceHook.dll and bin/ViceMenu.asi into your layer's mods folder. ViceMenu.ini from 0.6 on works unchanged.\n\nA small release with one fix.\n\n**Fix**\n- **Linux: the menu shows above a borderless-fullscreen game under Wine's X11 driver** (native X11, XWayland, Gamescope) (XandarNull, #60). There the overlay window had no owner, so the window manager stacked the fullscreen game over it. Under that driver its owner is now the game's window. Windo"
       }
+    },
+    {
+      "version": "0.11.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.11.0/ViceHook-0.11.0-windows-x64.zip",
+        "sha256": "3c7c60e3ebdaa13c096f8056f3a8351565e9c556eba7c1d7c5c2db9cbfe806d6",
+        "size": 1736704
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). It knows every official release by its SHA-256 and replaces an older one. By hand: copy bin/ViceHook.dll and bin/ViceMenu.asi into your layer's mods folder. ViceMenu.ini from 0.6 on works unchanged.\r\n\r\n**New for plugins:** nine calls that VISE's copy of the ViceHook interface and Leonida Undead's build already had, with the same names and arguments. A plugin built for those builds now runs on official ViceHook.\r\n- `drawTextFont` (six fonts), `drawPoly`, `drawLine`\r\n- `beginMask` and `endMask`: an opacity grid over what is drawn between them\r\n-"
+      }
     }
   ]
 }

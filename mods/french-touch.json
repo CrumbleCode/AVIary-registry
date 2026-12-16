@@ -142,6 +142,29 @@
       "changelog": {
         "en": "Same scenes and subtitles as 0.4.0, with their sound redone. What each release contains: `docs/CONTENT.md`.\r\n\r\n### What's new\r\n\r\n- The reverb of the French voice keeps the sound effects and ambience the game plays on the same tracks. In 0.4.0 most of them were lost along with the English echo, above all in the scene with the gun.\r\n- No more loud burst about two minutes into the first cutscene.\r\n- For contributors and forks: the tools check each scene's sound when they build it, align recordings on their own (quiet takes included), and `tools/find_bank.py` finds which part of the game a recording goes with, without an in-game capture.\r\n\r\n### Known issues\r\n\r\n- The robbery between the two parts"
       }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/frenchievi/french-touch/releases/download/v0.6.0/french-touch-0.6.0.zip",
+        "sha256": "1955dc9861dc7e17b403afe4752cc0588870180eb86860840ef528b71b183c43",
+        "size": 10144704
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Same scenes and subtitles as 0.5.0, with the lines spoken in the office before the parole interview now in French too. What each release contains: `docs/CONTENT.md`.\r\n\r\n# INFORMATIONS ABOUT THE MOD STATE\r\nThe mod will not move forward with the content for the moment, I am waiting to find a way to have a good work relation with comedians. The last updates recevied was mod back-end features, and it's currently at the highest we can do. I am really hyped by the projet, you can still contact me on fluxer `frenchievi#5813`. Thanks y'all for the support !\r\n\r\n### What's new\r\n\r\n- The five lines in the office before the parole interview are dubbed. The game plays them apart from the cutscene, from a "
+      }
     }
   ]
 }

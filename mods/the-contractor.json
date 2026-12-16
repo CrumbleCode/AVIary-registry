@@ -126,6 +126,52 @@
       "changelog": {
         "en": "## The Contractor by ZazaTsar, v2.0 beta 4: the disguise update (early beta, open source)\n\n> **Early beta.** Please report bugs with your `vise.log` (beside `vodka.exe`) on the Issues page.\n\n**Needs:** GTA VI build 1.0.2.1 on PC through VODKA. Everything else is in the zip.\n\n### New in beta 4\n- **Every uniform in the game is known.** Police, security, construction, airport staff, boat crews, firefighters, medics, the military, the navy and workplace staff (533 kinds of people).\n- **Their clothes give you their role.** Their group takes you for one of them, and their ground is open to you: a police station, a building site, an airport, a base.\n- **Perks you can see.** When a disguise goes on,"
       }
+    },
+    {
+      "version": "2.0-beta.5",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/ZazaTsar/the-contractor/releases/download/v2.0-beta.5/The-Contractor-by-ZazaTsar-v2.0-beta.5.zip",
+        "sha256": "5e0ec6d2d33a2226386e89160a4371ac59ea35b51328ccc2c0341b89786ea841",
+        "size": 2753040
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-dress.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-pay.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor_cover.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor.readme.txt",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/lib/contractor_*",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/lib/disguise/**",
+          "to": "{exe}/scripts/lib/disguise/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## The Contractor by ZazaTsar, v2.0 beta 5: fixes (early beta, open source)\n\n> **Early beta.** Please report bugs with your `vise.log` (beside `vodka.exe`) on the Issues page. Copy it right after the problem, before you restart the game: the game rewrites it at every start.\n\n**Needs:** GTA VI build 1.0.2.1 on PC through VODKA. Everything else is in the zip.\n\n### Fixed in beta 5\n- **Slowdown as you close in on a guarded mark** (worst on File 10, reported by a player: 15–30 s at a few frames a second). While the mark, the bodyguards and the getaway car were being made, the game was asked to search the area for them every frame. It now looks a few times a second, loads their models side by side"
+      }
     }
   ]
 }
