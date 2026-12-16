@@ -315,6 +315,30 @@
       "changelog": {
         "en": "## Modmee Character Editor 0.36.4\n\n- **Jason’s NPC look.** When the game changes Jason’s outfit or the person leaves the area, Modmee retries with the selected person’s recorded pieces and body controls. It no longer picks a replacement just because someone nearby has the same model.\n- **F5 recovery.** You can interrupt an automatic retry by opening F5. Reselect the look or choose **Back to the original Jason** to restore his body while keeping current clothes. The editor checks that his own body has returned before clearing the saved selection. Automatic retries stop after six attempts.\n\n## What was tested\n\nThe Windows x64 build and all 44 offline suites passed. The focused replay passed 32"
       }
+    },
+    {
+      "version": "0.37.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.37.1/ModmeeCharacterEditor-0.37.1-Universal.zip",
+        "sha256": "cfadaeacc9bd0e4dcca416ad3bc3fb5ccceee7bd0bb5690bd5956bbb54370b3e",
+        "size": 11806373
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "866 more ways to wear 297 tops, favourites (Insert or the star) and better search in the wardrobe. Fixes missing forearms with some shirts, and less work while the panel is closed. The optional \"Build pictures\" step for item pictures is in the author's own installer; aVIary does not run it.",
+        "nl": "866 extra manieren om 297 bovenstukken te dragen, favorieten (Insert of het sterretje) en beter zoeken in de kledingkast. Lost ontbrekende onderarmen bij sommige shirts op en doet minder werk als het paneel dicht is. De optionele stap \"Build pictures\" voor afbeeldingen zit in de installer van de maker zelf; aVIary voert die niet uit."
+      }
     }
   ]
 }

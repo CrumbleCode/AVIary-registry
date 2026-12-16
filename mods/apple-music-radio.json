@@ -14,8 +14,8 @@
     "nl": "Apple Music als zender op het radiowiel, met overslaan, afspelen/pauze en shuffle via de controller."
   },
   "description": {
-    "en": "The Apple Music edition of VI Radio; it cannot be on together with VI Radio (Spotify). Start Apple Music and play a track before the game. Pre-release.",
-    "nl": "De Apple Music-versie van VI Radio; kan niet samen met VI Radio (Spotify) aan staan. Start Apple Music en speel een nummer voor je het spel start. Pre-release."
+    "en": "The Apple Music edition of VI Radio; it cannot be on together with VI Radio (Spotify). Start Apple Music and play a track before the game.",
+    "nl": "De Apple Music-versie van VI Radio; kan niet samen met VI Radio (Spotify) aan staan. Start Apple Music en speel een nummer voor je het spel start."
   },
   "how_to_use": {
     "en": "With the radio wheel open, hold D-pad left: Circle skips, Square goes back, Triangle plays/pauses, R1 shuffles. F5 opens the control panel, but VODKA also uses F5: open the panel with the button here instead.",
@@ -77,6 +77,53 @@
           }
         }
       ]
+    },
+    {
+      "version": "apple-v0.3.3",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Emerydomic/VI-Radio-Apple-Music/releases/download/apple-v0.3.3/apple-v0.3.3.zip",
+        "sha256": "bf3007142b4cfc335f6cfec097f2d7f7b3132d26d13b0e38471b8c2e04991443",
+        "size": 598010
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "apple_radio.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "apple_radio.toml",
+          "to": "{mods}/"
+        },
+        {
+          "from": "apple_icon_rgba.bin",
+          "to": "{mods}/"
+        },
+        {
+          "from": "AppleControls.exe",
+          "to": "{mods}/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/apple_radio.toml"
+      ],
+      "launch": [
+        {
+          "from": "AppleControls.exe",
+          "label": {
+            "en": "Open Apple Music controls",
+            "nl": "Apple Music-bediening openen"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "The volume slider in the control panel goes from 0% to 200% and saves. Settings are read from apple_radio.toml at the start. The radio badge waits for the wheel and hides in the pause menu.",
+        "nl": "De volumeschuif in het bedieningspaneel gaat van 0% tot 200% en wordt bewaard. Instellingen komen bij het starten uit apple_radio.toml. Het radio-icoon wacht op het radiowiel en verdwijnt in het pauzemenu."
+      }
     }
   ]
 }
