@@ -124,6 +124,30 @@
       "changelog": {
         "en": "## A memo from the PandaMart CEO\n\nShareholders, our support department has promoted “Do you have ViceHook installed?” to a Windows pop-up.\n\n- If standalone **ViceHook.dll** loads at startup, PandaMart shows one warning with the exact file path, even if the phone app never opens.\n- Close the game, disable that copy in **VODKA → Mods**, then restart. **Keep VISE's own ViceHook bridge enabled.** PandaMart leaves your files and settings alone.\n- The warning also appears in `phonemod.log`. If the shop fails to start, the log now reports the failure.\n\n### Installing or updating\n\nClose the game, back up your saves and move older PandaMart DLLs out of your mods folders. Enable only **phonemod-v5.2.1"
       }
+    },
+    {
+      "version": "5.2",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Leering/PandaMart/releases/download/v5.2/PandaMart-v5.2.zip",
+        "sha256": "a7c2ba3d68896709c553d4a069c9ef898b35d34d13abd4b41a26d70cc9b3c3cd",
+        "size": 121518967
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "## A memo from the PandaMart CEO\n\nShareholders, we bought a waterfront villa and an upstairs apartment in Little Cuba. One comes with an ocean view. The other comes with somebody else's computer.\n\n- **Star Point House · $1,650,000** — Build a rooftop gym with two kettlebells, a treadmill and a bench press. The glass door opens as the owner approaches.\n- **Little Cuba Upstairs · $65,000** — Take the courtyard stairs to the south apartment and hold **Y** at the balcony door. There's room for one 35 lb kettlebell. The computer stays.\n- Both homes have map markers and interior and exterior photos. Open **Customize** for wardrobe and housekeeper upgrades. Make either property your main home to us"
+      }
     }
   ]
 }

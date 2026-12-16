@@ -129,6 +129,31 @@
       "changelog": {
         "en": "## Highlights\r\n\r\n### New in 0.1.1\r\n\r\n- **Smaller DLL** — The trainer is about 5.7 MB smaller and still includes all 186,847 world model names. \r\n(Compressed the buildings/props lists)\r\n\r\n### Major features from 0.1.0\r\n\r\n- **Button Icons** — See available actions as PlayStation symbols or Xbox and Nintendo letters. **Auto** follows the last controller used. Choose **PC**, **PlayStation** or **Xbox** under **Settings > Appearance > Button Icons** to override it. Aftermarket DualSense style controllers should have significantly better support, especially Victrix controllers.\r\n- **Menu** — Clearer labels, group dividers, separate **Population** and **Chaos** pages, and a logo that matches your t"
       }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/mikakod/MKTrainerVI/releases/download/v0.1.0/MKTrainerV0.1.0.zip",
+        "sha256": "5f4ce0f97b94697acd45ffb67851e429a3f692b6624fb84e09736fd107d4338f",
+        "size": 6977664
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mktrainervi.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\n\n- **Button Icons** — See available actions as PlayStation symbols or Xbox and Nintendo letters. **Auto** follows the last controller used. Choose **PC**, **PlayStation** or **Xbox** under **Settings > Appearance > Button Icons** to override it. Victrix Pro BFG Reloaded now supports PS5 mode alongside PS4 mode.\n- **Menu** — Clearer labels, group dividers, separate **Population** and **Chaos** pages, and a logo that matches your theme. Short pages fit up to 15 rows. Long lists scroll near the edges and remember your place when you go back. Each D-pad press moves one step.\n- **Favourites** — Pin up to 32 actions, pages and saved slots with **Q** or **X / Square**. Reorder them wi"
+      }
     }
   ]
 }

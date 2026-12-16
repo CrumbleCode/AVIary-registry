@@ -318,6 +318,33 @@
       "changelog": {
         "en": "🌴 VICEHUSTLING 1.4.0: Hand to hand\r\nNeeds GTA VI 1.0.2.1 through VODKA or larp (CNF), and VISE 0.5.0 or newer. Restart the game after updating: the helper plugin is new (0.53.3).\r\n\r\n🤝 The hand-over\r\n💵 A sale is a real hand-over. The customer walks up, hands you the cash and takes the package from your hand, with the game's own clips on both of you.\r\n📦 A baggie for grams, a wrapped bag for ounces, a duffel for weight. A roll of cash, or an envelope for big money.\r\n🎁 Samples are a small packet handed over the same way. \"Offer a sample\" shows at once again, no greet first.\r\n🔌 Buying from a plug is a hand-over too: your cash, then his product.\r\n🚶 After a deal the customer walks off calmly with t"
       }
+    },
+    {
+      "version": "1.4.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Sylvester404/VICEHUSTLING/releases/download/1.4.1/VICEHUSTLING-1.4.1.zip",
+        "sha256": "fa5c66fc37b0198dc44806b911caa9bcb06b457c8b3779bcf4fe2f5b0e48eac9",
+        "size": 1061267
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VICEHUSTLING-1.4.1/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VICEHUSTLING-1.4.1/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# 🔧 VICEHUSTLING 1.4.1: The fix-up\r\n\r\nA fix release for what you reported on 1.4.0. Your save is kept. Close the game, install over 1.4.0 and start the game anew: the helper plugin is new (0.53.4).\r\n\r\n## 👻 Invisible stuff is gone\r\n- 🪴 **Weed pots, cook gear, backpacks and duffels were invisible** for some of you, with only the bag straps showing. Fixed.\r\n- 🧠 Why it happened: if the game closed or crashed within a few seconds of the mod placing a prop, the mod's crash guard switched props off for good and never told you.\r\n- ♻️ **They come back on their own** after this update. Nothing to delete, nothing to reinstall.\r\n- 🛡️ The guard is still there, but it now needs three bad closes in a row b"
+      }
     }
   ]
 }

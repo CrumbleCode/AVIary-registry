@@ -59,6 +59,37 @@
       "keep_on_update": [
         "{mods}/RunAnywhere.ini"
       ]
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/SkyJinXX/RunAnywhere/releases/download/v1.0.1/RunAnywhere-1.0.1.zip",
+        "sha256": "90f886cc2d315090328c3bd6a40dda7991badec4f9fb48ce116ceea0e9094b10",
+        "size": 115020
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RunAnywhere.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "RunAnywhere.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/RunAnywhere.ini"
+      ],
+      "changelog": {
+        "en": "**Fixed:** some missions still held you to a walk in an area, such as around the people you are with. Their script caps the player's speed (`SET_PED_MAX_MOVE_BLEND_RATIO`, 1.2 or 1.0), and one place in the game read that cap directly: where the speed asked for is turned into the speed the movement follows. While RunAnywhere is on, the player's cap now reads as none there too. The cap itself is left as the script set it, and F6 still gives the game's behaviour back.\n\nTested on VODKA 0.7.6 with ViceHook 0.9.0: run and sprint in a mission area capped at 1.2 and 1.0. Stamina and aiming work as before.\n\n**Update:** close the game and replace `RunAnywhere.asi` in the `mods` folder with the one in "
+      }
     }
   ]
 }

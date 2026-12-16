@@ -169,6 +169,29 @@
       "changelog": {
         "en": "GTA6 Custom Radio adds your own **Custom** station to GTA VI's radio wheel (PC, game version 1.0.2.1, VISE).\nPlay your own music (MP3, FLAC, WAV, OGG, MP4 / M4A / AAC, WMA), YouTube / YouTube Music playlists, your Plex server, Spotify, Apple Music or TIDAL on it.\n\n### New in 1.8.0\n\n**New sources**\n\n- **Apple Music** (thanks to kacperkaluza, PR #45). Turn it on under **Sources**. The Apple Music app or web player plays on Custom, heard through the game like your own music, with its own settings under **Advanced → Apple Music**.\n- **TIDAL** (thanks to Gotischer, PR #43). The TIDAL app plays on Custom the same way. Fixes issue #41 (TIDAL support?), requested by PS1. Streaming sources whose app "
       }
+    },
+    {
+      "version": "1.9.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/download/v1.9.0/GTA6-Custom-Radio.zip",
+        "sha256": "032b85ec52d52dcaf46df34b120de6d509278617f262b8e80ee1e34ab360e6e0",
+        "size": 17782340
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6-Custom-Radio/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "GTA6 Custom Radio adds your own **Custom** station to GTA VI's radio wheel (PC, game version 1.0.2.1, VISE).\nPlay your own music (MP3, FLAC, WAV, OGG, MP4 / M4A / AAC, WMA), YouTube / YouTube Music playlists, SoundCloud links, your Plex server, Spotify, Apple Music or TIDAL on it.\n\n### New in 1.9.0\n\n**Built for VISE 0.6**\n\n- **Settings save again on VISE 0.6.** VISE 0.6 stops running mods while the pause menu is open, so changes made in **Pause → Custom Radio Settings** were thrown away and some settings couldn't be selected. The settings page now keeps working while the game is paused. Fixes issue #70 (settings not saving), reported by 123vrt, and issue #64 (can't turn off Spotify), reporte"
+      }
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "sixm",
-  "name": "SixM",
+  "name": "FasterMP (SixM)",
   "author": "traidy2222",
-  "homepage": "https://github.com/traidy2222/sixm",
+  "homepage": "https://github.com/traidy2222/FasterMP",
   "license": "GPL-3.0",
   "kind": "mod",
   "category": [
@@ -33,7 +33,7 @@
       "version": "p11.186",
       "released": "2026-12-12",
       "asset": {
-        "url": "https://github.com/traidy2222/sixm/releases/download/p11.186/sixm-mod-p11.zip",
+        "url": "https://github.com/traidy2222/FasterMP/releases/download/p11.186/sixm-mod-p11.zip",
         "sha256": "7b665aa4ee5af913e1020c7a731725fc7b57d45bff9983fac39b36dd7b986f5d",
         "size": 6683291
       },
@@ -60,7 +60,7 @@
       "version": "p11.187",
       "released": "2026-12-12",
       "asset": {
-        "url": "https://github.com/traidy2222/sixm/releases/download/p11.187/sixm-mod-p11.zip",
+        "url": "https://github.com/traidy2222/FasterMP/releases/download/p11.187/sixm-mod-p11.zip",
         "sha256": "b7b8d33333580498f6acc5a3729371f4a322cb450caa783e1311f17fb02b302c",
         "size": 6682583
       },
@@ -87,7 +87,7 @@
       "version": "p11.185",
       "released": "2026-12-12",
       "asset": {
-        "url": "https://github.com/traidy2222/sixm/releases/download/p11.185/sixm-mod-p11.zip",
+        "url": "https://github.com/traidy2222/FasterMP/releases/download/p11.185/sixm-mod-p11.zip",
         "sha256": "9454f08e9b524e7a4620e5622cadc979aa52d5e2f5549db92fb44defb220a719",
         "size": 6678789
       },
@@ -114,7 +114,7 @@
       "version": "p11.184",
       "released": "2026-12-12",
       "asset": {
-        "url": "https://github.com/traidy2222/sixm/releases/download/p11.184/sixm-mod-p11.zip",
+        "url": "https://github.com/traidy2222/FasterMP/releases/download/p11.184/sixm-mod-p11.zip",
         "sha256": "09a3b40d44a68197c11c2508a960e59a5b5c3351da0dc4c385fc156fba1820c3",
         "size": 6660065
       },
@@ -141,7 +141,7 @@
       "version": "p11.183",
       "released": "2026-12-12",
       "asset": {
-        "url": "https://github.com/traidy2222/sixm/releases/download/p11.183/sixm-mod-p11.zip",
+        "url": "https://github.com/traidy2222/FasterMP/releases/download/p11.183/sixm-mod-p11.zip",
         "sha256": "5bdd7cabd8cf78d947c7e494d54981cfa59ee2f03e07e3998e92c5096db77bd9",
         "size": 6646266
       },
@@ -168,7 +168,7 @@
       "version": "p11.190",
       "released": "2026-12-13",
       "asset": {
-        "url": "https://github.com/traidy2222/sixm/releases/download/p11.190/sixm-mod-p11.zip",
+        "url": "https://github.com/traidy2222/FasterMP/releases/download/p11.190/sixm-mod-p11.zip",
         "sha256": "32420a86825fa9151e0ccbc7000ce3e06a297b479ec9d6f971f8855b5740daff",
         "size": 9157016
       },
@@ -195,7 +195,7 @@
       "version": "p11.193",
       "released": "2026-12-13",
       "asset": {
-        "url": "https://github.com/traidy2222/sixm/releases/download/p11.193/sixm-mod-p11.zip",
+        "url": "https://github.com/traidy2222/FasterMP/releases/download/p11.193/sixm-mod-p11.zip",
         "sha256": "53bc66a876da3296984ea4cf94587fec239869d7fa3fc11d1c91d1acb09109a0",
         "size": 9393629
       },
@@ -222,7 +222,7 @@
       "version": "p11.196",
       "released": "2026-12-14",
       "asset": {
-        "url": "https://github.com/traidy2222/sixm/releases/download/p11.196/sixm-mod-p11.zip",
+        "url": "https://github.com/traidy2222/FasterMP/releases/download/p11.196/sixm-mod-p11.zip",
         "sha256": "b958de71dee7b2e49d0a906def6da8746a8d7709c23a84232077518baff8779c",
         "size": 10803407
       },
@@ -249,7 +249,7 @@
       "version": "p11.197",
       "released": "2026-12-15",
       "asset": {
-        "url": "https://github.com/traidy2222/sixm/releases/download/p11.197/sixm-mod-p11.zip",
+        "url": "https://github.com/traidy2222/FasterMP/releases/download/p11.197/sixm-mod-p11.zip",
         "sha256": "56665340166dfb121aae83d0c6aa5d86560365139a299b8c0ae369f51537c3d7",
         "size": 11229322
       },
@@ -276,7 +276,7 @@
       "version": "p11.198",
       "released": "2026-12-16",
       "asset": {
-        "url": "https://github.com/traidy2222/sixm/releases/download/p11.198/sixm-mod-p11.zip",
+        "url": "https://github.com/traidy2222/FasterMP/releases/download/p11.198/sixm-mod-p11.zip",
         "sha256": "17ce5555365bb839ac92f324ea7042559efde528d4dcd241be434d893feec61f",
         "size": 12302129
       },

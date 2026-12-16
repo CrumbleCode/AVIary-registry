@@ -134,6 +134,31 @@
       "changelog": {
         "en": "Heavy Weight 0.25.0\r\n\r\nTen more body fat stages for Lucia and Jason, on top of the game's four: Chubby 1-4, High 1-5 and Max.\r\n\r\n- Body, face and clothes follow the stage, also in the wardrobe, the pause menu and on your companion\r\n- Gain and lose stages by eating, training and sleeping, kept per save\r\n- Belly physics, and arms that keep clear of wide hips\r\n- Muscle shows on top of the fat\r\n- Stage names in the Fitness app, names and weight in the pause menu\r\n\r\nNeeds Kerosene 0.10.0 or newer (tested with 0.10.0 and 0.11.0) and game build 1.0.2.1.\r\nTested under Vodka only. Story mode, offline.\r\n\r\nInstall: close the game, back up your saves, and copy the zip's \"mods\" folder over the one that h"
       }
+    },
+    {
+      "version": "0.27.3",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/sweetbellly/heavy-weight-kerosene/releases/download/0.27.3/HeavyWeight-0.27.3.zip",
+        "sha256": "231da373a74097dace19c930431835585f636ae309cc91252d877e19aa168e6b",
+        "size": 506844
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Kerosene/addons/heavy-weight/garments.ini"
+      ],
+      "changelog": {
+        "en": "A fix for arms while aiming, reported by @xkiragod-glitch. Thank you!\r\n\r\n## Fixed\r\n\r\n- **Arms no longer glitch when aiming at the bigger stages.** When Lucia or Jason raised a gun, the arm kept the push meant to keep a hanging arm off the hips for up to a second. On an arm pointing ahead, that push only twisted it, so the forearm dropped and the gun pointed at the ground. Now an arm that is well clear of hips, butt and thighs gets no push at all, and the push fades at once as an arm points forward. Hanging arms, and arms swinging back as you walk, are pushed just as before. (#3)\r\n\r\n## Good to know\r\n\r\nTested with Kerosene 0.13.0 (ViceHook 0.10.1), where Belly Physics and Arms Avoid Hips both "
+      }
     }
   ]
 }
