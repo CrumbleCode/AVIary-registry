@@ -362,6 +362,29 @@
       "changelog": {
         "en": "**0.38.1 includes all 0.38.0 features and reduces the work Modmee does in a single script tick.** If you already use 0.38.0, install this update directly.\n\n- Wardrobe loading now spreads indexing, label generation and sorting across ticks. The full list may take a little longer to appear.\n- Body and face updates share a scan for Jason and Lucia. Routine discovery checks up to 48 occupied slots per tick. New copies can take a few ticks to appear in busy scenes.\n- Hair collision and rig fitting stay active. Skeleton measurement logging is now off by default. Enable `rig_check=1` in `modmee.ini` only while collecting measurements.\n- The local diagnostic report now shows separate timings for war"
       }
+    },
+    {
+      "version": "0.38.4",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.38.4/ModmeeCharacterEditor-0.38.4-Universal.zip",
+        "sha256": "5ae3a653edeac9066016b69177d099bee88cf0501d9de4b9eb024609fb6019f0",
+        "size": 12627800
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Bounce can now recover when bones load late.** If Bounce is enabled and the first check finds no bones, Modmee checks again once a second, even if the skeleton and slot count stay the same. Once the bones load, Bounce can start without moving a slider.\n\nThis fix covers empty bindings only. It leaves partial bindings and your settings unchanged. The cause of the reported issue is still unknown.\n\n**Tested offline.** After ten seconds without bones, the replay recovered all four bones and matched a fresh binding for 240 frames. In-game verification is pending.\n\n### Install\n\nFor Windows x64 and game build 1.0.2.1. Close the game and launcher, back up your saves and profiles, extract the entire"
+      }
     }
   ]
 }

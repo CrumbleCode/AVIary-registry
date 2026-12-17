@@ -18,7 +18,9 @@
     "en": "Works by itself.",
     "nl": "Werkt vanzelf."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/rubidadium/show-me-the-logos/main/hero.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

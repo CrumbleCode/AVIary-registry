@@ -19,7 +19,9 @@
     "en": "Hold F2 to take off. F12 opens the menu, where you set up your radio or gamepad.",
     "nl": "Hou F2 in om op te stijgen. F12 opent het menu, waar je je zender of gamepad instelt."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/0x-denzel/LeonidaFPV/main/docs/cover.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

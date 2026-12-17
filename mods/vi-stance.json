@@ -283,6 +283,37 @@
       "changelog": {
         "en": "## Static suspension and parked cars\n\nDownload **VI-Stance-v0.8.4-alpha.1-windows-x64.zip** below. **One ZIP** includes the plugin, F6 panel, Stance phone app and all car and rim pictures.\n\n### What's new\n\n- **Static suspension:** switch between Airfit and Static per car. Static keeps your current stance and sharply limits suspension travel around each wheel's normal resting position. You can enable it without saving a preset first.\n- **Editable presets in both modes:** all ten adjustments, three preset slots and key bindings remain available. In Static, preset changes are immediate. Switch back to Airfit to restore normal suspension travel, smooth transitions and your automatic settings.\n- "
       }
+    },
+    {
+      "version": "0.8.5-alpha.1",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/embrayage/VI-Stance/releases/download/v0.8.5-alpha.1/VI-Stance-v0.8.5-alpha.1-windows-x64.zip",
+        "sha256": "9a68c1a8a35757115aea98cf86807d98c3e16013b0c222045ff65e84de5fee11",
+        "size": 32612165
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi-stance.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/vi-stance/**",
+          "to": "{exe}/plugins/vi-stance/"
+        },
+        {
+          "from": "scripts/lib/vise_stance_*",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Motorbike suspension, Airfit and Static\n\nDownload **VI-Stance-v0.8.5-alpha.1-windows-x64.zip** below. **One ZIP** includes the plugin, F6 panel, Stance phone app and matching car and rim pictures.\n\n### What's new for motorbikes\n\n- **Independent ride height:** adjust the front and rear in 5 mm steps. Both F6 and the phone adapt automatically to show the six supported settings: height, wheel diameter and tire width at each end.\n- **Airfit:** save three height presets, use your existing key bindings and choose **Both wheels**, **Front first** or **Rear first**. Automatic Moving, Stopped and Parked (engine off) presets are supported. Changing presets leaves wheel dimensions alone.\n- **Static:"
+      }
     }
   ]
 }

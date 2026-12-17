@@ -64,6 +64,110 @@
       "changelog": {
         "en": "## What's New in v1.2.8\n- **Speedometer beside other overlay mods (SixM and similar):** Villain-FPS now repairs its DXGI swapchain hooks when another D3D12 overlay mod replaces them, and chains to that mod so both draw. Fixes the speedometer not showing on some launchers (e.g. LMB) with SixM installed.\n- **Throwaway swapchains no longer hide the speedometer:** the overlay now draws on the swapchain that is actually presenting.\n- **Better `villain_fps.log`:** UTC timestamps on every line, plus swapchain creation, first draw, and hook-repair lines to make overlay conflicts easy to diagnose. Version banner fixed (said v1.2.6 in v1.2.7).\n\n> **Reminder (Windows / VODKA / Tequila / LARP):** Turn **OFF** any built-in launcher First-Person view setting (e.g. VODKA `Settings -> Effects & Camera -> First-person view`) so Villain-FPS can cycle camera modes cleanly.\n"
       }
+    },
+    {
+      "version": "1.2.7",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.7/villain_fps.dll",
+        "sha256": "9fc450cebd1f8e725e73317e02bf157de60f27ae09097d86f9c69cf5e08c3504",
+        "size": 657920
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain_fps.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain_fps.ini",
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.2.7\n- **Speedometer default position & transparency:** Moved default speedometer slightly higher (`speedometer_x = 98.0`, `speedometer_y = 84.0`) with default `speedometer_opacity = 0.80` so it no longer covers story prompts, text messages, or bottom-right camera hints.\n- **Editable speedometer position & opacity:** Configure `speedometer_opacity` (`0.1`–`1.0`), `speedometer_x` (`0`–`100%`), and `speedometer_y` (`0`–`100%`) live in `villain_fps.ini`.\n\n> **Reminder (Windows / VODKA / Tequila / LARP):** Turn **OFF** any built-in launcher First-Person view setting (e.g. VODKA `Settings -> Effects & Camera -> First-person view`) so Villain-FPS can cycle camera modes cleanly."
+      }
+    },
+    {
+      "version": "1.2.6",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.6/villain_fps.dll",
+        "sha256": "bd479561879b24003e72b7361dc55beb67cafd2f4d6af7289371d7af9f4b0b17",
+        "size": 656384
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain_fps.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain_fps.ini",
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "## Important: Launcher First-Person Setting\n\n> **Turn OFF any built-in First-Person setting in your launcher** (for example, VODKA **Settings -> Effects & Camera -> First-person view**, or press **F7** in-game) before using Villain-FPS. Leaving your launcher's built-in first-person toggle enabled forces first person and prevents switching back out via the Camera Menu (`CAMERA 1 / 2 / 3 / 4`).\n\n## What's New in v1.2.6\n\n- **Fixed in-car Camera Menu (`D-pad Down` + `Square` / `X`) blocked by Manual 6:** When holding `D-pad Down` to open GTA VI's HUD / Camera Menu in a vehicle, Manual 6 no longer swallows `Square` / `X` (default `manual_down`), so switching out of First Person (`CAMERA 1 / 2 / 3"
+      }
+    },
+    {
+      "version": "1.2.5",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.5/villain_fps.dll",
+        "sha256": "85d6fbe539eddd27abbe25e6830fe24c7acc30fd3b94adec33bc91244f0cf366",
+        "size": 656384
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain_fps.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain_fps.ini",
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.2.5\n\n### Manual 6 Gearbox Quality-of-Life\n- **More forgiving toggle chord:** Widened the `B + X` / `Circle + Square` simultaneous-press window from `150 ms` -> `250 ms` (and tap window to `300 ms`).\n- **Vehicle-lock log line:** Logs `manual6: locked onto player vehicle gearbox` in `villain_fps.log` as soon as the mod identifies your car's gearbox.\n\n### Included from v1.2.4\n- **Windows HDR speedometer:** Rec.709 -> Rec.2020 -> ST.2084 PQ (HDR10) and scRGB paper-white scaling (`hdr_paper_white_nits = 250`).\n- **DualSense / all-controller Manual 6 support:** Native `IGameInputReading::GetGamepadState` hook + PlayStation button names in `villain_fps.ini`.\n"
+      }
+    },
+    {
+      "version": "1.2.4",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.4/villain_fps.dll",
+        "sha256": "037c1b07087bc751805bf2553ccd09d03300d765381584f6b5c15fb95d7b6f41",
+        "size": 653824
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain_fps.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain_fps.ini",
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.2.4\n\n### Windows HDR Speedometer Fix\n- **Proper HDR10 PQ + scRGB paper-white scaling:** Speedometer overlay now converts sRGB -> Rec.2020 -> ST.2084 PQ on HDR10 (`R10G10B10A2_UNORM`) swapchains and linear `nits / 80` on scRGB (`R16G16B16A16_FLOAT`) swapchains instead of blitting raw sRGB at 10,000 nits.\n- **Live-reloaded `hdr_paper_white_nits = 250`** in `villain_fps.ini` (80–1000 nits, default 250).\n\n### DualSense / All-Controller Support for Manual 6 + Clutch\n- **Windows:** Hooks `IGameInputReading::GetGamepadState` directly (in addition to XInput fallback), so native **DualSense, DualSense Edge, DualShock 4, Xbox, and Switch Pro** controllers all work with Manual 6 + c"
+      }
     }
   ]
 }

@@ -64,6 +64,130 @@
       "changelog": {
         "en": "﻿# Leonida Registry v0.4.0\n\n**Yachts Baby! now sells the real static GTA VI superyachts, at their authentic in-game moorings.**\n\n- **Calypso** - $120M - Calypso-class 59 m superyacht at Starfish Island Roads, loaded through the real map IPLs `raulshouseboat_02` + `raulshouseboat_02_int`.\n- **Otaria** - $165M - the 59 m OTARIA party mega-yacht at Rialto Roads, loaded through map IPL `billionare_fun_calypso_yacht`.\n- **Undaunted** - $48M - the abandoned black-and-white cartel flybridge yacht at Bobcat Deep, 2 km west of Bobcat Key (the base game's stationary `dibnah` yacht).\n\nBuy-only like GTA V yachts: no registration, no small-boat stand-ins. Buying a superyacht requests its real map layer so the actual game yacht streams in at its true location; selling unloads it again. Owned yachts get gold/navy map blips at their fixed moorings, hull numbers (`YB-XXXX`), satirical private-club copy, a photo card, **Set GPS waypoint (Visit)** and **Broker buyback** (50%).\n\nThe six small Calder yacht-class models (Shasa, Torlan, CB69, Dibnah, Yakuruna, Marquis) are back on sale in **Berth Control**; v0.3.0 saves that owned them in Yachts Baby! migrate automatically to boats.\n\nAlso in this release:\n- New real in-game capture photos for Calypso/Otaria/Undaunted and their moorings (credited in `docs/image-credits.md`).\n- Fixed yacht map sprite loading for the gold `yacht.png` tile.\n- Docs, live-test log, validation and packaging updated for v0.4.0.\n\nSHA-256 of `leonida-registry-0.4.0.zip`: `6319ea1f0de2325af0c2139f9c2cdc68c3a62a484973f4a7266a31709078b0d1`\r\n"
       }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/bradl3y21/leonida-registry/releases/download/v0.3.0/leonida-registry-0.3.0.zip",
+        "sha256": "fd905cea46fe6b8ad7aee25de8ba621f3816150ccb34b37ffd2157d887151cf1",
+        "size": 3859062
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/phone-kit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/PhoneKit/phone-kit-host.exe",
+          "to": "{exe}/plugins/PhoneKit/",
+          "program": true
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿## Leonida Registry v0.3.0 — Yachts Baby!\n\nA new third phone app for the absurdly rich: **Yachts Baby!** — *\"Because you're worth it.\"*\n\n### Added\n- **Yachts Baby!** phone app with its own midnight-navy/champagne private-club theme, gold `YB` icon, art-deco sunburst/yacht header, `Chilling the champagne...` splash, gold focus rows and a dedicated gold/navy yacht map tile.\n- **Buy-only yacht brokerage** for the **real driveable GTA VI Yacht-class watercraft models**:\n  - Calder Shasa 35 — $2.4M (compact yacht)\n  - Calder Torlan 45 — $4.8M (compact sports yacht)\n  - Calder CB69 — $7.5M (catamaran yacht)\n  - Calder Dibnah 85 — $12.5M (superyacht)\n  - Calder Yakuruna 86 — $19.5M (superyacht)\n  "
+      }
+    },
+    {
+      "version": "0.2.2",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/bradl3y21/leonida-registry/releases/download/v0.2.2/leonida-registry-0.2.2.zip",
+        "sha256": "48048d1c879c9cf9d83b1039b8e39a3ddcba68b2e9340d49c780ff22a3982477",
+        "size": 3718062
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/phone-kit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/PhoneKit/phone-kit-host.exe",
+          "to": "{exe}/plugins/PhoneKit/",
+          "program": true
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿## Leonida Registry v0.2.2\n\nUX clarity pass for the Customs workshop's live 3D previews.\n\n### Changed\n- **Stored Customize screen** now always shows **Browse liveries** and **Body parts** rows, marked `Retrieve first`, with the note: `Live 3D only: retrieve the vehicle to see refits in the world.` Clicking a stored-state row explains that retrieval is required for live previews.\n- **Live Customize screen** marks both rows `Live vehicle` and states: `Live 3D preview: refits your retrieved vehicle in the world.`\n- **Livery browser** now states: `Live 3D preview: left/right refits your real aircraft.` and `Look behind the phone to see it; no preview images here.`\n- **Body parts browser** now s"
+      }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/bradl3y21/leonida-registry/releases/download/v0.2.1/leonida-registry-0.2.1.zip",
+        "sha256": "1ddbd1e5cd0746eb62df0ee10381a733ec67351bbe165c7d6c62d84508da8b4f",
+        "size": 3717791
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/phone-kit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/PhoneKit/phone-kit-host.exe",
+          "to": "{exe}/plugins/PhoneKit/",
+          "program": true
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿## Leonida Registry v0.2.1\n\nDirect **Browse liveries** and **Body parts** live-preview browsers for the Customs workshop.\n\n### Added\n- **Browse liveries**: paged live-preview browser over the model's LIVERY mod items (1,702 items on the P-996 LAZER), with 12 per page, 10-page jumps, random picker, Save ($1,200 list / $100 legacy 2% test scale) and Cancel preview restoring the original livery. Preview checks reject unsupported livery items instead of saving a dead choice. Liveries are numbered (`Livery #N`) because GTA VI 1.0.2.1 exposes livery items as hashes without display-name labels.\n- **Body parts**: named cosmetic mod slots (Badges, front/rear bumper, left/right wing, bonnet, roof, bo"
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/bradl3y21/leonida-registry/releases/download/v0.2.0/leonida-registry-0.2.0.zip",
+        "sha256": "9c140ae87851dc23a2289e2fd10795544588434e29bcbe4d10526f95673f67ee",
+        "size": 3710039
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/phone-kit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/PhoneKit/phone-kit-host.exe",
+          "to": "{exe}/plugins/PhoneKit/",
+          "program": true
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿## Leonida Registry v0.2.0\n\nFeature release for **GTA VI 1.0.2.1** on **VISE** — the aircraft & boat registry gets a phone-first **Customs workshop**.\n\n### New in v0.2\n- **Customize screen for owned aircraft and boats** — open any owned aircraft, helicopter or boat in Wing It / Berth Control and choose **Customize**.\n- **Respray** — pick Primary and Secondary colours from 12 named finishes (Vice Pink, Sunset Orange, Ocean Teal, Cobalt Blue, Emerald, Rosso Red, Midnight, Pearl White, Gold, Violet, Lime, Graphite) or Factory finish. The mod resolves the closest GTA VI paint mod item (`PAINT1_COLOUR` / `PAINT2_COLOUR`) for that vehicle's own mod kit via `_GET_PURCHASABLE_PAINT_RGB` and install"
+      }
     }
   ]
 }

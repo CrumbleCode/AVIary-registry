@@ -75,6 +75,29 @@
       "changelog": {
         "en": "No Filter: takes GTA VI's screen filters off.\n\n## What's new\n\n- **Heat haze.** The new `heat_haze` setting takes off the heat shimmer over hot roads and ground in the sun. Set it to `true` for off, or a number from 0 to 1 to keep part of it. It is `false` (the game's) by default.\n\n| Setting | Default | What it does |\n|---|---|---|\n| `vignette` | `true` | the dark edges and the darker top of the screen |\n| `colour_filter` | `true` | the warm yellow-green tint over the picture |\n| `film_grain` | `false` | film grain some screen effects add |\n| `lens_effects` | `false` | colour fringing and lens distortion some screen effects add |\n| `heat_haze` | `false` | the heat shimmer over hot roads and g"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/keiranross/nofilter/releases/download/v1.1.0/nofilter.luau",
+        "sha256": "b9cd2e5012274840e6d5d8b10bfa660197e0241615a3939b32e39188f0a08157",
+        "size": 12349
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "nofilter.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "No Filter: takes GTA VI's screen filters off.\n\n## What's new\n\n- **Part strength.** Each filter still takes `true` (off) or `false` (the game's), and now also a number from 0 to 1 for how much of the game's filter to keep: `vignette = 0.5` keeps half the vignette. A part-strength filter still follows the weather and the game's effects.\n- **Compare key.** Press **U** to see the game's own filters, and press it again to have yours back. Change or switch off the key with the new `compare_key` setting.\n\n| Setting | Default | What it does |\n|---|---|---|\n| `vignette` | `true` | the dark edges and the darker top of the screen |\n| `colour_filter` | `true` | the warm yellow-green tint over the pictur"
+      }
     }
   ]
 }

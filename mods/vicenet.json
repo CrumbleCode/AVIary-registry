@@ -259,6 +259,34 @@
       "changelog": {
         "en": "# ViceNet changelog\r\n\r\n## 2.1.30\r\n\r\n- **NPCs go with the flow.** When you ask someone to do something (come along, follow, help, have your back, get in, wait, go somewhere, do a job), they decide right away and act. They no longer quiz you about the plan, the reason, how long or what's in it for them. At most one short question per line, only when they really can't act without the answer, and never the same kind of question twice in a row. This applies to spoken dialogue, voice and text messages.\r\n- **Becoming a companion is easy.** BecomeCompanion now tells NPCs to say yes readily when asked, unless it truly goes against who they are or you wronged them. A short ask is enough. Before, it sa"
       }
+    },
+    {
+      "version": "2.1.47",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.1.47/ViceNet-2.1.47-vise.zip",
+        "sha256": "7f0340df985a082cc9df7d999180ef23eb1dbc9a39c0ed345e8387fc9da75640",
+        "size": 13276817
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.1.47-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.1.47-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**ViceNET – Major Changes (2.1.30 → 2.1.47)**\r\n\r\nThe following are the biggest changes across 18 releases, grouped by feature rather than version.\r\n\r\n**⚔️ Companion Combat**\r\n\r\n- **Improved Target Selection (2.1.38–2.1.46):** Companions now independently target nearby threats in all directions, including enemies behind them. Enemies attacking companions are prioritized. Companions distribute themselves across different enemies and reassess targets every second.\r\n\r\n- **Defensive Positioning (2.1.39–2.1.41):** Companions remain within a defensive perimeter around the player without unnecessarily disengaging from combat.\r\n\r\n- **Friendly Hostility Correction:** If the game causes a companion to "
+      }
     }
   ]
 }

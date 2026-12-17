@@ -269,6 +269,53 @@
       "changelog": {
         "en": "**Customize every weapon, Search All and Favorites, an Item Spawner, each vehicle's own picture, and the game's stuck weather fixed.** Weapons > Customize Weapons fits every part, finish, color and camo the game has on your guns, the game's own way, and you see it on the gun at once; Search All finds anything in the menu as you type; Favorites keeps your own shortlist; the Item Spawner brings back any of 1,627 items you missed; and the Vehicle Spawner shows each vehicle's own picture from the game.\n\n**Your guns, your way.** 85 weapons, every slot as a list with what each part does to Handling, Accuracy and Range, every color (192 a region), coating, wood stain, camo and pattern, the 639 buil"
       }
+    },
+    {
+      "version": "0.13.1-alpha",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.13.1-alpha/Kerosene-0.13.1-alpha-larp.zip",
+        "sha256": "c52a9c74a5204abc10d77c9ac7b42534f9a026adea42d8bdcd27c3c6240cf1ba",
+        "size": 9073383
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Kerosene.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Kerosene/*.txt",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/banner.png",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/locales/**",
+          "to": "{mods}/Kerosene/locales/"
+        },
+        {
+          "from": "mods/Kerosene/pricedown/**",
+          "to": "{mods}/Kerosene/pricedown/"
+        },
+        {
+          "from": "mods/Kerosene/themes/**",
+          "to": "{mods}/Kerosene/themes/"
+        },
+        {
+          "from": "mods/Kerosene/xmas/**",
+          "to": "{mods}/Kerosene/xmas/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Jason and Lucia stay themselves across restarts, Wear Their Look holds and can be changed, and spawning works at every point of the story.** A save made as another model no longer brings Jason or Lucia back faceless or invisible, and a broken load repairs itself; a look from Wear Their Look keeps its face and body and takes masks, hats and clothes from the Wardrobe, the weapon wheel or the game's own wardrobe; and vehicles, animals and model changes work in the chapters where they failed.\n\n**Controllers and keyboards work in the game's own menus again** (RB and d-pad Left in the pause menu, map and photo mode), a key Windows thinks is held no longer runs the menu away, and Fix Game Weather"
+      }
     }
   ]
 }

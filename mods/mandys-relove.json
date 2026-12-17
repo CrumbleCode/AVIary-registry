@@ -61,6 +61,81 @@
       "changelog": {
         "en": "## What's new\r\n- **Added:** Mandy and Lucia change names in the game's texts, such as messages and objectives, in the language you play in.\r\n- **Added:** Mandy and Lucia change contacts in the phone, with their names and pictures.\r\n- **Fixed:** there are no longer two Mandys in the story. Where Mandy appears as herself, she is now shown as Lucia.\r\n- **Fixed:** bug while dodging when playing as Mandy.\r\n\r\n## Installation\r\n1. Back up your saves.\r\n2. Download **[mandy-love.asi](https://github.com/Chaneklaus/Mandys-ReLove/releases/download/v1.2.0/mandy-love.asi)** below. This is the only file you need.\r\n3. Copy it into the VISE `plugins` folder, replacing the old one if you have it.\r\n\r\nTested with Xbox version 1.0.2.1, vodka 0.7.3 and VISE 0.4.0. Based on Mandy Love by Cosatal and Protagonist Swap Mod by Sweet-Victory. Item tables by **KLVS and Z-ROX**.\r\n"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Chaneklaus/Mandys-ReLove/releases/download/v1.3.0/mandy-love.asi",
+        "sha256": "5d10516c0108c1535452dac65f0d0c4429528dea5a7256fda3306d43fdb68c7b",
+        "size": 1349632
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mandy-love.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/protagonist-swap.ini"
+      ],
+      "changelog": {
+        "en": "## What's new\n- **Added:** Mandy's **M** on the map. Lucia's markers now show the M instead of the L.\n- **Fixed:** Lucia's portrait showing up instead of Mandy's when you hold right on the D-pad. Thanks to SireRoxas for the report!\n\n## Installation\n1. Back up your saves.\n2. Download **[mandy-love.asi](https://github.com/Chaneklaus/Mandys-ReLove/releases/download/v1.3.0/mandy-love.asi)** below. This is the only file you need.\n3. Copy it into the VISE `plugins` folder, replacing the old one if you have it.\n\nTested with Xbox version 1.0.2.1, vodka 0.7.3 and VISE 0.4.0. Based on Mandy Love by Cosatal and Protagonist Swap Mod by Sweet-Victory. Item tables by **KLVS and Z-ROX**.\n"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Chaneklaus/Mandys-ReLove/releases/download/v1.1.0/mandy-love.asi",
+        "sha256": "8805f65a592704c89bb720833f7793845b21a5f1d481da93e7c2ad8a18390850",
+        "size": 1197056
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mandy-love.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/protagonist-swap.ini"
+      ],
+      "changelog": {
+        "en": "## What's new\n- **Added:** support for hairstyles. The ones from the salon, the mirror and the story now show on Mandy, with their hair colours and make-up.\n- **Fixed:** interactions when playing as Mandy. She can talk to people and fight again.\n\n## Installation\n1. Back up your saves.\n2. Download **[mandy-love.asi](https://github.com/Chaneklaus/Mandys-ReLove/releases/download/v1.1.0/mandy-love.asi)** below. This is the only file you need.\n3. Copy it into the VISE `plugins` folder, replacing the old one if you have it.\n\nTested with Xbox version 1.0.2.1, vodka 0.7.3 and VISE 0.4.0. Based on Mandy Love by Cosatal and Protagonist Swap Mod by Sweet-Victory. Item tables by **KLVS and Z-ROX**.\n"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Chaneklaus/Mandys-ReLove/releases/download/v1.0.0/mandy-love.asi",
+        "sha256": "1eeb7e37c483ab053ae94c2cde33f8aafe5fe81e861c5c10502e6a8dc711c255",
+        "size": 1156608
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mandy-love.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/protagonist-swap.ini"
+      ],
+      "changelog": {
+        "en": "Mandy takes Lucia's place in story mode, with her own face, hair and facial animations. Outfits change with the scene. Lucia's voice stays the same.\n\n## Installation\n1. Back up your saves.\n2. Download **[mandy-love.asi](https://github.com/Chaneklaus/Mandys-ReLove/releases/download/v1.0.0/mandy-love.asi)** below. This is the only file you need.\n3. Copy `mandy-love.asi` into the VISE `plugins` folder.\n\nOn first launch, the mod creates `protagonist-swap.ini` next to the plugin.\n\nThe source archives include the code, README, GPL license and attribution notice. You can skip them for installation.\r\n\r\n## Compatibility\nThe only reported test setup was Xbox version 1.0.2.1 with vodka 0.5.4 and VISE 0"
+      }
     }
   ]
 }

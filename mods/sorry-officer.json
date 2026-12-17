@@ -13,6 +13,7 @@
     "en": "Police pull you over for speeding and red lights: take the ticket or drive off.",
     "nl": "De politie zet je aan de kant voor te hard rijden en rood licht: neem de boete of rij weg."
   },
+  "description": {},
   "how_to_use": {
     "en": "Speed past a police car. When it follows you with its lights on, pull over and stop, and wait for the officer.",
     "nl": "Rij te hard langs een politieauto. Volgt hij je met zwaailicht, ga dan aan de kant staan en wacht op de agent."
@@ -51,6 +52,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Sorry Officer!: police in GTA VI pull you over for speeding and running red lights.\n\n## What it does\n\n- **Speeding and red lights.** A police car that sees you speeding (past the road's own speed limit) or driving through a red light waits until you've driven past it, then lights you up.\n- **A real traffic stop.** Pull over: the police car parks behind you, the officer walks to your window and writes a ticket listing what you did and the fine. Then they drive on.\n- **Drive off and you're wanted.** Don't stop, or drive away during the stop, and you get a wanted level (2 by default).\n- **More police on the road.** The game has few police cars, so Sorry Officer! keeps extra patrols driving around near you (4 by default, 0 for none).\n- Nothing happens while you're already wanted, driving a police car, or on duty in viDuty.\n\n| Setting | Default | What it does |\n|---|---|---|\n| `speeding` / `red_lights` | `true` | what police pull you over for |\n| `speed_slack_mph` | `8` | how far over the limit you may go |\n| `metric` | `false` | km/h on the ticket |\n| `police_see_m` | `60` | how near a police car must be to see it |\n| `wanted_if_you_drive_off` | `2` | wanted level for driving off; `0` lets you get away |\n| `wanted_over_mph` | `60` | this far over, you're wanted at once; `0` never |\n| `extra_patrols` | `4` | extra police patrols near you; `0` for none |\n\n## Install\n\nYou need GTA VI **1.0.2.1** on PC and [VISE](https://github.com/letilav0/VISE) **v0.4.0** or newer.\n\n1. Download **`sorryofficer.luau`** below.\n2. Copy it into the `scripts` folder VISE loads Luau scripts from.\n3. Start the game, or carry on playing: VISE loads it at once.\n\nSee the [README](https://github.com/keiranross/sorryofficer#readme) for more.\n"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/keiranross/SorryOfficer/releases/download/v1.1.0/sorryofficer.luau",
+        "sha256": "262acd2e1b9868f1c964a9cef0d888bb59e4fc19b4cfeabbd20d8b85d9af11b4",
+        "size": 44714
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sorryofficer.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Sorry Officer! 1.1.0: tickets cost money, and police pull over other drivers too.\n\n## What's new\n\n- **The ticket costs money.** The fine comes out of your cash, and out of your bank when your cash isn't enough. The ticket says where it was paid from. Needs VISE **v0.5.2** or newer; with an older VISE you keep your money. `pay_tickets = false` turns it off.\n- **Drive on once you have the ticket.** Leaving right after the ticket came up could make you wanted, because the stop was still running while the officer walked back to his car. Now the stop just ends. Driving off before you get the ticket still makes you wanted.\n- **Police pull over other drivers.** A police car near you that sees someo"
       }
     }
   ]

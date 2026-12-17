@@ -67,6 +67,34 @@
       "changelog": {
         "en": "First release of Radio Wheel, for GTA VI build 1.0.2.1 (Xbox Series) on vodka with ViceHook.\n\n**Install:** copy the contents of the zip's `mods` folder into your `mods` folder, next to `ViceHook.dll`. See the [README](https://github.com/qub3d2/gta6-radio-wheel#install).\n\n**Good to know**\n- Station logos and the game's font aren't included. The README shows how to make them from your own copy of the game.\n- The controller combo needs ViceHook built with the patch in this repository, and hasn't been fully tested in game.\n"
       }
+    },
+    {
+      "version": "0.10.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/qub3d2/gta6-radio-wheel/releases/download/v0.10.0/RadioWheel-v0.10.0.zip",
+        "sha256": "8fba951be64cfaff8ec56c42300c86a049ba3755e5e8f9c50a0c765f027a71ee",
+        "size": 302043
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/RadioWheel.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/RadioWheel/**",
+          "to": "{mods}/RadioWheel/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/RadioWheel.ini"
+      ],
+      "changelog": {
+        "en": "For GTA VI build 1.0.2.1 (Xbox Series) on vodka with ViceHook.\n\n**New**\n- **Works with [GTA6 Custom Radio](https://github.com/kunaiss/GTA-6-Custom-Radio-Station):** its Custom station is on the wheel, with the song and artist you're playing (in vehicles).\n- **Saved looks:** save how the wheel looks and switch between looks in Menyoo, with a GTA V preset included.\n- **Your own fonts:** the game's, any font installed in Windows, or a `.ttf` file.\n- **Ring color from the logo** of the selected station.\n- **Quick tap** of the wheel key goes back to the last station.\n- **Podcasts remember your place** after you close the game, and finished episodes are marked.\n- **Choose your own controller combo"
+      }
     }
   ]
 }
