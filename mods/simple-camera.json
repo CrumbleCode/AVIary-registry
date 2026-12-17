@@ -18,8 +18,8 @@
     "nl": "Dit is de ViceHook-versie. De ReShade-onderdelen (scherptediepte, renderen naar beelden) uit de zip van de maker worden niet geïnstalleerd."
   },
   "how_to_use": {
-    "en": "In the game, press F1 (controller: LB + RB) to open the menu.",
-    "nl": "Druk in het spel op F1 (controller: LB + RB) om het menu te openen."
+    "en": "In the game, press F1 (controller: RB + D-pad right) to open the menu.",
+    "nl": "Druk in het spel op F1 (controller: RB + D-pad rechts) om het menu te openen."
   },
   "images": [
     "https://raw.githubusercontent.com/crxhvrd/simplecameraVI/main/banner.png",

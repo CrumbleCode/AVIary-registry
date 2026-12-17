@@ -30,7 +30,8 @@
   },
   "requires": [
     {
-      "id": "vicehook"
+      "id": "vicehook",
+      "min": "0.10.0"
     }
   ],
   "conflicts": [],

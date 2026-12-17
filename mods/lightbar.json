@@ -18,13 +18,15 @@
     "nl": "Gebruikt de eigen sireneknop van het spel, dus werkt hetzelfde met controller en toetsenbord. Stopt ook het sirenegeluidje als je de linkerstick omhoog duwt."
   },
   "how_to_use": {
-    "en": "In an emergency vehicle, press the siren button: once for lights, again for the siren, again to switch off.",
-    "nl": "Druk in een hulpvoertuig op de sireneknop: één keer voor licht, nog eens voor de sirene, nog eens om uit te zetten."
+    "en": "In an emergency vehicle, press the siren button: once for lights, again for the siren, again to switch off. O switches everything off at once.",
+    "nl": "Druk in een hulpvoertuig op de sireneknop: één keer voor licht, nog eens voor de sirene, nog eens om uit te zetten. Met O gaat alles meteen uit."
   },
   "images": [],
   "claims": {
     "files": [],
-    "hotkeys": []
+    "hotkeys": [
+      "O"
+    ]
   },
   "requires": [
     {

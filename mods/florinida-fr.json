@@ -218,6 +218,10 @@
         {
           "from": "Florinida FR-station.ini",
           "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR-streets.ini",
+          "to": "{mods}/"
         }
       ],
       "keep_on_update": [

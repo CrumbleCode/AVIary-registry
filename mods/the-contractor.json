@@ -14,8 +14,8 @@
     "nl": "Huurmoordcontracten als app op je telefoon: doelwitten, vermommingen, stille kills, een klus op een jacht en betaling op je bank."
   },
   "description": {
-    "en": "Beta. Made for VISE 0.5.0 on VODKA. It uses the helper plugin of the VICEHUSTLING drug dealing mod (drug-inv.asi) for payments, so that mod comes along. aVIary installs only the Contractor's own files and leaves VISE to the VISE mod. GPL-3.0 with extra terms that keep the author's name; its pictures are the author's.",
-    "nl": "Bèta. Gemaakt voor VISE 0.5.0 op VODKA. Hij gebruikt de hulpplugin van de drugsdealmod VICEHUSTLING (drug-inv.asi) voor betalingen, dus die mod komt mee. aVIary installeert alleen de eigen bestanden van de Contractor en laat VISE aan de VISE-mod over. GPL-3.0 met extra voorwaarden die de naam van de maker beschermen; de afbeeldingen zijn van de maker."
+    "en": "Beta. Made for VISE 0.5.0 on VODKA. Since beta 7 it brings its own copy of the helper plugin it needs for payments, so the VICEHUSTLING mod is no longer needed; if you have that mod, its plugin is used. aVIary installs only the Contractor's own files and leaves VISE to the VISE mod. GPL-3.0 with extra terms that keep the author's name; its pictures are the author's.",
+    "nl": "Bèta. Gemaakt voor VISE 0.5.0 op VODKA. Sinds bèta 7 zit de hulpplugin voor betalingen erbij, dus de mod VICEHUSTLING is niet meer nodig; heb je die mod wel, dan wordt zijn plugin gebruikt. aVIary installeert alleen de eigen bestanden van de Contractor en laat VISE aan de VISE-mod over. GPL-3.0 met extra voorwaarden die de naam van de maker beschermen; de afbeeldingen zijn van de maker."
   },
   "how_to_use": {
     "en": "Take your phone out (Up arrow or D-pad up) and tap the cicada tile, or press RB (Q or mouse button 5).",
@@ -35,9 +35,6 @@
     {
       "id": "vise",
       "min": "0.5.0"
-    },
-    {
-      "id": "vicehustling"
     }
   ],
   "conflicts": [],
@@ -212,6 +209,14 @@
         {
           "from": "The Contractor by ZazaTsar/files/scripts/lib/disguise/**",
           "to": "{exe}/scripts/lib/disguise/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-helper.bin",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor_moves.luau",
+          "to": "{exe}/scripts/"
         }
       ],
       "keep_on_update": [],

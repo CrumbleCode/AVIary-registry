@@ -417,6 +417,10 @@
         {
           "from": "VISE-Runner-Bundle-0.7.0-windows-x64/scripts/lib/**",
           "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.7.0-windows-x64/plugins/locales/*.json",
+          "to": "{exe}/plugins/locales/"
         }
       ],
       "keep_on_update": [
