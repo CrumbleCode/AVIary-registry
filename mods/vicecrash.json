@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "vicecrash",
+  "name": "ViceCrash",
+  "author": "PEVsufferer",
+  "homepage": "https://github.com/PEVsufferer/ViceCrash",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Tells you after a crash which mod or which graphics problem caused it.",
+    "nl": "Vertelt je na een crash welke mod of welk grafisch probleem de oorzaak was."
+  },
+  "description": {
+    "en": "Reports stay on your PC. Share only the Markdown report: the .dmp file holds pieces of memory.",
+    "nl": "Rapporten blijven op je pc. Deel alleen het Markdown-rapport: in het .dmp-bestand zitten stukken geheugen."
+  },
+  "how_to_use": {
+    "en": "Just play. After a crash the report opens by itself.",
+    "nl": "Speel gewoon. Na een crash opent het rapport vanzelf."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/PEVsufferer/ViceCrash/main/assets/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "viceasi"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceCrash/releases/download/v1.2.0/ViceCrash-v1.2.0-win64.zip",
+        "sha256": "65cdf5e0c396db177fba241d058f922e73400c643bb80134884d17f1c7243826",
+        "size": 863511
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceCrash.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceCrashUI.exe",
+          "to": "{exe}/plugins/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Part of [ViceSuite](https://github.com/PEVsufferer/ViceSuite): ViceSuite branding, a conflict-free keymap, settings and logs under `%LOCALAPPDATA%\\ViceSuite\\`, and safer D3D12/WndProc hook sharing between the suite mods.\n\nBuilt from `main` with Release x64 (0 warnings), and all unit tests passed. The UIs were checked visually in a headless D3D12/D3D11 test harness on a hidden desktop (all overlays open at once, 1920x1080), not yet in the game itself.\n\n**Full Changelog**: https://github.com/PEVsufferer/ViceCrash/compare/v1.1.0...v1.2.0\n\n### Asset update (2026-12-13)\nThe zip attached here was rebuilt from `main` and differs from the `v1.2.0` tag:\n- ViceCrashUI: GPU tab no longer shows an empty `Driver:` line or an empty shared-memory line for reports that don't record them.\n- ViceCrashUI: a hovered tab is now brighter than the selected tab instead of dimmer.\n"
+      }
+    }
+  ]
+}

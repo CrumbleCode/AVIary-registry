@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "any-rack",
+  "name": "AnyRack",
+  "author": "TripsHD",
+  "homepage": "https://github.com/TripsHD/AnyRack",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "See everything a clothing store sells at any rack, sorted into tabs.",
+    "nl": "Bekijk bij elk rek alles wat een kledingwinkel verkoopt, verdeeld over tabbladen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open any rack in a clothing store.",
+    "nl": "Open een rek in een kledingwinkel."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/TripsHD/AnyRack/main/docs/screenshots/baseball-caps-tab.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/TripsHD/AnyRack/releases/download/v1.0.0/AnyRack-1.0.0.zip",
+        "sha256": "82f7419ba31dd02e113cde3dabdd1a6be640836db3914182bdefc26adc0904c0",
+        "size": 114255
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AnyRack.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "AnyRack.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/AnyRack.ini"
+      ],
+      "changelog": {
+        "en": "First release.\r\n\r\nAt any rack of a clothing store, the store menu shows everything **that store** sells, in one tab per rack of the store (Track Jackets, T-Shirts, Baseball Caps ...), at the game's normal prices. Jason and Lucia.\r\n\r\n**Install:** copy `AnyRack.dll` and `AnyRack.ini` from the zip into the `mods` folder beside `larp.exe` / `vodka.exe`. Back up your saves first.\r\n\r\n**Needs:** GTA VI 1.0.2.1 on a larp-based runner. Tested on LarpCity; reports from Vodka and other forks welcome.\r\n\r\nSettings: `all_racks=0` turns it off, `tabs=0` gives one long list, `debug=1` for bug reports.\r\n\r\nSHA-256 (also in `SHA256SUMS.txt`):\r\n```\r\n82f7419ba31dd02e113cde3dabdd1a6be640836db3914182bdefc26adc0904c0  AnyRack-1.0.0.zip\r\nd5543af8161c99953b6cbc94b31ca4c70315d4affad6bce0411213b937ae20aa  AnyRack.dll\r\n```"
+      }
+    }
+  ]
+}

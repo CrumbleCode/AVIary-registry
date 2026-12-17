@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "leonida-rebalance",
+  "name": "Leonida Rebalance (Keys)",
+  "author": "C1yHAX",
+  "homepage": "https://github.com/C1yHAX/Leonida-Rebalance",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Buy vehicles and property, rent hangars and manage your money on the phone. In German.",
+    "nl": "Koop voertuigen en vastgoed, huur hangars en beheer je geld op de telefoon. In het Duits."
+  },
+  "description": {
+    "en": "The author advises a separate test save.",
+    "nl": "De maker raadt een aparte testsave aan."
+  },
+  "how_to_use": {
+    "en": "Open the phone and choose the turquoise key icon, or press F3 with the phone closed.",
+    "nl": "Open de telefoon en kies het turquoise sleutelicoon, of druk op F3 met de telefoon dicht."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/C1yHAX/Leonida-Rebalance/releases/download/v0.3.0/Leonida-Rebalance-0.3.0-Keys.zip",
+        "sha256": "c4e6f5d906c9f0c3a1e01fbef7a9b67c80e4e6a3d8d5d4159f74297ae65d251f",
+        "size": 127594
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Leonida Rebalance · Keys\n\nMit **Keys** kaufst du Fahrzeuge und Immobilien vom Spielhandy aus. Für Flugzeuge und Boote mietest du einen Hangar oder Liegeplatz. Dein Fuhrpark, deine Gebäude und dein Flexkonto gehören zum jeweiligen Story-Spielstand.\n\n**GTA VI 1.0.2.1 · Windows x64 · Story-Modus · Deutsche Oberfläche**\n\n[English installation guide](https://github.com/C1yHAX/Leonida-Rebalance/blob/v0.3.0/docs/Guide.en.md) · [Deutsches Handbuch](https://github.com/C1yHAX/Leonida-Rebalance/blob/v0.3.0/docs/Handbuch.md) · [Händler und Preise](https://github.com/C1yHAX/Leonida-Rebalance/blob/v0.3.0/docs/Standorte.md)\n\n### Welche ZIP brauche ich?\n\n| Deine Installation | Download |\n| --- | --- |\n| VODKA ohne vorhandenen XInput-Loader | **[VODKA-ZIP mit VISE 0.6.0](https://github.com/C1yHAX/Leonida-Rebalance/releases/download/v0.3.0/Leonida-Rebalance-0.3.0-VODKA.zip)** · VISE startet ausgeschaltet |\n| VISE 0.6.0 oder Leonida Exchange 1.0.1 bereits installiert | **[Keys-ZIP ohne Loader](https://github.com/C1yHAX/Leonida-Rebalance/releases/download/v0.3.0/Leonida-Rebalance-0.3.0-Keys.zip)** · bestehende Konfiguration behalten |\n\nDie beiden ZIPs enthalten dieselbe Mod. **Eine ZIP genügt.** Die automatisch erzeugten „Source code“-Archive sind für die Entwicklung bestimmt. Spiel und Launcher sind separat erforderlich.\n\n### Was ist dabei?\n\n- 11 Händler, 78 kaufbare Modelle, acht Wohnimmobilien, zwei zusätzliche Garagen, drei Hangars und drei Marinas.\n- Flexkonto, Tresore, Outfitplätze und ein wählbarer Wohnsitz. In geeigneten Innenräumen lassen sich Schlaf- und Duschanimationen des Spiels anfordern.\n- Drei Storygaragen bleiben reguläre Belohnungen. In der bereits zugänglichen unteren Sky Garage oder einer passenden eigenen Halle lassen sich bis zu zehn Fahrzeuge anfordern.\n- Fahrzeuge in der Nachbarschaft und an Werkstätten öffnen. Erkannte Missionsfahrzeuge und geschützte Storyorte sind ausgenommen.\n\n### Erster Start\n\n1. Spiel schließen und Spielstand sichern. Bei einer frischen"
+      }
+    }
+  ]
+}

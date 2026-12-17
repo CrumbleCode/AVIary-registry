@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "leonida-registry",
+  "name": "Leonida Registry",
+  "author": "bradl3y21",
+  "homepage": "https://github.com/bradl3y21/leonida-registry",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Buy and register planes, boats and yachts with three apps on the phone.",
+    "nl": "Koop en registreer vliegtuigen, boten en jachten met drie apps op de telefoon."
+  },
+  "description": {
+    "en": "Uses 300 to 500 MB of extra memory once an app is open.",
+    "nl": "Gebruikt 300 tot 500 MB extra geheugen zodra een app open is."
+  },
+  "how_to_use": {
+    "en": "Open the phone and choose Wing It, Berth Control or Yachts Baby!.",
+    "nl": "Open de telefoon en kies Wing It, Berth Control of Yachts Baby!."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/bradl3y21/leonida-registry/releases/download/v0.4.0/leonida-registry-0.4.0.zip",
+        "sha256": "6319ea1f0de2325af0c2139f9c2cdc68c3a62a484973f4a7266a31709078b0d1",
+        "size": 4172961
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/phone-kit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/PhoneKit/phone-kit-host.exe",
+          "to": "{exe}/plugins/PhoneKit/",
+          "program": true
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿# Leonida Registry v0.4.0\n\n**Yachts Baby! now sells the real static GTA VI superyachts, at their authentic in-game moorings.**\n\n- **Calypso** - $120M - Calypso-class 59 m superyacht at Starfish Island Roads, loaded through the real map IPLs `raulshouseboat_02` + `raulshouseboat_02_int`.\n- **Otaria** - $165M - the 59 m OTARIA party mega-yacht at Rialto Roads, loaded through map IPL `billionare_fun_calypso_yacht`.\n- **Undaunted** - $48M - the abandoned black-and-white cartel flybridge yacht at Bobcat Deep, 2 km west of Bobcat Key (the base game's stationary `dibnah` yacht).\n\nBuy-only like GTA V yachts: no registration, no small-boat stand-ins. Buying a superyacht requests its real map layer so the actual game yacht streams in at its true location; selling unloads it again. Owned yachts get gold/navy map blips at their fixed moorings, hull numbers (`YB-XXXX`), satirical private-club copy, a photo card, **Set GPS waypoint (Visit)** and **Broker buyback** (50%).\n\nThe six small Calder yacht-class models (Shasa, Torlan, CB69, Dibnah, Yakuruna, Marquis) are back on sale in **Berth Control**; v0.3.0 saves that owned them in Yachts Baby! migrate automatically to boats.\n\nAlso in this release:\n- New real in-game capture photos for Calypso/Otaria/Undaunted and their moorings (credited in `docs/image-credits.md`).\n- Fixed yacht map sprite loading for the gold `yacht.png` tile.\n- Docs, live-test log, validation and packaging updated for v0.4.0.\n\nSHA-256 of `leonida-registry-0.4.0.zip`: `6319ea1f0de2325af0c2139f9c2cdc68c3a62a484973f4a7266a31709078b0d1`\r\n"
+      }
+    }
+  ]
+}

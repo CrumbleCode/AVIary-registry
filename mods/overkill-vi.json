@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "overkill-vi",
+  "name": "Overkill VI",
+  "author": "WinterMeat",
+  "homepage": "https://github.com/WinterMeat/OverkillVI",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Heavy hits take limbs off, with a kill cam. Very violent.",
+    "nl": "Zware treffers kosten ledematen, met een kill cam. Erg gewelddadig."
+  },
+  "how_to_use": {
+    "en": "The first time you play, a window walks you through the settings. Later: the Overkill pages in the VISE menu.",
+    "nl": "Bij de eerste keer spelen loopt een venster de instellingen met je door. Later: de Overkill-pagina's in het VISE-menu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.3.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/WinterMeat/OverkillVI/releases/download/v1.3.0/OverkillVI-1.3.0.zip",
+        "sha256": "2b26ba6b29e7663f95b91bfa8de1f492c3384bc2db124f525174f62aa866f3f9",
+        "size": 211017
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "overkill.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "overkill.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/overkill.ini"
+      ],
+      "changelog": {
+        "en": "Overkill now runs with Kerosene as well as VISE, and a new setup guide walks you through its settings.\n\n## New\n\n- **Works with Kerosene.** The same `overkill.asi` now runs under VISE or under [Kerosene](https://kerosene.gg/) (through ViceHook, the script hook Kerosene installs). With Kerosene, all of Overkill's pages appear in Kerosene's menu under **Addons > Overkill**: the main page, Kill cam, Weapons and gore, and Presets.\n- **Setup guide.** The first time you play with Overkill, a window opens and walks you through the main settings in seven short steps:\n  - how easily limbs come off\n  - what happens after a limb comes off\n  - who is left alone\n  - the kill cam, and the kill cam for each kind of kill\n  \n  Each step explains its settings and lets you change them on the spot. Reopen the guide any time from **Open the setup guide**, the top row of the Overkill menu.\n  - **Controls:** keyboard arrows, Enter, Backspace and Esc, or a pad's d-pad, A and B.\n  - **Input:** under Kerosene the game takes no input while the guide is open. Under VISE it holds the game's input as much as VISE's own menu does, so your character may still move.\n\n## Install or update\n\nClose the game and copy `overkill.asi` into **one** of these:\n\n- **VISE:** its `plugins` folder (for VODKA, `%LOCALAPPDATA%\\VODKA\\plugins`).\n- **Kerosene:** its `mods` folder, next to `Kerosene.asi` and `ViceHook.dll`.\n\nDon't install it in both.\n\nWhen updating, keep your existing `overkill.ini`: new settings get their defaults, and the guide opens once.\n\nRequires GTA VI 1.0.2.1. Don't run it together with GoreVI.\n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "mobile-safehouse-rv",
+  "name": "Mobile Safehouse RV",
+  "author": "Alexd13trich",
+  "homepage": "https://github.com/Alexd13trich/gta6-mobile-safehouse-rv",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Call a camper and use it as a safehouse by the road: sleep, save and change clothes.",
+    "nl": "Roep een camper op en gebruik hem langs de weg als schuilplaats: slapen, opslaan en omkleden."
+  },
+  "how_to_use": {
+    "en": "Press F12 or use the Nomad RV app on the phone, then stand next to the camper.",
+    "nl": "Druk op F12 of gebruik de app Nomad RV op de telefoon en ga naast de camper staan."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F12"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Alexd13trich/gta6-mobile-safehouse-rv/releases/download/v1.0.1/MobileSafehouseRV-v1.0.1.zip",
+        "sha256": "88f386a8439eebc0d5bf9c10462162ce7be459bcd944e68528a714b80c9b87a2",
+        "size": 580210
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MobileSafehouseRV.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Config.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Config.ini"
+      ],
+      "changelog": {
+        "en": "### Bug Fix\n- Replaced unverified \\CLOCK::ADD_TO_CLOCK_TIME\\ with ViceHook-verified \\CLOCK::SET_CLOCK_TIME\\ during RV Sleep to prevent persistent black screen flickers and texture/rendering stuttering after time skips.\n- Allowed \\SleepAdvanceHours=0\\ in \\Config.ini\\ to optionally disable time-skipping while keeping \\7\\ as the default.\n\n### Installation\nCopy \\ViceHook.dll\\, \\MobileSafehouseRV.asi\\, and \\Config.ini\\ from the zip into \\%LOCALAPPDATA%\\AmericasLauncher\\sources\\vodka\\target\\release\\mods\\\\\\."
+      }
+    }
+  ]
+}

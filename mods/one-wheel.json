@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "one-wheel",
+  "name": "One Wheel",
+  "author": "tv7",
+  "homepage": "https://github.com/tv7/OneWheel",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Change clothes and save loadouts on the game's own wheel; the guns you carry stay hidden.",
+    "nl": "Wissel van kleding en bewaar uitrustingen op het wiel van het spel; je wapens blijven onzichtbaar."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Hold LB (Tab) and press RB (Q) twice for the clothes page.",
+    "nl": "Hou LB (Tab) in en druk twee keer op RB (Q) voor de kledingpagina."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/tv7/OneWheel/main/docs/img/clothes.jpg",
+    "https://raw.githubusercontent.com/tv7/OneWheel/main/docs/img/loadout.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.3.3"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/tv7/OneWheel/releases/download/v1.0.0/OneWheel-1.0.0.zip",
+        "sha256": "d3f58f8d84470e66aef09c0a25a52007d5169dfffd61c7c1c5a0065ca39659cc",
+        "size": 384370
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "OneWheel/OneWheel.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/OneWheel.ini"
+      ],
+      "changelog": {
+        "en": "First release.\n\n- Two new pages on the game's own wheel: **CLOTHES** and **LOADOUT**\n- Guns you carry aren't drawn or noticed until you take them in your hand\n- Follows your keyboard layout, mouse and pad buttons\n\n**You need** GTA VI (Xbox Series 1.0.2.1), and [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest), the loader. If you use Kerosene, you already have it.\n\n**[⬇ Download ViceHook](https://github.com/0x000NULL/vicehook/releases/latest)** (only if you don't have it: unzip it and run `install.bat`)\n\n**Install:** close the game, unzip One Wheel, and copy `OneWheel.asi` into the `mods` folder next to `ViceHook.dll`. Step by step in the [readme](https://github.com/tv7/OneWheel#install).\n\nNot tested yet: a real controller, swimming, arrests and cutscenes.\n"
+      }
+    }
+  ]
+}

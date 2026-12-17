@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "vise-lethal",
+  "name": "Lethal Bullets",
+  "author": "weedude12",
+  "homepage": "https://github.com/weedude12/vise-lethal",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "One bullet kills, both the people you shoot and you.",
+    "nl": "Eén kogel is dodelijk, voor wie je raakt en voor jezelf."
+  },
+  "how_to_use": {
+    "en": "Works by itself. Settings: plugins\\vise-lethal.ini.",
+    "nl": "Werkt vanzelf. Instellingen: plugins\\vise-lethal.ini."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/weedude12/vise-lethal/releases/download/v1.0.0/vise-lethal-1.0.0.zip",
+        "sha256": "1700a53a9b0533563142c787fb933abb4e974ae2c6e59c4a584c6a5b7522f88b",
+        "size": 94136
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vise-lethal/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vise-lethal.ini"
+      ],
+      "changelog": {
+        "en": "Drop the plugins folder beside vodka.exe (needs VISE). One bullet kills, both ways; health, punches, crashes and falls unchanged. Tune your_bullets / enemy_bullets in plugins\\vise-lethal.ini (1.0 = normal)."
+      }
+    }
+  ]
+}

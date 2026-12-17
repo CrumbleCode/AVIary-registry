@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "vice-restoration",
+  "name": "Vice Restoration",
+  "author": "HailLucifer666",
+  "homepage": "https://github.com/HailLucifer666/Vice-Restoration",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Rules of the older games: quick car theft, Pay 'n' Spray, garages, a car shop and blackjack.",
+    "nl": "Regels van de oudere spellen: snel auto's stelen, Pay 'n' Spray, garages, een autowinkel en blackjack."
+  },
+  "description": {
+    "en": "The author's menu theme is not installed, because it changes Kerosene's settings.",
+    "nl": "Het menuthema van de maker wordt niet geïnstalleerd, want dat past de instellingen van Kerosene aan."
+  },
+  "how_to_use": {
+    "en": "Press F4 > Addons > Vice Restoration.",
+    "nl": "Druk op F4 > Addons > Vice Restoration."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/HailLucifer666/Vice-Restoration/main/docs/media/vice-restoration-header.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.10.0-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/HailLucifer666/Vice-Restoration/releases/download/v1.0.0/ViceRestoration-v1.0.0.zip",
+        "sha256": "623ebdec0b14079a896711f264af3071a0892a6f04ded95812877b28a898a337",
+        "size": 453285
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/GTAVI-Restoration.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/addons/com.classicgta.gtavi-restoration/**",
+          "to": "{mods}/Kerosene/addons/com.classicgta.gtavi-restoration/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Vice Restoration v1.0.0\n\nVice Restoration is a native C++ sandbox addon for **GTA VI 1.0.2.1** on PC (Vodka or Larp / LarpCity). It runs inside your F4 menu host as **F4 → Addons → Vice Restoration**: instant car theft, classic wanted + Pay 'n' Spray, garages you own, a 12-model car shop with mechanic delivery and insurance, Blackjack, stocks, and the addon's own Mod Wallet, dressed in the **Vice Neon** theme.\n\n## Download\n\n- `ViceRestoration-v1.0.0.zip` (453,285 bytes)\n- SHA-256: `623ebdec0b14079a896711f264af3071a0892a6f04ded95812877b28a898a337`\n\n## Requirements\n\n| Requirement | Version |\n| --- | --- |\n| Game | GTA VI Xbox Series build 1.0.2.1 on PC |\n| Host layer | Vodka (tested 0.7.5) or Larp / LarpCity (tested 1.3.0) |\n| Hook | ViceHook 0.3.2 (shipped with the menu host zip) |\n| Menu host | F4 menu host (tested 0.10.2-alpha; newer builds compatible) |\n\n## Install (from the zip)\n\n1. Extract the zip.\n2. Close the game and your host layer.\n3. Drag your `mods` folder (the one holding your menu host's `.asi` and `ViceHook.dll`) onto `Install.cmd`, or run:\n\n   ```powershell\n   powershell -ExecutionPolicy Bypass -File install.ps1 -Mods \"<...>\\mods\"\n   ```\n\n   Add `-SkipTheme` to install the addon without the Vice Neon theme. The installer validates the host layout, refuses a locked or half-installed host folder, copies the ASI and both CSVs, installs the theme with `settings.ini` backed up, and SHA-256 verifies every copy.\n4. Start the game, load in, press **F4** → **Addons → Vice Restoration**.\n\n## What's in 1.0.0\n\n- **Persisted stocks portfolio** (`stocks.dat`) with `.bak` recovery, corrupt-ledger refusal and buy/sell/tick rollback.\n- **Version 1.0.0** reported by the addon; added `CHANGELOG.md`.\n- **Player installer** (`Install.cmd` / `install.ps1`, `-SkipTheme`, `-SelfTest`) and release-zip packager (`cmake\\package.bat`).\n- **Brand-neutral docs and copy**: the host is described as \"your F4 menu host\" / `<host>`; guarded by `Docs_HaveNoHostBrand` and page item che"
+      }
+    }
+  ]
+}

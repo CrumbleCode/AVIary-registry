@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "motorcycle-glider",
+  "name": "Rocket Powered Motorcycle Glider",
+  "author": "codeswooten",
+  "homepage": "https://github.com/codeswooten/rocket-powered-motorcycle-glider",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Wings and a rocket boost for any motorcycle.",
+    "nl": "Vleugels en een raketboost voor elke motor."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "On a motorcycle, the handbrake button (A, or Enter) opens the wings; throttle + left stick click gives a boost.",
+    "nl": "Op een motor opent de handremknop (A, of Enter) de vleugels; gas + klik op de linkerstick geeft een boost."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/codeswooten/rocket-powered-motorcycle-glider/main/media/boost-shoeless-keys.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/codeswooten/rocket-powered-motorcycle-glider/releases/download/v1.0.0/rocket-powered-motorcycle-glider.luau",
+        "sha256": "844b343584b5ec737f081ec2c1d032f10169a3e0281a27e8f616ad4bfa5e6f7c",
+        "size": 59932
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "rocket-powered-motorcycle-glider.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n**Download** `rocket-powered-motorcycle-glider.luau` below and copy it into VISE's `scripts` folder (next to `vise.ini`), then start the game.\n\n- Requires [VISE](https://github.com/letilav0/VISE) 0.6.0 or later with its Luau plugin.\n- Tested on game version 1.0.2.1.\n- Demo: https://www.youtube.com/watch?v=SgjShoEB3bA\n\nWings: the game's handbrake control (A / Enter by default). Boost: the game's nitrous. See the README for the rest.\n"
+      }
+    }
+  ]
+}

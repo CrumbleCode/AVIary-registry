@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "bank-heist",
+  "name": "Bank Heist Mod",
+  "author": "SIEMIPIER",
+  "homepage": "https://github.com/SIEMIPIER/Bank-Heist-Mod",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Rob the eight bank vaults as Lucia: cut the alarm, drill the door and get away.",
+    "nl": "Beroof als Lucia de acht bankkluizen: schakel het alarm uit, boor de deur open en ontsnap."
+  },
+  "description": {
+    "en": "Only Lucia can drill for now.",
+    "nl": "Voorlopig kan alleen Lucia boren."
+  },
+  "how_to_use": {
+    "en": "Get a vault kit from Yasmani, cut the alarm at the bank's security PC or alarm box, then drill the vault door.",
+    "nl": "Haal een kluisset bij Yasmani, schakel het alarm uit bij de beveiligings-pc of de alarmkast en boor dan de kluisdeur open."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/SIEMIPIER/Bank-Heist-Mod/main/images/showcase.gif",
+    "https://raw.githubusercontent.com/SIEMIPIER/Bank-Heist-Mod/main/images/drilling.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.7.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.9.9",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/SIEMIPIER/Bank-Heist-Mod/releases/download/v0.9.9/BankHeistMod-0.9.9.zip",
+        "sha256": "5cfab8a56d4f41be0ec14f61941bc66ae2486b279564006833965c039261924b",
+        "size": 806707
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BankHeistMod-0.9.9/bin/plugins/bhm-alarm-guard.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "BankHeistMod-0.9.9/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Big one: everything on screen now looks and works like the game's own UI.\r\n\r\n**What's new**\r\n- **Drill minigame**: smooth rings in the game's own minigame style, with the real LT / RT buttons (or Q / E key caps on keyboard)\r\n- **Heat**: the drill between the rings heats up white → orange → glowing red and pulses before it jams\r\n- **Bank status badges** at the top right, like the game's icons: alarm bell and CCTV camera disappear when you cut / wipe them, the drill badge shows your charges\r\n- Badges only show **inside the bank**: every bank has a mapped floor outline now\r\n- **Vault door**: the game's own \"Drill the vault\" prompt on the door. F starts drilling on keyboard, Lucia holsters her gun first\r\n- **Security PC**: the game's \"Disable the vault alarm\" prompt starts a hack with its own animation, ending in ALARM DISABLED\r\n- **Yasmani talks** in the game's native subtitles\r\n- Picking up the vault kit gets its own **VAULT KIT ACQUIRED** moment\r\n- F9 menu: move the badges yourself (MOVE THE BADGES, arrow keys)\r\n\r\n**Requires VISE 0.7.0** (update VISE first). Lucia only for the drill, offline single player only.\r\n\r\n**Install:** unzip, run Install.bat, point it at your game folder. Updating from 0.9.x keeps your progress."
+      }
+    }
+  ]
+}

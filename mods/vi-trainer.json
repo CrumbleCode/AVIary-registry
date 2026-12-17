@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "vi-trainer",
+  "name": "VI Trainer",
+  "author": "IkBrian",
+  "homepage": "https://github.com/IkBrian/VI-Trainer",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "Trainer with god mode, noclip, vehicles, weapons, money, weather and a gravity gun.",
+    "nl": "Trainer met god mode, noclip, voertuigen, wapens, geld, weer en een zwaartekrachtgeweer."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Wait about 20 seconds after the game window appears, then press Insert.",
+    "nl": "Wacht ongeveer 20 seconden nadat het spelvenster verschijnt en druk op Insert."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/IkBrian/VI-Trainer/main/docs/screenshots/player.png",
+    "https://raw.githubusercontent.com/IkBrian/VI-Trainer/main/docs/screenshots/player-progress.png",
+    "https://raw.githubusercontent.com/IkBrian/VI-Trainer/main/docs/screenshots/weapons.png",
+    "https://raw.githubusercontent.com/IkBrian/VI-Trainer/main/docs/screenshots/vehicles.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Insert"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/IkBrian/VI-Trainer/releases/download/v1.0.0/VITrainer.dll",
+        "sha256": "31e5cb987ee78ed0a896f952e60ce48681d0de5cc255ba0172e4ecc8b451eca0",
+        "size": 2125824
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VITrainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release.\n\n**Install:** put `VITrainer.dll` in `VODKA\\mods` (or load it with your runner), start the game, wait about 20 seconds, then press **Insert**.\n\nWorks only with the Xbox Series (\"Scarlett\") build **1.0.2.1** of GTA VI, in story mode. Created on VODKA by Skuza; other runners haven't been tested but should work if they run this build and can load a DLL. See the [README](https://github.com/IkBrian/VI-Trainer#readme) for every feature, the keys and troubleshooting.\n\nSome features may not work or have crash issues at the moment."
+      }
+    }
+  ]
+}

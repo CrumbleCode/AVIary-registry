@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "leonida-fpv",
+  "name": "LeonidaFPV",
+  "author": "0x-denzel",
+  "homepage": "https://github.com/0x-denzel/LeonidaFPV",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles",
+    "camera"
+  ],
+  "summary": {
+    "en": "Fly an FPV drone with real Betaflight handling, with your own radio or a gamepad.",
+    "nl": "Vlieg met een fpv-drone met echte Betaflight-besturing, met je eigen zender of een gamepad."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Hold F2 to take off. F12 opens the menu, where you set up your radio or gamepad.",
+    "nl": "Hou F2 in om op te stijgen. F12 opent het menu, waar je je zender of gamepad instelt."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F1",
+      "F2",
+      "F3",
+      "F12"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/0x-denzel/LeonidaFPV/releases/download/v1.0.0/LeonidaFPV-v1.0.0.zip",
+        "sha256": "57c83791d021d231d77cd568d595bbf00aa5dc033454835ca44f441c8a42542c",
+        "size": 14102594
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/LeonidaFPV.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Larp/mods/LeonidaFPV/**",
+          "to": "{mods}/LeonidaFPV/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaFPV/mods/leonida_fpv.toml"
+      ],
+      "changelog": {
+        "en": "# LeonidaFPV v1.0.0\n\nOfficial v1.0.0 open-source release for Grand Theft Auto VI on PC (Vodka 0.7+, Larp, Darner, Victory, and CNF runners).\n\n## Highlights\n\n- **5-Tab `F12` Scaleform Menu & Native Phone App:** Framed GTA-style mod menu (`F12` or `2`, plus 7-language `ABOUT` panel) and a circular Vice Sunset **LeonidaFPV** tile inside GTA VI's in-game phone.\n- **Guided 3D Radio Calibration & Switch Binding:** Liftoff-style 3D setup for ExpressLRS, EdgeTX, DJI FPV Remote Controller 3, and gamepads, Stick Mode 1–4 picker, `Hold 0.8s` arming safety, and plain-English bindings (`Arm`, `Angle`, `Acro`, `Turtle`, `Reset`, `Beeper`, `RTH`, `Toggle OSD`, `Gimbal dial`).\n- **4 Switchable OSDs + 4:3 Analog Feed:** **DJI Avata 2**, **DJI O4**, **Betaflight** (`LEONIDAFPV`, single crosshair), and **Simple** HUD, with optional 4:3 analog RF scanlines and signal breakup.\n- **Custom 3D DJI Avata 2 & 11 Drone Presets:** Animated props, live `-85°` to `+75°` gimbal tilt, and `0.22×` LiPo battery drain pacing (~3 min full throttle, ~5–8 min mixed flight).\n- **Trick Combo Scoring & `HIGH SCORE`:** Detects Backflips, Frontflips, Rolls, Double/Triple flips, Split-S, Power Loops, Matty Flips, Inverted Yaw, Power Dives, Proximity Skims, and Gaps up to `×10`, with persistent `HIGH SCORE` (`highscore.txt`).\n- **Distance-Adaptive 3-Phase Return to Home (RTH):** Auto-flips upright if inverted, cruises back up to `55 m/s`, flares along a smooth S-curve to a `4 m` landing offset beside the pilot, and auto-disarms (with instant stick takeover and a 0% battery cutoff).\n- **Saved FPV Spots, Hotkeys & Replay:** Manage launch spots in `FLY -> Saved FPV spots` (add, inline rename, teleport), switch hotkeys (`F-Keys` / `Numbers 1–5` / `Custom`), edit Betaflight CLI rates in `RADIO -> ADVANCED`, and play back `.fpvrec` flights in Replay (`libfpv 1.8.0`).\n\n## Install\n\n- **Windows GUI Installer (Recommended):** Download and run `LeonidaFPV-v1.0.0-Setup.exe` (auto-detects Vodka, Larp, Darner, Victory, and "
+      }
+    }
+  ]
+}

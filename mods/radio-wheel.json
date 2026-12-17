@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "radio-wheel",
+  "name": "Radio Wheel",
+  "author": "qub3d2",
+  "homepage": "https://github.com/qub3d2/gta6-radio-wheel",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Pick a radio station from a round wheel: hold a key, point and let go.",
+    "nl": "Kies een radiozender op een rond wiel: hou een toets in, wijs aan en laat los."
+  },
+  "description": {
+    "en": "Stations show as numbers or names; the author explains how to make the logos from your own copy. The controller does not work yet. The extra for Menyoo is not installed.",
+    "nl": "Zenders staan er als nummer of naam; de maker legt uit hoe je de logo's uit je eigen spel haalt. De controller werkt nog niet. Het extra deel voor Menyoo wordt niet geïnstalleerd."
+  },
+  "how_to_use": {
+    "en": "In a car, hold Z, point at a station and let go.",
+    "nl": "Hou in een auto Z in, wijs een zender aan en laat los."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/qub3d2/gta6-radio-wheel/main/docs/images/wheel.jpg",
+    "https://raw.githubusercontent.com/qub3d2/gta6-radio-wheel/main/docs/images/on-demand.jpg",
+    "https://raw.githubusercontent.com/qub3d2/gta6-radio-wheel/main/docs/images/on-foot.jpg",
+    "https://raw.githubusercontent.com/qub3d2/gta6-radio-wheel/main/docs/images/extra-station.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Z"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.9.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/qub3d2/gta6-radio-wheel/releases/download/v0.9.0/RadioWheel-v0.9.0.zip",
+        "sha256": "ea5541287d03b23a082cef9d7f7f4c5a8b7fad4693672ff60bb2ea23f336d3bd",
+        "size": 292385
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/RadioWheel.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/RadioWheel/**",
+          "to": "{mods}/RadioWheel/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/RadioWheel.ini"
+      ],
+      "changelog": {
+        "en": "First release of Radio Wheel, for GTA VI build 1.0.2.1 (Xbox Series) on vodka with ViceHook.\n\n**Install:** copy the contents of the zip's `mods` folder into your `mods` folder, next to `ViceHook.dll`. See the [README](https://github.com/qub3d2/gta6-radio-wheel#install).\n\n**Good to know**\n- Station logos and the game's font aren't included. The README shows how to make them from your own copy of the game.\n- The controller combo needs ViceHook built with the patch in this repository, and hasn't been fully tested in game.\n"
+      }
+    }
+  ]
+}
