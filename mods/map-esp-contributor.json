@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "map-esp-contributor",
+  "name": "Map ESP Contributor",
+  "author": "atatotata",
+  "homepage": "https://github.com/atatotata/kerosene-mapcontrib",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Keeps the markers of Kerosene's Map ESP up to date and lets you report missing places.",
+    "nl": "Houdt de markeringen van Kerosenes Map ESP actueel en laat je ontbrekende plekken melden."
+  },
+  "description": {
+    "en": "Downloads the markers from the Open GTA 6 Map. A report opens in your browser; you send it yourself.",
+    "nl": "Haalt de markeringen op van de Open GTA 6 Map. Een melding opent in je browser; je verstuurt hem zelf."
+  },
+  "how_to_use": {
+    "en": "Kerosene's menu > Addons > Map ESP Contributor > Update markers.",
+    "nl": "Kerosene-menu > Addons > Map ESP Contributor > Update markers."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.10.0-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/atatotata/kerosene-mapcontrib/releases/download/v1.1.0/kerosene-mapcontrib-v1.1.0.zip",
+        "sha256": "b5bf0dfe211d1dbbc76c84cbe114de7440da757755ecb362b1cca7483f7dfece",
+        "size": 149444
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/MapContrib.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## 1.1.0 - 2026-12-15\n\nRewritten from scratch after the original 1.0 source was lost. The behaviour\nwas recovered from the installed `MapContrib.asi` (read-only); see\n`SPEC-recovered.md` for the recovered spec, the feature/evidence table and the\ndeviations.\n\n- Same addon id `io.github.atatotata.mapcontrib` and name\n  \"Map ESP Contributor\"; Kerosene treats it as the same addon and the data\n  folder is reused.\n- Same single page with the recovered rows, labels, tooltips, right-hand texts\n  and log/notify messages: **Marker data** (header), **Map data**,\n  **Update markers**, **Update**, **Reporting** (header),\n  **Report a missing location here**, **Report nearest marker as wrong** and\n  **Credit**.\n- **Update markers**: non-blocking `post_job` worker downloads\n  `locations.json` from the Open GTA 6 Map with WinHTTP (`If-None-Match` /\n  `If-Modified-Since`, HTTP 304 -> `Up to date`, 32 MB cap, redirects followed),\n  parses it with a JSON parser, converts to `group|kind|x|y|type|name|id`,\n  rejects 1,000 markers or fewer, writes `mapmarkers.txt.tmp` ->\n  `mapmarkers.prev.txt` -> `mapmarkers.txt` -> `mapmarkers.meta`, and reports\n  `Updated: +N / -M markers` or `download failed after N ms: <reason>`.\n- **Reporting**: missing-location and nearest-marker-within-50 m wrong-location\n  forms for `fbritoferreira/gta6`, built from the player position read through\n  ViceHook natives `0x6471f11ff69d8a77` and `0x6c660bb25792a0f9`. The browser is\n  opened with `ShellExecuteW` on a worker thread, so the tick never blocks, and\n  only GitHub issue-form URLs are opened.\n- **Deviations**: inserted URL values are now percent-encoded (RFC 3986), which\n  the original did not do; version is 1.1.0; notifications are flushed from the\n  tick on the UI fiber; timeouts and the `post_job` label are chosen, not\n  recovered. Full list in `SPEC-recovered.md`.\n- Stock Kerosene ABI 1.1 only (no World API); exactly the three exports\n  `kerosene_addon_info`, `kerosene_addon_init`, `kerosene_addon_shutd"
+      }
+    }
+  ]
+}

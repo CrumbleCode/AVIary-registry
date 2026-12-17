@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "agiis-euphoria",
+  "name": "Agii's Euphoria",
+  "author": "Agnaren",
+  "homepage": "https://github.com/Agnaren/agiis-euphoria",
+  "license": "All rights reserved; using it and linking to it is allowed",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "People react to shots, punches and cars: they stagger, crawl, beg or pass out. Violent.",
+    "nl": "Mensen reageren op schoten, klappen en auto's: ze wankelen, kruipen, smeken of vallen flauw. Gewelddadig."
+  },
+  "how_to_use": {
+    "en": "Press F1 for the menu with all settings and ready-made setups.",
+    "nl": "Druk op F1 voor het menu met alle instellingen en kant-en-klare standen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F1"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "7.3.1",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Agnaren/agiis-euphoria/releases/download/v7.3.1/Agiis-Euphoria-v7.3.1.zip",
+        "sha256": "a3083be35a40bc70f4dc6d3c642cccaae3388ee46051bc86ce3a45e62b744beb",
+        "size": 76422
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/agiis_euphoria.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Brutal, dramatic ragdoll and injury reactions for GTA VI, as a VISE script.**\nMade by **Agnar**, with help from Claude Opus 5.5 (an AI by Anthropic).\n\n### Install\n1. Close the game.\n2. Download **Agiis-Euphoria-v7.3.1.zip** below and copy its `scripts` folder into your game folder\n   (the one that already has `scripts/lib`).\n3. Start the game and press **F1**.\n\nUpdating from 7.2 or 7.3: copy the new `scripts\\agiis_euphoria.luau` over the old one. Your settings\nand saves stay; coming from 7.2, the new fall settings start at their defaults.\n\nNeeds **VISE 0.5.2 or newer**. `Share-Settings(OPTIONAL).bat` is only for sharing your saves with\nfriends: the mod doesn't need it. Controls, conflicts and troubleshooting are in `README.txt` inside\nthe zip.\n\n### Fixed in 7.3.1\n- Fixed: Main > \"Menu drawing: Overlay\" drew the menu as a white screen with invisible text,\n  and the white screen stayed after switching back to Game. The choice is gone: the menu always\n  uses the game's look. If the menu flickers, set `tick_hz = 240` in VISE's `vise.ini`.\n\n### New in 7.3\n- Fall damage (World tab > Falls): someone pushed, punched, shot or thrown off a height is hurt\n  by the fall, the higher the worse. Bones break from 3 m: a leg that gives way (no running), an\n  arm held to the body (no gun, no fighting), or they never get up while you are near. From 6 m\n  they lie there crying, then pass out; from 10 m they are out cold at once. Some wake up\n  screaming, pass out again and die slowly; from 25 m most never wake up. Nobody dies on impact,\n  and falls into water are safe. Every height and chance can be changed.\n- Main > Test: \"Fall 5 m\", \"Fall 8 m\", \"Fall 12 m\" and \"Fall 25 m\" lift the person you aim at\n  and drop them (try it in the open).\n- Main > Stats: falls that hurt someone, and broken bones.\n- Presets: Realistic hurts from lower falls, Cinematic from higher ones, Brutal has more\n  screaming wake-ups and more people who never get up.\n- Fixed: knocked-out and downed people could sp"
+      }
+    }
+  ]
+}

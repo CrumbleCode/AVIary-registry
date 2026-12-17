@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "lucia-morph",
+  "name": "Lucia Morph",
+  "author": "ssyst3mfr",
+  "homepage": "https://github.com/ssyst3mfr/lucia-morph",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Give Lucia outfits and body shapes of other characters; her face stays.",
+    "nl": "Geef Lucia kleding en lichaamsvormen van andere personages; haar gezicht blijft."
+  },
+  "description": {
+    "en": "Uses F4, like Kerosene and VISE.",
+    "nl": "Gebruikt F4, net als Kerosene en VISE."
+  },
+  "how_to_use": {
+    "en": "On foot as Lucia, press F4 (controller: hold LB and click the right stick) and open Recommended.",
+    "nl": "Druk te voet als Lucia op F4 (controller: hou LB en klik op de rechterstick) en open Recommended."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ssyst3mfr/lucia-morph/main/docs/cover.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.8.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/lucia-morph/releases/download/v0.8.1/LuciaMorph-v0.8.1.zip",
+        "sha256": "133cb71eca7e9fcd78550084c3c115513d473694e58b7d22b0dee409b62af7fb",
+        "size": 790107
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/MorphMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/LuciaMorph.png",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Lucia Morph v0.8.1\n\n**English is now the default language throughout the in-game menu.** This update covers the six categories, all 707 catalogue entries, skin options, button prompts, 3D preview status, notifications and error messages. Vicki and Mandy are under **Recommended**.\n\nKeyboard layout detection is independent of the menu language. Use **Q/E** and **Z/X** on QWERTY or **A/E** and **W/X** on AZERTY. Controller bindings and the saved look format are unchanged. The [French guide](https://github.com/ssyst3mfr/lucia-morph/blob/v0.8.1/docs/FR.md) remains available.\n\n## Install or update\n\nClose the game. With ViceHook installed, run this from any PowerShell directory. Replace only `D:\\VODKA\\mods` with the full path of the folder containing `ViceHook.dll`.\n\n```powershell\n& ([scriptblock]::Create((Invoke-WebRequest -UseBasicParsing 'https://raw.githubusercontent.com/ssyst3mfr/lucia-morph/v0.8.1/install.ps1').Content)) -ModsDir 'D:\\VODKA\\mods'\n```\n\nFor manual installation, extract **LuciaMorph-v0.8.1.zip** and copy the two files inside its mods folder next to ViceHook.dll. Keep your existing LuciaMorph.last to resume your previous selection. Launch GTA VI story mode 1.0.2.1, switch to Lucia and press F4 on foot.\n\n[Full controls and troubleshooting](https://github.com/ssyst3mfr/lucia-morph/tree/v0.8.1#controls)"
+      }
+    }
+  ]
+}

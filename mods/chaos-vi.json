@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "chaos-vi",
+  "name": "Chaos VI",
+  "author": "Ghostdudes",
+  "homepage": "https://github.com/Ghostdudes/Chaos-VI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A random effect every so often, 120 in all. Twitch chat can vote.",
+    "nl": "Om de zoveel tijd een willekeurig effect, 120 in totaal. Twitch-chat kan stemmen."
+  },
+  "description": {
+    "en": "Voting through TikTok needs a separate Python script from the author's zip; aVIary does not install it.",
+    "nl": "Stemmen via TikTok vraagt een apart Python-script uit de zip van de maker; aVIary installeert dat niet."
+  },
+  "how_to_use": {
+    "en": "Ctrl+L turns chaos on or off, Ctrl+. opens the menu, Ctrl+, lists all effects.",
+    "nl": "Ctrl+L zet de chaos aan of uit, Ctrl+. opent het menu, Ctrl+, toont alle effecten."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Ghostdudes/Chaos-VI/main/images/splash.jpg",
+    "https://raw.githubusercontent.com/Ghostdudes/Chaos-VI/main/images/menu.jpg",
+    "https://raw.githubusercontent.com/Ghostdudes/Chaos-VI/main/images/effect-list.jpg",
+    "https://raw.githubusercontent.com/Ghostdudes/Chaos-VI/main/images/everyone-is-huge.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+L",
+      "Ctrl+.",
+      "Ctrl+,"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.13.5",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Ghostdudes/Chaos-VI/releases/download/v0.13.5/ChaosVI-0.13.5.zip",
+        "sha256": "3cb0585769c8012100e88f664988f373838683aed5cd8f5b7c3fc23d20e02159",
+        "size": 1326847
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Chaos VI/mods/ChaosVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Chaos VI/mods/ChaosVI/effects/Example Lua/**",
+          "to": "{mods}/ChaosVI/effects/Example Lua/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A small update.\r\n\r\n- **Who Am I?** is now a long effect: you wear a random stranger's look as Jason or Lucia (missions and the phone keep working), and your own look comes back when it ends. It no longer gets undone by Kerosene's Wear Their Look. If Kerosene's Wear Their Look is on for that character, Who Am I? leaves it alone.\r\n- **Take a Piss** swaps you to a random man for the leak if you aren't one (Lucia, an animal), then back into the body you were.\r\n- **Instant effects** stay in the on-screen list for 90 seconds.\r\n\r\n**Install:** download `ChaosVI-0.13.5.zip` below and copy everything in its `mods` folder into your game's mods folder, replacing the old files.\r\n\r\nIf you'd like to support me: https://ko-fi.com/ghostdudes"
+      }
+    }
+  ]
+}

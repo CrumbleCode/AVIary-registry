@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "blackline-private",
+  "name": "Blackline Private",
+  "author": "Ghosty224",
+  "homepage": "https://github.com/Ghosty224/Blackline-Private",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Work as a private chauffeur, with bookings in an app on the phone.",
+    "nl": "Werk als privéchauffeur, met ritten in een app op de telefoon."
+  },
+  "how_to_use": {
+    "en": "Open the Blackline Private app on the phone and go online.",
+    "nl": "Open de app Blackline Private op de telefoon en ga online."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.0"
+    }
+  ],
+  "conflicts": [
+    "ober-driver"
+  ],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Ghosty224/Blackline-Private/releases/download/v1.2.0/Blackline-Private-v1.2.0.zip",
+        "sha256": "160e34de7e32a6c632debeef526320797f0ae0da43b38830e0725eda8b71e623",
+        "size": 615390
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/blackline_config.luau"
+      ],
+      "changelog": {
+        "en": "Blackline Private v1.2.0\r\n"
+      }
+    }
+  ]
+}

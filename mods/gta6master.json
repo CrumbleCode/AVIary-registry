@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "gta6master",
+  "name": "GTAVI Master",
+  "author": "oakboat",
+  "homepage": "https://github.com/oakboat/gta6master",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "Trainer for VIctory: health, wanted level, vehicles, weapons and Lua scripts.",
+    "nl": "Trainer voor VIctory: gezondheid, gezochtniveau, voertuigen, wapens en Lua-scripts."
+  },
+  "description": {
+    "en": "A separate program that loads the trainer into the running game.",
+    "nl": "Een apart programma dat de trainer in het draaiende spel laadt."
+  },
+  "how_to_use": {
+    "en": "Start the game first. Then press \"Open GTAVI Master\" in aVIary, choose the game window and click Inject DLL. F5 opens the menu.",
+    "nl": "Start eerst het spel. Druk dan in aVIary op \"Open GTAVI Master\", kies het spelvenster en klik op Inject DLL. F5 opent het menu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F5",
+      "Insert"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2026-11-30",
+      "released": "2026-11-30",
+      "asset": {
+        "url": "https://github.com/oakboat/gta6master/releases/download/2026-11-30/gta6master-2026-11-30-x64.zip",
+        "sha256": "090db5ba9e6e27ea98423d1a1768f460b91e5bb302cd5022d2c637f2995d4238",
+        "size": 1075672
+      },
+      "builds": {
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "gta6master.dll",
+          "to": "{mods}/gta6master/"
+        },
+        {
+          "from": "gta6master.exe",
+          "to": "{mods}/gta6master/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "gta6master.exe",
+          "label": {
+            "en": "Open GTAVI Master",
+            "nl": "Open GTAVI Master"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "Windows x64 release for VIctory running GTA VI Scarlett 1.0.2.1 in single-player Story Mode.\n\nChanges:\n- Fixed noclip getting stuck waiting for character components.\n- Corrected freeze and frozen-state Native calls, preserving the original collision and freeze settings.\n- Corrected camera-relative movement to use the game's angles in radians.\n- Added clear noclip activation and waiting messages in English and Simplified Chinese.\n\nExtract the ZIP, keep the executable and DLL together, enter Story Mode, and inject using the loader. Press Insert to open the menu. For noclip, close the menu and focus the game; use WASD, Space/Ctrl, and Shift.\n\nValidation: Release build and package contents checked. No tests were run; this noclip fix has not yet been verified in-game.\n\nSHA-256: `090db5ba9e6e27ea98423d1a1768f460b91e5bb302cd5022d2c637f2995d4238`\n"
+      }
+    }
+  ]
+}

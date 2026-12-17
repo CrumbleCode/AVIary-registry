@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "vi-presence",
+  "name": "VI-Presence",
+  "author": "IkBrian",
+  "homepage": "https://github.com/IkBrian/VI-Presence",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Shows on Discord which mission you play, and whether you are Jason or Lucia.",
+    "nl": "Toont op Discord welke missie je speelt, en of je Jason of Lucia bent."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Have the Discord desktop app open when you start the game. Your friends can see your mission names.",
+    "nl": "Zorg dat de Discord-app openstaat als je het spel start. Je vrienden kunnen je missienamen zien."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [
+    "gta6rpc",
+    "vicerpc"
+  ],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/IkBrian/VI-Presence/releases/download/v1.1.0/VI-Presence.dll",
+        "sha256": "307806f950ca2a7f67cea263316b7d8199e7702f939ae6629fd08cbaab29dc7c",
+        "size": 188416
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-Presence.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Status order: Grand Theft Auto VI (PC) → Exploring Leonida / Mission: *name* → Playing as Jason / Lucia\n- Jason / Lucia icon in the corner, switches with you; no icon in the main menu\n- Now open source under MIT\n\nInstall: put `VI-Presence.dll` in the `mods` folder next to `vodka.exe`."
+      }
+    }
+  ]
+}

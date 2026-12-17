@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "villain-fps",
+  "name": "Villain-FPS",
+  "author": "Villain-GH",
+  "homepage": "https://github.com/Villain-GH/Villain-FPS",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera",
+    "vehicles"
+  ],
+  "summary": {
+    "en": "First person on foot and in cars, a speedometer, field of view per camera and a manual gearbox.",
+    "nl": "Eerste persoon te voet en in de auto, een snelheidsmeter, gezichtsveld per camera en een handgeschakelde bak."
+  },
+  "description": {
+    "en": "Turn off the first-person view of your launcher, or it overrides this mod. It already contains the First-Person Drive Cam. Settings: villain_fps.ini in the mods folder.",
+    "nl": "Zet de eerste-persoonsweergave van je launcher uit, anders werkt deze mod niet goed. De First-Person Drive Cam zit er al in. Instellingen: villain_fps.ini in de mods-map."
+  },
+  "how_to_use": {
+    "en": "Press V (controller: View) until you reach first person. In a car, B + X turns the manual gearbox on.",
+    "nl": "Druk op V (controller: View) tot je in eerste persoon zit. In een auto zet B + X de handbak aan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Villain-GH/Villain-FPS/main/docs/first-person.jpg",
+    "https://raw.githubusercontent.com/Villain-GH/Villain-FPS/main/docs/speedometer-dial.png",
+    "https://raw.githubusercontent.com/Villain-GH/Villain-FPS/main/docs/speedometer-forza.png",
+    "https://raw.githubusercontent.com/Villain-GH/Villain-FPS/main/docs/speedometer-nfs.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "V"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "fp-drivecam"
+  ],
+  "versions": [
+    {
+      "version": "1.2.8",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.8/villain_fps.dll",
+        "sha256": "f695a560fa73b39be9278d5252cfbeea263881ff296b8640cd34d414f9e719a3",
+        "size": 669184
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain_fps.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain_fps.ini",
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.2.8\n- **Speedometer beside other overlay mods (SixM and similar):** Villain-FPS now repairs its DXGI swapchain hooks when another D3D12 overlay mod replaces them, and chains to that mod so both draw. Fixes the speedometer not showing on some launchers (e.g. LMB) with SixM installed.\n- **Throwaway swapchains no longer hide the speedometer:** the overlay now draws on the swapchain that is actually presenting.\n- **Better `villain_fps.log`:** UTC timestamps on every line, plus swapchain creation, first draw, and hook-repair lines to make overlay conflicts easy to diagnose. Version banner fixed (said v1.2.6 in v1.2.7).\n\n> **Reminder (Windows / VODKA / Tequila / LARP):** Turn **OFF** any built-in launcher First-Person view setting (e.g. VODKA `Settings -> Effects & Camera -> First-person view`) so Villain-FPS can cycle camera modes cleanly.\n"
+      }
+    }
+  ]
+}

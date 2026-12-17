@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "route-arrows",
+  "name": "Route Arrows",
+  "author": "SpysyWeeb",
+  "homepage": "https://github.com/SpysyWeeb/route-arrows",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Arrows on the road along your GPS route, for waypoints, missions and races.",
+    "nl": "Pijlen op de weg langs je gps-route, voor routepunten, missies en races."
+  },
+  "how_to_use": {
+    "en": "Set a waypoint and drive. Settings: Kerosene's menu > Addons > Route Arrows.",
+    "nl": "Zet een routepunt en ga rijden. Instellingen: Kerosene-menu > Addons > Route Arrows."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.12.1-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.8.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/SpysyWeeb/route-arrows/releases/download/v0.8.0/RouteArrows-0.8.0.zip",
+        "sha256": "876f97a4bdb719e6a9f6bd367b5b9298835ff05e90a7bceedb833ffc2bb397aa",
+        "size": 136931
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RouteArrows.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Route Arrows 0.8.0 (test release)\n\nThis is a test release, and the first with a built file to download. It adds arrows along a mission's route and a\nrace's route, each with its own switch and colour, and takes in a clean-up of the code after an audit.\n\n## What it is\n\nRoute Arrows is a [Kerosene](https://github.com/ACDevkit/Kerosene) add-on for GTA VI that lays the game's own race\narrows on the road along your GPS route, so you can follow the route without watching the minimap. Its settings\n(colour, size, tilt, pulse, distance, spacing and more) are rows under **Addons > Route Arrows** in Kerosene's menu.\n\n## What you need\n\n- GTA VI, Xbox Series title build 1794606036. It works with this one build only: on any other build it does not\n  start, and says why in its log.\n- Kerosene 0.12.1-alpha or newer, installed and working (tested under 0.12.1-alpha). An older Kerosene may show it\n  as rejected.\n- The loader your Kerosene runs under. Kerosene's guide\n  [Using addons](https://github.com/ACDevkit/Kerosene/blob/main/docs/ADDONS.md) covers each loader.\n\n## Install\n\n1. Download `RouteArrows-0.8.0.zip` from this release's assets and take `RouteArrows.asi` out of it.\n2. Copy `RouteArrows.asi` into the folder that holds `Kerosene.asi`. Kerosene's guide\n   [Using addons](https://github.com/ACDevkit/Kerosene/blob/main/docs/ADDONS.md) says where that folder is for each\n   loader.\n3. Restart the game or press **Insert**.\n\n`SHA256SUMS.txt` holds the checksums of the zip and of `RouteArrows.asi`.\n\n## What changed since 0.7.6\n\n**New**\n\n- Missions: when you have set no waypoint, the arrows follow a mission's route, the one the minimap draws.\n- Races: the arrows follow the race's route to its next checkpoint.\n- A waypoint set during a mission or a race takes over at once; two seconds after it is reached or cleared, the arrows\n  go back to the mission's or the race's route.\n- Two switches at the top of the menu, under Show Arrows: **In Missions** and **In Races** (both on by default)"
+      }
+    }
+  ]
+}

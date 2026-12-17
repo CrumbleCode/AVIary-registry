@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "vise-halfhp",
+  "name": "Half Health",
+  "author": "weedude12",
+  "homepage": "https://github.com/weedude12/vise-halfhp",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Your health fills only half the bar, for a harder game.",
+    "nl": "Je gezondheid vult maar de helft van de balk, voor een moeilijker spel."
+  },
+  "how_to_use": {
+    "en": "Works by itself. Settings: plugins\\vise-halfhp.ini.",
+    "nl": "Werkt vanzelf. Instellingen: plugins\\vise-halfhp.ini."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/weedude12/vise-halfhp/releases/download/v1.0.0/vise-halfhp-1.0.0.zip",
+        "sha256": "654a878b7dba2a2c5f8749d915f9a0e55450539b6ba2369073f5281fa9bc6170",
+        "size": 88514
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vise-halfhp/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vise-halfhp.ini"
+      ],
+      "changelog": {
+        "en": "Drop the plugins folder beside vodka.exe (needs VISE). Change ratio in plugins\\vise-halfhp.ini: 0.5 = half, 1.0 = off."
+      }
+    }
+  ]
+}

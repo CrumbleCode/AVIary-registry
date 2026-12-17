@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "clean-shaven-jason",
+  "name": "Clean-Shaven Jason",
+  "author": "Trauma-Mama",
+  "homepage": "https://github.com/Trauma-Mama/clean-shaven-jason",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Shave Jason at his bathroom mirror and keep his haircut.",
+    "nl": "Scheer Jason bij zijn badkamerspiegel en hou zijn kapsel."
+  },
+  "description": {
+    "en": "Alpha. Works on VODKA 0.7.5 only.",
+    "nl": "Alfa. Werkt alleen op VODKA 0.7.5."
+  },
+  "how_to_use": {
+    "en": "Use the bathroom mirror as Jason and pick the clean-shaven row.",
+    "nl": "Gebruik als Jason de badkamerspiegel en kies de regel voor gladgeschoren."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Trauma-Mama/clean-shaven-jason/main/docs/screenshots/mirror.jpg",
+    "https://raw.githubusercontent.com/Trauma-Mama/clean-shaven-jason/main/docs/screenshots/before.jpg",
+    "https://raw.githubusercontent.com/Trauma-Mama/clean-shaven-jason/main/docs/screenshots/after.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0-alpha.2",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Trauma-Mama/clean-shaven-jason/releases/download/v0.2.0-alpha.2/Clean-Shaven-Jason-Mirror-v0.2.0-alpha.2-Windows-x64.zip",
+        "sha256": "406623223d431a1186bf4daa0c55f19817e382902e56279e3456b36432db5983",
+        "size": 95149
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/MirrorShave.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Give Jason a fresh shave at his bathroom mirror, keep his haircut and save the look.** This is an offline Story Mode mod for Grand Theft Auto VI on Windows x64.\n\n## Download and play\n\n1. Check [the two accepted VODKA 0.7.5 executable hashes](https://github.com/Trauma-Mama/clean-shaven-jason/blob/v0.2.0-alpha.2/docs/compatibility.md) before downloading. Series X 1.0.2.1 and VISE 0.6.0 are required.\n2. Make a separate manual save and keep a full backup. Download [the Windows ZIP](https://github.com/Trauma-Mama/clean-shaven-jason/releases/download/v0.2.0-alpha.2/Clean-Shaven-Jason-Mirror-v0.2.0-alpha.2-Windows-x64.zip) and [verify the checksum](https://github.com/Trauma-Mama/clean-shaven-jason/releases/download/v0.2.0-alpha.2/SHA256SUMS.txt). With the game closed, place **MirrorShave.asi** in the active VISE plugins folder. Remove any older automatic-shave plugin first.\n3. Open the main mirror menu in Jason’s first bathroom and hold **X** on a controller or **Z** on the keyboard until **Shaved** appears. Leave the mirror and let the game save. Reopen the mirror if the reflection looks unchanged.\n\nTo switch back, apply another available facial hair style and save. If your old style still shows as equipped, first pick a different one. The preference travels with the whole save container.\n\n## What we tested\n\nOn the listed Americas Launcher build we shaved 5 O’Clock Shadow, kept the Buzz Cut, restarted, then applied Heavy Growth and restarted again. Both choices persisted. The listed official Windows build has earlier beard-removal testing only. This alpha recognizes a single home mirror. Other executable builds stay inactive. You may briefly see the old beard on load. Changing haircuts can also save appearance changes.\n\n[Installation](https://github.com/Trauma-Mama/clean-shaven-jason/blob/v0.2.0-alpha.2/docs/installation.md) · [Known limitations and recovery](https://github.com/Trauma-Mama/clean-shaven-jason/blob/v0.2.0-alpha.2/docs/troubleshooting.md) · [Report an issu"
+      }
+    }
+  ]
+}

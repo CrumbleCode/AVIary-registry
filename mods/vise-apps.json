@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "vise-apps",
+  "name": "VISE Apps Folder",
+  "author": "bagelshootingvertigo",
+  "homepage": "https://github.com/bagelshootingvertigo/vise-apps",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "One folder on the phone for the apps of all your mods, and a Mod settings tab in the game's settings.",
+    "nl": "Eén map op de telefoon voor de apps van al je mods, en een tabblad Mod settings bij de instellingen van het spel."
+  },
+  "description": {
+    "en": "The phone has room for one mod app; with this folder all of them fit.",
+    "nl": "Op de telefoon past maar één mod-app; met deze map passen ze allemaal."
+  },
+  "how_to_use": {
+    "en": "Open the phone and choose the round folder icon.",
+    "nl": "Open de telefoon en kies het ronde mapje."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/bagelshootingvertigo/vise-apps/releases/download/v0.2.0/vise-apps-0.2.0.zip",
+        "sha256": "976edb94acfe803f74469459c6e9df18f42d042497ccb30c1aee6dd259ce79bc",
+        "size": 249493
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/vise-mod-settings.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/plugins/vise-phone-folder.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "vise-apps 0.2.0: **a Mod settings tab in GTA VI's own Settings**, and one phone folder for every mod app.\n\n## New: Mod settings\n\n- The game's Settings get a tab **Mod settings** (in the game's language: Mod-Einstellungen, Paramètres des mods,\n  ...), next to the game's own tabs.\n- Every mod that offers switches gets its own section there, with the **game's own On/Off rows**: the game's look,\n  the game's controls, no hotkey, no extra menu. A switch acts at once; the mod keeps the choice.\n- First user: the Stance phone app of [VI-Stance](https://github.com/embrayage/VI-Stance) (section \"Stance phone app\": which\n  parts the phone offers; camber and wheel width are off at first and set with F6), proposed in\n  [embrayage/VI-Stance#6](https://github.com/embrayage/VI-Stance/pull/6).\n- With no mod offering anything there is no tab.\n- New plugin `vise-mod-settings.asi`, separate from the folder: each works without the other.\n- Needs **VISE 0.6.0 or later** (game function hooks). It checks every game function it uses before changing\n  anything; on another game build, an older VISE, or when another mod already changed the Settings, it stays out\n  and says why in `vise.log`.\n- The way into the game's Settings follows [LARP Native Settings](https://git.gtahub.st/rdtg/native-settings) by\n  rdtg (GPL-3.0), whose widgets come from CNF's Graphics menu and [BBC Mods](https://github.com/fxceless/bbc-mods)\n  by fxceless. Thank you.\n\n## For mod authors\n\n- **The folder: nothing to do.** No API, no dependency, no code change: any app that adds a phone icon through VISE\n  lands in the folder.\n- **Mod settings: a few lines, no dependency.** Offer your switches on VISE's event bus and listen for the player's\n  choice:\n  - your mod -> `vise-mod-settings:offer` `{ id, title, rows = { { key, label, on }, ... } }`\n  - vise-apps -> `vise-mod-settings:set` `{ id, key, on }` (keep it, offer again)\n  - your mod -> `vise-mod-settings:gone` `{ id }` when your script unloads\n  - vise-apps -> `vise-mod"
+      }
+    }
+  ]
+}
