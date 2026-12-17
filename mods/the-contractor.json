@@ -223,6 +223,60 @@
       "changelog": {
         "en": "## The Contractor by ZazaTsar, v2.0 beta 7: beside the Drug Dealer mod (early beta, open source)\n\n> **Early beta.** Please report bugs with your `vise.log` (beside `vodka.exe`) on the Issues page. Copy it right after the problem, before you restart the game: the game rewrites it at every start.\n\n**Needs:** GTA VI build 1.0.2.1 on PC through VODKA. Everything else is in the zip.\n\n### Fixed: the clash with the Drug Dealer mod\nEarlier betas installed their helper plugin as `plugins\\drug-inv.asi`, which is the Drug Dealer mod's own file name. Installing, updating or removing one mod could change or break the other.\n- The Contractor's copy of the helper is now `plugins\\contractor-helper.bin`, and"
       }
+    },
+    {
+      "version": "2.0-beta.8",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/ZazaTsar/the-contractor/releases/download/v2.0-beta.8/The-Contractor-by-ZazaTsar-v2.0-beta.8.zip",
+        "sha256": "67846f35886a30d50b02044dadc664936d4f272d6fa1bcde30619ef5f8962997",
+        "size": 2811702
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-dress.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-pay.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor_cover.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor.readme.txt",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/lib/contractor_*",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/lib/disguise/**",
+          "to": "{exe}/scripts/lib/disguise/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-helper.bin",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor_moves.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## The Contractor by ZazaTsar, v2.0 beta 8: the undressed-in-a-disguise fix (early beta, open source)\n\n> **Early beta.** Please report bugs with your `vise.log` (beside `vodka.exe`) on the Issues page. Copy it right after the problem, before you restart the game: the game rewrites it at every start.\n\n**Needs:** GTA VI build 1.0.2.1 on PC through VODKA. Everything else is in the zip.\n\nThis is beta 7 with one fix. Only `scripts\\contractor_cover.luau` and the README changed.\n\n### Fixed: a disguise could leave you undressed\nWhile you wear a disguise the game sometimes takes garments off you again: after a takedown, getting out of a car, taking off a hat, glasses or body armour. The mod is meant "
+      }
     }
   ]
 }
