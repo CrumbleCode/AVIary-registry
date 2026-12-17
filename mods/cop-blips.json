@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "cop-blips",
+  "name": "Cop Blips",
+  "author": "PhialsBasement",
+  "homepage": "https://github.com/PhialsBasement/cop-blips",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Shows police (blue) and gang members or attackers (red) on the minimap.",
+    "nl": "Toont politie (blauw) en bendeleden of aanvallers (rood) op de minimap."
+  },
+  "description": {
+    "en": "This is the ViceHook version; the author has not tested the VISE version in the game yet.",
+    "nl": "Dit is de ViceHook-versie; de VISE-versie heeft de maker nog niet in het spel getest."
+  },
+  "how_to_use": {
+    "en": "Works by itself.",
+    "nl": "Werkt vanzelf."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.6.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/PhialsBasement/cop-blips/releases/download/v0.2.0/cop-blips.asi",
+        "sha256": "7aa2637dca868bc9392f183a7eb94ef1d4c920bf10f5b84dab2fcf4c4c581297",
+        "size": 22528
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "cop-blips.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/cop-blips.ini"
+      ],
+      "changelog": {
+        "en": "Adds a **VISE** version beside the ViceHook one. Both are for GTA VI 1.0.2.1 and do the same thing.\n\nMinimap blips:\n- **Blue:** cops (relationship group `COP`).\n- **Red:** gang members and other hostile groups (`REL_GANG*`, `CRIMINAL`, …), even before they notice you, and anyone fighting you.\n- **None:** dead, dying or incapacitated peds.\n\n### ViceHook (0.6.1, tested under PengVIn)\nPut `cop-blips.asi` and `cop-blips.ini` beside `ViceHook.dll`. Settings are in `cop-blips.ini` and take effect at the next game start. The plugin is unchanged from v0.1.0.\n\n### VISE\nUnzip `cop-blips-vise.zip` into VISE's folder, so its `scripts/` merges with VISE's `scripts/`:\n```\nscripts/cop_blips.luau\nscripts/lib/cop_blips/logic.luau\n```\nSettings are the constants at the top of `cop_blips.luau`. It passes VISE's `validate-luau-scripts.py --strict` and its logic tests, but **has not been run in game yet**. Reports welcome.\n\nSHA-256:\n```\n7aa2637dca868bc9392f183a7eb94ef1d4c920bf10f5b84dab2fcf4c4c581297  cop-blips.asi\n3f7c54e6ee25ab826331dd06dd81057c9ce27320c3c72210715972c5a37fe3ae  cop-blips.ini\nb40dedecf3eb2289afa17737e05b4e3088f62bae1c3e0d19dba6cf068181ca32  cop-blips-vise.zip\n```\n"
+      }
+    }
+  ]
+}

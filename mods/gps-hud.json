@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "gps-hud",
+  "name": "GPS HUD",
+  "author": "garuspl",
+  "homepage": "https://github.com/garuspl/gta6-gps-hud",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Arrows on the road along your GPS route, with signs at the turns.",
+    "nl": "Pijlen op de weg langs je gps-route, met borden bij de afslagen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Set a waypoint and drive. F7 turns it on or off. Settings: plugins\\GpsArrows.ini.",
+    "nl": "Zet een routepunt en ga rijden. F7 zet het aan of uit. Instellingen: plugins\\GpsArrows.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/garuspl/gta6-gps-hud/main/docs/screenshot.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F7"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.4.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/garuspl/gta6-gps-hud/releases/download/v1.4.0/GpsArrows-v1.4.0.zip",
+        "sha256": "699d4d570600a1d8a992b3201884b577ec009eaf4b3afcf875e6d8a030a1981b",
+        "size": 183899
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/GpsArrows.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/GpsArrows.ini"
+      ],
+      "changelog": {
+        "en": "- The chevrons on the road lie much flatter: [Arrows] MarkerThickness sets their thickness, as a share of the chevron's normal thickness (0.2 by default). No need for Sink, which only applies to the LED arrows.\n- New [Arrows] MarkerTilt leans the chevrons back toward you, tip up, so their shape is easier to see (0, flat, by default).\r\n"
+      }
+    }
+  ]
+}
