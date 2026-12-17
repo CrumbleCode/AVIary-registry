@@ -13,6 +13,7 @@
     "en": "Takes the game's screen filters off: the dark vignette and the yellow-green tint.",
     "nl": "Haalt de schermfilters van het spel weg: het donkere vignet en de geelgroene tint."
   },
+  "description": {},
   "how_to_use": {
     "en": "Nothing to do: VISE loads the script at once. Switch the mod off to get the filters back.",
     "nl": "Niets te doen: VISE laadt het script meteen. Zet de mod uit om de filters terug te krijgen."
@@ -51,6 +52,29 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/keiranross/nofilter/releases/download/v1.2.0/nofilter.luau",
+        "sha256": "6e7ef3c4aba4f4e163f59cda0ee1a5ab49bef0a8e571a582aec1d8a4f8ce3494",
+        "size": 12949
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "nofilter.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "No Filter: takes GTA VI's screen filters off.\n\n## What's new\n\n- **Heat haze.** The new `heat_haze` setting takes off the heat shimmer over hot roads and ground in the sun. Set it to `true` for off, or a number from 0 to 1 to keep part of it. It is `false` (the game's) by default.\n\n| Setting | Default | What it does |\n|---|---|---|\n| `vignette` | `true` | the dark edges and the darker top of the screen |\n| `colour_filter` | `true` | the warm yellow-green tint over the picture |\n| `film_grain` | `false` | film grain some screen effects add |\n| `lens_effects` | `false` | colour fringing and lens distortion some screen effects add |\n| `heat_haze` | `false` | the heat shimmer over hot roads and g"
+      }
     }
   ]
 }

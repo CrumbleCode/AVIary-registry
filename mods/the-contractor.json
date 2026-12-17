@@ -14,8 +14,8 @@
     "nl": "Huurmoordcontracten als app op je telefoon: doelwitten, vermommingen, stille kills, een klus op een jacht en betaling op je bank."
   },
   "description": {
-    "en": "Beta. Made for VISE 0.5.0 on VODKA. It uses the helper plugin of the VICEHUSTLING drug dealing mod (drug-inv.asi) for payments, so that mod comes along. aVIary installs only the Contractor's own files and leaves VISE to the VISE mod. GPL-3.0 with extra terms that keep the author's name; its pictures are the author's.",
-    "nl": "Bèta. Gemaakt voor VISE 0.5.0 op VODKA. Hij gebruikt de hulpplugin van de drugsdealmod VICEHUSTLING (drug-inv.asi) voor betalingen, dus die mod komt mee. aVIary installeert alleen de eigen bestanden van de Contractor en laat VISE aan de VISE-mod over. GPL-3.0 met extra voorwaarden die de naam van de maker beschermen; de afbeeldingen zijn van de maker."
+    "en": "Beta. Made for VISE 0.5.0 on VODKA. Since beta 7 it brings its own copy of the helper plugin it needs for payments, so the VICEHUSTLING mod is no longer needed; if you have that mod, its plugin is used. aVIary installs only the Contractor's own files and leaves VISE to the VISE mod. GPL-3.0 with extra terms that keep the author's name; its pictures are the author's.",
+    "nl": "Bèta. Gemaakt voor VISE 0.5.0 op VODKA. Sinds bèta 7 zit de hulpplugin voor betalingen erbij, dus de mod VICEHUSTLING is niet meer nodig; heb je die mod wel, dan wordt zijn plugin gebruikt. aVIary installeert alleen de eigen bestanden van de Contractor en laat VISE aan de VISE-mod over. GPL-3.0 met extra voorwaarden die de naam van de maker beschermen; de afbeeldingen zijn van de maker."
   },
   "how_to_use": {
     "en": "Take your phone out (Up arrow or D-pad up) and tap the cicada tile, or press RB (Q or mouse button 5).",
@@ -35,9 +35,6 @@
     {
       "id": "vise",
       "min": "0.5.0"
-    },
-    {
-      "id": "vicehustling"
     }
   ],
   "conflicts": [],
@@ -171,6 +168,114 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## The Contractor by ZazaTsar, v2.0 beta 5: fixes (early beta, open source)\n\n> **Early beta.** Please report bugs with your `vise.log` (beside `vodka.exe`) on the Issues page. Copy it right after the problem, before you restart the game: the game rewrites it at every start.\n\n**Needs:** GTA VI build 1.0.2.1 on PC through VODKA. Everything else is in the zip.\n\n### Fixed in beta 5\n- **Slowdown as you close in on a guarded mark** (worst on File 10, reported by a player: 15–30 s at a few frames a second). While the mark, the bodyguards and the getaway car were being made, the game was asked to search the area for them every frame. It now looks a few times a second, loads their models side by side"
+      }
+    },
+    {
+      "version": "2.0-beta.7",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/ZazaTsar/the-contractor/releases/download/v2.0-beta.7/The-Contractor-by-ZazaTsar-v2.0-beta.7.zip",
+        "sha256": "9463169067ac785cf0d8c9578f84cd96bbf6c926ae8f7ad81104d4d872342184",
+        "size": 2810913
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-dress.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-pay.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor_cover.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor.readme.txt",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/lib/contractor_*",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/lib/disguise/**",
+          "to": "{exe}/scripts/lib/disguise/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-helper.bin",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor_moves.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## The Contractor by ZazaTsar, v2.0 beta 7: beside the Drug Dealer mod (early beta, open source)\n\n> **Early beta.** Please report bugs with your `vise.log` (beside `vodka.exe`) on the Issues page. Copy it right after the problem, before you restart the game: the game rewrites it at every start.\n\n**Needs:** GTA VI build 1.0.2.1 on PC through VODKA. Everything else is in the zip.\n\n### Fixed: the clash with the Drug Dealer mod\nEarlier betas installed their helper plugin as `plugins\\drug-inv.asi`, which is the Drug Dealer mod's own file name. Installing, updating or removing one mod could change or break the other.\n- The Contractor's copy of the helper is now `plugins\\contractor-helper.bin`, and"
+      }
+    },
+    {
+      "version": "2.0-beta.8",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/ZazaTsar/the-contractor/releases/download/v2.0-beta.8/The-Contractor-by-ZazaTsar-v2.0-beta.8.zip",
+        "sha256": "67846f35886a30d50b02044dadc664936d4f272d6fa1bcde30619ef5f8962997",
+        "size": 2811702
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-dress.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-pay.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor_cover.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor.readme.txt",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/lib/contractor_*",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/lib/disguise/**",
+          "to": "{exe}/scripts/lib/disguise/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-helper.bin",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor_moves.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## The Contractor by ZazaTsar, v2.0 beta 8: the undressed-in-a-disguise fix (early beta, open source)\n\n> **Early beta.** Please report bugs with your `vise.log` (beside `vodka.exe`) on the Issues page. Copy it right after the problem, before you restart the game: the game rewrites it at every start.\n\n**Needs:** GTA VI build 1.0.2.1 on PC through VODKA. Everything else is in the zip.\n\nThis is beta 7 with one fix. Only `scripts\\contractor_cover.luau` and the README changed.\n\n### Fixed: a disguise could leave you undressed\nWhile you wear a disguise the game sometimes takes garments off you again: after a takedown, getting out of a car, taking off a hat, glasses or body armour. The mod is meant "
       }
     }
   ]

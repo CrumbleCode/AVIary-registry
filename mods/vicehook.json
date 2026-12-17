@@ -205,6 +205,35 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). It knows every official release by its SHA-256 and replaces an older one. By hand: copy bin/ViceHook.dll and bin/ViceMenu.asi into your layer's mods folder. ViceMenu.ini from 0.6 on works unchanged.\r\n\r\n**New for plugins:** nine calls that VISE's copy of the ViceHook interface and Leonida Undead's build already had, with the same names and arguments. A plugin built for those builds now runs on official ViceHook.\r\n- `drawTextFont` (six fonts), `drawPoly`, `drawLine`\r\n- `beginMask` and `endMask`: an opacity grid over what is drawn between them\r\n-"
       }
+    },
+    {
+      "version": "0.13.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.13.0/ViceHook-0.13.0-windows-x64.zip",
+        "sha256": "725f55add1ff8e90c45ffe5382a5797b8c4266d627b22d7039505d7f0b505c1f",
+        "size": 7972814
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). It knows every official release by its SHA-256 and replaces an older one. On Linux, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll and bin/ViceMenu.asi into your layer's mods folder. ViceMenu.ini from 0.6 on works unchanged.\r\n\r\n**vicerpf mods from plugins:** a plugin or menu can now install [vicerpf](https://github.com/0x000NULL/vicerpf) mods from in game: textures, text labels, map entities and the other game files vicerpf rebuilds. `rpfModInstall`, `rpfModUninstall` and `rpfModList` each start a job and return at "
+      }
     }
   ]
 }

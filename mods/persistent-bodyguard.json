@@ -30,7 +30,8 @@
   },
   "requires": [
     {
-      "id": "vicehook"
+      "id": "vicehook",
+      "min": "0.10.0"
     }
   ],
   "conflicts": [],
@@ -102,6 +103,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "First release.\n\n- Hire up to 7 bodyguards (8 types), post guards at fixed spots, all kept across loads.\n- Orders by locking on to a guard: Stay (T), Follow (G), Holster/Arm (Y), Back to post (H).\n- Menu on F6; every key can be changed in PersistentBodyguards.ini.\n\nInstall: copy the contents of the zip's mods folder into your layer's mods folder, next to ViceHook.dll.\n\nKnown issue: loading a save from the pause menu crashed once in testing; restarting the game is safe."
+      }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/affifuddin-hazam/persistent-bodyguard/releases/download/v1.1.1/PersistentBodyguard-v1.1.1.zip",
+        "sha256": "de706c2c4dd056e38ffc16f406c481ab0329dd9a5e31852f731d636f4d7e0593",
+        "size": 1948685
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- MARK and TAKEDOWN stay lines of the game's own menu while you hold a weapon (v1.1.0 drew them on the overlay then).\n\nEverything new in v1.1.0 (orders in the game's menu, MARK and TAKEDOWN, weapon / godmode / friendly fire, 32 models, guards driving after you) is in this release too. **Needs ViceHook 0.10 or newer.**\n\nInstall: copy the contents of the zip's mods folder into your layer's mods folder, next to ViceHook.dll (replace the old PersistentBodyguards.asi; your bodyguards and posts are kept).\n"
       }
     }
   ]

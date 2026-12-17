@@ -85,6 +85,35 @@
       "changelog": {
         "en": "More, and more varied, weather for the Xbox Series build 1.0.2.1 running on PC under larp / LarpCity (and forks). One DLL for larp's `mods` folder: no launcher, no script hook, no menu.\n\n- **Weather in spells** of 4 to 48 in-game hours: about 40% the game's own chapter 1 weather, the rest unsettled — clouds, overcast, showers, rain, thunder, thunderstorms, tropical storms and the odd hurricane, moving back and forth freely.\n- Storm systems that can last up to two in-game days; sun can too.\n- Every change is a transition the game runs itself, so storms build on the horizon and roll over you. Lightning in storms.\n- Story missions keep their own weather.\n- `force = Hurricane` (or any weather) i"
       }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Adstar123/VarIable-Weather-Everywhere/releases/download/v0.2.0/VarIable-Weather-Everywhere-0.2.0.zip",
+        "sha256": "3d6b68caae30af1dada5c6096b550087dae7a515690d0b20a98b06115320864e",
+        "size": 198603
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VarIable-Weather-Everywhere/VarIableWeather.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VarIable-Weather-Everywhere/VarIableWeather.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/VarIableWeather.ini"
+      ],
+      "changelog": {
+        "en": "**Timed in real minutes.** The game's clock runs slowly and jumps on saves and missions, which kept restarting the weather. Spells now run on play time: 10 to 90 minutes each, and a weather usually lasts 4 to 12 minutes (`variance = high`).\r\n\r\n**The weather carries on.** Saves, loads, missions and restarts no longer reset it. It's kept in `VarIableWeather.state` next to the DLL. When you load in, the current weather is there straight away. The first run starts partway through a spell.\r\n\r\n**Updating from 0.1.x:** replace `VarIableWeather.dll` and `VarIableWeather.ini`. If you changed settings, copy them across. `spell_hours_min/max` are now `spell_minutes_min/max`; the old names still work.\r\n"
+      }
     }
   ]
 }

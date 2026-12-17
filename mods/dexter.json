@@ -113,6 +113,31 @@
       "changelog": {
         "en": "Small fix for 0.10.0-beta.\n\n**Map blips are back.** Each open case file's person has a named marker that follows them (\"Rosa Pruitt\"), or the search circle if the person cannot be found. The detective shows as a red blip that follows him. Turn them off with `[rules] map_blips=0`.\n\n**The detective closes in now.** The detective's tasks (go to you / chase you), his mission-entity claim and the begging hands-up need a game script context. They now run on the game's script thread, in order, so the detective walks toward you instead of drifting off. Begging works for the same reason.\n\n**Case people stay put.** Case people are mission entities while the case is open, so the game no longer despawns"
       }
+    },
+    {
+      "version": "0.11.0-beta",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/VertexDev190/dexter/releases/download/v0.11.0-beta/dexter-0.11.0-beta-win64.zip",
+        "sha256": "6279cb5d63e49197623cc96a3dd1edbb1ec5672d4d76c7ef7a32b026d7db1ebb",
+        "size": 11127067
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dexter/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/dexter.ini"
+      ],
+      "changelog": {
+        "en": "**0.11.0-beta — a DEXTER app in the phone, a GPS route, and blips that stay put.**\n\n**DEXTER app in the phone (with VISE)** — a red-and-black DEXTER tile on the game phone's home screen. Pick it and the phone's own display shows the case files tab: the Code rows (rule, suspicion, detective, blood), every open case with its sin, pay and distance, and the one you are tracking in red. Enter tracks the next open case (after the last one, tracking stops); the arrow keys stay the phone's. Moving off the tile or closing the phone gives the display back. `[rules] phone_app=0` takes it out.\n\n**GPS route** — while a case is tracked, the satnav draws a route to it, follows the person when they move, an"
+      }
     }
   ]
 }

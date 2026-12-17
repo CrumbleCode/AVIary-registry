@@ -21,7 +21,12 @@
     "en": "Start the game and open the SixM menu to join a server. Hosting needs the separate SixM server from the author's page.",
     "nl": "Start het spel en open het SixM-menu om een server te joinen. Zelf hosten kan met de aparte SixM-server van de pagina van de maker."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/traidy2222/FasterMP/main/docs/branding/banner.png",
+    "https://raw.githubusercontent.com/traidy2222/FasterMP/main/docs/branding/gallery-1-play.png",
+    "https://raw.githubusercontent.com/traidy2222/FasterMP/main/docs/branding/gallery-2-community.png",
+    "https://raw.githubusercontent.com/traidy2222/FasterMP/main/docs/branding/gallery-3-create.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -297,6 +302,33 @@
       "keep_on_update": [],
       "changelog": {
         "en": "# SixM 193\r\n\r\n**New players:** download `SixM-Windows-Launcher.zip`, extract it and double-click `launcher.bat`. It finds your runner, installs SixM, starts the game and keeps SixM updated by itself. The mod ZIP is still there for anyone who copies files by hand.\r\n\r\nA big one: less data for everyone, cars that keep all their parts, a radio key, and over twenty new things for script makers. Sixteen people built it. **Servers need 193 too:** from now on a server lets in only its own build, and games switch to it by themselves.\r\n\r\n## 🚗 Cars\r\n- **A car keeps all its parts, not just 64.** A stock Tulip has 155. Copies of cars, late joiners and rejoins used to stop at 64, so some cars looked half-"
+      }
+    },
+    {
+      "version": "p11.199",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/traidy2222/FasterMP/releases/download/p11.199/sixm-mod-p11.zip",
+        "sha256": "f8d3cfe8d60cf4f65c0f9e6a70e43d6afccf7da4d9bcc475830fefec9fe9ead9",
+        "size": 13051880
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# FasterMP 194\n\nThe first release as FasterMP, and the first a jailbroken PS5 can join. Big desync fixes: cars and bodies show up when they should, far cars stop jumping, there are fewer ghost cars, and servers get new things to do. Eleven people built it. **Servers need 194 too:** a server lets in only its own build.\n\n## 🎮 PS5 (new)\n- **A jailbroken PS5 can join FasterMP servers.** You need a jailbroken PS5 with an ELF loader, your own copy of the game at the exact version the README names, and the in-game payload (Leonida Duo) from the PS5 port's author, which we don't ship. Every release now carries `sixm-bridge-ps5.elf`, built from the same code, so it always matches the servers. Steps: "
       }
     }
   ]

@@ -345,6 +345,33 @@
       "changelog": {
         "en": "# 🔧 VICEHUSTLING 1.4.1: The fix-up\r\n\r\nA fix release for what you reported on 1.4.0. Your save is kept. Close the game, install over 1.4.0 and start the game anew: the helper plugin is new (0.53.4).\r\n\r\n## 👻 Invisible stuff is gone\r\n- 🪴 **Weed pots, cook gear, backpacks and duffels were invisible** for some of you, with only the bag straps showing. Fixed.\r\n- 🧠 Why it happened: if the game closed or crashed within a few seconds of the mod placing a prop, the mod's crash guard switched props off for good and never told you.\r\n- ♻️ **They come back on their own** after this update. Nothing to delete, nothing to reinstall.\r\n- 🛡️ The guard is still there, but it now needs three bad closes in a row b"
       }
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Sylvester404/VICEHUSTLING/releases/download/1.5.0/VICEHUSTLING-1.5.0.zip",
+        "sha256": "dd1f444340054973eb2ed695bbadad3ec1c76da4efa426feefd70b2f05ea0353",
+        "size": 1216747
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VICEHUSTLING-1.5.0/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VICEHUSTLING-1.5.0/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# 🌴 VICEHUSTLING 1.5.0: The streets are alive\r\n\r\nThe gangs work like real life now, customers come to you when you post up, and every drug has its own kind of buyer. Your save is kept. Close the game, install over the old version and start the game anew: the helper plugin is new (0.58.0).\r\n\r\n## 🔫 The gangs, rebuilt\r\n- 🗺️ **22 blocks held by 8 gangs**, red squares on your map and minimap.\r\n- 🧍 **About 40 men on every block**: rings of men talking, pairs walking, men posted up.\r\n- 👀 **Deals you can watch**: buyers walk up to the gangs' men, and street deals happen around the city.\r\n- ⚠️ **Warnings before bullets**: sell on their block and you get a word, then a hold-up, then guns.\r\n- 🥊 **A pun"
+      }
     }
   ]
 }

@@ -376,6 +376,59 @@
       "changelog": {
         "en": "# VISE v0.6.2 Release Notes\n\n| Download | File | Who It's For |\n| :--- | :--- | :--- |\n| **VISE v0.6.2 for Windows** | `VISE-Runner-Bundle-0.6.2-windows-x64.zip` | **Windows players** (and Wine/Proton / PengVIn) — includes `Install-VISE.cmd`, `Install-VISE.sh`, VISE Core, `ViceHook.dll` (0.9.1 ABI, 62 exports), VISE Menu, M&K, VFS, Luau, and optional `vise-console.asi` |\n| **VISE v0.6.2 for Linux / SteamOS** | `VISE-Linux-Runner-Bundle-0.6.2-linux-x64.tar.gz` | **Native Linux / SteamOS players** — `Install-VISE.sh`, `libvise_core.so`, `libvise-luau.so`, and `vise-manage.sh` |\n| **VISE v0.6.2 Developer SDK** | `VISE-Developer-SDK-0.6.2-windows-x64.zip` | **Mod authors only** — C/C++ ABI 1.7 h"
       }
+    },
+    {
+      "version": "0.7.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/letilav0/VISE/releases/download/v0.7.0/VISE-Runner-Bundle-0.7.0-windows-x64.zip",
+        "sha256": "d1ddfb7445850dcedd5c878cdb4b8bff5840b5a0667f5c795371a9e5050bd9ec",
+        "size": 6487928
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE-Runner-Bundle-0.7.0-windows-x64/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.7.0-windows-x64/vise_core.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.7.0-windows-x64/vise.ini",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.7.0-windows-x64/vise-bundle.json",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.7.0-windows-x64/plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.7.0-windows-x64/profiles/**",
+          "to": "{exe}/profiles/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.7.0-windows-x64/scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.7.0-windows-x64/plugins/locales/*.json",
+          "to": "{exe}/plugins/locales/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/vise.ini"
+      ],
+      "changelog": {
+        "en": "# VISE v0.7.0 Release Notes\n\n| Download | File | Who It's For |\n| :--- | :--- | :--- |\n| **VISE v0.7.0 for Windows** | `VISE-Runner-Bundle-0.7.0-windows-x64.zip` | **Windows players** (and Wine/Proton / PengVIn) — includes `Install-VISE.cmd`, `Install-VISE.sh`, VISE Core, `ViceHook.dll` (0.10.1 ABI, 77 exports), VISE Menu (with 7 locale packs), M&K, VFS, Luau, and optional `vise-console.asi` |\n| **VISE v0.7.0 for Linux / SteamOS** | `VISE-Linux-Runner-Bundle-0.7.0-linux-x64.tar.gz` | **Native Linux / SteamOS players** — `Install-VISE.sh`, `libvise_core.so`, `libvise-luau.so`, and `vise-manage.sh` |\n| **VISE v0.7.0 Developer SDK** | `VISE-Developer-SDK-0.7.0-windows-x64.zip` | **Mod authors o"
+      }
     }
   ]
 }
