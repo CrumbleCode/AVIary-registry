@@ -13,7 +13,10 @@
     "en": "Police pull you over for speeding and red lights: take the ticket or drive off.",
     "nl": "De politie zet je aan de kant voor te hard rijden en rood licht: neem de boete of rij weg."
   },
-  "description": {},
+  "description": {
+    "en": "From 1.1.0 you pay the fine from your own money; that needs VISE 0.5.2 or newer.",
+    "nl": "Vanaf 1.1.0 betaal je de boete van je eigen geld; daarvoor is VISE 0.5.2 of nieuwer nodig."
+  },
   "how_to_use": {
     "en": "Speed past a police car. When it follows you with its lights on, pull over and stop, and wait for the officer.",
     "nl": "Rij te hard langs een politieauto. Volgt hij je met zwaailicht, ga dan aan de kant staan en wacht op de agent."

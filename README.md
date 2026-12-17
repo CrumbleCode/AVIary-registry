@@ -5,6 +5,7 @@ The curated list of mods that [aVIary](https://github.com/CrumbleCode/aVIary) sh
 - `mods/<id>.json`: one file per mod, all its versions
 - `builds.json`: the game builds aVIary knows
 - `denylist.json`: ids that must never be listed
+- `no-images.txt`: mods that stay without pictures
 - `scout/queries.txt`: searches the weekly scout runs
 
 Every pull request is validated (and the archives it touches are downloaded and checked). Nothing

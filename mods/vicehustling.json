@@ -372,6 +372,33 @@
       "changelog": {
         "en": "# 🌴 VICEHUSTLING 1.5.0: The streets are alive\r\n\r\nThe gangs work like real life now, customers come to you when you post up, and every drug has its own kind of buyer. Your save is kept. Close the game, install over the old version and start the game anew: the helper plugin is new (0.58.0).\r\n\r\n## 🔫 The gangs, rebuilt\r\n- 🗺️ **22 blocks held by 8 gangs**, red squares on your map and minimap.\r\n- 🧍 **About 40 men on every block**: rings of men talking, pairs walking, men posted up.\r\n- 👀 **Deals you can watch**: buyers walk up to the gangs' men, and street deals happen around the city.\r\n- ⚠️ **Warnings before bullets**: sell on their block and you get a word, then a hold-up, then guns.\r\n- 🥊 **A pun"
       }
+    },
+    {
+      "version": "1.6.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Sylvester404/VICEHUSTLING/releases/download/1.6.0/VICEHUSTLING-1.6.0.zip",
+        "sha256": "5324d8db6d5747d5d73efadfdf8ada9841dd71c9b0265a4dfce4b51f107b7019",
+        "size": 1248410
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VICEHUSTLING-1.6.0/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VICEHUSTLING-1.6.0/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# 🌴 VICEHUSTLING 1.6.0: Real money\n\nReal prices, product on the front, stepped-on product, a new look for the app, and no more stutter near the gangs' blocks. Your save is kept. Close the game, install over the old version and start the game anew: the helper plugin is new (0.58.1).\n\n## 💵 Real prices\n- 🏷️ **The plugs' lists follow real street prices** and add up by the ounce: Weed $150, Cocaine $1,100, Crack $1,000, Crystal $250, Ecstasy $800.\n- 🧮 **So does the street**: Weed $10 a gram, Cocaine $80, Crack $90, a deuce of lean $200.\n- ⚖️ **Grams pay best.** Weight pays when you cook, grow or import it.\n- 📦 **Items by worth**: one of the game's drug items holds its game price's worth, not an o"
+      }
     }
   ]
 }

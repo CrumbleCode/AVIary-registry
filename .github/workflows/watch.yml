@@ -32,9 +32,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          registry-tools images . > images.txt
+          # Pictures a curator turned down stay out (first, so the steps below keep their changes).
+          for id in $(grep -vE '^(#|$)' no-images.txt); do
+            git checkout -- "mods/$id.json"
+            sed -i "/^$id: /d" images.txt
+          done
           registry-tools watch . --mark-gone > report.md
           registry-tools versions . --max 5 > versions.txt
-          registry-tools images . > images.txt
           cat report.md versions.txt images.txt
       - name: Put the changes on a branch
         id: branch

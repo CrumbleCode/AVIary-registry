@@ -10,16 +10,16 @@
     "vehicles"
   ],
   "summary": {
-    "en": "Set front and rear ride height and track width per car, with profiles by model.",
-    "nl": "Stel per auto de rijhoogte en spoorbreedte voor en achter in, met profielen per model."
+    "en": "Set ride height and wheels per car or motorbike, with profiles by model.",
+    "nl": "Stel per auto of motor de hoogte en de wielen in, met profielen per model."
   },
   "description": {
     "en": "Experimental (alpha). A VISE plugin with its own in-game panel.",
     "nl": "Experimenteel (alfa). Een VISE-plugin met een eigen paneel in het spel."
   },
   "how_to_use": {
-    "en": "Get in a car and press F6 for the panel, or open the Stance app on the in-game phone.",
-    "nl": "Stap in een auto en druk op F6 voor het paneel, of open de Stance-app op de telefoon in het spel."
+    "en": "Get in a car or on a motorbike and press F6 for the panel, or open the Stance app on the in-game phone.",
+    "nl": "Stap in een auto of op een motor en druk op F6 voor het paneel, of open de Stance-app op de telefoon in het spel."
   },
   "images": [],
   "claims": {

@@ -18,12 +18,7 @@
     "en": "Have the Discord desktop app open when you start the game. Your friends can see your mission names.",
     "nl": "Zorg dat de Discord-app openstaat als je het spel start. Je vrienden kunnen je missienamen zien."
   },
-  "images": [
-    "https://raw.githubusercontent.com/IkBrian/VI-Presence/main/images/lucia.png",
-    "https://raw.githubusercontent.com/IkBrian/VI-Presence/main/images/jason.png",
-    "https://raw.githubusercontent.com/IkBrian/VI-Presence/main/docs/preview-lucia.png",
-    "https://raw.githubusercontent.com/IkBrian/VI-Presence/main/docs/preview-jason.png"
-  ],
+  "images": [],
   "claims": {
     "files": [],
     "hotkeys": []

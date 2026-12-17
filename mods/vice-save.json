@@ -18,8 +18,8 @@
     "nl": "Alleen de plugin wordt geïnstalleerd; de ViceHook-kopie en lader uit de download worden niet gebruikt (aVIary installeert ViceHook apart)."
   },
   "how_to_use": {
-    "en": "Press Page Down to save. Press it twice more the first time to set up slots 2 and 3.",
-    "nl": "Druk op Page Down om op te slaan. Druk de eerste keer nog twee keer om slot 2 en 3 klaar te zetten."
+    "en": "It saves by itself every so often. Press Page Down to save right away.",
+    "nl": "Slaat vanzelf om de zoveel tijd op. Druk op Page Down om meteen op te slaan."
   },
   "images": [],
   "claims": {
@@ -57,6 +57,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "\n- Saves that the game answers `queued=false` to (but that do write) now move the rotation to the next slot, so repeat presses and autosaves stop reusing one slot. A save that writes nothing is logged.\n\n---\n\n**Read `INSTALL.txt` first, and read `install.bat` and `install.ps1` before you run them.**\n\nSHA-256 of `ViceSave-0.1.1.zip`: `8a389dccb40a5a87dd27bcbdcf68a4d40fa0af2da15665428afdbf9496cdf5c8`"
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/auto-save-expert/vice-save/releases/download/v0.2.0/ViceSave-0.2.0.zip",
+        "sha256": "92b1c7293b9e8dbea6cb0ff9097ca5f7270ddb400f61eeb55037c6776bfc273a",
+        "size": 637873
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ViceSave.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\nVerified in-game on `larp` (game build `1794606036` / Xbox Series `1.0.2.1`).\n\n- **Fixed saving:** Switched from `_QUEUE_SAVEGAME_OPERATION` (which did not write save files to disk on build `1794606036`) to the game's `DO_AUTO_SAVE` native (`0xC558FB942845F764`). Both **Page Down** hotkey saves and timed autosaves now write `SARC0015` on demand (~1.3s per save).\n- **Zero-setup autosave:** Works immediately on launch without needing repeated key presses to probe save operations.\n- **Rotating backup slots:** Archives each completed save into `mods\\ViceSave\\slots\\slot-1\\` .. `slot-N\\` (wrapping around `slots`, default 3) while keeping `mods\\ViceSave\\guard\\` protection for manual saves.\n- **Fas"
       }
     }
   ]

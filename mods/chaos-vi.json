@@ -89,6 +89,10 @@
         {
           "from": "Chaos VI/mods/ChaosVI/effects/Example Lua/**",
           "to": "{mods}/ChaosVI/effects/Example Lua/"
+        },
+        {
+          "from": "Chaos VI/mods/ChaosVI/effects/Chaos VI/**",
+          "to": "{mods}/ChaosVI/effects/Chaos VI/"
         }
       ],
       "keep_on_update": [],

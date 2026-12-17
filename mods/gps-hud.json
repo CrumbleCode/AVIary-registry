@@ -15,8 +15,8 @@
   },
   "description": {},
   "how_to_use": {
-    "en": "Set a waypoint and drive. F7 turns it on or off. Settings: plugins\\GpsArrows.ini.",
-    "nl": "Zet een routepunt en ga rijden. F7 zet het aan of uit. Instellingen: plugins\\GpsArrows.ini."
+    "en": "Set a waypoint and drive. F7 turns it on or off. Settings: the VISE menu, under Extensions & Custom Menus (1.6.0 and newer), or plugins\\GpsArrows.ini.",
+    "nl": "Zet een routepunt en ga rijden. F7 zet het aan of uit. Instellingen: het VISE-menu, onder Extensions & Custom Menus (vanaf 1.6.0), of plugins\\GpsArrows.ini."
   },
   "images": [
     "https://raw.githubusercontent.com/garuspl/gta6-gps-hud/main/docs/screenshot.jpg"

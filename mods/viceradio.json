@@ -14,8 +14,8 @@
     "nl": "Je eigen radiozenders op het wiel, met je eigen muziekmappen (FLAC en MP3), tot 100 zenders."
   },
   "description": {
-    "en": "The stations sit beside the game's own and play live through the game's audio, like any other station. With nothing set up, a station called My Radio plays your Windows Music folder.",
-    "nl": "De zenders komen naast die van het spel en spelen live via het geluid van het spel, zoals elke andere zender. Zonder instellingen speelt een zender My Radio je Windows-map Muziek."
+    "en": "The stations sit beside the game's own and play live through the game's audio, like any other station. With nothing set up, a station called My Radio plays your Windows Music folder. Install VISE 0.7.1 or newer too if you want station names and songs on the wheel.",
+    "nl": "De zenders komen naast die van het spel en spelen live via het geluid van het spel, zoals elke andere zender. Zonder instellingen speelt een zender My Radio je Windows-map Muziek. Installeer ook VISE 0.7.1 of nieuwer als je zendernamen en liedjes op het wiel wilt zien."
   },
   "how_to_use": {
     "en": "Press Home in the game to open the menu: add a station, give it a name and pick a folder. Arrow keys and Enter; Esc goes back.",
