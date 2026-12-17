@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "show-me-the-logos",
+  "name": "Show Me The Logos",
+  "author": "rubidadium",
+  "homepage": "https://github.com/rubidadium/show-me-the-logos",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Shows the logo of a district every time you enter it, not only the first time.",
+    "nl": "Toont het logo van een wijk elke keer dat je er binnenkomt, niet alleen de eerste keer."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself.",
+    "nl": "Werkt vanzelf."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/rubidadium/show-me-the-logos/releases/download/1.0.0/show-me-the-logos.asi",
+        "sha256": "b061a2e19372793f4634a0e6f355fe3408dc3b9e6c994e138531708d09141ff5",
+        "size": 686592
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "show-me-the-logos.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Installation\r\n## 1. Automated Install\r\n- Download SMTL-X.X.X-win-64.zip and extract it.\r\n- Run Install.cmd and pass in your source folder when asked (the one that contains runner.exe. For Vodka, this is \"release\".)\r\n- If VISE is not found, it is automatically downloaded and installed.\r\n- Run Uninstall.cmd to remove the plugin. If VISE was downloaded it is kept.\r\n\r\n## 2. Manual Install\r\n- Download show-me-the-logos.asi and place it in your VISE plugins folder.\r\n\r\nThe plugin is run automatically with the game. No manual activation or action is required."
+      }
+    }
+  ]
+}

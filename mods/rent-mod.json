@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "rent-mod",
+  "name": "Rent Mod",
+  "author": "extralifemike",
+  "homepage": "https://github.com/extralifemike/gta6-rent-mod",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Buy over 500 shops, businesses and houses and collect rent every game day.",
+    "nl": "Koop meer dan 500 winkels, zaken en huizen en ontvang elke speldag huur."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Go to a shop or business, open the Properties app on the phone and choose Here.",
+    "nl": "Ga naar een winkel of zaak, open de app Properties op de telefoon en kies Here."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/extralifemike/gta6-rent-mod/main/images/app-mine.jpg",
+    "https://raw.githubusercontent.com/extralifemike/gta6-rent-mod/main/images/app-here.jpg",
+    "https://raw.githubusercontent.com/extralifemike/gta6-rent-mod/main/images/app-for-sale.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/extralifemike/gta6-rent-mod/releases/download/v1.0/gta6-rent-mod-v1.0.zip",
+        "sha256": "1646599a5fae9300ea7ceab8a930bfb935dbdbb382e1086e68087751fe81e76a",
+        "size": 189397
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- Buy over 500 of the game's shops and businesses, plus a few houses, and collect rent every game day.\n- Properties phone app: what you own, the property you're standing at, and the nearest ones for sale.\n- Real street addresses, neighborhood-based prices, sell any time for half the price.\n- Gang takeovers: beat the guards, loot them to find the hideout, take out the boss to get your rent back.\n\nNeeds GTA VI 1.0.2.1 with Vodka and VISE 0.6.0. Unzip into your `Grand Theft Auto VI\\Vodka\\` folder.\n"
+      }
+    }
+  ]
+}
