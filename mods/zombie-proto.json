@@ -32,7 +32,8 @@
   },
   "requires": [
     {
-      "id": "vise"
+      "id": "vise",
+      "min": "0.5.0"
     }
   ],
   "conflicts": [],
@@ -54,7 +55,30 @@
           "to": "{exe}/plugins/"
         }
       ],
-      "keep_on_update": []
+      "keep_on_update": [],
+      "available": false
+    },
+    {
+      "version": "0.2",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/junikka/zombiegtvi/releases/download/0.2/zombie_proto.asi",
+        "sha256": "748a4bb6f92eb85aeae4388bf8e745a9844800248f27449d4a4dc6d5164570c7",
+        "size": 351232
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "zombie_proto.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Now requires VISE 0.5.0 and up \n\noverall better and even more fun than 0.1, cruising experience much more chaotic thanks to infected drivers literally dying behind the wheel\n\nMany bugs fixed, added more response tiers to '0' with different vehicles, better police response, more natural resurrection of zombies without jarring pop in \n\nInstall VISE runner to any port fork and put in plugins folder in the bin, folder is located near game executable "
+      }
     }
   ]
 }

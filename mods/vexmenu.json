@@ -64,6 +64,35 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "0.12.0-alpha",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Vex-br/VexMenu/releases/download/v0.12.0-alpha/VexMenu-0.12.0-alpha-vodka.zip",
+        "sha256": "bdc59d70673710bdd54e061e4842c8d46007efd513e7d5e83360f50426630c7b",
+        "size": 46815923
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/VexMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/VexMenu/**",
+          "to": "{mods}/VexMenu/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**[Baixar VexMenu 0.12.0-alpha para Vodka](https://github.com/Vex-br/VexMenu/releases/download/v0.12.0-alpha/VexMenu-0.12.0-alpha-vodka.zip)** · [Guia de instalação e backup](https://github.com/Vex-br/VexMenu/blob/v0.12.0-alpha/release/INSTALL-vodka.md) · [Comparar com a 0.11.4-alpha](https://github.com/Vex-br/VexMenu/compare/v0.11.4-alpha...v0.12.0-alpha)\n\nA 0.12.0-alpha facilita encontrar opções e escolher veículos e armas no modo história offline. O pacote inclui as imagens e começa com os padrões do VexMenu em uma instalação nova.\n\n## O que mudou desde a 0.11.4-alpha\n\n- **Prévias de veículos e armas.** São 283 modelos de veículos e 162 entradas de armas com imagem. Pare sobre uma opção n"
+      }
     }
   ]
 }

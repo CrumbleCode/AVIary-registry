@@ -68,6 +68,64 @@
       "changelog": {
         "en": "A small update.\r\n\r\n- **Who Am I?** is now a long effect: you wear a random stranger's look as Jason or Lucia (missions and the phone keep working), and your own look comes back when it ends. It no longer gets undone by Kerosene's Wear Their Look. If Kerosene's Wear Their Look is on for that character, Who Am I? leaves it alone.\r\n- **Take a Piss** swaps you to a random man for the leak if you aren't one (Lucia, an animal), then back into the body you were.\r\n- **Instant effects** stay in the on-screen list for 90 seconds.\r\n\r\n**Install:** download `ChaosVI-0.13.5.zip` below and copy everything in its `mods` folder into your game's mods folder, replacing the old files.\r\n\r\nIf you'd like to support me: https://ko-fi.com/ghostdudes"
       }
+    },
+    {
+      "version": "0.14.7",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Ghostdudes/Chaos-VI/releases/download/v0.14.7/ChaosVI-0.14.7.zip",
+        "sha256": "01d4344c4553d2f3d9c5da36e7e74b994fe22f1d1cebbd8ba3b58af2edbf900b",
+        "size": 1315946
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Chaos VI/mods/ChaosVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Chaos VI/mods/ChaosVI/effects/Example Lua/**",
+          "to": "{mods}/ChaosVI/effects/Example Lua/"
+        },
+        {
+          "from": "Chaos VI/mods/ChaosVI/effects/Chaos VI/**",
+          "to": "{mods}/ChaosVI/effects/Chaos VI/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Chaos VI 0.14.7, a chaos mod for GTA VI with Twitch and TikTok voting. More info at https://github.com/Ghostdudes/Chaos-VI\r\n\r\nInstall: download ChaosVI-0.14.7.zip below and copy everything in its mods folder into your game's mods folder (where your ViceHook loader loads plugins from). Updating? Replace your old mods\\ChaosVI\\effects\\Chaos VI folder with the new one, since many effect files changed. Then Ctrl+L starts and stops Chaos Mode, Ctrl+. opens the menu and Ctrl+, the effect list.\r\n\r\n**New in 0.14.7**\r\n* New hotkeys in Chaos VI Settings > Hotkeys, with no key until you set one:\r\n  * Pause Chaos: running effects switch off and the timers hold; resuming switches them back on for the time"
+      }
+    },
+    {
+      "version": "0.13.4",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Ghostdudes/Chaos-VI/releases/download/v0.13.4/ChaosVI-0.13.4.zip",
+        "sha256": "6f4aaacce59a14765342c0aa3d4d5f78b06fbe28ea3f6ee763ee5d421051aa33",
+        "size": 1317234
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Chaos VI/mods/ChaosVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Chaos VI/mods/ChaosVI/effects/Example Lua/**",
+          "to": "{mods}/ChaosVI/effects/Example Lua/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The first public version of Chaos VI, a chaos mod for GTA VI with Twitch and TikTok voting.\r\n\r\n**Install:** download `ChaosVI-0.13.4.zip` below and copy everything in its `mods` folder into your game's mods folder (where your ViceHook loader loads plugins from). Then **Ctrl+L** starts and stops Chaos Mode, **Ctrl+.** opens the menu and **Ctrl+,** the effect list.\r\n\r\n- 120 built-in effects and 10 meta effects\r\n- Twitch voting built in; TikTok voting through the included bridge (Python 3)\r\n- Majority or Proportional voting, on-screen ballot and an OBS overlay\r\n- Weights for every effect and category\r\n- Effect packs in Lua or C++, with an example pack of each\r\n\r\nSee the README for the full effe"
+      }
     }
   ]
 }

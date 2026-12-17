@@ -56,6 +56,29 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/iamdopamine/Meritline/releases/download/v1.5.0/Achievements.dll",
+        "sha256": "cd0ecd0b2145dfba3af9c60e396f7f5653e85b07cf5b1f90fddcc9f7cc28db5b",
+        "size": 28112896
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Your achievements. Now part of the game.**\n\nMeritline v1.5.0 marks a major milestone in the project's development.\n\nFor the first time, Meritline brings a dedicated achievement experience directly into the game's native pause menu, alongside a redesigned full-screen interface, integrated update management, community features and significant improvements to navigation and stability.\n\nThis update is about more than tracking achievements. It's about making Meritline feel like it belongs in the game.\n\n## 🏆 Native Pause Menu Integration\n\n**Your achievements, one button away.**\n\nMeritline can now integrate directly into the game's original pause menu on verified compatible builds.\n\n- Dedicated A"
+      }
     }
   ]
 }

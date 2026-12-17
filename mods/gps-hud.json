@@ -15,8 +15,8 @@
   },
   "description": {},
   "how_to_use": {
-    "en": "Set a waypoint and drive. F7 turns it on or off. Settings: plugins\\GpsArrows.ini.",
-    "nl": "Zet een routepunt en ga rijden. F7 zet het aan of uit. Instellingen: plugins\\GpsArrows.ini."
+    "en": "Set a waypoint and drive. F7 turns it on or off. Settings: the VISE menu, under Extensions & Custom Menus (1.6.0 and newer), or plugins\\GpsArrows.ini.",
+    "nl": "Zet een routepunt en ga rijden. F7 zet het aan of uit. Instellingen: het VISE-menu, onder Extensions & Custom Menus (vanaf 1.6.0), of plugins\\GpsArrows.ini."
   },
   "images": [
     "https://raw.githubusercontent.com/garuspl/gta6-gps-hud/main/docs/screenshot.jpg"
@@ -58,6 +58,106 @@
       ],
       "changelog": {
         "en": "- The chevrons on the road lie much flatter: [Arrows] MarkerThickness sets their thickness, as a share of the chevron's normal thickness (0.2 by default). No need for Sink, which only applies to the LED arrows.\n- New [Arrows] MarkerTilt leans the chevrons back toward you, tip up, so their shape is easier to see (0, flat, by default).\r\n"
+      }
+    },
+    {
+      "version": "1.6.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/garuspl/gta6-gps-hud/releases/download/v1.6.0/GpsArrows-v1.6.0.zip",
+        "sha256": "744b94855167fe3f02bb11d5c9677496ea99876082082e3e1b71c7409e202f2f",
+        "size": 185421
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/GpsArrows.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/GpsArrows.ini"
+      ],
+      "changelog": {
+        "en": "- New settings page in the VISE menu: Extensions & Custom Menus > GPS Heads-Up Display. Change the chevrons' size, opacity, thickness, tilt, colours, spacing, distances and fading, and the turn signs, in game. Changes apply at once and are saved to GpsArrows.ini (your comments stay). Restore defaults puts everything back.\n- The LED arrow props (Marker=0) are gone: the arrows and turn signs are always the race chevrons. Their settings (Model, Tint, Highlight, ...) are ignored if still in your GpsArrows.ini.\r\n"
+      }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/garuspl/gta6-gps-hud/releases/download/v1.3.0/GpsArrows-v1.3.0.zip",
+        "sha256": "cb9312cf772ca6cb2852d3bbbf4e0d7482d958410a61f48ac2de397e2f3f2d66",
+        "size": 180831
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/GpsArrows.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/GpsArrows.ini"
+      ],
+      "changelog": {
+        "en": "- Fixed: no arrows appeared after starting the game fresh (v1.2.0).\n- The chevrons now take the minimap route's colour: your waypoint colour on the way to your own waypoint, pink on mission routes. Change them with [Arrows] WaypointColor and MissionColor (MarkerColor is gone).\n- Fixed: with a waypoint away from the roads, the arrows could take a different route from the minimap's.\n- The arrows now only ever follow the minimap's route. Without one they hide, instead of guessing a route that might not match. [Route] Source and the road-walking settings are gone.\n- A friendlier README.\r\n"
+      }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/garuspl/gta6-gps-hud/releases/download/v1.2.0/GpsArrows-v1.2.0.zip",
+        "sha256": "f7cebd1d6319d784cff5b217c7b0ffc9dbb9b9348e3c5e69cb781c8b8d3b8f7b",
+        "size": 190956
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/GpsArrows.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/GpsArrows.ini"
+      ],
+      "changelog": {
+        "en": "- The arrows on the road and the turn signs are now the game's own pink glowing race chevrons, drawn by the engine.\n- New settings for them: MarkerScale, MarkerOpacity (0 to 1) and MarkerColor. Turn signs have their own MarkerScale and MarkerOpacity.\n- Props are still available: set Marker=0 in [Arrows] (and optionally in [TurnSigns]). See the README.\n- Arrows are spaced wider: 18 m by default (was 12), and further apart at speed (SpacingSeconds, 0.8 s of driving).\n- An existing GpsArrows.ini gets the race chevrons too, but keeps its old Spacing=12: change it to 18 (or delete the file) for the new spacing.\n\n"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/garuspl/gta6-gps-hud/releases/download/v1.1.0/GpsArrows-v1.1.0.zip",
+        "sha256": "95c6f0866e898d5a4ec693b918cb1cf1e3e6ca25283d7359a774e316880e5acb",
+        "size": 187255
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/GpsArrows.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/GpsArrows.ini"
+      ],
+      "changelog": {
+        "en": "- New: floating turn signs. Wherever the game's own directions say turn, keep left / right or make a U-turn, a chevron hovers above the junction, facing you and pointing the way. Set [TurnSigns] Keep=0 to skip keep left / right, or Enabled=0 to turn them off.\n- Changed: one arrow style. The arrows always lie flat on the road; the Floating and Signs styles and the [Signs] section are gone (old settings are ignored).\n- New: Debug=1 now lists the upcoming directions in vise.log.\n- The plugin's version is shown by VISE and written to vise.log at load.\r\n"
       }
     }
   ]

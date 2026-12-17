@@ -60,6 +60,30 @@
       "changelog": {
         "en": "# Palmshift 0.1.1\n\nPalmshift now runs directly on the iFruit display through VISE. You can browse all 155 cars, buy one with BuckMe and request delivery from the purchase receipt without installing a custom LARP renderer.\n\n**[Download Palmshift-0.1.1-win64.zip](https://github.com/Piixell/Palmshift/releases/download/v0.1.1/Palmshift-0.1.1-win64.zip)** · [SHA-256](https://github.com/Piixell/Palmshift/releases/download/v0.1.1/Palmshift-0.1.1-win64.zip.sha256) · [Tagged source](https://github.com/Piixell/Palmshift/tree/v0.1.1)\n\n## Improvements\n\n- Replaced the external UI process, Palmshift ASI and custom renderer dependency with one Luau app. The standalone preview from 0.1.0 remains available in the previous release.\n- Added a purchase receipt with a delivery shortcut, a sale receipt with the refunded amount, and a favorite shortcut on owned vehicles.\n- Preserved two garage locations per inventory, four performance sorts, photos, search and five interface languages in the new renderer.\n- Added an installer with backup and rollback. Imported demo cars can be delivered or removed for zero credit. A paid car retains its recorded purchase amount.\n\n## Technical details\n\nThe script uses the VISE phone icon event to locate the handset and prepares a 690 × 1206 render target. It draws UI Kit sprites into that target for three frames before assigning it to the phone model. The display query can keep reporting the previous ID after a successful swap. The script therefore records delayed readings instead of freeing the new target immediately. Closing the app requests the original display again.\n\nSeven texture sheets hold the 155 photographs. The catalog renders six cards at a time using texture coordinates. Bank operations write a pending record before the balance changes, then check the inventory and balance again before committing the garage. An ambiguous payment is never replayed automatically.\n\n## Upgrade and verification\n\n1. Close the game. Back up the story save and its mat"
       }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Piixell/Palmshift/releases/download/v0.1.0/Palmshift-0.1.0-win64.zip",
+        "sha256": "81621c8ced83062885fc3a874225da3f2c0d25ec7eda9320efed34d0432b8c63",
+        "size": 7847494
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Palmshift 0.1.0 is the first public release in the new numbering series. Development continues toward 1.0.0, the first final build.\n\n## What's included\n\n- Browse 155 vehicles with bundled photos, search by name or ID, and filter by brand, price or category.\n- Save favorites and manage a two-car garage from iFruit.\n- Choose English, Italian, Spanish, French or German.\n\n## Getting started\n\nDownload **Palmshift-0.1.0-win64.zip** and extract the whole archive. For a standalone preview, run `bin/plugins/Palmshift/Palmshift.exe`. The preview uses a simulated balance.\n\nIn-game use requires VISE 0.5.0 and the compatible DILIH 1.4 native-home renderer. The renderer and game files are separate. Read t"
+      },
+      "available": false
     }
   ]
 }

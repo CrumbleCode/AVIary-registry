@@ -50,6 +50,28 @@
       "changelog": {
         "en": "- Status order: Grand Theft Auto VI (PC) → Exploring Leonida / Mission: *name* → Playing as Jason / Lucia\n- Jason / Lucia icon in the corner, switches with you; no icon in the main menu\n- Now open source under MIT\n\nInstall: put `VI-Presence.dll` in the `mods` folder next to `vodka.exe`."
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/IkBrian/VI-Presence/releases/download/v1.0.0/VI-Presence.dll",
+        "sha256": "6cc2ec67b1b8c4be404464bf17aab9f4a4c66ec2fc223c3cf934ae30e60519d5",
+        "size": 189952
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-Presence.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Drop VI-Presence.dll into the mods folder next to vodka.exe. Character, mission and zone need game build 1.0.2.1."
+      }
     }
   ]
 }

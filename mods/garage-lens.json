@@ -14,12 +14,12 @@
     "nl": "Toont een afbeelding van het voertuig dat je selecteert in de Scooter Bros-app, zodat je ziet wat je koopt."
   },
   "description": {
-    "en": "Beta. Comes with 194 studio portraits; some are AI-generated and may differ from the game. It reads the name on screen with Windows OCR, locally: nothing is saved or sent. Needs borderless windowed mode. aVIary switches on the VISE overlay it needs.",
-    "nl": "Bèta. Komt met 194 studioportretten; sommige zijn met AI gemaakt en kunnen afwijken van het spel. Hij leest de naam op het scherm met Windows-OCR, lokaal: er wordt niets bewaard of verstuurd. Werkt in randloos venster. aVIary zet de VISE-overlay aan die hij nodig heeft."
+    "en": "Beta. Comes with 413 studio portraits, made with AI; they may differ from the game. Since 0.5.0 it reads the highlighted vehicle directly through VISE, without screen capture. aVIary switches on the VISE overlay it needs.",
+    "nl": "Bèta. Komt met 413 studioportretten, gemaakt met AI; ze kunnen afwijken van het spel. Sinds 0.5.0 leest hij het gekozen voertuig rechtstreeks via VISE, zonder schermopname. aVIary zet de VISE-overlay aan die hij nodig heeft."
   },
   "how_to_use": {
-    "en": "Play in borderless windowed mode and highlight a vehicle in Scooter Bros. Ctrl+Shift+L turns the previews off and on.",
-    "nl": "Speel in randloos venster en selecteer een voertuig in Scooter Bros. Ctrl+Shift+L zet de voorbeelden uit en aan."
+    "en": "Highlight a vehicle in Scooter Bros. Ctrl+Shift+L turns the previews off and on.",
+    "nl": "Selecteer een voertuig in Scooter Bros. Ctrl+Shift+L zet de voorbeelden uit en aan."
   },
   "images": [
     "https://raw.githubusercontent.com/GreyTheImp/Garage-Lens/main/docs/elegy-venturas-in-game.jpg",
@@ -73,6 +73,43 @@
           "value": "true"
         }
       ]
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.5.1/Garage-Lens-0.5.1-manual.zip",
+        "sha256": "f4cd9e2d3c7b5a4a85d5923710b85c7719bfa8f88c38f3235aeb71c51cd03ae5",
+        "size": 95808723
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/GarageLens/GarageLens.ini"
+      ],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ],
+      "changelog": {
+        "en": "## Garage Lens 0.5.1 beta\n\n**Updated for [VISE 0.6.2](https://github.com/letilav0/VISE/releases/tag/v0.6.2).** If Garage Lens setup rejected your VISE 0.6.0 or 0.6.2 installation, this update fixes that. The default VISE configuration works as it is.\n\n[**Download Windows setup**](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.5.1/Garage-Lens-Setup.exe) · [Full manual ZIP](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.5.1/Garage-Lens-0.5.1-manual.zip)\n\n### How to update\n\n1. Close the game and runner. Run **Garage-Lens-Setup.exe** and select your runner folder.\n2. Choose **Update / repair**. Setup keeps your settings and backs up replaced files.\n3. Launch the g"
+      }
     }
   ]
 }

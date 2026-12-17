@@ -13,6 +13,7 @@
     "en": "Call a camper and use it as a safehouse by the road: sleep, save and change clothes.",
     "nl": "Roep een camper op en gebruik hem langs de weg als schuilplaats: slapen, opslaan en omkleden."
   },
+  "description": {},
   "how_to_use": {
     "en": "Press F12 or use the Nomad RV app on the phone, then stand next to the camper.",
     "nl": "Druk op F12 of gebruik de app Nomad RV op de telefoon en ga naast de camper staan."
@@ -57,6 +58,34 @@
       ],
       "changelog": {
         "en": "### Bug Fix\n- Replaced unverified \\CLOCK::ADD_TO_CLOCK_TIME\\ with ViceHook-verified \\CLOCK::SET_CLOCK_TIME\\ during RV Sleep to prevent persistent black screen flickers and texture/rendering stuttering after time skips.\n- Allowed \\SleepAdvanceHours=0\\ in \\Config.ini\\ to optionally disable time-skipping while keeping \\7\\ as the default.\n\n### Installation\nCopy \\ViceHook.dll\\, \\MobileSafehouseRV.asi\\, and \\Config.ini\\ from the zip into \\%LOCALAPPDATA%\\AmericasLauncher\\sources\\vodka\\target\\release\\mods\\\\\\."
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Alexd13trich/gta6-mobile-safehouse-rv/releases/download/v1.0.0/MobileSafehouseRV-v1.0.0.zip",
+        "sha256": "7cc851d45abaf4f0b5e758055dac89c1faa1e9dfed3aacf026792e3f6001d4f1",
+        "size": 579761
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MobileSafehouseRV.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Config.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Config.ini"
+      ],
+      "changelog": {
+        "en": "﻿## Mobile Safehouse RV (Nomad RV) v1.0.0\n\nFirst public community release for **GTA VI Series X 1.0.2.1 (VODKA / AmericasLauncher)** via [ViceHook](https://github.com/0x000NULL/vicehook).\n\n### Quick Install\n1. Download and extract **`MobileSafehouseRV-v1.0.0.zip`** below.\n2. Copy `ViceHook.dll`, `MobileSafehouseRV.asi`, and `Config.ini` into:\n   ```text\n   %LOCALAPPDATA%\\AmericasLauncher\\sources\\vodka\\target\\release\\mods\\\n   ```\n   *(Create the `mods\\` folder if it does not exist yet. Skip `ViceHook.dll` if you already have a newer version installed.)*\n3. Launch the game and open the **Nomad RV** phone app (or press **`F12`**) to summon your Journey RV!\n\n### Highlights\n- **Zero-Teleport Road"
       }
     }
   ]

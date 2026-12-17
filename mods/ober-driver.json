@@ -170,6 +170,29 @@
       "changelog": {
         "en": "Most of Ober is rewritten on a closer look at how the game handles people, doors, paths and the phone.\n\nNew\n- Own Ober Driver app, drawn into the phone: today's earnings, totals, records and one button for the shift.\n- Ride offers with pickup and destination. Decline one, and the next follows.\n- Turn indicators above the minimap on the way to the fare and to the destination (with the game's GPS Turn\n  Indicators setting on).\n- Fares act more like people in the game: better pathfinding to the car and back to the door, natural reactions to\n  what happens around them.\n- New stats: today, best run of rides in a row, most visited area.\n\nChanges\n- 2,280 pickup and drop-off points, all reachable from the street.\n- Places and areas you just visited come up less often.\n- Needs VISE 0.6.0 or newer.\n\nFixes\n- Nothing happens to a ride while the game is paused.\n- The route comes back once you remove your own map waypoint.\n\nNeeds VISE 0.6.0 or newer from [letilav0/VISE](https://github.com/letilav0/VISE/releases/latest).\n\nInstall: copy the `scripts` folder over VISE's `scripts` folder.\n"
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/armaku-mods/OberDriver/releases/download/v0.4.0/OberDriver-0.4.0.zip",
+        "sha256": "bb306cbab38f9ddf4acd11ffee4deecf27f929a06329215d8848664d12d7944a",
+        "size": 628742
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New\n- 1,376 pickup and drop-off points, all set anew and spread over the whole map. They replace the old ones.\n- Fares in the back slide over and get out on the side of their goal.\n- More variety in what fares do where you drop them off.\n\nChanges\n- Rides from 0.5 to 7 km, and more of them lead out of town.\n- Stop closer to the marker: within 9 m, before 15.\n- A fare left too far behind costs you the ride, not the shift.\n- Offers only come up while you sit in the car.\n\nFixes\n- Opening the map no longer accepts an offer.\n- At a petrol pump the offer waits until you are done.\n- Fares no longer get in through the driver's door.\n- Rides from some car parks found no destination.\n\nNeeds VISE 0.6.0 "
+      }
     }
   ]
 }

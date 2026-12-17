@@ -14,8 +14,8 @@
     "nl": "Je eigen radiozenders op het wiel, met je eigen muziekmappen (FLAC en MP3), tot 100 zenders."
   },
   "description": {
-    "en": "The stations sit beside the game's own and play live through the game's audio, like any other station. With nothing set up, a station called My Radio plays your Windows Music folder.",
-    "nl": "De zenders komen naast die van het spel en spelen live via het geluid van het spel, zoals elke andere zender. Zonder instellingen speelt een zender My Radio je Windows-map Muziek."
+    "en": "The stations sit beside the game's own and play live through the game's audio, like any other station. With nothing set up, a station called My Radio plays your Windows Music folder. Install VISE 0.7.1 or newer too if you want station names and songs on the wheel.",
+    "nl": "De zenders komen naast die van het spel en spelen live via het geluid van het spel, zoals elke andere zender. Zonder instellingen speelt een zender My Radio je Windows-map Muziek. Installeer ook VISE 0.7.1 of nieuwer als je zendernamen en liedjes op het wiel wilt zien."
   },
   "how_to_use": {
     "en": "Press Home in the game to open the menu: add a station, give it a name and pick a folder. Arrow keys and Enter; Esc goes back.",
@@ -109,6 +109,31 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Your own music as live stations on GTA VI's radio wheel, played by the game's own audio engine.\n\nNew in 2.2.0, from Ghosty224's contribution:\n\n- M4A songs, in AAC or Apple Lossless, beside FLAC and MP3.\n- Songs play at the same loudness: the next songs of the station you hear are measured, and louder or quieter ones are brought to the same level, without touching the files. On by default; \"Normalize song loudness\", the target loudness and the maximum boost are in the menu's Settings.\n- Commercial breaks: turn them on for a station in the menu and give it a folder of your own adverts. A break of 1 to 4 adverts plays about every 1 to 20 songs. Off by default. In co-op, your friend hears the sa"
+      }
+    },
+    {
+      "version": "2.3.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Ember-ReD/ViceRadio/releases/download/v2.3.0/viceradio-2.3.0.zip",
+        "sha256": "3a548cebd6953d183e7e9ca5be22ce9dddd6679f49d9ac8ae95588f6f9d15035",
+        "size": 1403590
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "viceradio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Release 2.3.0\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
       }
     }
   ]

@@ -62,6 +62,62 @@
       "changelog": {
         "en": "Part of [ViceSuite](https://github.com/PEVsufferer/ViceSuite): ViceSuite branding, a conflict-free keymap, settings and logs under `%LOCALAPPDATA%\\ViceSuite\\`, and safer D3D12/WndProc hook sharing between the suite mods.\n\nBuilt from `main` with Release x64 (0 warnings), and all unit tests passed. The UIs were checked visually in a headless D3D12/D3D11 test harness on a hidden desktop (all overlays open at once, 1920x1080), not yet in the game itself.\n\n**Full Changelog**: https://github.com/PEVsufferer/ViceCrash/compare/v1.1.0...v1.2.0\n\n### Asset update (2026-12-13)\nThe zip attached here was rebuilt from `main` and differs from the `v1.2.0` tag:\n- ViceCrashUI: GPU tab no longer shows an empty `Driver:` line or an empty shared-memory line for reports that don't record them.\n- ViceCrashUI: a hovered tab is now brighter than the selected tab instead of dimmer.\n"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceCrash/releases/download/v1.1.0/ViceCrash-v1.1.0-win64.zip",
+        "sha256": "d1798bd70f23d4de9b989d6bf7df9778d16c10684fc3b2d12a00107c3ae25e80",
+        "size": 626213
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceCrash.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceCrashUI.exe",
+          "to": "{exe}/plugins/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new\n- **VRAM budget and system snapshot**: GPU name and driver version, video memory usage against the Windows budget (flagged `[VRAM OVER-BUDGET]`), process memory and Windows build.\n- **Fingerprint table**: every `.asi`, DXGI / Direct3D runtime, overlay and proxy DLL with base, size, version and truncated SHA-256.\n- **Module+offset call stacks**, with function and line when a plugin ships its `.pdb` beside it.\n- **Viewer**: open or drag in a `.log`, `.json` or `.dmp`, browse recent crashes in **History**, and copy a Markdown bug report with account names scrubbed from paths.\n- Optional `ViceCrash.ini` setting `CaptureInfoQueue=1` to include D3D12 validation messages (off by defau"
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceCrash/releases/download/v1.0.1/ViceCrash-v1.0.1-win64.zip",
+        "sha256": "a4deddeabd3f460b349177b5e924b4928a08545922aa21f2918bca86ffabb233",
+        "size": 585298
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceCrash.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceCrashUI.exe",
+          "to": "{exe}/plugins/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceCrash 1.0.1\n\n- **Minidumps:** a `.dmp` is now written beside every `.log` and `.json` report. It holds pieces of process memory, so share it only with someone you trust.\n- **DRED breadcrumbs:** `BeginEvent` / `SetMarker` text is recorded with each operation when the runtime provides it.\n- **Hang diagnostics:** device state 7 is classified as a page fault even without an address, and hang advice now suggests disabling rendering mods.\n- **Viewer:** `ViceCrashUI.exe --verify-report <log>` checks that a report loads.\n- `THIRD_PARTY_NOTICES.md` is included in the package.\n\n**Known limit:** in a forced device removal on an RTX 3060 Ti (driver 617.42), breadcrumbs were correct but the driver"
+      }
     }
   ]
 }

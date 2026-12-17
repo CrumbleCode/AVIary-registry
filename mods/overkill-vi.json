@@ -13,6 +13,7 @@
     "en": "Heavy hits take limbs off, with a kill cam. Very violent.",
     "nl": "Zware treffers kosten ledematen, met een kill cam. Erg gewelddadig."
   },
+  "description": {},
   "how_to_use": {
     "en": "The first time you play, a window walks you through the settings. Later: the Overkill pages in the VISE menu.",
     "nl": "Bij de eerste keer spelen loopt een venster de instellingen met je door. Later: de Overkill-pagina's in het VISE-menu."
@@ -56,6 +57,122 @@
       ],
       "changelog": {
         "en": "Overkill now runs with Kerosene as well as VISE, and a new setup guide walks you through its settings.\n\n## New\n\n- **Works with Kerosene.** The same `overkill.asi` now runs under VISE or under [Kerosene](https://kerosene.gg/) (through ViceHook, the script hook Kerosene installs). With Kerosene, all of Overkill's pages appear in Kerosene's menu under **Addons > Overkill**: the main page, Kill cam, Weapons and gore, and Presets.\n- **Setup guide.** The first time you play with Overkill, a window opens and walks you through the main settings in seven short steps:\n  - how easily limbs come off\n  - what happens after a limb comes off\n  - who is left alone\n  - the kill cam, and the kill cam for each kind of kill\n  \n  Each step explains its settings and lets you change them on the spot. Reopen the guide any time from **Open the setup guide**, the top row of the Overkill menu.\n  - **Controls:** keyboard arrows, Enter, Backspace and Esc, or a pad's d-pad, A and B.\n  - **Input:** under Kerosene the game takes no input while the guide is open. Under VISE it holds the game's input as much as VISE's own menu does, so your character may still move.\n\n## Install or update\n\nClose the game and copy `overkill.asi` into **one** of these:\n\n- **VISE:** its `plugins` folder (for VODKA, `%LOCALAPPDATA%\\VODKA\\plugins`).\n- **Kerosene:** its `mods` folder, next to `Kerosene.asi` and `ViceHook.dll`.\n\nDon't install it in both.\n\nWhen updating, keep your existing `overkill.ini`: new settings get their defaults, and the guide opens once.\n\nRequires GTA VI 1.0.2.1. Don't run it together with GoreVI.\n"
+      }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/WinterMeat/OverkillVI/releases/download/v1.2.0/OverkillVI-1.2.0.zip",
+        "sha256": "c3e2f0cf6d11235093a18da644e3dd5394f0289a230c976ba4aab23ba6818819",
+        "size": 195616
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "overkill.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "overkill.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/overkill.ini"
+      ],
+      "changelog": {
+        "en": "Every weapon now has its own say in what it takes off, people can survive losing a hand or a foot, and the menus are much tidier.\n\n## New\n\n- **Lose a hand, live on.** Someone who loses a hand or a foot goes down bleeding and writhing but stays alive. Two chances on the main Overkill page decide who lives: one for a hand or a foot (100% by default) and one for a forearm, calf, whole arm or whole leg (0% by default, so they bleed out). Losing the head always kills.\n- **Every weapon is tuned.** What it takes to cut now depends on what hit them. Each weapon type (pistols, revolvers, compact and full-size SMGs, shotguns, rifles, sniper rifles, machine guns, launchers, thrown, blades, blunt weapon"
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/WinterMeat/OverkillVI/releases/download/v1.0.1/OverkillVI-1.0.1.zip",
+        "sha256": "bd827f005b6b5d623d92a4d57b36718c40d0168340d1b83a440bbc92a4b07cec",
+        "size": 163854
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "overkill.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "overkill.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/overkill.ini"
+      ],
+      "changelog": {
+        "en": "A bugfix release: Overkill no longer kills people it shouldn't.\n\n## Fixed\n\n- **Your partner and story characters are safe.** Lucia or Jason (whoever you're not playing), anyone in your group, and the game's story characters are no longer cut, put in the dying state or bled out. They still take the game's own damage. Two switches on the main Overkill page turn this off: **Spare your partner and companions** and **Spare story characters** (`SpareCompanions`, `SpareStoryCharacters`).\n- **No more deaths from spawning or reloading.** When people spawn, or the game reloads after you die, it sets their health directly. Overkill took that as a big hit and could make them bleed out. It now waits a fe"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/WinterMeat/OverkillVI/releases/download/v1.0.0/OverkillVI-1.0.0.zip",
+        "sha256": "91cb5d1e6ef856e636ddedca02c2011731366a9dcf714f3ae88f5298f36b31a7",
+        "size": 162303
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "overkill.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "overkill.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/overkill.ini"
+      ],
+      "changelog": {
+        "en": "The first full release: every part of the gore and the kill cam can now be tuned in the in-game menu, and saved as presets.\n\n## New since 0.5.0\n\n- **Damage needed per body part.** A new **Overkill: Body parts** page sets how much of a ped's health one hit must remove to take each part off: head, hand, forearm, upper arm, foot, calf and thigh. Make hands fly off at a graze and heads take a real hit, or the other way round. Bullets follow these too.\n- **Smoother slow motion.** During a kill cam the slowed world now moves every frame instead of in visible steps.\n- **A smoother advanced kill cam.** The fly-in, the close-up and the drift are blended by the game every frame, so they no longer stut"
+      }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/WinterMeat/OverkillVI/releases/download/v0.5.0/OverkillVI-0.5.0.zip",
+        "sha256": "2481f90756b0d4171e45bfb33d5547bd2746abb0ce88ea1c42dc5dd72ed435e1",
+        "size": 148308
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "overkill.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "overkill.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/overkill.ini"
+      ],
+      "changelog": {
+        "en": "## New\n\n- **Advanced kill cam.** Time freezes the moment they die, you included. The camera flies from your view to a close-up of the victim's head, holds for a beat, then their death plays out in slow motion as the camera drifts round them. Then the speed comes back and the view returns to you.\n- **Basic or advanced, per kill type.** Each kind of kill (driving, headshot, other gunshot, explosion, bleed-out) can use the advanced kill cam or the basic slow-motion sweep. Headshots use the advanced one by default.\n- **Kill cams on sniper kills.** Your gunshot kills get the kill cam at any distance. Driving, explosion and bleed-out kills keep a range, now a setting (60 m by default).\n- **Kill ca"
       }
     }
   ]

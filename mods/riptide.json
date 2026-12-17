@@ -307,6 +307,33 @@
       "changelog": {
         "en": "- Vehicle Spawner is at the top of the Vehicles page; it was at the bottom.\n- Camera FOV no longer locks itself off when Riptide is reloaded while the game runs.\n\n**Download** the zip for your launcher: `vodka`, `larp` or `darner`. Each has an INSTALL.txt. Updating: copy the whole `Riptide` folder too, not only Riptide.asi. Started in game on VODKA."
       }
+    },
+    {
+      "version": "1.13.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.13.0/Riptide-1.13.0-darner.zip",
+        "sha256": "de6dea9ff984fb96a7819871882545040b39a4741dacd35d34e10cedb81476ad",
+        "size": 8130905
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Install Update (Settings > Advanced): downloads the newest Riptide for your launcher (VODKA, LARP or darner) from\n  GitHub, checks it against GitHub's SHA-256, and installs it. Your settings stay, and the old Riptide.asi is kept in\n  Riptide\\backup. Restart the game after. It only runs when you press it.\n- The \"new version is out\" message now points to Install Update.\n\nNew: the Riptide Fluxer server for help, bug reports and update news: https://fluxer.gg/EyETemWB\n\nTested: Install Update was run outside the game against the real 1.12.2 release (download, checksum, install over a locked Riptide.asi, settings kept, backup made). Coming from 1.12.2 or older? Update by hand this once; after th"
+      }
     }
   ]
 }

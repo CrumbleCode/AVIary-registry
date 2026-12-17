@@ -62,6 +62,32 @@
       "changelog": {
         "en": "# Lucia Morph v0.8.1\n\n**English is now the default language throughout the in-game menu.** This update covers the six categories, all 707 catalogue entries, skin options, button prompts, 3D preview status, notifications and error messages. Vicki and Mandy are under **Recommended**.\n\nKeyboard layout detection is independent of the menu language. Use **Q/E** and **Z/X** on QWERTY or **A/E** and **W/X** on AZERTY. Controller bindings and the saved look format are unchanged. The [French guide](https://github.com/ssyst3mfr/lucia-morph/blob/v0.8.1/docs/FR.md) remains available.\n\n## Install or update\n\nClose the game. With ViceHook installed, run this from any PowerShell directory. Replace only `D:\\VODKA\\mods` with the full path of the folder containing `ViceHook.dll`.\n\n```powershell\n& ([scriptblock]::Create((Invoke-WebRequest -UseBasicParsing 'https://raw.githubusercontent.com/ssyst3mfr/lucia-morph/v0.8.1/install.ps1').Content)) -ModsDir 'D:\\VODKA\\mods'\n```\n\nFor manual installation, extract **LuciaMorph-v0.8.1.zip** and copy the two files inside its mods folder next to ViceHook.dll. Keep your existing LuciaMorph.last to resume your previous selection. Launch GTA VI story mode 1.0.2.1, switch to Lucia and press F4 on foot.\n\n[Full controls and troubleshooting](https://github.com/ssyst3mfr/lucia-morph/tree/v0.8.1#controls)"
       }
+    },
+    {
+      "version": "0.8.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/lucia-morph/releases/download/v0.8.0/LuciaMorph-v0.8.0.zip",
+        "sha256": "4f980ab34cf8b1600dfe8a1becd4522b0e892a4083a57ef264b66b4d17c00455",
+        "size": 790863
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/MorphMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/LuciaMorph.png",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Lucia Morph v0.8.0\n\nFirst public release by **syst3m** for GTA VI story mode 1.0.2.1 on Windows x64. The interface is in French.\n\n[Installation and controls](https://github.com/ssyst3mfr/lucia-morph#install) · [Guide en français](https://github.com/ssyst3mfr/lucia-morph/blob/main/docs/FR.md)\n\n## What changed\n\n**A preview that follows your selection.** The original preview used a temporary character’s head. The preview now reads the active character’s facial items and uses the same outfit assembly code as the final application. Pressing T invalidates the previous preview and rebuilds it with the selected skin mode. An untouched copy of the donor outfit is retained for confirmation, so the p"
+      }
     }
   ]
 }

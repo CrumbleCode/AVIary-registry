@@ -127,6 +127,29 @@
       "changelog": {
         "en": "- MARK and TAKEDOWN stay lines of the game's own menu while you hold a weapon (v1.1.0 drew them on the overlay then).\n\nEverything new in v1.1.0 (orders in the game's menu, MARK and TAKEDOWN, weapon / godmode / friendly fire, 32 models, guards driving after you) is in this release too. **Needs ViceHook 0.10 or newer.**\n\nInstall: copy the contents of the zip's mods folder into your layer's mods folder, next to ViceHook.dll (replace the old PersistentBodyguards.asi; your bodyguards and posts are kept).\n"
       }
+    },
+    {
+      "version": "1.1.2",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/affifuddin-hazam/persistent-bodyguard/releases/download/v1.1.2/PersistentBodyguard-v1.1.2.zip",
+        "sha256": "5c3564c31fcce1ede8fe2a41fcfe89c38ae354fb2860a30ea25628d1f23aec02",
+        "size": 1950212
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Friendly fire off now really protects your guards from you: a guard your aim is on (aim assist too) can't be hurt while you aim at it, and for a moment after.\n- MARK only shows when you have bodyguards, and never on Jason or Lucia when they're with you as a companion.\n- On a guard you greeted, the game's GOODBYE line reads STAY / FOLLOW too (looked up by its likely names).\n\n**Install:** copy what's in the zip's `mods` folder into your layer's `mods` folder next to `ViceHook.dll` (0.10 or newer).\n\nSHA-256 of the zip: `5c3564c31fcce1ede8fe2a41fcfe89c38ae354fb2860a30ea25628d1f23aec02`\n"
+      }
     }
   ]
 }
