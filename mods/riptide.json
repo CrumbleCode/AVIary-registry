@@ -280,6 +280,33 @@
       "changelog": {
         "en": "**Auto Drive, rewritten**\n\n- **It sees traffic now.** In the Fast and Aggressive styles Riptide drives the car itself instead of leaving it to the game's\n  driver. It sees every vehicle up to about 300 m ahead, people and obstacles too, plans a few seconds ahead 20 times a second, changes lanes to\n  pass and brakes when there's no way round.\n- **Fast on highways.** Set to 190 km/h (about 120 mph), it averaged about 119 km/h (74 mph) through highway traffic in the\n  last test trips. 1.9.0 averaged 87 km/h (54 mph) on the same road.\n- **Styles.** Calm obeys traffic and stops at lights. Fast passes and runs red lights. Aggressive leaves smaller gaps and uses\n  oncoming lanes. Off-Road goes the "
       }
+    },
+    {
+      "version": "1.12.2",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.12.2/Riptide-1.12.2-darner.zip",
+        "sha256": "2a0a450f4caa94ab3758e10b0e0b5bf11d9ec7ca5b3f0e0b7ba1cd2a25f06fe7",
+        "size": 8118616
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Vehicle Spawner is at the top of the Vehicles page; it was at the bottom.\n- Camera FOV no longer locks itself off when Riptide is reloaded while the game runs.\n\n**Download** the zip for your launcher: `vodka`, `larp` or `darner`. Each has an INSTALL.txt. Updating: copy the whole `Riptide` folder too, not only Riptide.asi. Started in game on VODKA."
+      }
     }
   ]
 }

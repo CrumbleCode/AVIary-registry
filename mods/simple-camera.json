@@ -135,6 +135,31 @@
       "changelog": {
         "en": "Simple Camera v0.2.0 for ViceHook and VISE.\n\n### Included in `SimpleCamera_0.2.0.zip`\n- `ViceHook\\SimpleCamera.asi` - ViceHook build\n- `VISE\\SimpleCamera.asi` - VISE build\n- `ReShade\\IgcsConnector.addon64` and `ReShade\\reshade-shaders\\Shaders\\` - optional IGCS Connector add-on & IgcsDOF shader\n- `README.txt`, `LICENSE.txt`, `THIRD_PARTY_NOTICES.txt`, `IgcsConnector-LICENSE.txt`"
       }
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/crxhvrd/simplecameraVI/releases/download/v0.5.1/SimpleCamera_0.5.1.zip",
+        "sha256": "7c4f72c40d23cc600d6afac9d3ad64f3074632f8847c2343d8d1d4bf45b63e91",
+        "size": 866412
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceHook/SimpleCamera.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Simple Camera v0.5.1 for ViceHook and VISE.\n\n### Changes\n- **Pad menu combo is now RB + D-pad Right** (was LB + RB, which the game uses). It is the only controller combo; LB + B no longer leaves the camera.\n- **Menu input stays in the menu**: while the menu is open, the D-pad, A, B and the arrow keys no longer reach the game (no phone, radar or HUD wheels popping up while you navigate).\n- **Phone Camera guide**: the README (and `README.txt` in the zip) now explains setup over USB or Wi-Fi, the on-phone controls and tips.\n\n### Included in `SimpleCamera_0.5.1.zip`\n- `ViceHook\\SimpleCamera.asi` - ViceHook build\n- `VISE\\SimpleCamera.asi` - VISE build\n- `ReShade\\SimpleCamera.addon64` - optional H"
+      }
     }
   ]
 }

@@ -234,6 +234,29 @@
       "changelog": {
         "en": "## Tekila Trainer v1.3.4\n\n### Novos Painéis Veiculares (30 estilos no total)\n- **+8 novos HUDs de velocímetro** com telemetria completa (RPM, marcha, combustível, Nitro/N2O, faróis Alto/Baixo/Auto, setas, pisca-alerta, estado do motor e portas com silhueta top-down):\n  - **Vice Neon (Asas)** — painel alado neon ciano/magenta com palmeiras e arcos laterais.\n  - **Stealth / Invisível** — ultra-minimalista com alta transparência e barra RPM curva flutuante.\n  - **Leonida Cockpit Digital** — fibra de carbono com moldura metálica e barra RPM esportiva.\n  - **HUD Discreto / Compacto** — layout em L semi-invisível para o canto da tela.\n  - **Vice Sunset / Neon Wave** — disco pôr do sol retrô listra"
       }
+    },
+    {
+      "version": "1.3.5",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/ianjos1993/TekilaTrainerGTAVI/releases/download/v1.3.5/tekila-trainer.dll",
+        "sha256": "aa62c6845d178afbf134d5298ee2cf966fffbad69ea673f1eb7ce05d8967730c",
+        "size": 8463360
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tekila-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "feat: tactical outfit, wardrobe variant fix, weapon names and categories\n\nEN:\n- New \"Tactical outfit\" (Character & body > Your character): tactical shirt,\n  cargo pants, boots, body armor and ski mask for Jason and Lucia.\n- Fix: clothing pieces were requested with variant 0, which does not exist;\n  they now use the \"base\" variant, so the Wardrobe and outfit buttons apply.\n- Weapons: golf clubs renamed after their internal names (driver, putter,\n  iron, wedge, mini putter), flashlight, fishing rod and gas can moved to\n  Tools; clearer PT-BR names for speargun, flare gun and stun gun.\n- Modern menu: vehicle class filter shows every class in two columns.\n- Teleport: Island Dreams (Key Lento) ta"
+      }
     }
   ]
 }

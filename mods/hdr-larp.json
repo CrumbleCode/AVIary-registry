@@ -132,6 +132,28 @@
       "changelog": {
         "en": "## hdr-larp v1.1.0\n\nMajor color-science, highlight-headroom, true-black, and UI-brightness upgrade across all 12 composite variants plus the PQ output and HDR UI shaders.\n\n### What's New\n- **Full-Range Highlight Uncompression:** Eliminates the `0.65× peak` (~520-nit) uncompressor dead-zone so daylight skies, sun, bloom, and specular highlights scale cleanly up to your display's full peak brightness while keeping shadows, midtones, Focus Mode, and Pause Menu grading 100% intact.\n- **OKLab / OKLCh Perceptual Color Science:** Replaces linear AP1 RGB lerps across tone-map finishing, `Hue Correction (OKLCh)`, `Saturation (OKLab)`, `Highlight Saturation (OKLab)`, and `Blowout (OKLab)` — eliminatin"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/sov87/hdr-larp/releases/download/v1.4.0/hdr-larp-v1.4.0.zip",
+        "sha256": "281b0f3a168fcaace3ca2c4eec92dfeade0f870bd02bc2c9a0fae01de795b45d",
+        "size": 2278209
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "larp-hdr.addon64",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### What's New in v1.4.0\n\n- **Native `larp-more-better` (LMB `0.6.3+` zero-HLSL ULDC & `0.6.2`) Support:**\n  - Full 3-ABI shader support (`Classic t252/t253`, `LMB ULDC b0/b1 space3`, and `LMB Compact t252` + global static sampler bank) across all 12 `PS_Composite*` variants, `6c948c6e` PQ output, and `886e627b` HDR UI — works directly on LMB `0.6.3+` with zero `bin\\shader-replace\\` files.\n  - Added a persistently-mapped 16 KiB upload CBV ring for LMB's 2-DWORD Root CBV `b13/space50` slot (`D3D12_ROOT_PARAMETER_TYPE_CBV`), cleanly overriding host constants per draw without exceeding D3D12's 64-DWORD root signature limit.\n  - Added LMB `0.6.2` `6c948c6e` / `76cf` `ISG1` signature support so P"
+      }
     }
   ]
 }

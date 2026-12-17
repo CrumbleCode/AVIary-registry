@@ -13,6 +13,7 @@
     "en": "Use the phone in third person: the live phone screen shows in the corner.",
     "nl": "Gebruik de telefoon in derde persoon: het scherm van de telefoon staat in de hoek."
   },
+  "description": {},
   "how_to_use": {
     "en": "Open your phone in third person. F6 turns it on or off.",
     "nl": "Open je telefoon in derde persoon. F6 zet het aan of uit."
@@ -54,6 +55,30 @@
       ],
       "changelog": {
         "en": "GTA V-style 2D third-person smartphone HUD and native third-person camera keeper for **GTA VI (1.0.2.1)** on VODKA via **VISE**.\n\n### What's New in v0.3.1\n- **Major performance overhaul:**\n  - Fast-path D3D12 Barrier hook when the 2D phone is hidden or inside the capture interval; filters texture groups and layouts before calling GetType()/GetDesc().\n  - Caches inspected command-list vtables in ExecuteCommandLists so QueryInterface runs once per list type instead of every frame.\n  - Releases the temporary probe D3D12 device and queue immediately after hooking.\n  - Caches Config on the script fiber via an atomic generation counter and runs camera diagnostics only on state transitions (or when debug_log = true).\n  - Lock-free session reset (clear_latest / \begin_session), eliminating phone open/close fiber hitches.\n  - Overlay optimizations: cached game HWND, persistent DIB/DC, fixed-point integer bilinear compositing, reused 2 MB readback buffer, paused readback when unfocused, and removed unused raw-mouse listener.\n- **New Phone2D.ini options** (live hot-reload):\n  - capture_fps = 30 (5 .. 60, lower = cheaper)\n  - perf_log = false (optional periodic performance summary in Phone2D.log)\n- **Live hot-reload** for phone_scale, margin_right, margin_bottom, and toggles without restarting.\n\n### Install\n1. Download Phone2D.asi below.\n2. Place it in your VODKA plugins/ folder (requires VISE 0.5.0+ / ViceHook.dll).\n3. Launch the game. plugins/Phone2D.ini is created automatically on first run. Press F6 to toggle live."
+      }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/lanadelslayo/2DPhone/releases/download/v0.4.0/Phone2D.asi",
+        "sha256": "f6eaa45edde108542535e67250cf1a1712efe315c510c69f44a6b6f25abcdb37",
+        "size": 303104
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Phone2D.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/Phone2D.ini"
+      ],
+      "changelog": {
+        "en": "GTA V-style 2D third-person smartphone HUD and native third-person camera keeper for **GTA VI (1.0.2.1)** on VODKA via **VISE v0.6.2+**.\n\n### What's New in v0.4.0\n- **Native VISE Plugin (ABI 1.2–1.7):** Exports \u000bise_plugin_init / \u000bise_plugin_shutdown directly (no ViceHook.dll, USER32, or GDI32 dependency), runs on VISE's game_tick = frame loop, resolves .vise-hot shadow-copy paths cleanly, and uses event-driven \register_key hotkeys.\n- **GPU-Accelerated DX12 Overlay:** Replaced the separate Win32 layered window + GDI DIB + CPU scaler with VISE's native DX12 live streaming RGBA8 canvas (ViseUiDrawBridge). Renders inside the game's DX12 swapchain with hardware bilinear filtering and anti-aliase"
       }
     }
   ]

@@ -311,6 +311,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.18** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.10.0 (version officielle) ou 0.3.3 (copie fournie avec Kerosene 0.11). Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveautés depuis la 1.17\n\n- **Moins de travail pour le processeur quand la carte ne bouge pas** : le mod ne redessine ses icônes que si quelque chose change. Avant, il refaisait la même image à chaque rafraîchissement de l'écran, "
       }
+    },
+    {
+      "version": "1.19.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.19.1/Leonida-Map-Tracker-1.19.1.zip",
+        "sha256": "84ac0f15a829f9c4aa5bc88cf79f0fdca56e11ed347f789618380e83faebecf4",
+        "size": 1915914
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.19.1/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.19.1** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.10.0 (version officielle) ou 0.3.3 (copie fournie avec Kerosene 0.11). Testé sur une seule machine. À utiliser à vos risques.\n\n## Corrigé dans la 1.19.1\n\n- **La touche `N` ferme bien le menu** : en appuyant un peu longtemps, il se rouvrait aussitôt. Un appui, bref ou long, compte maintenant une seule fois, pour toutes les touches du mod.\n\n## Nouveautés de l"
+      }
     }
   ]
 }

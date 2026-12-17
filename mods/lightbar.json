@@ -98,6 +98,29 @@
       "changelog": {
         "en": "First release of Lightbar: emergency lights and siren in stages for GTA VI.\n\nDrive an emergency vehicle and tap the button you already use for the siren:\n\n| Tap | Lights | Siren |\n|---|---|---|\n| 1st | On | Off |\n| 2nd | On | On |\n| 3rd | Off | Off |\n\nIt works on a controller and on the keyboard, because it uses the game's own siren button.\n\n## Install\n\nYou need GTA VI **1.0.2.1** on PC and **[VISE](https://github.com/letilav0/VISE)** (its [latest release](https://github.com/letilav0/VISE/releases/latest) has everything Lightbar needs).\n\n1. Download **`lightbar.luau`** below.\n2. Copy it into the `scripts` folder VISE loads Luau scripts from.\n3. Start the game.\n\nThe first time, copy the file "
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/keiranross/lightbar/releases/download/v1.2.0/lightbar.luau",
+        "sha256": "29a9e5e936b8865d47a6778ea5ed0039fa1bef1b23473718fac312ead22a1290",
+        "size": 16898
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "lightbar.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Lightbar: emergency lights and siren in stages for GTA VI.\n\nDrive an emergency vehicle and tap the button you already use for the siren:\n\n| Tap | Lights | Siren |\n|---|---|---|\n| 1st | On | Off |\n| 2nd | On | On |\n| 3rd | Off | Off |\n\n## What's new\n\n- **Lights off without the siren.** From lights only, tap the siren button twice quickly (within 0.4 seconds): the lights go off and the siren never sounds. Works on a controller and the keyboard.\n- **Off key.** On a keyboard, press **O** to switch the lights and siren off from any stage.\n- **The siren waits a moment.** So the double tap can work, the siren now sounds 0.4 seconds after the second tap instead of at once.\n- **Two new settings** at "
+      }
     }
   ]
 }

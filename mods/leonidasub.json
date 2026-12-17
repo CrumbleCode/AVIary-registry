@@ -135,6 +135,30 @@
       "changelog": {
         "en": "**Full Changelog**: https://github.com/Rakanrkk/LeonidaSub/commits/v0.1.0"
       }
+    },
+    {
+      "version": "0.1.4",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Rakanrkk/LeonidaSub/releases/download/v0.1.4/LeonidaSub-windows-x64.zip",
+        "sha256": "90e0a273140cda8cd0b34a0a27362ef8f6463b90d840b909cb131c8326492f81",
+        "size": 3594106
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaSub.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaSub.toml"
+      ],
+      "changelog": {
+        "en": "**[Windows x64 ZIP](https://github.com/Rakanrkk/LeonidaSub/releases/download/v0.1.4/LeonidaSub-windows-x64.zip)** · [SHA-256](https://github.com/Rakanrkk/LeonidaSub/releases/download/v0.1.4/SHA256SUMS.txt) · [English guide](https://github.com/Rakanrkk/LeonidaSub/blob/v0.1.4/README.md) · [中文安装说明](https://github.com/Rakanrkk/LeonidaSub/blob/v0.1.4/README.zh-CN.md)\n\n### Radio program matching and long broadcasts\n\n- Fixed radio broadcasts longer than two hours being cut off when the slot tune-in offset was used as the duration.\n- Hidden radio captions when the playback clock is temporarily unavailable instead of restarting from the first cue.\n- Added an optional offline `leonidasub-pack index-ra"
+      }
     }
   ]
 }

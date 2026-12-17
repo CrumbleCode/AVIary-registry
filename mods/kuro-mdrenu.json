@@ -65,6 +65,39 @@
       "keep_on_update": [
         "{exe}/plugins/KuroMDRenu.ini"
       ]
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/ChuuniGuild/Kuro-MDRenu/releases/download/v0.2.1/KuroMDRenu-v0.2.1.zip",
+        "sha256": "af3aea0aacbc519039c9f5feaf444a33e5e3e762ec8a15d9983b483ed8463bc4",
+        "size": 1330562
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "KuroMDRenu.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "KuroMDRenu.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "assets/**",
+          "to": "{exe}/plugins/assets/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/KuroMDRenu.ini"
+      ],
+      "changelog": {
+        "en": "Kuro MDRenu v0.2.1 — unified VISE menu and mod base for Live Action Roleplay.\n\n### Highlights\n- **Win98 e-girl UI overhaul**: crisp non-AA fonts, 4x4 Bayer-dithered 16-bit gradients, pink chrome, and a 9-emote rotating Kuro gallery.\n- **Menu input suppression**: blocks 38 gameplay control actions while the menu is open so Up Arrow and other menu navigation keys no longer open the phone or trigger gameplay.\n- **Automatic settings persistence**: toggling Jason or Lucia's **Criminal Profile Lock** (`[CriminalProfile] jasonLock` / `luciaLock`, with read-only live recapture on startup, reload, and save transitions), **Unlimited Focus**, **PlayerControl**, or **No Forced Cam** switches writes that"
+      }
     }
   ]
 }

@@ -21,7 +21,9 @@
     "en": "Press \"Open co-op launcher\" in aVIary to host or join.",
     "nl": "Druk in aVIary op \"Open co-op-launcher\" om te hosten of te joinen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/d1ll3x3/larp-coop/main/docs/brand/banner.webp"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

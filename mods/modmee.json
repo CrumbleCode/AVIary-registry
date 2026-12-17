@@ -339,6 +339,29 @@
         "en": "866 more ways to wear 297 tops, favourites (Insert or the star) and better search in the wardrobe. Fixes missing forearms with some shirts, and less work while the panel is closed. The optional \"Build pictures\" step for item pictures is in the author's own installer; aVIary does not run it.",
         "nl": "866 extra manieren om 297 bovenstukken te dragen, favorieten (Insert of het sterretje) en beter zoeken in de kledingkast. Lost ontbrekende onderarmen bij sommige shirts op en doet minder werk als het paneel dicht is. De optionele stap \"Build pictures\" voor afbeeldingen zit in de installer van de maker zelf; aVIary voert die niet uit."
       }
+    },
+    {
+      "version": "0.38.1",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.38.1/ModmeeCharacterEditor-0.38.1-Universal.zip",
+        "sha256": "22ece4b7fec9412564f85c70985429b41fa17b820711527b47204b84ba23d550",
+        "size": 12596928
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**0.38.1 includes all 0.38.0 features and reduces the work Modmee does in a single script tick.** If you already use 0.38.0, install this update directly.\n\n- Wardrobe loading now spreads indexing, label generation and sorting across ticks. The full list may take a little longer to appear.\n- Body and face updates share a scan for Jason and Lucia. Routine discovery checks up to 48 occupied slots per tick. New copies can take a few ticks to appear in busy scenes.\n- Hair collision and rig fitting stay active. Skeleton measurement logging is now off by default. Enable `rig_check=1` in `modmee.ini` only while collecting measurements.\n- The local diagnostic report now shows separate timings for war"
+      }
     }
   ]
 }
