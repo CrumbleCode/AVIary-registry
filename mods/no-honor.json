@@ -58,6 +58,29 @@
       "changelog": {
         "en": "**No Honor 1.0.0**: Jason and Lucia always stay Professional in GTA VI 1.0.2.1. It works on any PC port runner VISE supports: VODKA, Larp, GIMZZY, Darner, Foxhound, ReVIctory and the others.\r\n\r\n| File | What it is |\r\n| --- | --- |\r\n| `NoHonor-1.0.0-EasySetup.zip` | Extract it and double-click `Install No Honor.cmd`. It finds your runner, installs or updates VISE (after checking the download's SHA-256) and puts the mod in place. |\r\n| `NoHonor-1.0.0.zip` | The script alone, to install by hand next to VISE. |\r\n| `SHA256SUMS.txt` | Checksums of the files above. |\r\n\r\nWant to pick the profiles yourself? Use [Honor Editor](https://github.com/noburuboer/gta6-honor-editor).\r\n\r\nBy noburu (Fluxer: noburu#5904)\r\n"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/noburuboer/gta6-no-honor/releases/download/v1.1.0/NoHonor-1.1.0.zip",
+        "sha256": "1acc221315b96fed3eee5e830a97912642e180faa8767e16477f96500d09d170",
+        "size": 10050
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**No Honor 1.1.0**: works on every PC port VISE supports, not only VODKA.\r\n\r\n**Ports**\r\n- The Easy Setup now knows every runner VISE 0.7 knows: VODKA, VODKA-RDNA, LarpCity / CNF-Larp, Larp-AMD, VIctory-Bogdy, GIMZZY, ReVive, DarlingLucia, Clancy, JustCity, Kestrel-Next, Palmline and the others.\r\n- It looks where the launchers keep their builds: VODKA Launcher, AmericasLauncher, VIctory-Bogdy Launcher, Ignition, XSEmu, VILauncher, ViceLauncher, MiniXS Launcher and LARP Launcher. It also searches your drives three folders deep.\r\n- It skips the launchers' own exes, so it no longer offers a launcher's folder as a runner.\r\n- **Kelvaroq**: the Easy Setup finds a VISE for Kelvaroq script hook and p"
+      }
     }
   ]
 }

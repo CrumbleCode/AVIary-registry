@@ -385,6 +385,29 @@
       "changelog": {
         "en": "**Bounce can now recover when bones load late.** If Bounce is enabled and the first check finds no bones, Modmee checks again once a second, even if the skeleton and slot count stay the same. Once the bones load, Bounce can start without moving a slider.\n\nThis fix covers empty bindings only. It leaves partial bindings and your settings unchanged. The cause of the reported issue is still unknown.\n\n**Tested offline.** After ten seconds without bones, the replay recovered all four bones and matched a fresh binding for 240 frames. In-game verification is pending.\n\n### Install\n\nFor Windows x64 and game build 1.0.2.1. Close the game and launcher, back up your saves and profiles, extract the entire"
       }
+    },
+    {
+      "version": "0.38.5",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.38.5/ModmeeCharacterEditor-0.38.5-Universal.zip",
+        "sha256": "ca569c679c77f5002896ae16a0dfd9e66a42f8e0f6866df79c3ac27e41d73ab0",
+        "size": 12658272
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### What's fixed\n\n- **Barber previews on swapped characters.** Compatible haircuts and dyes can appear on the player and mirror while Modmee keeps the selected body. Leave `dress_gate=1` enabled. Use **Hair → Follow game hairstyle** to let the barber choose the cut. Explicit F5 choices still take priority.\n- **Iris colour and face sliders.** Modmee recognises additional renderer layouts, including the face refresh path on Vodka 0.7.7. F5 warns if facial changes cannot be displayed.\n- **Gameplay performance.** With F5 closed, Modmee skips redundant script lookups. It also waits for the game image at startup. Diagnostics now time script lookup, body layers, menu controls and ViceNet separately"
+      }
     }
   ]
 }

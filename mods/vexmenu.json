@@ -93,6 +93,35 @@
       "changelog": {
         "en": "**[Baixar VexMenu 0.12.0-alpha para Vodka](https://github.com/Vex-br/VexMenu/releases/download/v0.12.0-alpha/VexMenu-0.12.0-alpha-vodka.zip)** · [Guia de instalação e backup](https://github.com/Vex-br/VexMenu/blob/v0.12.0-alpha/release/INSTALL-vodka.md) · [Comparar com a 0.11.4-alpha](https://github.com/Vex-br/VexMenu/compare/v0.11.4-alpha...v0.12.0-alpha)\n\nA 0.12.0-alpha facilita encontrar opções e escolher veículos e armas no modo história offline. O pacote inclui as imagens e começa com os padrões do VexMenu em uma instalação nova.\n\n## O que mudou desde a 0.11.4-alpha\n\n- **Prévias de veículos e armas.** São 283 modelos de veículos e 162 entradas de armas com imagem. Pare sobre uma opção n"
       }
+    },
+    {
+      "version": "0.11.4-alpha",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/Vex-br/VexMenu/releases/download/v0.11.4-alpha/VexMenu-0.11.4-alpha-vodka.zip",
+        "sha256": "19ebe99cd1e23eb2435391144b7461d97b2f04a48f8ce7869d15049e849ebeed",
+        "size": 8256865
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/VexMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/VexMenu/**",
+          "to": "{mods}/VexMenu/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**[Baixar o VexMenu 0.11.4-alpha para Vodka](https://github.com/Vex-br/VexMenu/releases/download/v0.11.4-alpha/VexMenu-0.11.4-alpha-vodka.zip)** · [Guia de instalação e backup](https://github.com/Vex-br/VexMenu/blob/v0.11.4-alpha/release/INSTALL-vodka.md) · [Comparar com a 0.11.0](https://github.com/Vex-br/VexMenu/compare/v0.11.0...v0.11.4-alpha)\n\nNa **0.11.0**, você já podia mudar a pintura e ajustar a dirigibilidade. Agora dá para escolher peças na oficina, salvar a montagem completa e gerar o veículo de novo em outra sessão. A atualização também traz buscas sem acentos e correções no guarda-roupa e nos controles.\n\n**Testado no Vodka** · GTA VI Xbox Series **1.0.2.1** · Modo história offli"
+      }
     }
   ]
 }

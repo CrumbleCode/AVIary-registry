@@ -330,6 +330,33 @@
       "changelog": {
         "en": "# FasterMP 194\n\nThe first release as FasterMP, and the first a jailbroken PS5 can join. Big desync fixes: cars and bodies show up when they should, far cars stop jumping, there are fewer ghost cars, and servers get new things to do. Eleven people built it. **Servers need 194 too:** a server lets in only its own build.\n\n## 🎮 PS5 (new)\n- **A jailbroken PS5 can join FasterMP servers.** You need a jailbroken PS5 with an ELF loader, your own copy of the game at the exact version the README names, and the in-game payload (Leonida Duo) from the PS5 port's author, which we don't ship. Every release now carries `sixm-bridge-ps5.elf`, built from the same code, so it always matches the servers. Steps: "
       }
+    },
+    {
+      "version": "p11.200",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/traidy2222/FasterMP/releases/download/p11.200/sixm-mod-p11.zip",
+        "sha256": "e690186f0e083ffae67c04d7a7c88f84012c14e78b98ed63bcfe11a80a6e35f5",
+        "size": 13807344
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# FasterMP 195\r\n\r\nOur biggest update yet: custom maps and models, server sounds, gestures, voice effects, new admin commands, a pile of scripting tools and about +7 fps online. 85+ pull requests from 13 people built it. **Servers should move to 195 too:** a server with `same_build` (the default) lets in only its own build, and games on an older build update themselves.\r\n\r\n## 🗺️ Maps and custom models\r\n- **Map files:** a server places objects and hides stock parts, the same in every player's game.\r\n- **Whole maps:** up to 32,768 objects per resource (131,072 in a game). Only the ones near you are placed, so a big map stays fast. We tested 60,000 objects over 8.5 km.\r\n- **Your own models (expe"
+      }
     }
   ]
 }

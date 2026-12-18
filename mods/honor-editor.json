@@ -49,7 +49,31 @@
           "from": "scripts/**",
           "to": "{exe}/scripts/"
         }
-      ]
+      ],
+      "keep_on_update": []
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/noburuboer/gta6-honor-editor/releases/download/v1.1.0/HonorEditor-1.1.0.zip",
+        "sha256": "8989969f053306010803721198c601b4f77bee8549404b9ffeb6089f7fc9060e",
+        "size": 10432
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Honor Editor 1.1.0**: works on every PC port VISE supports, not only VODKA.\r\n\r\n**Ports**\r\n- The Easy Setup now knows every runner VISE 0.7 knows: VODKA, VODKA-RDNA, LarpCity / CNF-Larp, Larp-AMD, VIctory-Bogdy, GIMZZY, ReVive, DarlingLucia, Clancy, JustCity, Kestrel-Next, Palmline and the others.\r\n- It looks where the launchers keep their builds: VODKA Launcher, AmericasLauncher, VIctory-Bogdy Launcher, Ignition, XSEmu, VILauncher, ViceLauncher, MiniXS Launcher and LARP Launcher. It also searches your drives three folders deep.\r\n- It skips the launchers' own exes, so it no longer offers a launcher's folder as a runner.\r\n- **Kelvaroq**: the Easy Setup finds a VISE for Kelvaroq script hook a"
+      }
     }
   ]
 }

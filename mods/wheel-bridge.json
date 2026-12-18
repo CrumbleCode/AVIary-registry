@@ -68,6 +68,38 @@
       "changelog": {
         "en": "Wheel Bridge 0.6.0-beta: a new look, seven driving feel presets and brand-neutral file names.\r\n\r\n### New\r\n- **New menu look, in two themes** (Speedometer > Menu look > Menu theme): **Racing** (black, white and red with the Wheel Bridge logo, the default) and **Neon** (pink, purple and cyan). Icons for every page, switches, sliders, a help box. The setup guide, gear badge and Button test line follow the theme.\r\n- **New default speedometer skin, Racing**, matching the menu. Your chosen skin is kept.\r\n- **Five new driving feel presets**, for any car:\r\n  - **City**: a light, easy kei car (after the Daihatsu Mira Tocot) with a manual gearbox. Choosing it turns the manual gearbox on.\r\n  - **Muscle**: heavy V8 rear-wheel drive that steps out under power.\r\n  - **Supercar**: mid-engine grip, sharp at the limit.\r\n  - **Rally**: all-wheel drive with lots of road feel, made to slide.\r\n  - **SUV**: big, soft and calm.\r\n\r\n### Fixed\r\n- **Reloads (Insert) are clean:** the old copy lets the wheel, the gamepad and the LEDs go at once.\r\n- **Turn signals cancel themselves** after a turn, and the speedometer's indicator light goes off with them.\r\n- **High beam stays on** (the game used to switch it off after a second).\r\n\r\n### Quieter\r\n- No more pop-ups for car buttons, the gearbox toggle or saving. Settings save quietly.\r\n\r\n### File names\r\nEverything is now called **Wheel Bridge**: `WheelBridge.asi`, `WheelBridge.ini`, `WheelBridge.log`.\r\n\r\n**Updating from 0.5 or older:** copy in `WheelBridge.asi` and the `WheelBridge` folder, **but not** `WheelBridge.ini`. Then start the game twice. The first start moves your settings over from `MozaWheelBridge.ini` and switches the old `MozaWheelBridge.asi` off (renamed to `.disabled`).\r\n\r\n### Install\r\n1. Close the game.\r\n2. Copy `WheelBridge.asi`, `WheelBridge.ini` and the `WheelBridge` folder into VODKA's `mods` folder, next to `ViceHook.dll`.\r\n3. Start the game, get in a car and press `\\` for the setup guide.\r\n\r\nNeeds GTA VI build 1.0.2.1 under VOD"
       }
+    },
+    {
+      "version": "0.6.1-beta",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/maruyamajin/wheel-bridge/releases/download/0.6.1-beta/WheelBridge-0.6.1-beta.zip",
+        "sha256": "e3b2bdd55d38c91e18c713d54ba65a76e18686730ebb8095024e490ae858af50",
+        "size": 5521360
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WheelBridge.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge/**",
+          "to": "{mods}/WheelBridge/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/WheelBridge.ini"
+      ],
+      "changelog": {
+        "en": "Wheel Bridge 0.6.1-beta adds multi-device shifter and handbrake support and makes the speedometer hide when it would otherwise remain frozen or distract from the game.\n\n## New\n\n- Read up to three shifter or handbrake devices at once. This allows a wheel, separate pedals, shifter, and separate handbrake to be connected together.\n- Detect a separate handbrake automatically, with menu options to select its device and axis when needed.\n- Preserve stable button-number ranges for each shifter or handbrake device.\n- Detect shifters and handbrakes plugged in after the game starts, and rediscover them after disconnects.\n- Fade the speedometer during loading screens and when the phone is out; optional"
+      }
     }
   ]
 }

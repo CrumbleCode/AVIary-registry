@@ -357,6 +357,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.22** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.10.0 (version officielle) ou 0.3.3 (copie fournie avec Kerosene 0.11). Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.22\n\n- **Vous jouez avec [TrueKeys](https://github.com/FiveNine/truekeys) ?** `N`, `C` et `Tab` servaient aux deux mods. Le mod vous le dit maintenant une fois à l'écran, et `Tab` se change aussi. Jeu fermé, dans `"
       }
+    },
+    {
+      "version": "1.24",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.24/Leonida-Map-Tracker-1.24.zip",
+        "sha256": "2801588d255daaa4f86ca821b8857348769ac8fa83badd9be4b6695fcd0206ae",
+        "size": 3531890
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.24/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.24** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.10.0 (version officielle) ou 0.3.3 (copie fournie avec Kerosene 0.11). Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.24\n\n- **De nouvelles icônes, dessinées pour le mod**, sur toute la grande carte, en **trois thèmes** : Néon, Arcade et Stickers.\n- **Le menu prend le style du thème** : menu, fiches, suivi de collecte, guide et me"
+      }
     }
   ]
 }

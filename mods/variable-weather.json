@@ -114,6 +114,35 @@
       "changelog": {
         "en": "**Timed in real minutes.** The game's clock runs slowly and jumps on saves and missions, which kept restarting the weather. Spells now run on play time: 10 to 90 minutes each, and a weather usually lasts 4 to 12 minutes (`variance = high`).\r\n\r\n**The weather carries on.** Saves, loads, missions and restarts no longer reset it. It's kept in `VarIableWeather.state` next to the DLL. When you load in, the current weather is there straight away. The first run starts partway through a spell.\r\n\r\n**Updating from 0.1.x:** replace `VarIableWeather.dll` and `VarIableWeather.ini`. If you changed settings, copy them across. `spell_hours_min/max` are now `spell_minutes_min/max`; the old names still work.\r\n"
       }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/Adstar123/VarIable-Weather-Everywhere/releases/download/v0.2.1/VarIable-Weather-Everywhere-0.2.1.zip",
+        "sha256": "f6d0f9e21ba7366e84830efed8842e47176e4fb45ec29cde332e11dda5875d9f",
+        "size": 199163
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VarIable-Weather-Everywhere/VarIableWeather.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VarIable-Weather-Everywhere/VarIableWeather.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/VarIableWeather.ini"
+      ],
+      "changelog": {
+        "en": "**Fixed:** if something else changed the weather while the mod was blending to its own (a mod menu or a script), the mod put its weather back in one jump when its blend time ran out. It now blends back smoothly from whatever is showing, and the log says when this happens.\n\nDuring a spell the mod still takes the weather back, so a weather set from a menu only lasts until that blend finishes.\n\n**Updating from 0.2.0:** replace `VarIableWeather.dll`. Your `.ini` and `.state` can stay. Coming from 0.1.x, see the 0.2.0 notes.\n\nChecksums are in `SHA256SUMS.txt`. Source and licence (GPL-3.0-or-later) are in this repository.\n"
+      }
     }
   ]
 }

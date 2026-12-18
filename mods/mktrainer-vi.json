@@ -154,6 +154,31 @@
       "changelog": {
         "en": "## Highlights\n\n- **Button Icons** — See available actions as PlayStation symbols or Xbox and Nintendo letters. **Auto** follows the last controller used. Choose **PC**, **PlayStation** or **Xbox** under **Settings > Appearance > Button Icons** to override it. Victrix Pro BFG Reloaded now supports PS5 mode alongside PS4 mode.\n- **Menu** — Clearer labels, group dividers, separate **Population** and **Chaos** pages, and a logo that matches your theme. Short pages fit up to 15 rows. Long lists scroll near the edges and remember your place when you go back. Each D-pad press moves one step.\n- **Favourites** — Pin up to 32 actions, pages and saved slots with **Q** or **X / Square**. Reorder them wi"
       }
+    },
+    {
+      "version": "0.1.2",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/mikakod/MKTrainerVI/releases/download/v0.1.2/MKTrainerV0.1.2.zip",
+        "sha256": "99b5e0544965ec0abb9c58937924eb31e08effd2e4f74d522f2f02414b2e0933",
+        "size": 5679266
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mktrainervi.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\r\n\r\n### New in 0.1.2\r\n\r\n- **Fitness & Stats (Experimental)** - Edit Strength, Cardio and Focus levels, points and workouts under **Character**, then review changes and confirm twice. Includes **Physical Attributes**, five named level presets per character (saved in trainer settings), temporary snapshots with undo, **Compare Characters** and optional **Prevent Decay**, **Lock Level** or **Freeze Progress** controls. Changing weight leaves training progress intact and **Body** uses the same muscle rules. Back up your save first.\r\n- **Criminal Profile (Experimental)** - Choose Jason's or Lucia's profile, preview a target tier or score, apply it once, clear **Irredeemable**, block f"
+      }
     }
   ]
 }

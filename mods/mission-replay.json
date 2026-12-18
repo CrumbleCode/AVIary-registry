@@ -110,6 +110,41 @@
       "changelog": {
         "en": "**New: Update scene names.** Press **F5** and choose **Update scene names**, the last row of the chapter list. You get the newest names for mission parts at once, without a new version of the mod. The names that players send and that I approve are online a few minutes later.\n\nIf a part that you named has another name in the list, you see both names and choose:\n\n- **Keep my names, add the others**\n- **Use all new names** (a copy of yours goes to `names-old.txt`)\n- **Only name parts without a name**\n\n`Get lists.cmd` now also gets the newest names. It asks you before it downloads, and it never changes the names that you typed.\n\n> [!CAUTION]\n> **Save by hand first. Never save by hand during a re"
       }
+    },
+    {
+      "version": "1.6.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/bwcon/vice-mission-replay/releases/download/v1.6.0/MissionReplay-1.6.0.zip",
+        "sha256": "ad474af4c604f54655412c7cf8ba25be2854ef936b133db1a6d8b1ee75ac3ed4",
+        "size": 410118
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MissionReplay.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "MissionReplay/*.txt",
+          "to": "{mods}/MissionReplay/"
+        },
+        {
+          "from": "MissionReplay/*.md",
+          "to": "{mods}/MissionReplay/"
+        },
+        {
+          "from": "MissionReplay/LICENSE",
+          "to": "{mods}/MissionReplay/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New: the save backup works with any game runner.** The mod does not look at the name of the runner any more. It takes the saves folder that got a save since you started the game, and it never copies old saves of another runner.\n\n> [!IMPORTANT]\n> **After each start of the game, save by hand (or wait for an autosave) before your first replay.** If the mod is not certain which saves folder is yours, it starts no replay and tells you what to do.\n\n- New setting `saves` for the path of your saves folder, if the mod cannot find it.\n- Each backup has a file `from.txt` with the path of the folder that it came from. Old backups stay as they are, and you can still put them back.\n- `Get lists.cmd` fin"
+      }
     }
   ]
 }

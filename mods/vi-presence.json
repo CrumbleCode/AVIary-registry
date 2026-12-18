@@ -72,6 +72,28 @@
       "changelog": {
         "en": "Drop VI-Presence.dll into the mods folder next to vodka.exe. Character, mission and zone need game build 1.0.2.1."
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/IkBrian/VI-Presence/releases/download/v1.2.0/VI-Presence.dll",
+        "sha256": "550a5c1949197cda6141bdc69a0590b1c797ec7c9c17457d6cd555e049fe95d8",
+        "size": 189440
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-Presence.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Your Discord status now shows how you're getting around Leonida, and your wanted level.\n\n- **Driving, flying and sailing:** line 2 shows *Driving through Leonida*, *Flying through Leonida* or *Sailing through Leonida* depending on your vehicle, and *Exploring Leonida* on foot. Missions still show their name.\n- **Wanted stars:** while you're wanted, line 3 shows your stars, for example *Playing as Lucia · ★★★*.\n- **Still read only:** VI-Presence only reads game memory. It never writes to the game, hooks it or calls game code.\n\nNeeds game build 1.0.2.1 for the live info, like before.\n\nInstall: replace `VI-Presence.dll` in your runner's `mods` folder."
+      }
     }
   ]
 }

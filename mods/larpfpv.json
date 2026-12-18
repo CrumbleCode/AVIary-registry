@@ -215,6 +215,29 @@
       "changelog": {
         "en": "Fly a line once, then watch it from the goggles or position a free camera for a second angle. Change the time of day and play it again to get the same flight in different light.\n\n## Record and replay\n\n- **F4 → Replay → Record flights** is on by default. Land and disarm, select a recent or kept flight, then press **Play**. If you have no active quad, press **F2** first.\n- Choose **Goggles (DVR)** for the pilot’s view or **Free camera** to watch from outside. Close the menu to move the camera. Pause, seek, or change playback speed in the Replay tab. Press **Stop** to return to your live quad.\n- The quad follows its recorded path through the current world. Traffic and pedestrians can move into "
       }
+    },
+    {
+      "version": "0.14.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/Printathan/LarpFPV/releases/download/v0.14.0/LarpFPV-v0.14.0.zip",
+        "sha256": "737d836fc358f740556796a7547f00aed13bc0effb62f9423c8e2d97e3f1aa6e",
+        "size": 10913241
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fly the TBS Chupito\n\n**[Watch the TBS Chupito fly in LarpFPV v0.14.0 on YouTube](https://youtu.be/Y_QjwS7OiqU?is=2Gist_jeXzB3smxg)**\n\nPick **TBS Chupito (INAV)** alongside your quads in **F4 → Fly → Aircraft**. Keep the same unmixed radio profile or gamepad. The 800 mm wing uses INAV 9.0.1 for rate control and elevon mixing, with JSBSim for flight dynamics. Quads keep their Betaflight setup.\n\n- **Acro and Manual** have independent wing tuning. Wind affects all four flight modes when enabled.\n- **Loiter** circles your current position. **Return Home** flies back and circles over launch until you switch modes. Map radio switches under **Fly → Wing switches and navigation** or use **D-pad Up"
+      }
     }
   ]
 }
