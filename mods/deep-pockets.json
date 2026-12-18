@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "deep-pockets",
+  "name": "Deep Pockets",
+  "author": "tv7",
+  "homepage": "https://github.com/tv7/DeepPockets",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "menus"
+  ],
+  "summary": {
+    "en": "Everything you own on one screen: weapons, clothes, items, Loadouts and your collection, for Jason and Lucia, with a real picture of each thing.",
+    "nl": "Alles wat je bezit op één scherm: wapens, kleding, spullen, uitrustingen en je verzameling, voor Jason en Lucia, met een echte afbeelding van elk ding."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Load your save and tap N (controller: RB + down). Hold N for the quick row of Loadouts. The first time, the pictures are made in about 15 seconds.",
+    "nl": "Laad je save en tik op N (controller: RB + omlaag). Hou N in voor de snelle rij met uitrustingen. De eerste keer worden de afbeeldingen in zo'n 15 seconden gemaakt."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/tv7/DeepPockets/main/docs/img/weapons.jpg",
+    "https://raw.githubusercontent.com/tv7/DeepPockets/main/docs/img/clothes.jpg",
+    "https://raw.githubusercontent.com/tv7/DeepPockets/main/docs/img/loadouts.jpg",
+    "https://raw.githubusercontent.com/tv7/DeepPockets/main/docs/img/items.jpg",
+    "https://raw.githubusercontent.com/tv7/DeepPockets/main/docs/img/quick.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "N"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.3.4"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.5.1",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/tv7/DeepPockets/releases/download/v1.5.1/DeepPockets-1.5.1.zip",
+        "sha256": "9533c89500d6fddc6fd88a4cadb2388014be092f0422deaaffa99b29a52ab349",
+        "size": 1726923
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "DeepPockets-1.5.1/mods/DeepPockets.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DeepPockets-1.5.1/mods/DeepPockets/DeepPocketsPictures.exe",
+          "to": "{mods}/DeepPockets/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/DeepPockets.ini"
+      ],
+      "changelog": {
+        "en": "- Everything you own on one screen: Weapons, Clothes, Items, Loadouts and Collection, for Jason and Lucia\n- A real picture of every thing, watch faces included, made once from your own copy of the game (no game files in the download)\n- Loadouts: clothes and guns saved together; hold **N** for the quick row\n- While it's open the controller only works the screen; it won't open while you swim, fall, climb, drive or get hurt\n\nNeeds GTA VI (Xbox Series 1.0.2.1) and ViceHook. Tested on AMER 5.2.5 (a larp build) with ViceHook 0.10.0 and 0.3.4."
+      }
+    }
+  ]
+}
