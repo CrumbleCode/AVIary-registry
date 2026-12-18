@@ -14,8 +14,8 @@
     "nl": "Beroof als Lucia de acht bankkluizen: schakel het alarm uit, boor de deur open en ontsnap."
   },
   "description": {
-    "en": "Only Lucia can drill for now.",
-    "nl": "Voorlopig kan alleen Lucia boren."
+    "en": "Only Lucia can drill for now. Does not work with VISE 0.8.0 yet (the drill is not placed): keep VISE on 0.7.1 (pick 0.7.1 on VISE's page in aVIary).",
+    "nl": "Voorlopig kan alleen Lucia boren. Werkt nog niet met VISE 0.8.0 (de boor wordt niet neergezet): hou VISE op 0.7.1 (kies 0.7.1 op de pagina van VISE in aVIary)."
   },
   "how_to_use": {
     "en": "Get a vault kit from Yasmani, cut the alarm at the bank's security PC or alarm box, then drill the vault door.",
@@ -32,7 +32,7 @@
   "requires": [
     {
       "id": "vise",
-      "min": "0.7.0"
+      "min": "0.7.1"
     }
   ],
   "conflicts": [],

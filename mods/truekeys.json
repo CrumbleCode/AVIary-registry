@@ -189,6 +189,33 @@
       "changelog": {
         "en": "## What's Changed\n\n**Weapon wheel: hold left click to customize.** When you hover over a weapon with a \"Customize\" prompt in the weapon wheel (Tab), holding left click now opens it. Before, the wheel's left click only sent a short equip tap, so the hold never reached the game. A plain click still equips the hovered item.\n\nTo update, run the new installer and press **Update**. Your own `truekeys.ini` changes are kept, and the wheel's `Mouse1` line in `[wheel]` gets the customize hold.\n\nWindows: get `truekeys-0.5.2-windows.zip`, **extract all of it**, then run `truekeys-installer.exe` from that folder. Linux: `truekeys-installer`.\n\n## SHA-256\n\n```\n21e37bf870fc0165ccbc5699d61fb36391c9f2a971f932"
       }
+    },
+    {
+      "version": "0.6.2",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/FiveNine/truekeys/releases/download/v0.6.2/truekeys-0.6.2-windows.zip",
+        "sha256": "825a7727980aaee9faeb8f1825960881a99916bbbba2d527d284ff4f1134c4fc",
+        "size": 3623933
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "truekeys-0.6.2/truekeys.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "## What's Changed\n\n**No log files with logging off.** With **Write a log while playing** off (the default, `log = off`), truekeys no longer leaves `truekeys.log` or `truekeys-bindings-dump.tsv` in the game's folder. Before, only the per-run log followed the setting. A `truekeys.log` left from an earlier run is deleted when the game starts. With logging on, all of them are written as before, and switching it on while the game runs works too.\n\n`truekeys-status.txt` is still always there: one small file saying whether truekeys read `truekeys.ini` with problems (the app checks it after a save). If truekeys can't start at all (for example PengVIn's own keyboard mode is on), it still writes `truek"
+      }
     }
   ]
 }
