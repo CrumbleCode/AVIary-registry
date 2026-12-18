@@ -256,6 +256,39 @@
       "keep_on_update": [
         "{exe}/scripts/.data/taxi-leonida-service.json"
       ]
+    },
+    {
+      "version": "1.7.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/v3ry/taxi-leonida/releases/download/v1.7.0/Taxi-Leonida-v1.7.0.zip",
+        "sha256": "96be64ddeb144ab66bafe34ff04202a1579b67ae6ef023cc2238104f5939f088",
+        "size": 1590981
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/taxi-leonida-service.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/taxi_us/**",
+          "to": "{exe}/scripts/taxi_us/"
+        },
+        {
+          "from": "scripts/.data/taxi-leonida-service.json",
+          "to": "{exe}/scripts/.data/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/.data/taxi-leonida-service.json"
+      ],
+      "changelog": {
+        "en": "## Smart Dispatch & Navigation\n\n- Get a pickup area and an estimated distance and fare for direct trips. Dispatch continues automatically after each fare.\n- The planner considers 104 locations across six categories, weighted by in-game time. It avoids the last eight named destinations and falls back to road nodes when needed. Sampled road nodes help estimate detours, not exact driving distance.\n- Both curbs are scored. Stop near a passenger on the same side and level for walk-up boarding from up to 20 m away. A HUD pulse signals proximity; passengers are asked to walk away after drop-off.\n- **Experimental navigation:** yellow pickup and white destination markers replace personal waypoint edi"
+      }
     }
   ]
 }

@@ -62,6 +62,35 @@
       "changelog": {
         "en": "# LeonidaFPV v1.0.0\n\nOfficial v1.0.0 open-source release for Grand Theft Auto VI on PC (Vodka 0.7+, Larp, Darner, Victory, and CNF runners).\n\n## Highlights\n\n- **5-Tab `F12` Scaleform Menu & Native Phone App:** Framed GTA-style mod menu (`F12` or `2`, plus 7-language `ABOUT` panel) and a circular Vice Sunset **LeonidaFPV** tile inside GTA VI's in-game phone.\n- **Guided 3D Radio Calibration & Switch Binding:** Liftoff-style 3D setup for ExpressLRS, EdgeTX, DJI FPV Remote Controller 3, and gamepads, Stick Mode 1–4 picker, `Hold 0.8s` arming safety, and plain-English bindings (`Arm`, `Angle`, `Acro`, `Turtle`, `Reset`, `Beeper`, `RTH`, `Toggle OSD`, `Gimbal dial`).\n- **4 Switchable OSDs + 4:3 Analog Feed:** **DJI Avata 2**, **DJI O4**, **Betaflight** (`LEONIDAFPV`, single crosshair), and **Simple** HUD, with optional 4:3 analog RF scanlines and signal breakup.\n- **Custom 3D DJI Avata 2 & 11 Drone Presets:** Animated props, live `-85°` to `+75°` gimbal tilt, and `0.22×` LiPo battery drain pacing (~3 min full throttle, ~5–8 min mixed flight).\n- **Trick Combo Scoring & `HIGH SCORE`:** Detects Backflips, Frontflips, Rolls, Double/Triple flips, Split-S, Power Loops, Matty Flips, Inverted Yaw, Power Dives, Proximity Skims, and Gaps up to `×10`, with persistent `HIGH SCORE` (`highscore.txt`).\n- **Distance-Adaptive 3-Phase Return to Home (RTH):** Auto-flips upright if inverted, cruises back up to `55 m/s`, flares along a smooth S-curve to a `4 m` landing offset beside the pilot, and auto-disarms (with instant stick takeover and a 0% battery cutoff).\n- **Saved FPV Spots, Hotkeys & Replay:** Manage launch spots in `FLY -> Saved FPV spots` (add, inline rename, teleport), switch hotkeys (`F-Keys` / `Numbers 1–5` / `Custom`), edit Betaflight CLI rates in `RADIO -> ADVANCED`, and play back `.fpvrec` flights in Replay (`libfpv 1.8.0`).\n\n## Install\n\n- **Windows GUI Installer (Recommended):** Download and run `LeonidaFPV-v1.0.0-Setup.exe` (auto-detects Vodka, Larp, Darner, Victory, and "
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/0x-denzel/LeonidaFPV/releases/download/v1.1.0/LeonidaFPV-v1.1.0.zip",
+        "sha256": "0e54772328551fa118cef888f03ef3ce8d8fef2f39b78c5438a5d11b0bd35cad",
+        "size": 14217803
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/LeonidaFPV.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Larp/mods/LeonidaFPV/**",
+          "to": "{mods}/LeonidaFPV/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaFPV/mods/leonida_fpv.toml"
+      ],
+      "changelog": {
+        "en": "## Highlights in LeonidaFPV v1.1.0\n\n### New\n- **1:1 Antigravity A1 Vision Goggles OSD (`O_OSD` index 2):** Non-compressing `1080×1080` vector cockpit across `16:9` and `4:3`, featuring FreeMotion (`Angle`, graphite `[N]`) vs FPV (`Acro`, cyan `[S]` + live 2-segment roll/pitch horizon) themes, tilted wing telemetry, circular center radar, downward vision sensing bar (`<10m` amber / `<1.5m` red), open-hexagon `<>` reticle, and native `#14` status alerts & toasts.\n- **1:1 GTA VI–Style Unified Compass & V2.0 Home Point Icons:** Unified `Direction radar` (`On | Off`) renders GTA VI's horizontal track bar, circular white-arrow center puck, crisp bold `N / E / S / W` cardinals, warm amber `(H)` Hom"
+      }
     }
   ]
 }

@@ -105,6 +105,43 @@
       "changelog": {
         "en": "See **and control** your relationship and criminal profile in Vice City.\n\n**Install:** close the game, open the zip, and copy `HudMeters.asi` and the folder `HudMeters` into your `mods` folder. You need [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest) 0.9.0 or later. Then load your story and press **F12** (or RB + left stick click).\n\n- Live meters for both scores, with an icon for each level\n- Raise, lower, jump to a level, lock, and undo\n- Your saves are copied before the first change\n- A page in VISE Menu, if you use it\n\nTested with game build 1.0.2.1 in Vodka. The page in VISE Menu and the install with VISE need more tests in the game: please report problems in the issues"
       }
+    },
+    {
+      "version": "1.0.4",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/bwcon/vice-hud-meters/releases/download/v1.0.4/HudMeters-1.0.4.zip",
+        "sha256": "85d2e2362b9838eadabbfa0c38530f2e7b7d0cc7b032b6e8869d0bb6294bc716",
+        "size": 1235613
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "HudMeters.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "HudMeters/icons-default/**",
+          "to": "{mods}/HudMeters/icons-default/"
+        },
+        {
+          "from": "HudMeters/README.md",
+          "to": "{mods}/HudMeters/"
+        },
+        {
+          "from": "HudMeters/LICENSE",
+          "to": "{mods}/HudMeters/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "See **and control** your relationship and criminal profile in Vice City.\n\n**New: the save backup works with any game runner.** The mod does not look at the name of the runner any more. It takes the saves folder that got a save since you started the game, and it never copies old saves of another runner.\n\n> [!IMPORTANT]\n> **After each start of the game, save by hand (or wait for an autosave) before you change or lock a score.** If the mod is not certain which saves folder is yours, it changes no score and tells you what to do.\n\nEach backup now has a file `from.txt` with the path of the folder that it came from. Old backups stay as they are, and you can still put them back.\n\n**Install or update"
+      }
     }
   ]
 }

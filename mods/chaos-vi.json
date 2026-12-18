@@ -126,6 +126,37 @@
       "changelog": {
         "en": "The first public version of Chaos VI, a chaos mod for GTA VI with Twitch and TikTok voting.\r\n\r\n**Install:** download `ChaosVI-0.13.4.zip` below and copy everything in its `mods` folder into your game's mods folder (where your ViceHook loader loads plugins from). Then **Ctrl+L** starts and stops Chaos Mode, **Ctrl+.** opens the menu and **Ctrl+,** the effect list.\r\n\r\n- 120 built-in effects and 10 meta effects\r\n- Twitch voting built in; TikTok voting through the included bridge (Python 3)\r\n- Majority or Proportional voting, on-screen ballot and an OBS overlay\r\n- Weights for every effect and category\r\n- Effect packs in Lua or C++, with an example pack of each\r\n\r\nSee the README for the full effe"
       }
+    },
+    {
+      "version": "0.14.5",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Ghostdudes/Chaos-VI/releases/download/v0.14.5/ChaosVI-0.14.5.zip",
+        "sha256": "0a9c7efca7feddd76c3d29b3e37e220319a7d4cf4cb4fc6638a451f39bbe5b58",
+        "size": 1305810
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Chaos VI/mods/ChaosVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Chaos VI/mods/ChaosVI/effects/Example Lua/**",
+          "to": "{mods}/ChaosVI/effects/Example Lua/"
+        },
+        {
+          "from": "Chaos VI/mods/ChaosVI/effects/Chaos VI/**",
+          "to": "{mods}/ChaosVI/effects/Chaos VI/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Chaos VI 0.14.5, a chaos mod for GTA VI with Twitch and TikTok voting. More info at https://github.com/Ghostdudes/Chaos-VI\r\nInstall: download ChaosVI-0.14.5.zip below and copy everything in its mods folder into your game's mods folder (where your ViceHook loader loads plugins from). Updating? Replace your old mods\\ChaosVI\\effects\\Chaos VI folder with the new one. Then Ctrl+L starts and stops Chaos Mode, Ctrl+. opens the menu and Ctrl+, the effect list.\r\n\r\n**New in 0.14.5**\r\n* Every built-in effect is now its own Lua file you can open, copy and tweak\r\n* Workshop in the menu: browse, install, update and remove packs from the [Chaos VI Workshop](https://github.com/Ghostdudes/Chaos-VI-Workshop)\r"
+      }
     }
   ]
 }

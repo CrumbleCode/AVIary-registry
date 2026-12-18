@@ -56,7 +56,8 @@
       ],
       "changelog": {
         "en": "First release.\n\n- Two new pages on the game's own wheel: **CLOTHES** and **LOADOUT**\n- Guns you carry aren't drawn or noticed until you take them in your hand\n- Follows your keyboard layout, mouse and pad buttons\n\n**You need** GTA VI (Xbox Series 1.0.2.1), and [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest), the loader. If you use Kerosene, you already have it.\n\n**[⬇ Download ViceHook](https://github.com/0x000NULL/vicehook/releases/latest)** (only if you don't have it: unzip it and run `install.bat`)\n\n**Install:** close the game, unzip One Wheel, and copy `OneWheel.asi` into the `mods` folder next to `ViceHook.dll`. Step by step in the [readme](https://github.com/tv7/OneWheel#install).\n\nNot tested yet: a real controller, swimming, arrests and cutscenes.\n"
-      }
+      },
+      "available": false
     }
   ]
 }

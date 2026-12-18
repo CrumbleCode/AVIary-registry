@@ -168,6 +168,32 @@
       "changelog": {
         "en": "## What's New in v1.2.4\n\n### Windows HDR Speedometer Fix\n- **Proper HDR10 PQ + scRGB paper-white scaling:** Speedometer overlay now converts sRGB -> Rec.2020 -> ST.2084 PQ on HDR10 (`R10G10B10A2_UNORM`) swapchains and linear `nits / 80` on scRGB (`R16G16B16A16_FLOAT`) swapchains instead of blitting raw sRGB at 10,000 nits.\n- **Live-reloaded `hdr_paper_white_nits = 250`** in `villain_fps.ini` (80–1000 nits, default 250).\n\n### DualSense / All-Controller Support for Manual 6 + Clutch\n- **Windows:** Hooks `IGameInputReading::GetGamepadState` directly (in addition to XInput fallback), so native **DualSense, DualSense Edge, DualShock 4, Xbox, and Switch Pro** controllers all work with Manual 6 + c"
       }
+    },
+    {
+      "version": "1.2.9",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.9/villain_fps.dll",
+        "sha256": "3042e2fc6560acb70be93ce376a95163ab51f95b6556b67bbae9f7d48cd87204",
+        "size": 692736
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain_fps.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain_fps.ini",
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.2.9\n- **Much lighter speedometer HUD:** the dial (all styles: `dial`, `forza`, `nfs`) now draws its fixed background once and only redraws the moving parts each frame (needle, gear, speed, bar fill and percentages). HUD CPU time drops from roughly 5-12 ms to under 1 ms per frame. Thanks to Drake for the report and the approach.\n- **No GPU upload when nothing changed:** if the speedometer looks the same as last frame, its texture is reused instead of copied to the video card again.\n- **Overlay hooks with frame generation / proxy swapchains:** nested calls on a different swapchain now run the full hook chain, so mods hooked after Villain-FPS still see them.\n- The speedomete"
+      }
     }
   ]
 }

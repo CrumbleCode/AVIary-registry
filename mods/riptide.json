@@ -334,6 +334,33 @@
       "changelog": {
         "en": "- Install Update (Settings > Advanced): downloads the newest Riptide for your launcher (VODKA, LARP or darner) from\n  GitHub, checks it against GitHub's SHA-256, and installs it. Your settings stay, and the old Riptide.asi is kept in\n  Riptide\\backup. Restart the game after. It only runs when you press it.\n- The \"new version is out\" message now points to Install Update.\n\nNew: the Riptide Fluxer server for help, bug reports and update news: https://fluxer.gg/EyETemWB\n\nTested: Install Update was run outside the game against the real 1.12.2 release (download, checksum, install over a locked Riptide.asi, settings kept, backup made). Coming from 1.12.2 or older? Update by hand this once; after th"
       }
+    },
+    {
+      "version": "1.15.1",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.15.1/Riptide-1.15.1-darner.zip",
+        "sha256": "78bc6a8f7775905f18709836a6875da86d07cf62f388c68d409b3cbcc2083621",
+        "size": 8190291
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Hulk Head Bursts fixes.\n\n- Face punches at Hulk strength now burst the head reliably: the burst happens the moment the punch lands, before the person is thrown (before, it came while they were already flying and missed).\n- A fist that touches someone's face counts as a face punch, even when the game records the hit lower down.\n- People no longer fly from a punch that only came near them.\n\nOn 1.13.0 or newer: Settings > Advanced > Install Update.\n\n\n**Download** the zip for your launcher: `vodka`, `larp` or `darner`. Each has an INSTALL.txt. Updating: copy the whole `Riptide` folder too, not only Riptide.asi. Started in game on VODKA."
+      }
     }
   ]
 }

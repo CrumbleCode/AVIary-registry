@@ -63,6 +63,33 @@
       "changelog": {
         "en": "Big one: everything on screen now looks and works like the game's own UI.\r\n\r\n**What's new**\r\n- **Drill minigame**: smooth rings in the game's own minigame style, with the real LT / RT buttons (or Q / E key caps on keyboard)\r\n- **Heat**: the drill between the rings heats up white → orange → glowing red and pulses before it jams\r\n- **Bank status badges** at the top right, like the game's icons: alarm bell and CCTV camera disappear when you cut / wipe them, the drill badge shows your charges\r\n- Badges only show **inside the bank**: every bank has a mapped floor outline now\r\n- **Vault door**: the game's own \"Drill the vault\" prompt on the door. F starts drilling on keyboard, Lucia holsters her gun first\r\n- **Security PC**: the game's \"Disable the vault alarm\" prompt starts a hack with its own animation, ending in ALARM DISABLED\r\n- **Yasmani talks** in the game's native subtitles\r\n- Picking up the vault kit gets its own **VAULT KIT ACQUIRED** moment\r\n- F9 menu: move the badges yourself (MOVE THE BADGES, arrow keys)\r\n\r\n**Requires VISE 0.7.0** (update VISE first). Lucia only for the drill, offline single player only.\r\n\r\n**Install:** unzip, run Install.bat, point it at your game folder. Updating from 0.9.x keeps your progress."
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/SIEMIPIER/Bank-Heist-Mod/releases/download/v1.0.0/BankHeistMod-1.0.0.zip",
+        "sha256": "f87b3c8c9b06ef10d29ff3d27b6932a7cd81959180801947a01d1ac7c8eab717",
+        "size": 801465
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BankHeistMod-1.0.0/bin/plugins/bhm-alarm-guard.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "BankHeistMod-1.0.0/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Rob the 8 bank vaults of Leonida as Lucia: get a vault kit from Yasmani, cut the alarm, wipe the cloud CCTV, drill the vault and get away clean. 1.0 makes every part of the heist look and feel like the game's own.\r\n\r\n**Requires GTA VI 1.0.2.1 and VISE 0.7.1.** VISE 0.8 is not supported yet (it can't place the drill), so stay on 0.7.1 for now. Offline single player only. No game files included.\r\n\r\n### New in 1.0\r\n- **Yasmani after the story:** he gets in touch once you have finished *VCIA Takedown*.\r\n- **Pick up the kit:** the drill lies on Yasmani's counter. Take it with the game's own prompt and Lucia picks it up, looks it over and puts it away.\r\n\r\n- **Game prompts everywhere:** take the ki"
+      }
     }
   ]
 }
