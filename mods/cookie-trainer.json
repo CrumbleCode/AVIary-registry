@@ -145,6 +145,33 @@
       "changelog": {
         "en": "The first Cookie Trainer release.\n\nChanged\n- **Renamed to Cookie Trainer.** `CookieTrainer.asi`, data folder `mods\\CookieTrainer\\`, log prefix `[CookieTrainer]`,\n  zips `CookieTrainer-<version>-victory-darner.zip` and `CookieTrainer-<version>-larp.zip`, backups in\n  `CookieTrainer-backup`. Menu Settings > About credits Kerosene by ACDevkit.\n- **Moving from Kerosene.** On its first start Cookie Trainer copies your settings, bookmarks, loadouts, saved outfits,\n  captured vehicles, location fixes, minimap blip choices and themes from `mods\\Kerosene\\` (never over a file that is\n  already there); the Kerosene folder is left as it is. One log line and one notification say how many files came over."
       }
+    },
+    {
+      "version": "1.5.1-alpha",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/sn7d/Cookie-Trainer/releases/download/v1.5.1-alpha/CookieTrainer-1.5.1-alpha-larp.zip",
+        "sha256": "4ebd0f3d8863415bf9f6eb4fb80b19e44589af95bf5e4e015497c11a5247b0b7",
+        "size": 11049595
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/CookieTrainer.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/CookieTrainer/**",
+          "to": "{mods}/CookieTrainer/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Kerosene 0.13.1, merged: Jason and Lucia stay themselves across restarts, a broken character repairs itself, Wear\nTheir Look holds and can be changed, Wear Their Clothes, and spawning works at every point of the story.**\nEverything Kerosene 0.13.1-alpha added and fixed is now in Cookie Trainer, in its own flat menu, with each new row tagged\nNEW. Kerosene's full notes are kept below as its own entry. Thank you to [ACDevkit](https://github.com/ACDevkit) and\neveryone who contributed to Kerosene.\n\nAdded (from Kerosene 0.13.1)\n- **Repair Automatically** (Peds > Restore Character (Failsafe), on by default): when Jason or Lucia has had no head\n  or body for 8 seconds outside a mission, Cookie Tra"
+      }
     }
   ]
 }

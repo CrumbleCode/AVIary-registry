@@ -188,6 +188,29 @@
       "changelog": {
         "en": "Same scenes and subtitles as 0.6.0, without the crash some players had at the office scene before the parole interview. Thanks to @ChouneFox for the report and the log (#2). What each release contains: `docs/CONTENT.md`.\r\n\r\n### State of the mod\r\n\r\nNo new scenes for the moment: I am looking for a good way to work with voice actors. The latest releases brought features of the mod itself, and on that side it is now as far as it can go. I am really excited about this project, and you can still reach me on Fluxer: `frenchievi#5813`. Thanks, everyone, for the support!\r\n\r\n### What's new\r\n\r\n- No more crash when reaching the office scene at the end of the intro (#2). The game can keep more than one c"
       }
+    },
+    {
+      "version": "0.6.2",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/frenchievi/french-touch/releases/download/v0.6.2/french-touch-0.6.2.zip",
+        "sha256": "85ed422870ae23513027c325540f8b9de6ddbf3dc3ed8dbf1053ea9059b65ff4",
+        "size": 13769535
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "One new scene: after the first mission, Brian joins Jason on the roof. What each release contains: `docs/CONTENT.md`.\r\n\r\n### State of the mod\r\n\r\nThe mod now has a Discord server: news, help and voice actor castings are there. Join us: https://discord.gg/5GrSkdyaMS\r\n\r\n### What's new\r\n\r\n- The rooftop scene after the fishing mission is dubbed, from Brian's arrival to the end, with French subtitles.\r\n\r\n### Known issues\r\n\r\n- Some parts of the dubbed scenes stay in English (the robbery between the two parts of the interview, the start of the boat conversation): they are not recorded yet.\r\n- The last office line before the interview is cut short when the cutscene starts.\r\n\r\n### En bref\r\n\r\nUne nouve"
+      }
     }
   ]
 }

@@ -156,6 +156,30 @@
       "changelog": {
         "en": "## Mango Menu for Windows x64\n\nThe first public beta is for **offline story mode**, GTA VI Xbox Series build **1.0.2.1** running under **VODKA** with native mods enabled.\n\n**Download `MangoMenu-1.1.0-beta.1-win64.zip`** below. Back up your saves, close the game and copy the contents of the ZIP's `mods` folder into VODKA's `mods` folder. ViceHook is included. Keep only one copy of the loader. [Installation and removal](https://github.com/Lorkydey/MangoMenu/blob/v1.1.0-beta.1/INSTALL.md)\n\n- **F11** opens the menu. Use arrows, Enter and Backspace. **F4** toggles flight.\n- Five pages cover player stats and controls, vehicles, inventory, weather and time, and settings. English is the default.\n- O"
       }
+    },
+    {
+      "version": "1.1.0-beta.16",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.16/MangoMenu-1.1.0-beta.16-win64.zip",
+        "sha256": "985dc5fe685b1178f0e40e7cf2af3aa6e0925fd182c0aea198ec9bbc148c736d",
+        "size": 11499774
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MangoMenu/settings.ini"
+      ],
+      "changelog": {
+        "en": "## Meteors in the game world\n\nOpen **F11 → FUN → Meteor Shower** outdoors and look toward the skyline. Each rock starts 110–145 m above the target, tumbles as it falls and lights up its path. A full descent lasts 6.2–7.5 seconds.\n\n- **Meteor Gun** and **Ember's flare** use the same in-game objects. Buildings can hide a falling rock and a rooftop can catch it before it reaches the street.\n- **Stop All** cancels queued strikes, extinguishes fires attached to the rocks and removes active rocks. Missing models cancel a strike before it can explode.\n- The six overlay images and the menu drawing pass have been removed. The models come from your local game files.\n\n### Install\nUse **MangoMenu-1.1.0-"
+      }
     }
   ]
 }

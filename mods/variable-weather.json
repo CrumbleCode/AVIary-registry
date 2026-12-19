@@ -143,6 +143,35 @@
       "changelog": {
         "en": "**Fixed:** if something else changed the weather while the mod was blending to its own (a mod menu or a script), the mod put its weather back in one jump when its blend time ran out. It now blends back smoothly from whatever is showing, and the log says when this happens.\n\nDuring a spell the mod still takes the weather back, so a weather set from a menu only lasts until that blend finishes.\n\n**Updating from 0.2.0:** replace `VarIableWeather.dll`. Your `.ini` and `.state` can stay. Coming from 0.1.x, see the 0.2.0 notes.\n\nChecksums are in `SHA256SUMS.txt`. Source and licence (GPL-3.0-or-later) are in this repository.\n"
       }
+    },
+    {
+      "version": "0.2.2",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/Adstar123/VarIable-Weather-Everywhere/releases/download/v0.2.2/VarIable-Weather-Everywhere-0.2.2.zip",
+        "sha256": "227399be54e886dd4c35cc80538c72b5fa0945bb59bdd7e61a9931d707eb2a80",
+        "size": 199926
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VarIable-Weather-Everywhere/VarIableWeather.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VarIable-Weather-Everywhere/VarIableWeather.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/VarIableWeather.ini"
+      ],
+      "changelog": {
+        "en": "**Added:** Linux support. The mod now also runs as a native mod under PengVIn, from @hlriffel's pull request #1. The Linux ZIP (`VarIableWeather-v0.2.2-pengvin.zip`) is added to this release automatically, and the README has the install steps.\n\n**Windows:** nothing changed from 0.2.1, so there is no need to update.\n\nChecksums for the Windows files are in `SHA256SUMS.txt`. Source and licence (GPL-3.0-or-later) are in this repository.\n"
+      }
     }
   ]
 }

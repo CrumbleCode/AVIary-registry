@@ -408,6 +408,29 @@
       "changelog": {
         "en": "### What's fixed\n\n- **Barber previews on swapped characters.** Compatible haircuts and dyes can appear on the player and mirror while Modmee keeps the selected body. Leave `dress_gate=1` enabled. Use **Hair → Follow game hairstyle** to let the barber choose the cut. Explicit F5 choices still take priority.\n- **Iris colour and face sliders.** Modmee recognises additional renderer layouts, including the face refresh path on Vodka 0.7.7. F5 warns if facial changes cannot be displayed.\n- **Gameplay performance.** With F5 closed, Modmee skips redundant script lookups. It also waits for the game image at startup. Diagnostics now time script lookup, body layers, menu controls and ViceNet separately"
       }
+    },
+    {
+      "version": "0.40.1",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.40.1/ModmeeCharacterEditor-0.40.1-Universal.zip",
+        "sha256": "4ec6359aa7961d32b3d1457d529710ac8bd12d683f9a25114810a501b45f13a2",
+        "size": 14634648
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Saved characters now keep their wardrobe when F5 closes\n\nLoading a full saved character could show the right clothes in the preview and leave the player in their previous outfit after closing F5. This update fixes how the editor applies the saved choices to Lucia and Jason. Selecting the same slot again also reapplies its choices. A saved style with only hair or tattoos leaves the current clothing under game control.\n\nOpen **F5 → Saved characters**, select the matching story lead, set **Load from saved character** to **All** and load your existing slot. No conversion or resave is required. The separate **Outfits** menu still loads clothing and accessories.\n\n### Install or upgrade\n\nClose t"
+      }
     }
   ]
 }

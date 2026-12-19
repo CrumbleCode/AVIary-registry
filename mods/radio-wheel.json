@@ -95,6 +95,34 @@
       "changelog": {
         "en": "For GTA VI build 1.0.2.1 (Xbox Series) on vodka with ViceHook.\n\n**New**\n- **Works with [GTA6 Custom Radio](https://github.com/kunaiss/GTA-6-Custom-Radio-Station):** its Custom station is on the wheel, with the song and artist you're playing (in vehicles).\n- **Saved looks:** save how the wheel looks and switch between looks in Menyoo, with a GTA V preset included.\n- **Your own fonts:** the game's, any font installed in Windows, or a `.ttf` file.\n- **Ring color from the logo** of the selected station.\n- **Quick tap** of the wheel key goes back to the last station.\n- **Podcasts remember your place** after you close the game, and finished episodes are marked.\n- **Choose your own controller combo"
       }
+    },
+    {
+      "version": "0.11.1",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/qub3d2/gta6-radio-wheel/releases/download/v0.11.1/RadioWheel-v0.11.1.zip",
+        "sha256": "74c5846ec6f991de73cd97f2f6193bd45568bbb76ba62cf1b25a1f7ccd9792c3",
+        "size": 258451
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/RadioWheel.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/RadioWheel/**",
+          "to": "{mods}/RadioWheel/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/RadioWheel.ini"
+      ],
+      "changelog": {
+        "en": "For GTA VI build 1.0.2.1 (Xbox Series) with ViceHook. Developed on vodka.\n\n**New**\n- **Radio on or off from the controller:** B on the open wheel (`PadPower`), as the middle mouse button does.\n- **PlayStation button icons:** the controls show Cross, Circle, Square, Triangle, L1 and so on with a DualSense or DualShock. `PadStyle` (Controller Buttons in the menus) sets it by hand: `auto`, `xbox` or `playstation`.\n- **The Sniper of La Perle** on the On Demand page: the album plays like a podcast, with the song it's at and a bar for the whole album.\n- **A bar for each song on mix stations:** Worldwide FM and The Vault Radio play one long mix; the seek bar now follows the song in it.\n- **A color "
+      }
     }
   ]
 }

@@ -231,6 +231,48 @@
       "changelog": {
         "en": "**[Download Florinida FR 0.6.0 for Windows](https://github.com/ItsMK1/florinida-fr/releases/download/v0.6.0/FlorinidaFR-Setup-0.6.0.exe)** · [First shift and controls](https://github.com/ItsMK1/florinida-fr/blob/v0.6.0/README.md#your-first-shift) · [Report a problem](https://github.com/ItsMK1/florinida-fr/issues/new?template=playtest.yml)\r\n\r\nChoose your callsign, hear dispatch check in during a pursuit and talk to people on patrol. This update expands the Key Lento shift from the first radio call to prisoner pickup.\r\n\r\n## Changelog since 0.5.5\r\n\r\n- **Departments and callsigns.** Select Key Lento Police Dept and choose 17B3, 17D2 or 17S1 each shift. Dispatch welcomes your unit and uses its ca"
       }
+    },
+    {
+      "version": "0.7.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/ItsMK1/florinida-fr/releases/download/v0.7.0/Florinida-FR-0.7.0.zip",
+        "sha256": "f09cef665125b147775f06dd6d960e347fd1f5c733585d3952a8c3197e72e664",
+        "size": 72190831
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Florinida FR.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "FlorinidaHud.renderer",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR-station.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR-streets.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Florinida FR.ini",
+        "{mods}/Florinida FR-station.ini"
+      ],
+      "changelog": {
+        "en": "**[Download Windows Setup](https://github.com/ItsMK1/florinida-fr/releases/download/v0.7.0/FlorinidaFR-Setup-0.7.0.exe)** · [Full ZIP](https://github.com/ItsMK1/florinida-fr/releases/download/v0.7.0/Florinida-FR-0.7.0.zip) · [Controls](https://github.com/ItsMK1/florinida-fr/blob/v0.7.0/README.md#controls) · [Report a problem](https://github.com/ItsMK1/florinida-fr/issues/new?template=playtest.yml)\n\n## Changelog since 0.6.0\n\n- **Holster ready and quick draw.** Press **Z** in a duty outfit to rest your hand on the holster. Walk normally, use your usual draw control for a faster draw, or press **Z** again to relax. Available to station police models, Cop Jason and Cop Lucia.\n- **Arrests.** Pres"
+      }
     }
   ]
 }

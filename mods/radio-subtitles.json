@@ -21,7 +21,10 @@
     "en": "Turn on the radio in a car; subtitles appear at the bottom.",
     "nl": "Zet de radio aan in een auto; ondertitels verschijnen onderaan."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Rxdey/radio-subtitles-mod/main/docs/screenshots/ep_compressed.png",
+    "https://raw.githubusercontent.com/Rxdey/radio-subtitles-mod/main/docs/screenshots/menu_compressed.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

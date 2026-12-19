@@ -88,6 +88,32 @@
       "changelog": {
         "en": "# Lucia Morph v0.8.0\n\nFirst public release by **syst3m** for GTA VI story mode 1.0.2.1 on Windows x64. The interface is in French.\n\n[Installation and controls](https://github.com/ssyst3mfr/lucia-morph#install) · [Guide en français](https://github.com/ssyst3mfr/lucia-morph/blob/main/docs/FR.md)\n\n## What changed\n\n**A preview that follows your selection.** The original preview used a temporary character’s head. The preview now reads the active character’s facial items and uses the same outfit assembly code as the final application. Pressing T invalidates the previous preview and rebuilds it with the selected skin mode. An untouched copy of the donor outfit is retained for confirmation, so the p"
       }
+    },
+    {
+      "version": "0.9.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/lucia-morph/releases/download/v0.9.0/LuciaMorph-v0.9.0.zip",
+        "sha256": "b476aba96a489a0cb9efeb7908aae94622993fa6a4b075eb0332c932d63334de",
+        "size": 1779397
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/MorphMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/LuciaMorph.png",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Every NPC now gives Lucia its real body, and a new Outfit Maker lets you build looks piece by piece.** The menu has been redesigned around a live mannequin and works with the mouse.\r\n\r\n## What changed\r\n\r\n**The NPC's real body.** The body profile is read on the exact NPC model once it has settled, then fitted onto Lucia's own profile, so a second donor keeps nothing of the first. Lucia keeps her head and her height (scale 0.942). The look survives the game's outfit changes, clothing shops and a script reload. ViceHook.log reports how many body controls were found, how many differ from Lucia and the scale reached.\r\n\r\n**Outfit Maker.** 21,595 catalogued pieces are grouped into 5,476 items wit"
+      }
     }
   ]
 }

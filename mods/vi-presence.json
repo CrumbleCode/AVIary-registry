@@ -94,6 +94,28 @@
       "changelog": {
         "en": "Your Discord status now shows how you're getting around Leonida, and your wanted level.\n\n- **Driving, flying and sailing:** line 2 shows *Driving through Leonida*, *Flying through Leonida* or *Sailing through Leonida* depending on your vehicle, and *Exploring Leonida* on foot. Missions still show their name.\n- **Wanted stars:** while you're wanted, line 3 shows your stars, for example *Playing as Lucia · ★★★*.\n- **Still read only:** VI-Presence only reads game memory. It never writes to the game, hooks it or calls game code.\n\nNeeds game build 1.0.2.1 for the live info, like before.\n\nInstall: replace `VI-Presence.dll` in your runner's `mods` folder."
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/IkBrian/VI-Presence/releases/download/v1.3.0/VI-Presence.dll",
+        "sha256": "f98796cc40ef61cd3ef0b472bc27e79d69a3e9e1904ebbb1fe588c8179ee01a9",
+        "size": 218112
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-Presence.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "You can now choose what your Discord status shows, and your card has a button.\n\n- **Settings file:** on first run VI-Presence creates `VI-Presence.ini` in your `mods` folder. Open it in Notepad to choose what lines 2 and 3 show, from *activity*, *character*, *stars*, *time* or your own text, joined with `+`. For example `Line3=time+stars` shows *14:05 · ★★*.\n- **Changes apply right away:** save the file and your status updates within a few seconds. No restart needed.\n- **In-game clock:** the new *time* part shows the time in Leonida, as 14:05 or 2:05 PM (`TimeFormat=12h`).\n- **Wanted stars on or off:** remove `+stars` to hide them.\n- **Reword anything:** every message, like *Exploring Leonid"
+      }
     }
   ]
 }

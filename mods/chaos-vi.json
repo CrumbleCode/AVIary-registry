@@ -157,6 +157,37 @@
       "changelog": {
         "en": "Chaos VI 0.14.5, a chaos mod for GTA VI with Twitch and TikTok voting. More info at https://github.com/Ghostdudes/Chaos-VI\r\nInstall: download ChaosVI-0.14.5.zip below and copy everything in its mods folder into your game's mods folder (where your ViceHook loader loads plugins from). Updating? Replace your old mods\\ChaosVI\\effects\\Chaos VI folder with the new one. Then Ctrl+L starts and stops Chaos Mode, Ctrl+. opens the menu and Ctrl+, the effect list.\r\n\r\n**New in 0.14.5**\r\n* Every built-in effect is now its own Lua file you can open, copy and tweak\r\n* Workshop in the menu: browse, install, update and remove packs from the [Chaos VI Workshop](https://github.com/Ghostdudes/Chaos-VI-Workshop)\r"
       }
+    },
+    {
+      "version": "0.14.8",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/Ghostdudes/Chaos-VI/releases/download/v0.14.8/ChaosVI-0.14.8.zip",
+        "sha256": "bed74fed44d9f176063745c2a2e23834f902dd0f5003eabb98cc8948c298ad01",
+        "size": 1308317
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Chaos VI/mods/ChaosVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Chaos VI/mods/ChaosVI/effects/Example Lua/**",
+          "to": "{mods}/ChaosVI/effects/Example Lua/"
+        },
+        {
+          "from": "Chaos VI/mods/ChaosVI/effects/Chaos VI/**",
+          "to": "{mods}/ChaosVI/effects/Chaos VI/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Chaos VI now needs [ViceHook](https://github.com/0x000NULL/vicehook) 0.14.0 or newer.** If you don't want its ViceMenu, copying `bin\\ViceHook.dll` into your mods folder is enough. The ViceHook that ships with Kerosene is an older fork: Chaos VI still runs on it but shows a notice asking you to update.\r\n\r\nInstall: download ChaosVI-0.14.8.zip below and copy everything in its `mods` folder into your game's `mods` folder. Updating? Replace your old `mods\\ChaosVI\\effects\\Chaos VI` folder with the new one.\r\n\r\n### Fixes and changes\r\n- **Who Am I?** puts the look on straight away, and when it ends you go back exactly as you were, hair and face included.\r\n- **Suspect Is a Furry** and **Who Am I?** "
+      }
     }
   ]
 }

@@ -91,6 +91,35 @@
       "changelog": {
         "en": "## Highlights in LeonidaFPV v1.1.0\n\n### New\n- **1:1 Antigravity A1 Vision Goggles OSD (`O_OSD` index 2):** Non-compressing `1080×1080` vector cockpit across `16:9` and `4:3`, featuring FreeMotion (`Angle`, graphite `[N]`) vs FPV (`Acro`, cyan `[S]` + live 2-segment roll/pitch horizon) themes, tilted wing telemetry, circular center radar, downward vision sensing bar (`<10m` amber / `<1.5m` red), open-hexagon `<>` reticle, and native `#14` status alerts & toasts.\n- **1:1 GTA VI–Style Unified Compass & V2.0 Home Point Icons:** Unified `Direction radar` (`On | Off`) renders GTA VI's horizontal track bar, circular white-arrow center puck, crisp bold `N / E / S / W` cardinals, warm amber `(H)` Hom"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/0x-denzel/LeonidaFPV/releases/download/v1.1.1/LeonidaFPV-v1.1.1.zip",
+        "sha256": "f04940d2ea6cf9272c0e0e287d1e08027bdcf8e17f52358edd9d12aabb06e995",
+        "size": 14233735
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/LeonidaFPV.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Larp/mods/LeonidaFPV/**",
+          "to": "{mods}/LeonidaFPV/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaFPV/mods/leonida_fpv.toml"
+      ],
+      "changelog": {
+        "en": "## What's New in LeonidaFPV v1.1.1\n\n### Fixed\n- **Darner runner compatibility (loader/src/lib.rs):** Fixed LeonidaFPV.dll exiting early with \no supported game file on the command line on Darner when darner.exe launches without passing the game .exe as a CLI argument. The loader now falls back to zrox_patch::find::find_local(), matching any .exe beside the runner or in the working directory by PE header timestamp and full build 1.0.2.1 signature regardless of filename.\n\n### Changed\n- **Both F-Keys and top-row 1–5 work simultaneously by default (mod/src/lib.rs):** Kept F-Keys (F2/F3/F1/R/F12) as the default preset while also enabling top-row 1 (Fly / Park), 2 (Mod Menu), 3 (Flip / Save Spot), "
+      }
     }
   ]
 }

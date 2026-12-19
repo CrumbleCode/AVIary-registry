@@ -101,6 +101,29 @@
       "changelog": {
         "en": "**Brutal, dramatic ragdoll and injury reactions for GTA VI, as a VISE script.**\nMade by **Agnar**, with help from Claude Opus 5.5 (an AI by Anthropic). First public release.\n\n### Install\n1. Close the game.\n2. Download **Agiis-Euphoria-v7.2.zip** below and copy its `scripts` folder into your game folder\n   (the one that already has `scripts/lib`).\n3. Start the game and press **F1**.\n\nNeeds **VISE 0.5.2 or newer**. `Share-Settings(OPTIONAL).bat` is only for sharing your saves with\nfriends: the mod doesn't need it. Controls, conflicts and troubleshooting are in `README.txt` inside\nthe zip.\n\n### New in 7.2\n- New standard settings: brutal and long-living, dramatic deaths, long fist fights, pain s"
       }
+    },
+    {
+      "version": "7.5.2",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/Agnaren/agiis-euphoria/releases/download/v7.5.2/Agiis-Euphoria-v7.5.2.zip",
+        "sha256": "0fdcc2ef8db70b5a06110940a72dceb557af63cdde4efc5cfbd26c246e539730",
+        "size": 84623
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/agiis_euphoria.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Brutal, dramatic ragdoll and injury reactions for GTA VI, as a VISE script.**\r\nMade by **Agnar**, with help from Claude Opus 5.5 (an AI by Anthropic).\r\n\r\n### Install\r\n1. Close the game.\r\n2. Download **Agiis-Euphoria-v7.5.2.zip** below and copy its `scripts` folder into your game folder\r\n   (the one that already has `scripts/lib`).\r\n3. Start the game and press **F1** (or R1 + L1 + Up on a controller).\r\n\r\nUpdating: copy the new `scripts\\agiis_euphoria.luau` over the old one. Your settings and saves stay.\r\nThe first time the mod saves, your settings move into one stored value; an older version can't\r\nread them after that and starts at its defaults (your named saves stay).\r\n\r\nNeeds **VISE 0.5."
+      }
     }
   ]
 }

@@ -79,6 +79,29 @@
       "changelog": {
         "en": "Sorry Officer! 1.1.0: tickets cost money, and police pull over other drivers too.\n\n## What's new\n\n- **The ticket costs money.** The fine comes out of your cash, and out of your bank when your cash isn't enough. The ticket says where it was paid from. Needs VISE **v0.5.2** or newer; with an older VISE you keep your money. `pay_tickets = false` turns it off.\n- **Drive on once you have the ticket.** Leaving right after the ticket came up could make you wanted, because the stop was still running while the officer walked back to his car. Now the stop just ends. Driving off before you get the ticket still makes you wanted.\n- **Police pull over other drivers.** A police car near you that sees someo"
       }
+    },
+    {
+      "version": "1.2.2",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/keiranross/SorryOfficer/releases/download/v1.2.2/sorryofficer.luau",
+        "sha256": "81915f745235d7b86d8f51c23f12e03e5fef9933623ba290e84f1103a0d3ea3a",
+        "size": 123684
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sorryofficer.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Sorry Officer! 1.2.2: traffic stops that work again.\n\n## Fixes\n\n- **Time to brake before it counts as driving off.** Braking hard from high speed could leave the police car 220 m behind, and that alone made you wanted. Now you're only wanted for driving off if you're still going fast 12 seconds after the lights come on. You have 45 seconds to stop instead of 35.\n- **Backing up to the police car isn't driving off.** Moving toward the police car after you've stopped no longer starts a chase. Where you end up becomes your new stop, and the police car parks behind you there.\n- **No more parking far away.** The police car used to give up after 25 seconds and park wherever it was, sometimes 30 car"
+      }
     }
   ]
 }

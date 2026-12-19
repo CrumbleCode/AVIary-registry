@@ -316,6 +316,53 @@
       "changelog": {
         "en": "**Jason and Lucia stay themselves across restarts, Wear Their Look holds and can be changed, and spawning works at every point of the story.** A save made as another model no longer brings Jason or Lucia back faceless or invisible, and a broken load repairs itself; a look from Wear Their Look keeps its face and body and takes masks, hats and clothes from the Wardrobe, the weapon wheel or the game's own wardrobe; and vehicles, animals and model changes work in the chapters where they failed.\n\n**Controllers and keyboards work in the game's own menus again** (RB and d-pad Left in the pause menu, map and photo mode), a key Windows thinks is held no longer runs the menu away, and Fix Game Weather"
       }
+    },
+    {
+      "version": "0.13.5-alpha",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.13.5-alpha/Kerosene-0.13.5-alpha-larp.zip",
+        "sha256": "4b45ec4afcd5e666e7fafe6f1897ec344801c5c8ebd1540f3af5f7274aa3d30e",
+        "size": 9632150
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Kerosene.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Kerosene/*.txt",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/banner.png",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/locales/**",
+          "to": "{mods}/Kerosene/locales/"
+        },
+        {
+          "from": "mods/Kerosene/pricedown/**",
+          "to": "{mods}/Kerosene/pricedown/"
+        },
+        {
+          "from": "mods/Kerosene/themes/**",
+          "to": "{mods}/Kerosene/themes/"
+        },
+        {
+          "from": "mods/Kerosene/xmas/**",
+          "to": "{mods}/Kerosene/xmas/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The Workshop is in the menu, themes can now style every part of it, and you can make your own theme right in the game. Main Menu > Workshop is [kerosene.gg/workshop](https://kerosene.gg/workshop/) in Kerosene: try a theme on, then install, update or remove any theme or addon with one press. Settings > Appearance > Theme Studio makes your own theme without a text editor, every change shown at once, and exports it to share or put on the Workshop. Themes can now set rounded corners, gradients, glows, pictures and GIFs on any part, their own fonts, sounds and particles; every theme from before looks as it did.\r\n\r\nAddons can draw on the screen and have their own hotkeys. Speedometers, minimaps an"
+      }
     }
   ]
 }
