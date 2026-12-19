@@ -220,6 +220,30 @@
       "changelog": {
         "en": "## A memo from the CEO\n\nOur customers pay extra for privacy. Including a complimentary tracker with the vehicle was a lapse in judgment.\n\n- **Vehicles** — PandaMart checks your purchases for six known tracker types on delivery or retrieval, including boats and hangar pickups. It checks again if a factory preset puts one back. Already own it? Request it again after updating.\n- **Private Panda Island** — Vault collection can now credit BuckMe when its cash entry is missing. If BuckMe isn’t present, PandaMart can use a verified bank account from the phone. Interrupted payments are checked against the bank before the vault clears. If the payment can’t be verified, the cash stays in the vault.\n- "
       }
+    },
+    {
+      "version": "6.8",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Leering/PandaMart/releases/download/v6.8/PandaMart-v6.8.zip",
+        "sha256": "cf0cdccd317cca67364ce7416b8c6525df7ca96b7d0aa38ec65fdca605c60f99",
+        "size": 291291067
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "## A memo from the CEO\n\nSeveral clients reported that the ship was moving in installments. Accounting has agreed to let the captain handle departures.\n\n- **Smoother sailing.** The hull, decks and crew now move together when the game skips an update. You should feel fewer jolts while walking, sprinting or turning on board.\n- **Fewer stalled trips.** If the ship stops making progress while you're far from the helm, the captain can keep it moving after checking for open water and obstacles.\n\n**Cruise ship beta. No refunds.** You may still feel an occasional hitch. In experimental walking tests, the player sometimes dipped or rose after a transfer near the theater or an elevator. This release ke"
+      }
     }
   ]
 }
