@@ -286,6 +286,10 @@
         {
           "from": "bin/ViceMenu.asi",
           "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLua.asi",
+          "to": "{mods}/"
         }
       ],
       "keep_on_update": [],

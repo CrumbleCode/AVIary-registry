@@ -256,6 +256,10 @@
         {
           "from": "leonida-patrol-1.1.6/plugins/leonida_native.asi",
           "to": "{exe}/plugins/"
+        },
+        {
+          "from": "leonida-patrol-1.1.6/plugins/leonida_rs.asi",
+          "to": "{exe}/plugins/"
         }
       ],
       "keep_on_update": [],

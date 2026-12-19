@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "id": "spotify-radio-kerosene",
-  "name": "Spotify Radio for Kerosene",
+  "name": "ViceWave (Spotify Radio)",
   "author": "Yannam-Builds",
   "homepage": "https://github.com/Yannam-Builds/spotify-radio-kerosene",
-  "license": "MIT",
+  "license": "GPL-3.0",
   "kind": "mod",
   "category": [
     "music"
@@ -13,7 +13,10 @@
     "en": "Plays the music from your PC's player (Spotify, YouTube and others) on the car radio, as a Kerosene addon.",
     "nl": "Speelt de muziek van de speler op je pc (Spotify, YouTube en andere) op de autoradio, als Kerosene-addon."
   },
-  "description": {},
+  "description": {
+    "en": "Called Spotify Radio before 1.0. aVIary places SpotifyRadio.asi only. The author's own setup also swaps the WKTT station icon in a game archive; aVIary does not touch game files, so the wheel keeps the WKTT icon.",
+    "nl": "Heette tot 1.0 Spotify Radio. aVIary plaatst alleen SpotifyRadio.asi. De eigen setup van de maker vervangt ook het WKTT-zendericoon in een spelarchief; aVIary raakt geen spelbestanden aan, dus het wiel houdt het WKTT-icoon."
+  },
   "how_to_use": {
     "en": "Open Kerosene (F5 on larp, F4 on VODKA) and go to Addons > Spotify Radio > Enabled.",
     "nl": "Open Kerosene (F5 op larp, F4 op VODKA) en ga naar Addons > Spotify Radio > Enabled."
@@ -51,6 +54,29 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/Yannam-Builds/spotify-radio-kerosene/releases/download/v1.0/ViceWave-1.0.zip",
+        "sha256": "0b971bcab4a30a5cf9d762b8674fa7576d2581559555e9e8481435d2929bd1dc",
+        "size": 35557579
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceWave-1.0/SpotifyRadio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Spotify Radio is now **ViceWave**. Your music on a real station in GTA VI: tune any radio to **Vice Spotify**.\n\n## Highlights\n\n- **Vice Spotify** replaces WKTT, with the ViceWave icon and its own name in every radio wheel.\n- Turn On and Turn Off in the radio wheel start and stop the music.\n- Plays from the car, from a car left running (until the engine goes off), from Clef Headphones and from Radio props in the world, with distance fade, muffling and panning outside.\n- In the radio wheel: **B** next track, **X** previous, **Y** volume.\n- Show Card: Always, Off, or When Track Changes (5 sec).\n- Music is routed into the game when Spotify or Spotifast sits on a separate Windows output.\n- New installer: finds your build, moves old station add-ons to a backup, needs no Node.js install.\n\n## Install\n\nDownload `ViceWave-1.0.zip`, extract it, and open `ViceWave Radio Setup.exe`. See the [README](https://github.com/Yannam-Builds/spotify-radio-kerosene#download-and-install) for audio routing.\n\nRequires GTA VI Xbox 1.0.2.1 with ViceHook and Kerosene. Tested on VODKA 0.7.7, VISE 0.7.0, Kerosene 0.13.0-alpha.\n\nThe license changes from MIT to GPL-3.0-or-later to match ViceWave."
+      }
     }
   ]
 }

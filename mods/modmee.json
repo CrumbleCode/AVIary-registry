@@ -407,7 +407,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "### What's fixed\n\n- **Barber previews on swapped characters.** Compatible haircuts and dyes can appear on the player and mirror while Modmee keeps the selected body. Leave `dress_gate=1` enabled. Use **Hair → Follow game hairstyle** to let the barber choose the cut. Explicit F5 choices still take priority.\n- **Iris colour and face sliders.** Modmee recognises additional renderer layouts, including the face refresh path on Vodka 0.7.7. F5 warns if facial changes cannot be displayed.\n- **Gameplay performance.** With F5 closed, Modmee skips redundant script lookups. It also waits for the game image at startup. Diagnostics now time script lookup, body layers, menu controls and ViceNet separately"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.40.1",
@@ -425,6 +426,11 @@
         {
           "from": "payload/editor/plugins/**",
           "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/editor/plugins/modmee_core/modmee_garment.exe",
+          "to": "{exe}/plugins/modmee_core/",
+          "program": true
         }
       ],
       "keep_on_update": [],

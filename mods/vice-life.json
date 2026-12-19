@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "vice-life",
   "name": "Vice Life",
-  "author": "Mishkile",
-  "homepage": "https://github.com/Mishkile/vice-life",
+  "author": "lolelgta",
+  "homepage": "https://github.com/lolelgta/vice-life",
   "license": "GPL-3.0",
   "kind": "mod",
   "category": [
@@ -34,7 +34,7 @@
       "version": "0.4.13d",
       "released": "2026-12-13",
       "asset": {
-        "url": "https://github.com/Mishkile/vice-life/releases/download/v0.4.13d/ViceLife-0.4.13d.zip",
+        "url": "https://github.com/lolelgta/vice-life/releases/download/v0.4.13d/ViceLife-0.4.13d.zip",
         "sha256": "299522fdfffd519f8633e0473b1fe172369a5939b5bcb4c9583b67ba47f98a2a",
         "size": 515754
       },
@@ -55,6 +55,33 @@
       "keep_on_update": [],
       "changelog": {
         "en": "First public version of Vice Life: buy places and run businesses in GTA VI's offline story mode, through the game's own prompts and with your real story-mode money.\n\n**Contains:** core 0.3.7, Property 0.5.10, Business 0.4.13b and the wallet plugin 1.1.5.\n\n**Needs:** GTA VI 1.0.2.1 (Xbox Series, your own copy) running on a PC layer, and [VISE](https://github.com/letilav0/VISE) 0.3.2.\n\n**Install:** close the game, then copy `plugins\\vicelife_wallet.asi` from the zip into VISE's `plugins\\` folder and the contents of `scripts\\` into VISE's `scripts\\` folder. The [README](https://github.com/Mishkile/vice-life#readme) explains how to use it, how to remove it and the known limits.\n\n**Tested on:** VISE 0.3.2 only, on larp (LarpCity) and on VODKA v0.5.5 and v0.6.3, by its author on one PC. Not tested with VISE 0.4.0 or 0.5.0, or on any other layer.\n\n**Checksums (SHA-256):**\n\n- `ViceLife-0.4.13d.zip`: `299522fdfffd519f8633e0473b1fe172369a5939b5bcb4c9583b67ba47f98a2a`\n- `plugins/vicelife_wallet.asi` inside it: `18d609d38928d80d27ec6a10eeeb339fff4a5374eaf21cfd955118d3ba502783`\n\nVice Life contains no game files and works in offline story mode only. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.\n"
+      }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/lolelgta/vice-life/releases/download/v0.5.0/ViceLife-0.5.0.zip",
+        "sha256": "f2a560b566c9164181d92c102d9af6a54b6b25d6e9dd5b1164edba70c6061021",
+        "size": 803081
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Vice Life 0.5.0 adds an **experimental** furniture editor: in a place you own, press H, buy furniture from a shop of 2,304 pieces with your real story-mode money and place it with the mouse, or move the room's own loose furniture for free. Real-mouse control is **not yet confirmed**: read the test state below.\n\n**Contains:** Furniture 1.1.0 (new, experimental) and the mouse plugin vl_pointer 1.0.2 (new, MIT). Core 0.3.7, Property 0.5.10, Business 0.4.13b and the wallet plugin 1.1.5 are unchanged from 0.4.13d.\n\n**Needs:** GTA VI 1.0.2.1 (Xbox Series, your own copy) running on a PC layer, and [VISE](https://github.com/letilav0/VISE): the furniture module needs VISE 0.6.0 or newer (it draws with VISE's ui_kit; on an older VISE the furniture script does not load); core, Property, Business and the wallet were tested with VISE 0.3.2.\n\n**Install:** close the game, then copy `plugins\\vicelife_wallet.asi` and `plugins\\vl_pointer.asi` from the zip into VISE's `plugins\\` folder and the contents of `scripts\\` into VISE's `scripts\\` folder. Updating from 0.4.13d only adds files. The [README](https://github.com/Mishkile/vice-life#readme) explains how to use it, how to remove it (also the furniture editor alone) and the known limits.\n\n**Test state, in plain words:**\n\n- **The one game run that passed was not real play.** It was the module's own self-test, which drives the editor with a simulated cursor: module 1.0.0 on the \"larp-more-better\" launcher with VISE 0.6.0 and this package's core and wallet, run by the Vice Life author on one PC.\n- **In that run:** the editor bought one piece, moved it and saved it. Its remove step (Delete twice) was skipped, so removing a piece has not been confirmed in the game.\n- **A physics prop failed.** Buying a soft / physics prop failed in that run: the piece fell, was not found and stayed in the world as a stray object. 1.0.1 fixes this; the fix has not been re-run in the game.\n- **Real-mouse control has not been confirmed on any launcher.** In real play, vl_pointer 1.0.0 counted the mouse's moves but the cursor never moved, and 1.0.1 made the cursor follow only partly, with jumps. 1.0.2, which takes the movement from the launcher's raw mouse data, has not been confirmed.\n- **Since that run:** 1.0.1, the room's own furniture (1.1.0) and vl_pointer 1.0.2 have had informal play sessions, with no confirmed good result yet.\n- **Core, Property, Business and the wallet:** as for 0.4.13d (VISE 0.3.2, on larp (LarpCity) and VODKA v0.5.5 and v0.6.3, one PC). This release makes no new claim for them.\n\n**Checksums (SHA-256):**\n\n- `ViceLife-0.5.0.zip`: `f2a560b566c9164181d92c102d9af6a54b6b25d6e9dd5b1164edba70c6061021`\n- `plugins/vicelife_wallet.asi` inside it: `18d609d38928d80d27ec6a10eeeb339fff4a5374eaf21cfd955118d3ba502783` (unchanged)\n- `plugins/vl_pointer.asi` inside it: `4264cb8cac72ced88e27db4315ac1d314050449c835535d695dedbc7aa8b6060`\n\nVice Life contains no game files and works in offline story mode only. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive."
       }
     }
   ]

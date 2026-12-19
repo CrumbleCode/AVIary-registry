@@ -232,6 +232,11 @@
         {
           "from": "GTA6-Custom-Radio/plugins/**",
           "to": "{exe}/plugins/"
+        },
+        {
+          "from": "GTA6-Custom-Radio/plugins/gta6-custom-radio/Soloist.Native.exe",
+          "to": "{exe}/plugins/gta6-custom-radio/",
+          "program": true
         }
       ],
       "keep_on_update": [],
