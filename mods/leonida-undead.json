@@ -171,6 +171,33 @@
       "changelog": {
         "en": "## Leonida Undead v1.3.1\r\n\r\n### Changed\r\n- **Licences in the zip.** The release zip now has a `licenses/` folder with the licence texts of everything shipped in binary form: ViceHook (`LICENSE` and `NOTICE.md`), MinHook, Kerosene and the GTA VI NativeDB. `THIRD-PARTY.md` says where each one is. Thanks to **0x000NULL**, ViceHook's author, for pointing it out (#5).\r\n\r\n- **Works with [VISE](https://github.com/letilav0/VISE).** The mod no longer needs ViceHook functions that VISE's own `ViceHook.dll` doesn't have (font choice, additive light, texture preloading): it uses them when they are there and falls back otherwise. With VISE, copy `ZombieMode.asi`, `ZombieMode.ini` and the `ZombieMode` fol"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.4.0/LeonidaUndead-v1.4.0.zip",
+        "sha256": "9baca1861ef6515c57c32847cca1df6231110777efaa35053d5886b28d1c40b0",
+        "size": 46128900
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaUndead-v1.4.0/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ZombieMode.ini"
+      ],
+      "changelog": {
+        "en": "## Leonida Undead v1.4.0 — Co-op and a new interface\r\n\r\n<p align=\"center\">\r\n  <img src=\"https://raw.githubusercontent.com/ssyst3mfr/leonida-undead/main/docs/images/menu.png\" alt=\"The new F4 lobby menu\" width=\"100%\">\r\n</p>\r\n\r\n### New\r\n- **Co-op, up to 4 players, peer to peer.** One player creates a lobby and gets an invite code. The others type or paste it (**Ctrl+V**) to join. Everyone sees the same lobby and player list. The host picks the map and presses **Start**, and all players are sent to the zone together.\r\n  - **No server and no third-party service:** no account, no relay, no matchmaking, no STUN. The host's PC runs the game and the others connect straight to it over UDP (port **2742"
+      }
     }
   ]
 }

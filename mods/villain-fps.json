@@ -194,6 +194,32 @@
       "changelog": {
         "en": "## What's New in v1.2.9\n- **Much lighter speedometer HUD:** the dial (all styles: `dial`, `forza`, `nfs`) now draws its fixed background once and only redraws the moving parts each frame (needle, gear, speed, bar fill and percentages). HUD CPU time drops from roughly 5-12 ms to under 1 ms per frame. Thanks to Drake for the report and the approach.\n- **No GPU upload when nothing changed:** if the speedometer looks the same as last frame, its texture is reused instead of copied to the video card again.\n- **Overlay hooks with frame generation / proxy swapchains:** nested calls on a different swapchain now run the full hook chain, so mods hooked after Villain-FPS still see them.\n- The speedomete"
       }
+    },
+    {
+      "version": "1.2.12",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.12/villain_fps.dll",
+        "sha256": "3430d8c87ed7eb1950502e3da966ecba3ed981984687d23803f283239fa718ac",
+        "size": 644608
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain_fps.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain_fps.ini",
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.2.12\n- **Speedometer hides when it should:** no longer drawn in the pause menu and map, during cutscenes, or in Photo Studio. `speedometer_demo = true` still shows it everywhere for positioning. Each hide/show is logged in `villain-fps.log`.\n\n## Install\n\n**Windows (VODKA / Tequila / Jaxe / LARP / GIMZZY):**\n1. Download `Villain-FPS-v1.2.12-VODKA-LARP-plugin-windows-x64.zip` (or the bare `villain_fps.dll`).\n2. Copy `villain_fps.dll` into your launcher's `mods\\` folder (beside `vodka.exe` / `larp.exe`, or **Mods -> Open folder** in the VODKA launcher). Do **not** replace your launcher `.exe`.\n3. Turn **OFF** your launcher's own First-Person setting (e.g. VODKA `Settings -> "
+      }
     }
   ]
 }

@@ -361,6 +361,33 @@
       "changelog": {
         "en": "Hulk Head Bursts fixes.\n\n- Face punches at Hulk strength now burst the head reliably: the burst happens the moment the punch lands, before the person is thrown (before, it came while they were already flying and missed).\n- A fist that touches someone's face counts as a face punch, even when the game records the hit lower down.\n- People no longer fly from a punch that only came near them.\n\nOn 1.13.0 or newer: Settings > Advanced > Install Update.\n\n\n**Download** the zip for your launcher: `vodka`, `larp` or `darner`. Each has an INSTALL.txt. Updating: copy the whole `Riptide` folder too, not only Riptide.asi. Started in game on VODKA."
       }
+    },
+    {
+      "version": "1.16.2",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.16.2/Riptide-1.16.2-darner.zip",
+        "sha256": "200d14cfa5de5b690eb84ede61fad0ecf4426c4ec87526987268d019a5839609",
+        "size": 8493105
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- The Workshop moved from the main menu into Settings (Settings > Workshop).\n\nOn 1.13.0 or newer: Settings > Advanced > Install Update.\n\n\n**Download** the zip for your launcher: `vodka`, `larp` or `darner`. Each has an INSTALL.txt. Updating: copy the whole `Riptide` folder too, not only Riptide.asi. Started in game on VODKA."
+      }
     }
   ]
 }

@@ -238,6 +238,29 @@
       "changelog": {
         "en": "## Fly the TBS Chupito\n\n**[Watch the TBS Chupito fly in LarpFPV v0.14.0 on YouTube](https://youtu.be/Y_QjwS7OiqU?is=2Gist_jeXzB3smxg)**\n\nPick **TBS Chupito (INAV)** alongside your quads in **F4 → Fly → Aircraft**. Keep the same unmixed radio profile or gamepad. The 800 mm wing uses INAV 9.0.1 for rate control and elevon mixing, with JSBSim for flight dynamics. Quads keep their Betaflight setup.\n\n- **Acro and Manual** have independent wing tuning. Wind affects all four flight modes when enabled.\n- **Loiter** circles your current position. **Return Home** flies back and circles over launch until you switch modes. Map radio switches under **Fly → Wing switches and navigation** or use **D-pad Up"
       }
+    },
+    {
+      "version": "0.15.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Printathan/LarpFPV/releases/download/v0.15.0/LarpFPV-v0.15.0.zip",
+        "sha256": "edd816e12518ea9bf32776ab934d88f41773ecf21dee3faf1d37633b501b5877",
+        "size": 13884607
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## TBS Mojito GT\n\nChoose **TBS Mojito GT (INAV)** in **F4 → Fly → Aircraft**. This 1.3 m wing has its own rates, a two-blade pusher and four moving control surfaces. Press **Ctrl+F1** in flight for a chase view wide enough to see the whole wing, including the elevons and their linkages.\n\nFor a first flight, face open space, press **F2**, arm at idle and advance through **30% throttle** to launch. Start around **55–60%** on the Mojito GT and leave more room to turn than you would with the Chupito. [Read the wing guide](https://github.com/Printathan/LarpFPV/blob/v0.15.0/fpvhost/wing/README.md) for radio setup, flight modes and navigation.\n\n## Skids and recoveries\n\nBoth wings can brush the grou"
+      }
     }
   ]
 }

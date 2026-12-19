@@ -55,7 +55,9 @@
           "from": "CalyMenu.asi",
           "to": "{mods}/"
         }
-      ]
+      ],
+      "keep_on_update": [],
+      "available": false
     }
   ]
 }

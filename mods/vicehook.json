@@ -263,6 +263,39 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\n\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). It knows every official release by its SHA-256 and replaces an older one. On Linux, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll and bin/ViceMenu.asi into your layer's mods folder.\n\n**Fixed: the game stuttered with ViceMenu loaded.** Since 0.12.0, ViceHook checked for a story mission twice a second whenever a plugin listened to its events, and ViceMenu always does, for its Lua mods. That check searches the game's script heaps, which takes 100 to 300 ms on a long session, so the game hitched twice a second and slowed"
       }
+    },
+    {
+      "version": "0.19.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.19.0/ViceHook-0.19.0-windows-x64.zip",
+        "sha256": "37493d61d3ef9b5b9c15f8d40140da1c1e6bc9d5ed7d80e8d1bb5e2074a13db9",
+        "size": 12270824
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLua.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). Enter keeps Kerosene as the menu. On Linux, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\r\n\r\n**JavaScript and TypeScript:** `ViceJS.asi` runs `.js` files from `mods\\js\\`, and runs one again when you save it. `vh.native` takes every native by name, and `SDK\\js\\vh.d.ts` types all of them for TypeScript, so a wrong argument shows up in your editor, not in the game (docs/javascript"
+      }
     }
   ]
 }

@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  TOOLS_REV: 6bc2fbe8c363edfcf144d4ab6118ec1ce9c46b26
+  TOOLS_REV: e796bb0a7e36ccab65cbb511ab017f0f0e3b82a3
 
 jobs:
   publish:

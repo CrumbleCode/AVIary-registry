@@ -215,6 +215,34 @@
       "changelog": {
         "en": "GTA6 Custom Radio adds your own **Custom** station to GTA VI's radio wheel (PC, game version 1.0.2.1, VISE).\nPlay your own music (MP3, FLAC, WAV, OGG, MP4 / M4A / AAC, WMA), YouTube / YouTube Music playlists, SoundCloud links, your Plex or Subsonic server, Spotify, Apple Music or TIDAL on it.\n\n### New in 1.9.1\n\n**Built for VISE 0.7.1.** Still runs on VISE 0.4.0 and newer.\n\n**Fixes**\n\n- **Controls and song bar off screen.** When the game renders at a higher resolution than its window, the mod drew its HUD at the game's size, so the controls and bar ended up on the far right or off screen. It now uses the size VISE draws at. Fixes issue #66, reported by xCrimin4L, and issue #90, reported by af"
       }
+    },
+    {
+      "version": "1.9.2",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/download/v1.9.2/GTA6-Custom-Radio.zip",
+        "sha256": "7ebb1a84429d661ad078cc701183931390889210df066d6f1659b7713262ebdb",
+        "size": 17909792
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6-Custom-Radio/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "GTA6-Custom-Radio/plugins/gta6-custom-radio/Soloist.Native.exe",
+          "to": "{exe}/plugins/gta6-custom-radio/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "GTA6 Custom Radio adds your own **Custom** station to GTA VI's radio wheel (PC, game version 1.0.2.1, VISE).\nPlay your own music (MP3, FLAC, WAV, OGG, MP4 / M4A / AAC, WMA), YouTube / YouTube Music playlists, SoundCloud links, your Plex or Subsonic server, Spotify, Apple Music or TIDAL on it.\n\n### New in 1.9.2\n\n**Built for VISE 0.8.0.** Still runs on VISE 0.4.0 and newer.\n\n**Fixes**\n\n- **Stuck at \"loading shaders\" on Larp City.** The mod put your station logo on the wheel by hooking how the game reads its files, which is also how its shaders load. Where VISE can show pictures (VISE 0.4 and newer) the logo now goes through VISE, and the mod no longer touches the game's file reads. Fixes issue"
+      }
     }
   ]
 }

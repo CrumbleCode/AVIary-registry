@@ -193,6 +193,29 @@
       "changelog": {
         "en": "New\n- 1,376 pickup and drop-off points, all set anew and spread over the whole map. They replace the old ones.\n- Fares in the back slide over and get out on the side of their goal.\n- More variety in what fares do where you drop them off.\n\nChanges\n- Rides from 0.5 to 7 km, and more of them lead out of town.\n- Stop closer to the marker: within 9 m, before 15.\n- A fare left too far behind costs you the ride, not the shift.\n- Offers only come up while you sit in the car.\n\nFixes\n- Opening the map no longer accepts an offer.\n- At a petrol pump the offer waits until you are done.\n- Fares no longer get in through the driver's door.\n- Rides from some car parks found no destination.\n\nNeeds VISE 0.6.0 "
       }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/armaku-mods/OberDriver/releases/download/v0.4.1/OberDriver-0.4.1.zip",
+        "sha256": "ccef9f5c2ff6301390c6c01a7923078056b6a20869ae2b59103c7a138d1b4f61",
+        "size": 1497467
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New\n- The app in a new look: dark cards, grey icons and the photo of your most visited area.\n- Fares greet you as they walk up to the car, some with a wave, and say goodbye once they are out.\n- Pull a fare out of the car and the ride is over: they run, face you or fight you for the car.\n- A fare whose ride breaks off takes out the phone and walks away.\n\nChanges\n- Better performance.\n- You have to stay closer to your car than before.\n- A destroyed or lost car ends the shift. So does pulling a fare out.\n- Only shots, explosions and fights scare a fare away. People running past no longer do.\n- 1,375 points: one behind a guarded gate is out.\n- The drop point list is now under CC BY 4.0: free to "
+      }
     }
   ]
 }

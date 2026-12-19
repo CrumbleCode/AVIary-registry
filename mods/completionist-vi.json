@@ -62,6 +62,28 @@
       "changelog": {
         "en": "# v1.0.1\r\n\r\nThe mod is now called **CompletionistVI**. Everything else is the same as in v1.0.0. Your settings and ticks are kept.\r\n\r\n## v1.0.0\r\n\r\nThe first release, for PC and PS5.\r\n\r\n- The game's Progress pages in one menu, read live: what still counts for 100%, closest to done first.\r\n- Over 4,000 entries in 50 lists, with routes, tours, animal areas and safe codes.\r\n- Alerts when you pass something you have not found yet.\r\n- Four hint levels: the exact spot, or only a circle of 50, 100 or 150 m to search.\r\n- PS5: one `.elf`, works on foot and on vehicles, and can be updated while the game runs.\r\n- PS5: runs next to LeonidaLoader (tested with v0.7). Load that one first.\r\n\r\n**PC:** needs GTA VI 1.0.2.1 and VISE 0.6.0 or newer. Download the `.zip`.\r\n**PS5:** needs a jailbroken PS5 with ps5debug and GTA VI (PPSA38500) 01.002.001. Download the `.elf`. It is new and was tested on one console: save before you load it.\r\n\r\nHow to install both is in the [README](https://github.com/bigFloofster/completionistVI#readme).\r\nThe `.elf` as a whole is under the GPL, version 3 or later. Its source is in this repository.\r\n"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/bigFloofster/completionistVI/releases/download/v1.3.0/CompletionistVI-v1.3.0.zip",
+        "sha256": "d77e366ac66ee2c9f1b04c613287b24cbb36ec48de4c99f4c3fb1045e93146a3",
+        "size": 253883
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **A new look:** the pages are icons at the top, every line and list has its own icon, and longer pages scroll.\r\n- **Themes:** Vice, Tide, Dusk, Paper (light) and Night, on the Settings page.\r\n- **Nearby on the minimap:** collectibles you have not found show on the minimap when you come close, from 10 to 300 m. This replaces Nearby Alerts: Nearby Messages turns the messages about them on or off. With lists on the map, it only shows those lists.\r\n- **Several lists on the map:** press left on any line of a page. A small map next to its name says that it is on.\r\n- **Everything for 100%:** one line on the Map page puts the 200 closest spots that still count on the map. Another line clears the m"
+      }
     }
   ]
 }

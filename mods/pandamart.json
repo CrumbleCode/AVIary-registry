@@ -196,6 +196,30 @@
       "changelog": {
         "en": "## A memo from the PandaMart CEO\n\nShareholders,\n\nWe found two things money couldn’t buy. A sofa you can try in your living room and a ride home after a terrible decision. We now sell both.\n\n- **Pandakea** opens with 662 photographed items across 124 departments. Preview, rotate and place furniture in a home you own. You pay when you confirm. Move supported upgrades or put them in storage and bring them back for free.\n- **PandaMed Platinum** costs $500,000 once by default. Pick a main home, then open **Guards → Medical cover**. Take fresh damage on foot at 35% health or less and four armed medics can respond. We send a helicopter when landing is safe or an armored ride when it isn’t.\n- **Buck"
       }
+    },
+    {
+      "version": "6.7",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Leering/PandaMart/releases/download/v6.7/PandaMart-v6.7.zip",
+        "sha256": "94aac58d0d04d6ad8d9d9f90a8f69a2e10a3649d616616653ffe5d45c985972f",
+        "size": 291247064
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "## A memo from the CEO\n\nOur customers pay extra for privacy. Including a complimentary tracker with the vehicle was a lapse in judgment.\n\n- **Vehicles** — PandaMart checks your purchases for six known tracker types on delivery or retrieval, including boats and hangar pickups. It checks again if a factory preset puts one back. Already own it? Request it again after updating.\n- **Private Panda Island** — Vault collection can now credit BuckMe when its cash entry is missing. If BuckMe isn’t present, PandaMart can use a verified bank account from the phone. Interrupted payments are checked against the bank before the vault clears. If the payment can’t be verified, the cash stays in the vault.\n- "
+      }
     }
   ]
 }
